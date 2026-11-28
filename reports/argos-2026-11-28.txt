@@ -1,0 +1,769 @@
+ARGOS 160 — REPORTE NACIONAL DE SEGURIDAD
+REPORTE DIARIO DE INTELIGENCIA CRIMINAL
+«INVESTIGACIONES, BÚSQUEDA Y VERDAD»
+
+Corte informativo: 2026-11-28 · 16:57 (CDMX)
+Ventana: 27-nov 08:03 → 28-nov 16:57 CDMX (32 h 54 min)
+Versión 3.0 · Corte matutino · USO INSTITUCIONAL
+
+============================================================================
+
+[ RADAR CENTRAL — EN VIVO ]
+
+  · 🔴 Alto impacto · 4
+  · 🟡 Violencia operativa · 9
+  · 🟢 Acciones institucionales · 5
+
+[ MAPA NACIONAL — FOCOS DEL CORTE — GIS POR ENTIDAD ]
+
+Pase el cursor sobre un estado.
+
+## SEMÁFORO ARGOS
+
+  · 🔴 ROJO — ALTO IMPACTO — 4 eventos
+
+  · 🟡 AMARILLO — VIOLENCIA OPERATIVA — 9 eventos
+
+  · 🟢 VERDE — ACCIONES INSTITUCIONALES — 5 eventos
+
+── LO QUE DEBE HACER EL MANDO
+
+1. SOLICITE A LA SSP DE SINALOA EL PARTE DEL ATAQUE A POLICÍAS MUNICIPALES EN EL TIRO, MAZATLÁN:
+HORA OFICIAL E INVENTARIO DE LO ASEGURADO (ARG-160-002).
+2. SOLICITE A LA FISCALÍA DE SINALOA LA LÍNEA DE INVESTIGACIÓN DEL HOMICIDIO DEL REGIDOR DE
+CULIACÁN Y VALORE CON EL AYUNTAMIENTO MEDIDAS DE PROTECCIÓN PARA EL CABILDO (ARG-160-001).
+3. SOLICITE A LAS FISCALÍAS DE OAXACA Y CHIAPAS LA HORA DEL HALLAZGO DE TAPANATEPEC, LA CAUSA DE
+MUERTE Y EL PUNTO DE LA PRIVACIÓN DE LA LIBERTAD (ARG-160-004).
+4. SOLICITE A LA FISCALÍA DE MICHOACÁN LA UBICACIÓN EXACTA DEL NEGOCIO DE CHAPARACO, LA HORA DEL
+ATAQUE Y EL CALIBRE DE LOS CASQUILLOS (ARG-160-003).
+5. SOLICITE A LA FISCALÍA DE JALISCO Y A LA FGR LOS COMUNICADOS ÍNTEGROS DE LAS CONDENAS DE
+TLAJOMULCO Y CANCÚN PARA SU INTEGRACIÓN AL CONTEO (página de sentencias).
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-11-28 · Hora: 16:57 (CDMX) · Corte: Matutino · ARGOS N.° 160 · USO INSTITUCIONAL
+
+============================================================================
+
+## PANORAMA DEL CORTE — ÍNDICE EJECUTIVO POR ENTIDAD
+
+Ventana 27-nov 08:03 → 28-nov 16:57 CDMX (32 h 54 min) · vie 27 (desde 08:03; 15 h 57) · sáb 28
+(hasta 16:57; 16 h 57) · 18 hechos propios en 7 entidades · densidad 0,55 hechos/hora · por
+fecha asignada: vie 27 14 · sáb 28 4; duración, densidad y reparto, cálculo propio · ninguna
+recuperación de la ventana de ARGOS 159
+
+  Entidad · Municipio | Hecho | Nivel de riesgo | Fuente institucional | Fuente nacional | Confianza | ARG-ID
+  Sinaloa · Culiacán (residencial Pontevedra, sector Isla Musala) · VIE 27-NOV, POR RUTA | Regidor asesinado al llegar a su domicilio | 🔴 Rojo | SIN BOLETÍN | Proceso · La Razón · Excélsior · UnoTV | ★★★☆☆ | ARG-160-001
+  Michoacán · Zamora (Chaparaco) · VIE 27-NOV, POR RUTA | 2 hombres asesinados en un negocio de comida | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-160-003
+  Sinaloa · Mazatlán (El Tiro) · VIE 27-NOV, POR RUTA | Ataque a policías municipales: 4 agresores abatidos | 🔴 Rojo | SIN BOLETÍN | Infobae · Latinus · López-Dóriga · SDP Noticias | ★★★☆☆ | ARG-160-002
+  Oaxaca · San Pedro Tapanatepec (Los Corazones) · VIE 27-NOV, POR RESUMEN | 3 cuerpos, entre ellos un funcionario municipal de Chiapas | 🔴 Rojo | SIN BOLETÍN | Excélsior · Infobae · UnoTV | ★★★☆☆ | ARG-160-004
+  Sonora · Hermosillo (sur de la ciudad) · SÁB 28-NOV, POR RUTA | Hombre asesinado en un domicilio | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-160-011
+  Sinaloa · Culiacán (Los Ángeles) · SÁB 28-NOV, POR RUTA | 2 heridos en un ataque armado | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-160-018
+  Sinaloa · Mazatlán (zona de la Marina) · SÁB 28-NOV, POR RUTA | Joven asesinado dentro de un bar | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-160-017
+  Sinaloa · Mazatlán (Jesús García y Shimizú) · PUBL. SÁB 28-NOV, POR RUTA | 2 ataques: 1 muerto y 2 lesionados | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-160-007
+  Guanajuato · Silao (plaza Paseo MS) · PUBL. SÁB 28-NOV, POR RUTA | Hombre baleado en una plaza; muere en el hospital | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-160-010
+  Sinaloa · Mazatlán (Hacienda del Seminario) · VIE 27-NOV, POR RUTA | Excandidato del PRI herido en un gimnasio | 🟡 Amarillo | SIN BOLETÍN | La Silla Rota · TV Azteca | ★★★☆☆ | ARG-160-008
+  Sinaloa · Mazatlán (carretera Internacional, puesto de flores) · VIE 27-NOV, POR RUTA | 1 muerto y 1 herido en un puesto de flores | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-160-005
+  Sinaloa · Mazatlán (col. Benito Juárez) · VIE 27-NOV, POR RUTA | 1 muerto y 1 herida en la colonia Benito Juárez | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-160-006
+  Sinaloa · Culiacán (Montebello) · VIE 27-NOV, POR RUTA | Agresión a policías de Investigación: agentes ilesos | 🟡 Amarillo | SIN BOLETÍN | Excélsior | ★★★☆☆ | ARG-160-009
+  Sonora · Hermosillo · PUBL. SÁB 28-NOV, POR RUTA | 3 detenidos, armas sin cifra citable | 🟢 Verde | SIN BOLETÍN | — | ★★★☆☆ | ARG-160-013
+  Oaxaca · San Antonio de la Cal · VIE 27-NOV, POR RUTA | 2 detenidos; 7 vehículos, droga y fauna | 🟢 Verde | FGEO, boletín 3020 (título no reconfirmado) | El Heraldo de México · La Razón | ★★★☆☆ | ARG-160-014
+  Veracruz · Coatzacoalcos y Omealca · PUBL. VIE 27-NOV, POR RUTA | 3 personas localizadas; armas sin cifra citable | 🟢 Verde | SSP Veracruz (por título) | — | ★★★☆☆ | ARG-160-015
+  Jalisco · Zapopan (aprehensión en Michoacán) · PUBL. VIE 27-NOV, POR RUTA | 1 aprehendido por un feminicidio | 🟢 Verde | FGE Jalisco, comunicado 2201 (título no reconfirmado) | El Financiero | ★★★☆☆ | ARG-160-016
+  Sinaloa · Culiacán (Montebello) · VIE 27-NOV, POR RUTA | 1 detenido tras agredir a policías | 🟢 Verde | SIN BOLETÍN | Excélsior | ★★★☆☆ | ARG-160-012
+
+## TOTALES DEL CORTE — CÁLCULO PROPIO DE ARGOS
+
+NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE ESTA VENTANA.
+
+  Hechos propios | 🔴 | 🟡 | 🟢 | Recup. | Muertos por agresión | Heridos | Cuerpos o restos hallados | Armas cortas | Armas largas | Armas sin categoría | Cartuchos | Cargadores | Granadas | AEI | Explosivos | Detenidos en aseguramiento | Entidades
+  18 | 4 | 9 | 5 | 0 | 9 | 7 | 3 | n/d | n/d | n/d | n/d | n/d | n/d | n/d | n/d | n/d | 7
+
+Armamento: ningún aseguramiento de la ventana con cantidad por titular o por autoridad: n/d ·
+muertos por agresión: 9, cálculo propio (agresores abatidos en El Tiro, fuera) · heridos: 7,
+cálculo propio · cuerpos: 3 (Tapanatepec, causa de muerte no informada por autoridad) · Sinaloa
+concentra 10 de los 18 hechos (cálculo propio) · marcas: 14 PUBLICADO EL DÍA DE APERTURA SIN
+HORA · 3 FRONTERA DE VENTANA — HORA NO FIJADA · 14 cláusulas de retiro; ningún rojo con hora
+fijada por titular (detalle en cada ficha).
+BALANCES, NO SE INTEGRAN: Mazatlán, «Siete muertos y seis heridos dejan hechos violentos»
+(Meganoticias: 1 herido y 2 hechos sin identificar frente a las fichas) y «Cinco ataques
+armados…» (Sinaloahoy) · Guanajuato, «Jornada violenta… deja siete muertos» (Latinus 2026/11/27)
+· Chihuahua, «Cerró estado el viernes con tres homicidios» (Tiempo) · Tabasco, informe semanal
+del 23 al 26-nov (Diario de Tabasco 2026/11/27).
+Vistos, fuera de totales: Juan José Ríos y Mocorito, Sin., dos y dos cuerpos junto a la México
+15, día SOLO POR RESUMEN (UnoTV, sin fecha en la ruta) · Tijuana, col. Primer Ayuntamiento,
+hombre asesinado y vivienda quemada, madrugada del 27 SOLO POR RESUMEN: ventana probable de 159
+· Chihuahua, ejido Sacramento, noche del 26 (El Diario de Chihuahua 2026/nov/28): ventana de 159
+· † Poza Rica, Ver., taxista asesinado: ahora con ruta del 27 (Formato Siete y Diario Gráfico
+2026/11/27), deja de ser fuente única; noche del 26 SOLO POR RESUMEN: ventana de 159, 🟡, no se
+recupera · Guanajuato, sin ruta propia: Apaseo el Grande (pareja de adultos mayores, muerte
+«días antes»), Valle de Santiago, Purísima del Rincón, León e Irapuato (los marcados † ya eran
+vistos) · Puebla: «Los Toscano», 5 detenidos en el Mercado Morelos, día SOLO POR RESUMEN; «Los
+Gavilanes», 10 detenidos y 5 policías heridos en Guadalupe Victoria, sin fecha · Chilpancingo,
+sargento en retiro herido, y Oaxaca de Juárez, puente Valerio Trujano, 1 muerto y 1 herida: sin
+fecha en la ruta · † Reynosa, estación Anzaldúas, restos óseos: sigue sin día por ruta (vistos
+de 158 y 159) · Huimanguillo, Tab., restos y dos ejecutados: misma secuencia publicada meses
+antes, descartado.
+FE DE ERRATAS — ARGOS 159: Zinapécuaro (ARG-159-002): 3 heridos, por titulares con ruta del 27
+(Media News: «Ataque armado contra vehículos en Zinapécuaro deja un niño muerto y tres heridos»;
+Herqles: «Una emboscada en Michoacán mata a un niño de 5 años e hiere a tres»; Potosinoticias),
+frente a 2 (Meganoticias, sin fecha en la ruta): se cuentan 3; Contramuro sitúa el ataque el
+miércoles 25 SOLO POR RESUMEN: reserva de fecha · efecto (cálculo propio): ARGOS 159: 5 hechos ·
+2 🔴 · 2 🟡 · 1 🟢 · 2 recuperaciones · 7 muertos por agresión · 3 heridos · 0 cuerpos · 3
+entidades.
+Seguimiento, fuera del semáforo: Cerro del Cuatro (ARG-158-004): «van 4 cuerpos localizados»,
+por titular (El Informador 20261126); 5 SOLO POR RESUMEN; ningún lote nuevo en la ventana ·
+Texhuacán (ARG-151-001): sin orden por homicidio (Plumas Libres 2026/11/25) · Pueblo Nuevo
+(ARG-156-004): día fijado por ruta del 20 (Proceso; Diario de Yucatán).
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-11-28 · Hora: 16:57 (CDMX) · Corte: Matutino · ARGOS N.° 160 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (I) — REGIDOR ASESINADO EN CULIACÁN; ATAQUE A POLICÍAS EN EL TIRO; ZAMORA; TAPANATEPEC
+
+### SINALOA · CULIACÁN — ASESINAN A BALAZOS A UN REGIDOR DEL AYUNTAMIENTO AL LLEGAR A SU DOMICILIO [ROJO]
+
+── HECHO
+
+Culiacán · regidor del PVEM, por titular (El Diario del Noroeste 2026/nov/28: «Asesinan a
+balazos a regidor del PVEM en Culiacán»; UnoTV: «Asesinan a regidor de Culiacán en ataque armado
+cuando intentaba ingresar a su privada») · ISLA MUSALA, por titular (Zeta 2026/11: hombres
+armados matan al regidor del PVEM en el sector Isla Musala de Culiacán, titular en paráfrasis
+porque nombra a la víctima); afuera de su condominio, por titular (Quinto Poder 2026/11/27);
+residencial Pontevedra, SOLO POR RESUMEN · viernes 27-NOV, por ruta (Quinto Poder 2026/11/27; La
+Razón 2026/11/27; Línea Directa 2026-11-27) · ~18:50 o ~22:00, contradicha, SOLO POR RESUMEN ·
+PUBLICADO EL DÍA DE APERTURA SIN HORA · SI RESULTA ANTERIOR A LAS 08:03 DEL 27, ES DE LA VENTANA
+DE ARGOS 159 Y SE RETIRA DE ESTE TOTAL · 1 servidor público muerto, por titular (Proceso
+2026/11/28: muerte del regidor en un ataque a balazos) (🔴 víctima servidor público) · móvil no
+informado · ningún detenido publicado
+
+── TRAZABILIDAD
+
+ARG-160-001 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: hora contradicha,
+solo por resumen; ninguna fuente institucional («la Fiscalía investiga» no cuenta) · Fuentes:
+Institucional 0 · Nacional 4 · Regional 4 · Abierta 0 · con fecha en la ruta: Quinto Poder
+(2026/11/27) · La Razón (2026/11/27) · Línea Directa (2026-11-27) · Proceso (2026/11/28) · El
+Diario del Noroeste (2026/nov/28) · Hecho: viernes 27-nov, por ruta; ~18:50 o ~22:00,
+contradicha, solo por resumen · Hora: ~18:50 o ~22:00, contradicha (solo por resumen) ·
+Consulta: 2026-11-28, última búsqueda 17:25 · Estatus: Parcialmente corroborado · Conteo de
+armamento: sin fila — armamento asegurado: no publicado
+Deslindes y reservas: Pontevedra e Isla Musala no figuran en ARGOS 155 a 159; los regidores de
+ediciones previas (Indaparapeo, Cuernavaca, Texhuacán) son otros hechos. Agresión a un
+excandidato en Mazatlán el mismo día: ARG-160-008, otro hecho; vínculo no publicado. Identidad:
+no se reproduce.
+
+### SINALOA · MAZATLÁN — ATACAN A POLICÍAS MUNICIPALES EN EL TIRO: CUATRO AGRESORES ABATIDOS [ROJO]
+
+── HECHO
+
+Mazatlán · EL TIRO, por titular (Noroeste: «Atacan a policías municipales de Mazatlán en El
+Tiro; abaten a cuatro agresores») · viernes 27-NOV, por ruta (Ríodoce 2026/11/27: «Abaten a
+cuatro presuntos agresores tras ataque contra policías en Mazatlán»; Línea Directa 2026-11-27:
+«Policías municipales abaten a cuatro hombres armados que los atacaron en El Tiro, Mazatlán») ·
+mañana, SOLO POR RESUMEN; ningún titular fija la hora · PUBLICADO EL DÍA DE APERTURA SIN HORA ·
+SI RESULTA ANTERIOR A LAS 08:03 DEL 27, ES DE LA VENTANA DE ARGOS 159 Y SE RETIRA DE ESTE TOTAL
+· el grupo armado ataca a policías municipales, por titular (🔴 ataque contra autoridades) ·
+Grupo de Operaciones Especiales de la policía municipal, SOLO POR RESUMEN · 4 agresores
+abatidos, por titular (fuera de muertos por agresión) · ningún policía lesionado, por titular
+(Canal 44: «Enfrentamiento en Mazatlán: policías salen ilesos tras abatir a cuatro agresores»);
+confirmación de la SSP de Sinaloa, SOLO POR RESUMEN · armas largas, municiones y el vehículo de
+los agresores asegurados, SOLO POR RESUMEN: CANTIDAD NO DETERMINADA · ningún detenido publicado
+
+── TRAZABILIDAD
+
+ARG-160-002 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: hora solo por resumen
+en el día de apertura; SSP citada por medios, sin documento; inventario sin cifra · Fuentes:
+Institucional 0 · Nacional 4 · Regional 6 · Abierta 0 · con fecha en la ruta: Ríodoce
+(2026/11/27) · Línea Directa (2026-11-27) · Proyecto Puente (2026/11/27) · Infobae (2026/11/27)
+· Latinus (2026/11/27) · El Diario del Noroeste (2026/nov/27) · Hecho: viernes 27-nov, por ruta;
+mañana, solo por resumen · Hora: mañana (solo por resumen) · Consulta: 2026-11-28, última
+búsqueda 17:25 · Estatus: Parcialmente corroborado · Conteo de armamento: sin fila — evento
+cualitativo, cantidad no determinada
+Deslindes y reservas: El Tiro no figura en ediciones previas. Navolato (ARG-159-REC-002): otra
+agresión, otra corporación, otro día. El Congresista mezcla un policía herido de Navolato: no se
+integra. Infobae (2026/11/27) agrupa en un titular este hecho y ARG-160-009: una nota, dos
+hechos. La SSP dice «neutralizados» sin precisar condición (Forbes México: «'Neutralizan' a
+cuatro agresores…»); muertos por titular de Ríodoce, Línea Directa y Noroeste. Identidades de
+los abatidos: no publicadas.
+
+### MICHOACÁN · ZAMORA — MATAN A DOS HOMBRES QUE DESAYUNABAN EN UN NEGOCIO DE COMIDA EN CHAPARACO [ROJO]
+
+── HECHO
+
+Zamora · CHAPARACO, negocio de comida, por titular (RED Michoacán 2026/11/27: «Empistolados
+matan a dos hombres que desayunaban en negocio de Chaparaco») · ubicación contradicha: carretera
+Zamora–Morelia, Zamora–Tangancícuaro o libramiento Zamora–Jacona Norte, SOLO POR RESUMEN ·
+viernes 27-NOV, por ruta · ~09:45, SOLO POR RESUMEN · PUBLICADO EL DÍA DE APERTURA SIN HORA · SI
+RESULTA ANTERIOR A LAS 08:03 DEL 27, ES DE LA VENTANA DE ARGOS 159 Y SE RETIRA DE ESTE TOTAL · 2
+hombres muertos, por titular (La Voz de Michoacán: «Asesinan a balazos a dos personas en un
+puesto en Zamora») (🔴 homicidio múltiple) · casquillos 9 mm, SOLO POR RESUMEN · agresores huidos
+en camioneta, SOLO POR RESUMEN · Policía Municipal y Guardia Nacional en el lugar, SOLO POR
+RESUMEN · ningún detenido publicado
+
+── TRAZABILIDAD
+
+ARG-160-003 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: hora solo por resumen
+en el día de apertura; ubicación contradicha; ninguna fuente institucional · Fuentes:
+Institucional 0 · Nacional 0 · Regional 7 · Abierta 0 · con fecha en la ruta: RED Michoacán
+(2026/11/27) · Hecho: viernes 27-nov, por ruta; ~09:45, solo por resumen · Hora: ~09:45 (solo
+por resumen) · Consulta: 2026-11-28, última búsqueda 17:25 · Estatus: Parcialmente corroborado ·
+Conteo de armamento: sin fila — armamento asegurado: no publicado
+Deslindes y reservas: Chaparaco no figura en ediciones previas; los homicidios de Zamora de
+ARG-129-REC-001, ARG-141-002 y ARG-153-007 (16-nov) son otros hechos. Quadratín
+(Zamora–Tangancícuaro): no reconfirmado en la ronda 1. Respuesta, PCM e IMN: misma nota, una
+fuente. Identidades: no se reproducen.
+
+### OAXACA · TAPANATEPEC — HALLAN SIN VIDA AL DIRECTOR O EXDIRECTOR DE PROTECCIÓN CIVIL DE CINTALAPA, CHIAPAS, Y A DOS MUJERES [ROJO]
+
+── HECHO
+
+San Pedro Tapanatepec · LOS CORAZONES, callejón junto al panteón, SOLO POR RESUMEN · 3 personas
+halladas sin vida, por titular (Excélsior: «Hallan muertos en Oaxaca al director de Protección
+Civil de Cintalapa, Chiapas, y a dos mujeres»; UnoTV: «Localizan sin vida a tres personas en
+límites de Chiapas y Oaxaca; uno era ex director de Protección Civil en Cintalapa») (🔴 hallazgo
+de cuerpos; víctimas múltiples; servidor público municipal de Chiapas) · cargo contradicho por
+titular: «director» (Excélsior; Infobae 2026/11/28: «Encuentran al director de Protección Civil
+de Chiapas y a dos mujeres sin vida en Oaxaca junto a narcomensaje») o «exdirector» (UnoTV;
+Síntesis 2026/11/28) · narcomensaje junto a los cuerpos, por titular (Infobae) · publicación del
+28-NOV, por ruta (Infobae 2026/11/28; Síntesis 2026/11/28; La Prensa de Coahuila 2026/11/28,
+republicador) · hallazgo del viernes 27, hora no fijada, SOLO POR RESUMEN · DÍA SOLO POR RESUMEN
+· PUBLICADO EL DÍA DE APERTURA SIN HORA · SI RESULTA ANTERIOR A LAS 08:03 DEL 27, ES DE LA
+VENTANA DE ARGOS 159 Y SE RETIRA DE ESTE TOTAL · desaparecidos el 20 o el 21-nov en el trayecto
+Cintalapa–Tuxtla Gutiérrez, SOLO POR RESUMEN · manos atadas y disparos, SOLO POR RESUMEN · dos
+cuerpos parcialmente calcinados y una camioneta incinerada (Telediario), SOLO POR RESUMEN: no
+cambia el número · causa de muerte no informada por autoridad: se cuentan como cuerpos ·
+fiscalías de Oaxaca y Chiapas en investigación conjunta, SOLO POR RESUMEN · ningún detenido
+publicado
+
+── TRAZABILIDAD
+
+ARG-160-004 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: día del hallazgo solo
+por resumen, hora no fijada; cargo de la víctima contradicho; ninguna fuente institucional ·
+Fuentes: Institucional 0 · Nacional 3 · Regional 5 · Abierta 0 · con fecha en la ruta: Infobae
+(2026/11/28) · Síntesis (2026/11/28) · La Prensa de Coahuila (2026/11/28) · Hecho: hallazgo del
+viernes 27-nov, hora no fijada, solo por resumen; publicación del 28-nov, por ruta · Hora: no
+fijada · Consulta: 2026-11-28, última búsqueda 17:25 · Estatus: Parcialmente corroborado ·
+Conteo de armamento: sin fila — armamento asegurado: no publicado
+Deslindes y reservas: Tapanatepec figura por ARG-113-004 (carretera Arriaga–Tapanatepec, agosto)
+y por ARG-151-003 (14-nov, cuatro cuerpos calcinados en la carretera 190, en límites con
+Tapanatepec): otros hechos, otras víctimas. Cintalapa figura por ARG-110-003 (agosto): otro
+hecho. El Congresista fecha el hallazgo el 21-nov, contra la mayoría (viernes 27, SOLO POR
+RESUMEN). Origen de las víctimas contradicho (Chiapas o Veracruz, El Congresista): se acoge
+Chiapas, mayoría de titulares. Atribución a un líder criminal en un solo medio: no se integra.
+Identidades: no se reproducen.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-11-28 · Hora: 16:57 (CDMX) · Corte: Matutino · ARGOS N.° 160 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (II) — VIOLENCIA OPERATIVA: MAZATLÁN, CULIACÁN, SILAO Y HERMOSILLO
+
+### SINALOA · MAZATLÁN — ATAQUE ARMADO EN UN PUESTO DE FLORES: UN MUERTO Y UN HERIDO [AMARILLO]
+
+── HECHO
+
+Mazatlán · puesto de flores, por titular (Línea Directa 2026-11-27: «En un puesto de flores
+asesinan a un hombre y otro queda herido en Mazatlán»; Noroeste: «Deja ataque armado un muerto y
+un herido en puesto de flores en Mazatlán») · carretera Internacional y av. Óscar Pérez
+Escobosa, El Venadillo o Plaza Acaya: tres versiones, SOLO POR RESUMEN · viernes 27-NOV, por
+ruta · ~16:50, SOLO POR RESUMEN · PUBLICADO EL DÍA DE APERTURA SIN HORA · SI RESULTA ANTERIOR A
+LAS 08:03 DEL 27, ES DE LA VENTANA DE ARGOS 159 Y SE RETIRA DE ESTE TOTAL · 1 hombre muerto y 1
+herido, por titular (🟡 homicidio doloso único) · ningún detenido publicado
+
+── TRAZABILIDAD
+
+ARG-160-005 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: hora solo por
+resumen; ubicación en tres versiones; ninguna fuente institucional · Fuentes: Institucional 0 ·
+Nacional 0 · Regional 4 · Abierta 0 · con fecha en la ruta: Línea Directa (2026-11-27) · Hecho:
+viernes 27-nov, por ruta; ~16:50, solo por resumen · Hora: ~16:50 (solo por resumen) · Consulta:
+2026-11-28, última búsqueda 17:25 · Estatus: Parcialmente corroborado · Conteo de armamento: sin
+fila — armamento asegurado: no publicado
+Deslindes y reservas: Puesto de flores no figura en ediciones previas. Frente a ARG-160-006:
+notas separadas de Línea Directa del 27, herido varón aquí y madre herida allá: hechos
+distintos. No se publicó el deceso del herido. Balance de Meganoticias «Siete muertos y seis
+heridos dejan hechos violentos en Mazatlán»: no se integra. Identidades: no se reproducen.
+
+### SINALOA · MAZATLÁN — ASESINAN A UN HOMBRE Y HIEREN A SU MADRE EN LA COLONIA BENITO JUÁREZ [AMARILLO]
+
+── HECHO
+
+Mazatlán · COL. BENITO JUÁREZ, solo en notas sin día en la ruta (Los Noticieristas 2026/11;
+Azteca Sinaloa), titulares no reconfirmados en la ronda 1 · viernes 27-NOV, por ruta (Línea
+Directa 2026-11-27: un hombre asesinado y su madre herida, por titular, aquí en paráfrasis
+porque nombra a las víctimas) · hora no fijada · PUBLICADO EL DÍA DE APERTURA SIN HORA · SI
+RESULTA ANTERIOR A LAS 08:03 DEL 27, ES DE LA VENTANA DE ARGOS 159 Y SE RETIRA DE ESTE TOTAL · 1
+hombre muerto y 1 mujer herida, por titular (🟡 homicidio doloso único) · ningún detenido
+publicado
+
+── TRAZABILIDAD
+
+ARG-160-006 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: colonia solo por
+notas sin día en la ruta; hora no fijada; ninguna fuente institucional · Fuentes: Institucional
+0 · Nacional 0 · Regional 3 · Abierta 0 · con fecha en la ruta: Línea Directa (2026-11-27) ·
+Hecho: viernes 27-nov, por ruta; hora no fijada · Hora: no fijada · Consulta: 2026-11-28, última
+búsqueda 17:25 · Estatus: Parcialmente corroborado · Conteo de armamento: sin fila — armamento
+asegurado: no publicado
+Deslindes y reservas: Frente a ARG-159-001 (cerrajería de la col. Benito Juárez, jueves 26, 4
+hombres muertos): la separación descansa en Línea Directa 2026-11-27, que publica una madre
+herida, víctima que la cerrajería no tuvo; la colonia de este hecho solo consta en notas sin
+día: POSIBLE DUPLICIDAD — NO INTEGRAR AL TOTAL HASTA VALIDACIÓN frente a ARG-159-001 hasta fijar
+el día de esas notas. Frente a ARG-160-005: Línea Directa publica los dos en notas separadas del
+27 (notas 1746099 y 1746163), con herido varón en una y madre herida en otra: hechos distintos.
+Identidades: no se reproducen.
+
+### SINALOA · MAZATLÁN — DOS ATAQUES A BALAZOS DEJAN UN HOMBRE ASESINADO Y DOS LESIONADOS [AMARILLO]
+
+── HECHO
+
+Mazatlán · colonias o calles Jesús García y Shimizú, SOLO POR RESUMEN · publicación sábado
+28-NOV, por ruta (Línea Directa 2026-11-28: «Un hombre asesinado y dos lesionados dejan dos
+ataques a balazos en Mazatlán») · noche del viernes 27, DÍA SOLO POR RESUMEN · PUBLICADO EL DÍA
+DE APERTURA SIN HORA · SI RESULTA ANTERIOR A LAS 08:03 DEL 27, ES DE LA VENTANA DE ARGOS 159 Y
+SE RETIRA DE ESTE TOTAL · 1 hombre muerto y 2 lesionados en dos ataques, por titular (🟡
+homicidio doloso único) · ataque en una taquería de la col. Shimizú contra dos hombres, por
+titular sin fecha (El Sol de Mazatlán: «Atacan a balazos a dos hombres en una taquería de la
+colonia Shimizu, en Mazatlán»); muerto en una parada de camión, SOLO POR RESUMEN · reparto de
+víctimas entre los dos ataques no publicado · ningún detenido publicado
+
+── TRAZABILIDAD
+
+ARG-160-007 · Confianza: 🟠 Bajo (★★☆☆☆), la fija el campo peor sostenido: día solo por resumen;
+saldo completo en una sola fuente; reparto de víctimas no publicado · Fuentes: Institucional 0 ·
+Nacional 0 · Regional 2 · Abierta 0 · con fecha en la ruta: Línea Directa (2026-11-28) · Hecho:
+noche del viernes 27-nov, solo por resumen; publicación sábado 28-nov, por ruta · Hora: noche
+(solo por resumen) · Consulta: 2026-11-28, última búsqueda 17:25 · Estatus: Pendiente de
+corroboración · Conteo de armamento: sin fila — armamento asegurado: no publicado
+Deslindes y reservas: Saldo completo en FUENTE ÚNICA; El Sol de Mazatlán sostiene solo el ataque
+de Shimizú. Bar de la Marina (madrugada del 28): ARG-160-017, otro hecho. Balance de
+Meganoticias del 27 (7 muertos con los 4 abatidos, 6 heridos, 8 hechos) frente a las fichas de
+Mazatlán del 27 (3 muertos por agresión más 4 abatidos, 5 heridos, 6 hechos): 1 herido y 2
+hechos del balance sin identificar. Balance de Sinaloahoy: no se integra. Identidades: no se
+reproducen.
+
+### SINALOA · MAZATLÁN — ASESINAN A UN JOVEN DENTRO DE UN BAR DE LA ZONA DE LA MARINA [AMARILLO]
+
+── HECHO
+
+Mazatlán · bar del sector de la Marina, por titular (Línea Directa 2026-11-28: un joven
+asesinado dentro de un bar del sector de la Marina, titular en paráfrasis porque nombra a la
+víctima; Noroeste: «Asesinan a balazos a un joven de 20 años dentro de un bar de la Marina
+Mazatlán») · sábado 28-NOV, por ruta · ~00:15 o ~00:30, contradicha, SOLO POR RESUMEN · 1 joven
+muerto, por titular (Meganoticias: «Asesinan a joven de 20 años dentro de centro nocturno en
+Mazatlán») (🟡 homicidio doloso único) · ningún detenido publicado
+
+── TRAZABILIDAD
+
+ARG-160-017 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: hora solo por
+resumen; ninguna fuente institucional · Fuentes: Institucional 0 · Nacional 0 · Regional 4 ·
+Abierta 0 · con fecha en la ruta: Línea Directa (2026-11-28) · Hecho: sábado 28-nov, por ruta;
+~00:15 o ~00:30, solo por resumen · Hora: ~00:15 o ~00:30, contradicha (solo por resumen) ·
+Consulta: 2026-11-28, última búsqueda 17:25 · Estatus: Parcialmente corroborado · Conteo de
+armamento: sin fila — armamento asegurado: no publicado
+Deslindes y reservas: La zona de la Marina figura por ARG-138-006 y ARG-145-REC-002 (octubre):
+otros hechos. Frente a ARG-160-007 (viernes en la noche, muerto en una parada de camión, SOLO
+POR RESUMEN): otro lugar, otra hora: hechos distintos. Quadratín Sinaloa, Sinaloahoy, Reporte18
+y Los Noticieristas: misma escena; posibles lesionados, SOLO POR RESUMEN, no se integran.
+Identidad: no se reproduce.
+
+### SINALOA · MAZATLÁN — ATACAN A BALAZOS A UN EXCANDIDATO DEL PRI DENTRO DE UN GIMNASIO [AMARILLO]
+
+── HECHO
+
+Mazatlán · HACIENDA DEL SEMINARIO, gimnasio, según la ruta de Luz Noticias 2026-11-27 (titular
+no reconfirmado en la ronda 1); excandidato a diputado, por titular (Revista Espejo 2026/11/28:
+«Hieren a balazos a priista excandidato a diputado en Mazatlán»); La Silla Rota 2026/11/28:
+«Claves de la jornada sangrienta en Sinaloa: atentado contra excandidato y crimen de regidor» ·
+viernes 27-NOV, por ruta · ~21:00, versiones divergentes, SOLO POR RESUMEN · PUBLICADO EL DÍA DE
+APERTURA SIN HORA · SI RESULTA ANTERIOR A LAS 08:03 DEL 27, ES DE LA VENTANA DE ARGOS 159 Y SE
+RETIRA DE ESTE TOTAL · 1 herido, por titular (🟡 agresión armada sin muertos; víctima sin cargo
+público vigente) · ningún detenido publicado
+
+── TRAZABILIDAD
+
+ARG-160-008 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: titular con día del
+27 no reconfirmado; hora solo por resumen; ninguna fuente institucional · Fuentes: Institucional
+0 · Nacional 2 · Regional 2 · Abierta 0 · con fecha en la ruta: Luz Noticias (2026-11-27) · La
+Silla Rota (2026/11/28) · Revista Espejo (2026/11/28) · Hecho: viernes 27-nov, por ruta; ~21:00,
+solo por resumen · Hora: ~21:00 (solo por resumen) · Consulta: 2026-11-28, última búsqueda 17:25
+· Estatus: Parcialmente corroborado · Conteo de armamento: sin fila — armamento asegurado: no
+publicado
+Deslindes y reservas: Hacienda del Seminario no figura en ediciones previas. Regidor de Culiacán
+del mismo día: ARG-160-001, otro hecho; vínculo no publicado. Identidad: no se reproduce.
+
+### SINALOA · CULIACÁN — UN EXAGENTE DE TRÁNSITO DISPARA CONTRA POLICÍAS DE INVESTIGACIÓN; AGENTES ILESOS [AMARILLO]
+
+── HECHO
+
+Culiacán · MONTEBELLO, por titular (Línea Directa 2026-11-27: «Un expolicía municipal es el
+agresor de agente de Investigación en el sector Montebello en Culiacán»; Los Noticieristas
+2026/11: «¡Fue agente de Tránsito! Identifican a hombre que se enfrentó a tiros con Policía de
+Investigación en Montebello de Culiacán, Sinaloa») · viernes 27-NOV, por ruta (Línea Directa
+2026-11-27) · mañana, SOLO POR RESUMEN · PUBLICADO EL DÍA DE APERTURA SIN HORA · SI RESULTA
+ANTERIOR A LAS 08:03 DEL 27, ES DE LA VENTANA DE ARGOS 159 Y SE RETIRA DE ESTE TOTAL · un
+exagente de tránsito ataca a balazos a policías de Investigación, por titular (Excélsior:
+«Detienen a exagente de tránsito de Culiacán tras atacar a balazos a policías de Investigación»)
+(🟡 agresión a fuerzas de seguridad sin bajas; agresor individual, vínculo con un grupo criminal
+no acreditado) · corporación de origen del agresor contradicha: tránsito o policía municipal ·
+persecución de unos 4 km, SOLO POR RESUMEN · ningún agente lesionado, Fiscalía citada por
+medios, SOLO POR RESUMEN · agresor herido (fuera de heridos) · detención: ARG-160-012
+
+── TRAZABILIDAD
+
+ARG-160-009 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: hora solo por
+resumen; Fiscalía citada por medios, sin documento · Fuentes: Institucional 0 · Nacional 1 ·
+Regional 3 · Abierta 0 · con fecha en la ruta: Línea Directa (2026-11-27) · Los Noticieristas
+(2026/11) · Hecho: viernes 27-nov, por ruta; mañana, solo por resumen · Hora: mañana (solo por
+resumen) · Consulta: 2026-11-28, última búsqueda 17:25 · Estatus: Parcialmente corroborado ·
+Conteo de armamento: sin fila — armamento asegurado: no publicado
+Deslindes y reservas: Montebello figura por ARG-111-001 (agosto, ataque a un edificio): otro
+hecho. El Tiro (ARG-160-002): otra escena, otra corporación. Delito y detención en la misma
+ventana: dos fichas (-009 y -012). Identidad: no se reproduce.
+
+### SINALOA · CULIACÁN — DOS HOMBRES HERIDOS EN UN ATAQUE ARMADO EN LOS ÁNGELES [AMARILLO]
+
+── HECHO
+
+Culiacán · LOS ÁNGELES, por titular (Línea Directa 2026-11-28: «Dos hombres resultan heridos
+durante ataque armado en Los Ángeles, Culiacán»; Noroeste: «Hieren a balazos a dos hombres en el
+Fraccionamiento Los Ángeles, en Culiacán») · afuera de unos departamentos, por titular (Luz
+Noticias 2026-11-28) · publicación sábado 28-NOV, por ruta · noche del 27 o madrugada del 28,
+SOLO POR RESUMEN · FRONTERA DE VENTANA — HORA NO FIJADA · 2 hombres heridos, por titular; estado
+no informado (🟡 agresión armada sin muertos) · ningún detenido publicado
+
+── TRAZABILIDAD
+
+ARG-160-018 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: hora no fijada;
+ninguna fuente institucional · Fuentes: Institucional 0 · Nacional 0 · Regional 4 · Abierta 0 ·
+con fecha en la ruta: Línea Directa (2026-11-28) · Luz Noticias (2026-11-28) · Hecho:
+publicación sábado 28-nov, por ruta; noche del 27 o madrugada del 28, solo por resumen · Hora:
+noche del 27 o madrugada del 28 (solo por resumen) · Consulta: 2026-11-28, última búsqueda 17:25
+· Estatus: Parcialmente corroborado · Conteo de armamento: sin fila — armamento asegurado: no
+publicado
+Deslindes y reservas: Extraoficial: misma escena. «Asesinan a joven y dejan a dos lesionados en
+Culiacán» (N+, sin fecha): probable otro hecho, no se integra. Los Ángeles de Culiacán no figura
+en ARGOS 155 a 159. Identidades: no publicadas.
+
+### GUANAJUATO · SILAO — BALEAN A UN HOMBRE EN LA PLAZA PASEO MS; MUERE EN EL HOSPITAL [AMARILLO]
+
+── HECHO
+
+Silao · PLAZA PASEO MS, carretera Silao–Irapuato, por titular (AM 2026/11/28: «Muere en la
+plancha: Balean a hombre en plaza Paseo MS de Silao y fallece en hospital») · publicación sábado
+28-NOV, por ruta · viernes 27 ~22:25, SOLO POR RESUMEN · DÍA SOLO POR RESUMEN · PUBLICADO EL DÍA
+DE APERTURA SIN HORA · SI RESULTA ANTERIOR A LAS 08:03 DEL 27, ES DE LA VENTANA DE ARGOS 159 Y
+SE RETIRA DE ESTE TOTAL · 1 hombre muerto en el hospital, por titular (🟡 homicidio doloso único)
+· víctima en proceso de identificación, Fiscalía de Guanajuato citada por el medio, SOLO POR
+RESUMEN · ningún detenido publicado
+
+── TRAZABILIDAD
+
+ARG-160-010 · Confianza: 🟠 Bajo (★★☆☆☆), la fija el campo peor sostenido: fuente única; día y
+hora solo por resumen · Fuentes: Institucional 0 · Nacional 0 · Regional 1 · Abierta 0 · con
+fecha en la ruta: AM (2026/11/28) · Hecho: viernes 27-nov ~22:25, solo por resumen; publicación
+sábado 28-nov, por ruta · Hora: ~22:25 (solo por resumen) · Consulta: 2026-11-28, última
+búsqueda 17:25 · Estatus: Pendiente de corroboración · Conteo de armamento: sin fila — armamento
+asegurado: no publicado
+Deslindes y reservas: FUENTE ÚNICA · Paseo MS no figura en ediciones previas; las fichas de
+Silao de octubre (col. Sopeña, Barrio Nuevo) son otros hechos. Balance de Guanajuato (Latinus
+2026/11/27): no se integra. Identidad: no publicada.
+
+### SONORA · HERMOSILLO — ASESINAN A BALAZOS A UN HOMBRE EN UN DOMICILIO AL SUR DE LA CIUDAD [AMARILLO]
+
+── HECHO
+
+Hermosillo · domicilio al sur de la ciudad, por titular (Proyecto Puente 2026/11/28: «Asesinan a
+balazos a un hombre en un domicilio al sur de Hermosillo»); col. Palo Verde, SOLO POR RESUMEN ·
+sábado 28-NOV, por ruta · mañana, SOLO POR RESUMEN · FRONTERA DE VENTANA — HORA NO FIJADA · 1
+hombre muerto, por titular (🟡 homicidio doloso único) · agresores no localizados, SOLO POR
+RESUMEN · ningún detenido publicado
+
+── TRAZABILIDAD
+
+ARG-160-011 · Confianza: 🟠 Bajo (★★☆☆☆), la fija el campo peor sostenido: fuente única; colonia
+y hora solo por resumen · Fuentes: Institucional 0 · Nacional 0 · Regional 1 · Abierta 0 · con
+fecha en la ruta: Proyecto Puente (2026/11/28) · Hecho: sábado 28-nov, por ruta; mañana, solo
+por resumen · Hora: mañana (solo por resumen) · Consulta: 2026-11-28, última búsqueda 17:25 ·
+Estatus: Pendiente de corroboración · Conteo de armamento: sin fila — armamento asegurado: no
+publicado
+Deslindes y reservas: FUENTE ÚNICA · Adulto mayor hallado sin vida en la col. San Benito el 27:
+causa no informada por autoridad, no se integra. Identidad: no publicada.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-11-28 · Hora: 16:57 (CDMX) · Corte: Matutino · ARGOS N.° 160 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (III) — ACCIONES INSTITUCIONALES: CULIACÁN, HERMOSILLO, OAXACA, VERACRUZ Y JALISCO
+
+### SINALOA · CULIACÁN — DETIENEN AL EXAGENTE DE TRÁNSITO QUE ATACÓ A POLICÍAS DE INVESTIGACIÓN [VERDE]
+
+── HECHO
+
+Culiacán · Montebello · 1 detenido, por titular (Excélsior: «Detienen a exagente de tránsito de
+Culiacán tras atacar a balazos a policías de Investigación») · policías de Investigación de la
+Fiscalía de Sinaloa, SOLO POR RESUMEN · viernes 27-NOV, por la ruta del hecho asociado (Línea
+Directa 2026-11-27); detención sin ruta propia · hora no fijada · PUBLICADO EL DÍA DE APERTURA
+SIN HORA · SI RESULTA ANTERIOR A LAS 08:03 DEL 27, ES DE LA VENTANA DE ARGOS 159 Y SE RETIRA DE
+ESTE TOTAL · detenido herido, SOLO POR RESUMEN (🟢 detención) · arma abandonada por el agresor,
+SOLO POR RESUMEN: CANTIDAD NO DETERMINADA
+
+── TRAZABILIDAD
+
+ARG-160-012 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: día de la detención
+fijado solo por la ruta del hecho asociado; Fiscalía citada por medios · Fuentes: Institucional
+0 · Nacional 1 · Regional 2 · Abierta 0 · con fecha en la ruta: Línea Directa (2026-11-27) ·
+Hecho: viernes 27-nov, por ruta del hecho asociado; hora no fijada · Hora: mañana (solo por
+resumen) · Consulta: 2026-11-28, última búsqueda 17:25 · Estatus: Parcialmente corroborado ·
+Conteo de armamento: sin fila — evento cualitativo, cantidad no determinada
+Deslindes y reservas: Detención del agresor de ARG-160-009: dos fichas por regla. Arma
+abandonada: en «no integrados» del módulo de armamento. Identidad: no se reproduce.
+
+### SONORA · HERMOSILLO — LA AMIC DETIENE A TRES HOMBRES ARMADOS EN UNA CASA ASEGURADA POR LA FISCALÍA [VERDE]
+
+── HECHO
+
+Hermosillo · casa asegurada por la FGJES, por titular · 3 detenidos, por titular de medio
+(Proyecto Puente y Tribuna 2026/11/28; El Imparcial 2026/11/28: «AMIC detiene a tres hombres
+armados en Hermosillo tras irrumpir en una casa asegurada por la FGJES; decomisan armas y 65
+envoltorios con droga») · Agencia Ministerial de Investigación Criminal, por titular ·
+publicación sábado 28-NOV, por ruta · día de la detención no fijado · FRONTERA DE VENTANA — HORA
+NO FIJADA · armas sin cifra por titular; 2 pistolas 9 mm y 33 cartuchos, SOLO POR RESUMEN:
+CANTIDAD NO DETERMINADA · 65 envoltorios de droga, por titular (🟢 detención y aseguramiento)
+
+── TRAZABILIDAD
+
+ARG-160-013 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: cifra de detenidos de
+medio, no de autoridad; armas solo por resumen · Fuentes: Institucional 0 · Nacional 0 ·
+Regional 3 · Abierta 0 · con fecha en la ruta: El Imparcial (2026/11/28) · Proyecto Puente
+(2026/11/28) · Tribuna (2026/11/28) · Hecho: publicación sábado 28-nov, por ruta; día de la
+detención no fijado · Hora: no fijada · Consulta: 2026-11-28, última búsqueda 17:25 · Estatus:
+Parcialmente corroborado · Conteo de armamento: sin fila — evento cualitativo, cantidad no
+determinada
+Deslindes y reservas: Detenidos fuera del conteo de detenidos en aseguramiento (cifra de medio).
+Identidades: no se reproducen.
+
+### OAXACA · SAN ANTONIO DE LA CAL — LA FISCALÍA ASEGURA UN TIGRE, SIETE VEHÍCULOS Y DROGA EN UN CATEO: DOS DETENIDOS [VERDE]
+
+── HECHO
+
+San Antonio de la Cal · cateo en una vivienda · 2 detenidos, por titular (La Razón 2026/11/28:
+«Detienen a dos hombres tras asegurar un tigre, droga y siete vehículos en Oaxaca»; Página 3:
+«Fiscalía de Oaxaca asegura un tigre, siete vehículos, un ave exótica y droga en una vivienda de
+San Antonio de la Cal; hay dos detenidos») · boletín 3020 de la FGEO, título por buscador, no
+reconfirmado en la ronda 1 · viernes 27-NOV, por ruta de un solo medio (ABC Noticias 2026/11/27,
+no reconfirmado en la ronda 1); El Heraldo de México y La Razón 2026/11/28 · hora no fijada ·
+PUBLICADO EL DÍA DE APERTURA SIN HORA · SI RESULTA ANTERIOR A LAS 08:03 DEL 27, ES DE LA VENTANA
+DE ARGOS 159 Y SE RETIRA DE ESTE TOTAL · (🟢 cateo y detención) · 7 vehículos, un tigre, un ave
+exótica y marihuana, por titular · participación de Defensa, GN, Semar y Policía Estatal, SOLO
+POR RESUMEN · armas: no publicadas
+
+── TRAZABILIDAD
+
+ARG-160-014 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: día del 27 en una
+sola ruta no reconfirmada; boletín conocido solo por su título; hora no fijada · Fuentes:
+Institucional 0 · Nacional 2 · Regional 1 · Abierta 0 · comunicado oficial conocido solo por su
+título · con fecha en la ruta: ABC Noticias (2026/11/27) · El Heraldo de México (2026/11/28) ·
+La Razón (2026/11/28) · Hecho: viernes 27-nov, por ruta; hora no fijada · Hora: no fijada ·
+Consulta: 2026-11-28, última búsqueda 17:25 · Estatus: Parcialmente corroborado · Conteo de
+armamento: sin fila — armamento asegurado: no publicado
+Deslindes y reservas: San Antonio de la Cal no figura en ediciones previas. Los tres medios
+replican el boletín: corroboración débil por construcción. Boletines 3018 (Santa Lucía del
+Camino) y 3019 (Miahuatlán): sin ruta, no se fichan. Identidades: no se reproducen.
+
+### VERACRUZ · COATZACOALCOS Y OMEALCA — FUERZAS DE SEGURIDAD LOCALIZAN A TRES PERSONAS [VERDE]
+
+── HECHO
+
+Coatzacoalcos y Omealca · 3 personas localizadas, por título del boletín de la SSP de Veracruz
+(veracruz.gob.mx 2026/11/27: «Fuerzas de seguridad localizan a tres personas en Coatzacoalcos y
+Omealca»; cuerpo no leído) · dos víctimas de secuestro virtual en Coatzacoalcos y una persona
+privada de la libertad en Omealca, SOLO POR RESUMEN (🟢 rescate) · 3 detenidos por portación, 1
+arma corta, 1 arma larga, cargadores y cartuchos, SOLO POR RESUMEN: CANTIDAD NO DETERMINADA ·
+publicación viernes 27-NOV, por ruta (veracruz.gob.mx; Municipio Sur; Coatza Diario) · acciones
+del miércoles 25 y el jueves 26, SOLO POR RESUMEN (La Nigua): POSIBLE EVENTO ANTERIOR PUBLICADO
+DURANTE EL CORTE · PUBLICADO EL DÍA DE APERTURA SIN HORA · SI RESULTA ANTERIOR A LAS 08:03 DEL
+27, ES DE LA VENTANA DE ARGOS 159 Y SE RETIRA DE ESTE TOTAL
+
+── TRAZABILIDAD
+
+ARG-160-015 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: boletín conocido solo
+por su título; detenidos y armas solo por resumen; día de las acciones no fijado · Fuentes:
+Institucional 0 · Nacional 0 · Regional 3 · Abierta 0 · comunicado oficial conocido solo por su
+título · con fecha en la ruta: veracruz.gob.mx (2026/11/27) · Municipio Sur (2026/11/27) ·
+Coatza Diario (2026/11/27) · Hecho: publicación viernes 27-nov, por ruta del boletín de la SSP;
+día de las acciones no fijado · Hora: no fijada · Consulta: 2026-11-28, última búsqueda 17:25 ·
+Estatus: Parcialmente corroborado · Conteo de armamento: sin fila — evento cualitativo, cantidad
+no determinada
+Deslindes y reservas: Omealca figura por ARG-116-001 (con su fe de erratas de ARGOS 117) y
+ARG-125-008 (agosto y septiembre): otros hechos. Tres detenidos por portación: en «no
+integrados» del módulo de armamento. Republicaciones del boletín: una fuente. Identidades: no se
+reproducen.
+
+### JALISCO · ZAPOPAN — APREHENDEN EN MICHOACÁN A OTRO PRESUNTO IMPLICADO EN EL FEMINICIDIO DE UNA INFLUENCER [VERDE]
+
+── HECHO
+
+Zapopan · 1 aprehendido en Michoacán, por titular (El Financiero 2026/11/27; Informador
+20261127: «… En Michoacán es detenido otro hombre señalado por feminicidio de la tiktoker en
+Zapopan») · suman 3 detenidos por el caso, por titular (Línea Directa 2026-11-27) · comunicado
+2201 de la Fiscalía de Jalisco (comunicado-2201-20261127), título por buscador, no reconfirmado
+en la ronda 1 · publicación viernes 27-NOV, por ruta · día de la aprehensión no fijado ·
+PUBLICADO EL DÍA DE APERTURA SIN HORA · SI RESULTA ANTERIOR A LAS 08:03 DEL 27, ES DE LA VENTANA
+DE ARGOS 159 Y SE RETIRA DE ESTE TOTAL · feminicidio anterior a la ventana (🟢 orden de
+aprehensión cumplimentada)
+
+── TRAZABILIDAD
+
+ARG-160-016 · Confianza: 🟡 Medio (★★★☆☆), la fija el campo peor sostenido: día de la aprehensión
+no fijado; comunicado conocido solo por su título · Fuentes: Institucional 0 · Nacional 1 ·
+Regional 2 · Abierta 0 · comunicado oficial conocido solo por su título · con fecha en la ruta:
+El Financiero (2026/11/27) · Línea Directa (2026-11-27) · Informador (20261127) ·
+fiscalia.jalisco.gob.mx (20261127) · Hecho: publicación viernes 27-nov, por ruta del comunicado;
+día de la aprehensión no fijado · Hora: no fijada · Consulta: 2026-11-28, última búsqueda 17:25
+· Estatus: Parcialmente corroborado · Conteo de armamento: sin fila — armamento asegurado: no
+publicado
+Deslindes y reservas: El feminicidio, anterior a la ventana, no figura en ediciones previas
+(«influencer»: sin coincidencia); las dos detenciones anteriores del caso no se ficharon.
+Identidades: no se reproducen.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-11-28 · Hora: 16:57 (CDMX) · Corte: Matutino · ARGOS N.° 160 · USO INSTITUCIONAL
+
+============================================================================
+
+## CONTEO NACIONAL DE ARMAMENTO Y ARTEFACTOS EXPLOSIVOS ASEGURADOS
+
+Total nacional del corte: en la página de panorama.
+
+  · Armas cortas: n/d — ver ARG-160-013 y -015: solo por resumen: cantidad no determinada
+
+  · Armas largas: n/d — ver ARG-160-002 y -015: solo por resumen: cantidad no determinada
+
+  · Sin categoría: n/d — SIN RESULTADO INDEXADO EN VENTANA
+
+  · Cartuchos: n/d — ver ARG-160-002, -013 y -015: solo por resumen: cantidad no determinada
+
+  · Cargadores: n/d — ver ARG-160-015: solo por resumen: cantidad no determinada
+
+  · Granadas: n/d — SIN RESULTADO INDEXADO EN VENTANA
+
+  · AEI: n/d — SIN RESULTADO INDEXADO EN VENTANA
+
+  · Explosivos: n/d — SIN RESULTADO INDEXADO EN VENTANA
+
+  · Armamento especial: n/d — SIN RESULTADO INDEXADO EN VENTANA
+
+  · Detenidos: n/d — sin aseguramiento integrable
+
+  ARG-ID | Entidad | Municipio | Fecha del hecho | Cortas | Largas | Sin categoría | Especial | Cartuchos | Cargadores | Granadas | AEI | Explosivos | Detenidos | Corporación | Confianza
+  SIN ARMAMENTO INTEGRABLE EN LA VENTANA (23 entidades por dominio; 9 NO REVISADA) · ningún aseguramiento de la ventana con día fijado y cantidad publicada por titular o por autoridad
+
+Lectura regional: ningún arma integrada en ninguna región. Cálculo propio.
+BOLETÍN FEDERAL: acciones del 26-nov: republicadores (RED113 2026/11; Tallapolítica); la portada
+de gob.mx/sspc lista Tamazula · acciones del 27-nov: SIN RESULTADO INDEXADO EN VENTANA por día,
+por agregado y por título · acciones del 28-nov: SIN RESULTADO INDEXADO EN VENTANA · señuelo de
+año: «27 de noviembre de 2025» · contenido SOLO POR RESUMEN · corroboración débil por
+construcción; un agregado no fija el día ni la hora de cada acción.
+NO INTEGRADOS: ARG-160-002 El Tiro: «armas largas y municiones», SSP citada por medios SOLO POR
+RESUMEN, sin cifra · ARG-160-013 Hermosillo: 2 pistolas y 33 cartuchos SOLO POR RESUMEN; 3
+detenidos por titular de medio · ARG-160-012 Culiacán: arma abandonada por el agresor, sin
+descripción · ARG-160-015 Coatzacoalcos y Omealca: 1 corta, 1 larga, cargadores y cartuchos sin
+cifra y 3 detenidos por portación SOLO POR RESUMEN; acciones posiblemente del 25 y 26 ·
+ARG-159-003 Tamazula: cifras siguen solo por resumen · Peribán–Jilotlán, 25 y 26-nov: fuera de
+ventana; posible duplicidad con ARG-158-013 · Tabasco, informe semanal del 23 al 26-nov:
+agregado.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-11-28 · Hora: 16:57 (CDMX) · Corte: Matutino · ARGOS N.° 160 · USO INSTITUCIONAL
+
+============================================================================
+
+## RASTREO NACIONAL DE SENTENCIAS Y RESULTADOS JUDICIALES
+
+  · Sentencias condenatorias: 0 — NINGUNA SENTENCIA INTEGRABLE EN LA VENTANA
+
+  · Personas sentenciadas: 0 — ningún boletín de la ventana leído
+
+  · Pena acumulada: 0 — ningún caso integrable
+
+  · Reparación del daño: 0 — ningún monto integrable
+
+  · Fiscalías con resultado: 0 — ver indicador de cobertura
+
+## CANDIDATOS
+
+  Entidad · Municipio | Caso | Pena publicada | Autoridad | Por qué NO se integra | Confianza
+  Jalisco · Tlajomulco | Homicidio de un adolescente y lesiones a un hombre; comunicado 2196, por título (fiscalia.jalisco.gob.mx, comunicado-2196-20261127: «Dan sentencia de 20 años de prisión por causar la muerte de un adolescente y herir a un hombre en Tlajomulco») | 20 años, por título; reparación del daño SOLO POR RESUMEN | FGE Jalisco | PENDIENTE DE CONFIRMACIÓN OFICIAL · cuerpo del comunicado no leído (egreso bloqueado) · número de sentenciados, fechas del hecho y de la sentencia no vistos · PUBLICADO EL DÍA DE APERTURA SIN HORA · firmeza no informada | Medio
+  Quintana Roo · Cancún | Portación de arma de fuego; comunicado FGR DPE/5420/2026, 27-nov-2026, por fragmento del listado de fgr.org.mx | 4 años, por fragmento del listado | FGR | PENDIENTE DE CONFIRMACIÓN OFICIAL · sin URL propia · año del listado a verificar · sin dos campos individualizadores · PUBLICADO EL DÍA DE APERTURA SIN HORA | No confirmado
+  Quintana Roo · Playa del Carmen y Tulum | Portación de arma de uso exclusivo; dos casos (Noticaribe 2026/11/27: «Cuatro años de prisión por portar arma de uso exclusivo de las Fuerzas Armadas en Playa del Carmen»; «Condenan a cuatro años de prisión a hombre por portar arma de uso exclusivo del Ejército en Tulum») | 4 años cada uno, por titular | No nombrada en el titular | PENDIENTE DE CONFIRMACIÓN OFICIAL · solo medio · relación con el comunicado de Cancún no acreditada | Bajo
+  Jalisco · Zapopan | Dos condenas por la muerte de un repartidor, por título lateral del portal de la FGE SOLO POR RESUMEN | No vista | FGE Jalisco | PENDIENTE DE CONFIRMACIÓN OFICIAL · sin URL propia ni pena | No confirmado
+  Sonora · Cajeme | Siete detenidos con fusiles; condenas de 14 a 17 años (NX Noticias: «FGR obtiene condenas contra siete hombres detenidos con fusiles en Sonora»; sin fecha en la ruta) | Hasta 17 años, por titular | FGR SOLO POR RESUMEN | PENDIENTE DE CONFIRMACIÓN OFICIAL · fuente periodística única · fecha no fijada | Bajo
+  Tamaulipas · Reynosa · candidato de ARGOS 159, segunda edición | Desaparición cometida por particulares y homicidio calificado de un empresario (Hoy Tamaulipas, El Mañana, Milenio; sin fecha en la ruta); boletín FGJE-476-2026 SOLO POR RESUMEN | 125 años a cada uno de dos sentenciados, por titular | FGJE Tamaulipas | PENDIENTE DE CONFIRMACIÓN OFICIAL · sin URL propia del boletín · día de publicación no fijado · si llega a ARGOS 161 sin boletín, se retira | Bajo
+  Fuera de ventana: FGR 846/26 (26-nov; más de 177 años; Puente Grande) · Jiquipilco, Edomex, 181 años (publicado el 26; sin boletín de la FGJEM) · Campeche, 39 años (PorEsto 2026/11/26; sentencia del 25 SOLO POR RESUMEN) · Tabasco, boletines 5119 a 5127 (17 y 18-nov) · Mayatecún II, Champotón, 66 años (PorEsto 2026/11/6). Retirado de candidatos: Chihuahua, 16 años y 8 meses por homicidio (tercera edición; publicado el 25-nov: La Opción, Al Instante y El Bordo 20261125; sin boletín identificable).
+
+## INDICADOR DE COBERTURA
+
+  Renglón | Resultado
+  FGR revisada | Sí, por búsqueda dirigida a fgr.org.mx (portada y listados; contenido SOLO POR RESUMEN); comunicado DPE/5420/2026 del 27-nov listado en portada
+  Fiscalías revisadas en sentencias | 20 de 32, por búsqueda dirigida que devolvió páginas del dominio; acceso directo: 0 · BC, BCS, Chih, Dgo · NL · Jal, Col, Nay, Ags, Gto, Mich · Edomex, Pue · Ver, Tab · Gro, Oax, Chis, Yuc, QRoo
+  Fiscalías con sentencia publicada en la ventana | 1 por título en dominio estatal (Jalisco, comunicado 2196); cuerpo no leído
+  SIN RESULTADO INDEXADO EN VENTANA | 19 fiscalías estatales
+  SIN ACTUALIZACIÓN CONSTATADA | 0
+  NO REVISADA — sentencias | 12: Son (dominio sin páginas), Sin · Coah, Tamps, SLP, Zac · CDMX, Mor, Tlax, Hgo, Qro · Camp (dominio no localizado, séptima edición)
+  Páginas no disponibles · errores de acceso | Fuentes con error de acceso: bloqueo de egreso: curl a www.gob.mx/fgr, 28-nov 16:57: código 000 · sin páginas: fiscalia.sonora.gob.mx, ssp.guerrero.gob.mx, tabasco.gob.mx, dominio de la FGE de Campeche
+  Alto impacto y armamento | Alto impacto: consulta propia en 18 entidades; solo consulta amplia en 14 —BC, BCS, Son, Chih, Dgo · Jal, Col, Ags · Qro · Gro, Oax, Chis, Yuc, QRoo— · armamento: 23 de 32 por dominio oficial, todas SIN RESULTADO INDEXADO EN VENTANA salvo el boletín de la SSP de Veracruz del 27 (por título) · NO REVISADA (9): Son, Chih · Mor, Tlax, Hgo · Tab · Gro, Oax, QRoo
+  Boletín federal | acciones del 26-nov: republicadores (RED113 2026/11; Tallapolítica); la portada de gob.mx/sspc lista Tamazula · acciones del 27-nov: SIN RESULTADO INDEXADO EN VENTANA por día, por agregado y por título · acciones del 28-nov: SIN RESULTADO INDEXADO EN VENTANA · señuelo de año: «27 de noviembre de 2025» · contenido SOLO POR RESUMEN · Defensa: último indexado, 14-nov · Guardia Nacional: sin aseguramientos de la ventana indexados · Semar: comunicados locales de noviembre (27-nov, SOLO POR RESUMEN)
+  Techo de confianza del producto | ★★★★☆ (techo de política) · BLOQUEO DE EGRESO REVERIFICADO EL 28-NOV: GOB.MX
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-11-28 · Hora: 16:57 (CDMX) · Corte: Matutino · ARGOS N.° 160 · USO INSTITUCIONAL
+
+============================================================================
+
+## VALORACIÓN ARGOS, CONCLUSIONES E INDICADORES
+
+── VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL
+
+1. Alto impacto: 4 eventos en 3 entidades (ARG-160-001 a -004); 0,12 rojos por hora (cálculo
+propio).
+2. Rojos por región: Noroeste 2 · Occidente 1 · Sureste 1 · Noreste, Centro y Golfo 0 (cálculo
+propio).
+3. Violencia operativa: 9 eventos, 5 de ellos en Mazatlán; ninguna baja de las fuerzas de
+seguridad.
+4. Respuesta institucional: 5 acciones (ARG-160-012 a -016); ningún arma con cifra citable;
+ninguna sentencia integrable.
+5. TOTALES NO COMPARABLES SIN MÁS CON LOS DE OTRAS EDICIONES: VENTANA DE 32 H 54 MIN FRENTE A 18
+H 19 MIN DE ARGOS 159; CATORCE HECHOS DEL DÍA DE APERTURA SIN HORA POR TITULAR. CÁLCULO PROPIO.
+
+── CONCLUSIONES DE INTELIGENCIA CRIMINAL
+
+1. DOS CORPORACIONES AGREDIDAS EN SINALOA EN UN MISMO DÍA (ARG-160-002 y -009): policía
+municipal en El Tiro y policías de Investigación en Culiacán, dos días después de Navolato
+(ARG-159-REC-002); vínculo no acreditado. Línea: vigilar la exposición de unidades municipales
+en los accesos rurales del norte de Mazatlán.
+2. VIOLENCIA CONTRA ACTORES POLÍTICOS EN SINALOA (ARG-160-001 y -008): regidor asesinado en
+Culiacán y excandidato herido en Mazatlán el viernes 27; vínculo no acreditado. Línea: mapear
+las agresiones a regidores, excandidatos y funcionarios municipales de Sinaloa en noviembre.
+3. VÍCTIMAS PRIVADAS DE LA LIBERTAD EN CHIAPAS Y HALLADAS EN EL ISTMO (ARG-160-004;
+ARG-151-003): segundo hallazgo de cuerpos en el límite Chiapas–Oaxaca, junto a Tapanatepec, en
+catorce días; narcomensaje por titular; vínculo entre ambos no acreditado. Línea: establecer si
+el corredor Cintalapa–Tapanatepec funciona como ruta de traslado de víctimas.
+4. HOMICIDIO MÚLTIPLE EN UN COMERCIO EN HORARIO DIURNO (ARG-160-003): ataque a comensales en
+Chaparaco con huida en camioneta SOLO POR RESUMEN; vínculo con otros hechos no acreditado.
+Línea: establecer si los ataques a comercios del libramiento Zamora–Jacona responden a cobro de
+piso.
+5. PORTACIÓN DE ARMAS EN EL CARIBE MEXICANO (página de sentencias): hasta tres condenas de
+cuatro años publicadas el 27 —Cancún, por portación; Playa del Carmen y Tulum, por armas de uso
+exclusivo—, posible duplicidad entre ellas, no integradas. Línea: solicitar el rastreo de origen
+de las armas de los casos de Playa del Carmen y Tulum.
+
+## INDICADORES OFICIALES
+
+gabinetedeseguridad.gob.mx — sin lectura directa; cifras preliminares de homicidio de la ventana
+no vistas · SESNSP e INEGI: NO REVISADOS en esta edición.
+Toda cifra de este cartelón sin emisor nombrado es cálculo propio de ARGOS.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-11-28 · Hora: 16:57 (CDMX) · Corte: Matutino · ARGOS N.° 160 · USO INSTITUCIONAL

@@ -21,29 +21,30 @@
 
 ## 2. Resultado del corte
 
-- **Hechos propios**: 16 en 7 entidades.
+- **Hechos propios**: 18 en 7 entidades.
   - 🔴 4: `-001` a `-004`.
-  - 🟡 7: `-005` a `-011`.
+  - 🟡 9: `-005` a `-011`, `-017` y `-018` (los dos últimos los añadió la ronda 1 de procedencia).
   - 🟢 5: `-012` a `-016`.
 - **Recuperaciones**: 0.
-- **Totales** (cálculo propio): 8 muertos por agresión · 5 heridos · 3 cuerpos.
+- **Totales** (cálculo propio): 9 muertos por agresión · 7 heridos · 3 cuerpos.
 - **Armamento**: n/d (ninguna cifra por titular o autoridad).
 - **Sentencias**: 0 integrables.
-- **Densidad**: 0,49 hechos/hora · 0,12 rojos/hora.
-- **Reparto por día asignado**: vie 27, 14 · sáb 28, 2.
-- **Marcas**: 14 `PUBLICADO EL DÍA DE APERTURA SIN HORA`, 2 `FRONTERA DE VENTANA — HORA NO FIJADA`, 14 cláusulas de retiro.
-- **Dos rojos con hora anterior a las 08:03, solo por resumen**:
-  - `-002` El Tiro: 07:20-07:30, según vecinos citados por Línea Directa.
-  - `-004` Tapanatepec: hallazgo ~07:30.
-  - Por la regla de la orden, al no fijar la hora un titular, quedan como **fichas propias con cláusula de retiro** y no como `-REC-`. Si un titular la fija antes de las 08:03, pasan a la ventana de 159 como `ARG-161-REC-` y se retiran del total de 160.
+- **Densidad**: 0,55 hechos/hora · 0,12 rojos/hora.
+- **Reparto por día asignado**: vie 27, 14 · sáb 28, 4.
+- **Marcas**: 14 `PUBLICADO EL DÍA DE APERTURA SIN HORA`, 3 `FRONTERA DE VENTANA — HORA NO FIJADA`, 14 cláusulas de retiro.
+- **Ningún rojo con hora fijada por titular.**
+  - **`-004` Tapanatepec**: la hora ~07:30 (Síntesis, por resumen) que trajo la ronda 1 no se reprodujo en la ronda 2. Queda «hora no fijada», con cláusula de retiro. Si un titular fija la hora antes de las 08:03, pasa a la ventana de 159 como `ARG-161-REC-`.
+- **El Tiro `-002`**: la hora «07:20-07:30 según vecinos» que trajo el equipo no se reprodujo en la ronda 1 (todas las notas dicen «por la mañana»; las horas 9:24 de Ríodoce y 11:37 de Reforma son de publicación). Se retiró y queda «mañana, solo por resumen», con cláusula de retiro.
 
 ## 3. Fe de erratas a ediciones anteriores (códigos solo aquí y en el índice)
 
 - `ARG-160-FE-001` — **ARG-159-002 Zinapécuaro**: heridos 2 → **3**.
-  - **Respaldo de 3**: seis titulares con ruta del 27 (Grupo Marmor, RED Michoacán, Diario de Yucatán, MVS, Proyecto Puente, El Diario de Chihuahua).
+  - **Respaldo de 3**: titulares con ruta del 27 reproducidos en la ronda 1 (Media News, Herqles, Potosinoticias). Los seis que citó el equipo de Occidente no se reprodujeron.
+  - **Reserva de fecha**: Contramuro sitúa el ataque el miércoles 25, solo por resumen.
+  - **Deslinde de 159 que se mantiene**: «Informaoriente / Ucareo», `NO ACREDITADO SI ES EL MISMO HECHO`.
   - **Única fuente de 2**: Meganoticias, sin fecha en la ruta.
   - **Efecto sobre 159**: 5 hechos · 2 🔴 · 2 🟡 · 1 🟢 · 7 muertos · 3 heridos · 0 cuerpos · 3 entidades.
-- `ARG-160-FE-002` — **ARG-154-008 Río Bravo**: la publicación del 18-nov queda fijada por ruta (Elefante Blanco y CN Tamaulipas 2026/11/18). El hallazgo del martes 17 sigue solo por resumen. Se retira la marca «día solo por resumen» sobre la publicación.
+- `ARG-160-FE-002` — **ANULADO en la ronda 1** (editor-duplicidad): ARG-154-008 Río Bravo ya publicaba en ARGOS 154 la ruta del 18-nov. La corrección no corregía nada y 159 no lo publicó. Queda solo como constancia de que Elefante Blanco y CN Tamaulipas 2026/11/18 se reverificaron.
 - **Retirado de candidatos de sentencias**: Chihuahua, 16 años y 8 meses.
   - Es la tercera edición sin boletín identificable.
   - Se publicó el 25-nov (La Opción, Al Instante y El Bordo 20261125).
@@ -57,7 +58,7 @@
   - por título sin `site:`.
 - **28-nov**: SRIV.
 - **Señuelo de año**: «acciones relevantes del jueves 27 de noviembre de 2025» (gob.mx/sspc).
-- **Repetición antes de R2**: ver §8.
+- **Repetición antes de R2**: no se hizo (presupuesto del coordinador agotado); SRIV del 27 y 28 sin reverificar.
 
 ## 5. Resolución de encargos
 
@@ -109,22 +110,24 @@
 
 | ARG-ID | Fuentes |
 |---|---|
-| `-001` | Latinus 2026/11/27 (latinus.us/mexico/2026/11/27/asesinan-a-balazos-a-regidor-del-ayuntamiento-de-culiacan-al-llegar-a-su-domicilio-183686.html) · El Imparcial 2026/11/27 y 2026/11/28 · Infobae 2026/11/28 · El Heraldo de México 2026/11/28 · El Diario 2026/nov/28 · Ejecentral, La Unión y Central Municipal (resumen de horas) |
+| `-001` | Quinto Poder 2026/11/27 · Línea Directa 2026-11-27 (__1746101) · Proceso 2026/11/28 · El Diario del Noroeste 2026/nov/28 · UnoTV · Excélsior · (no reproducidos en R1: Latinus 2026/11/27; El Imparcial 2026/11/27) · El Imparcial 2026/11/28 · Infobae 2026/11/28 · El Heraldo de México 2026/11/28 · El Diario 2026/nov/28 · Ejecentral, La Unión y Central Municipal (resumen de horas) |
 | `-002` | Ríodoce 2026/11/27 · Línea Directa 2026-11-27 (__1745843 y __1746082, Semefo) · Proyecto Puente 2026/11/27 · Infobae 2026/11/27 · Latinus 2026/11/27 · El Diario del Noroeste 2026/nov/27 · Diario.mx 2026/nov/27 · Noroeste BF27661891 · SDP Noticias · Sinaloahoy · López-Dóriga · Meganoticias 792825 · Por los Pasillos · El Congresista (mezcla Navolato) |
 | `-003` | RED Michoacán 2026/11/27 · La Voz de Michoacán (dos notas) · Respuesta / PCM / IMN (misma nota) · Contramuro · CB Televisión · Quadratín · Periódico La Redacción (~09:45) |
-| `-004` | La Prensa de Coahuila 2026/11/28 · Síntesis 2026/11/28 · Excélsior · UnoTV · El Universal Oaxaca · El Imparcial de Oaxaca · Quadratín y Quadratín Oaxaca · NVI Noticias · El Piñero · Diario Portal · Estrella Digital · El Congresista (dos notas) |
+| `-004` | Infobae 2026/11/28 · La Prensa de Coahuila 2026/11/28 · Síntesis 2026/11/28 · Excélsior · UnoTV · El Universal Oaxaca · El Imparcial de Oaxaca · Quadratín y Quadratín Oaxaca · NVI Noticias · El Piñero · Diario Portal · Estrella Digital · El Congresista (dos notas) |
 | `-005` | Línea Directa 2026-11-27 (__1746099) · Noroeste OE27679997 · Sinaloahoy · Quadratín |
 | `-006` | Línea Directa 2026-11-27 (__1746163) · Los Noticieristas 2026/11 (1174564) · Azteca Sinaloa |
 | `-007` | Línea Directa 2026-11-28 (__1746198) |
 | `-008` | Luz Noticias 2026-11-27 (317083) · La Silla Rota 2026/11/28 · UnoTV · Quadratín |
-| `-009` | Infobae 2026/11/27 · Excélsior · Los Noticieristas 2026/11 (1174098) · Quadratín Sinaloa · UnoTV (resumen) |
+| `-009` | Línea Directa 2026-11-27 (__1746009) · Los Noticieristas 2026/11 (1174293) · Infobae 2026/11/27 · Excélsior · Los Noticieristas 2026/11 (1174098) · Quadratín Sinaloa · UnoTV (resumen) |
 | `-010` | AM 2026/11/28 (1871575) |
 | `-011` | Proyecto Puente 2026/11/28 |
 | `-012` | Excélsior · Infobae 2026/11/27 · Los Noticieristas |
-| `-013` | El Imparcial 2026/11/28 (son/hermosillo) |
-| `-014` | FGEO boletín 3020 (título por buscador) · ABC Noticias 2026/11/27 · El Heraldo de México 2026/11/28 · La Razón 2026/11/28 |
+| `-013` | El Imparcial 2026/11/28 (son/hermosillo) · Proyecto Puente 2026/11/28 · Tribuna 2026/11/28 |
+| `-014` | La Razón 2026/11/28 · Página 3 · FGEO boletín 3020 (título por buscador, no reconfirmado) · ABC Noticias 2026/11/27 · El Heraldo de México 2026/11/28 · La Razón 2026/11/28 |
 | `-015` | veracruz.gob.mx 2026/11/27 (título) · Municipio Sur, Nius de Veracruz, Horacero 2026/11/27 · El Demócrata |
-| `-016` | fiscalia.jalisco.gob.mx comunicado-2201-20261127 (título) |
+| `-016` | fiscalia.jalisco.gob.mx comunicado-2201-20261127 (título, no reconfirmado) · El Financiero 2026/11/27 · Línea Directa 2026-11-27 (__1746151) · Informador 20261127 |
+| `-017` | Línea Directa 2026-11-28 (__1746249) · Meganoticias 793173 · Quadratín Sinaloa · Noroeste FL27683978 |
+| `-018` | Línea Directa 2026-11-28 (__1746204) |
 
 ## 7. Procedencia: decisiones de clasificación
 
@@ -142,7 +145,50 @@
 
 ## 8. Controles editoriales
 
-(se completa tras R1 y R2)
+### R1 de editor-duplicidad: `CORREGIR ANTES DE PUBLICAR`
+
+1. **Río Bravo**: fe de erratas retirada del cartelón; `FE-002` anulado.
+2. **Efecto sobre 159**: se añaden las 2 recuperaciones. El «primer parte» de Ucareo se retira y vuelve el deslinde de 159.
+3. **Tapanatepec**: se añade ARG-151-003 al deslinde y a la Conclusión 3.
+4. **`-005` frente a `-006`**: se separan por las notas distintas de Línea Directa (__1746099, herido varón; __1746163, madre herida), y así se escribe en ambos deslindes.
+5. **`-006` frente a ARG-159-001**: `POSIBLE DUPLICIDAD`, declarada en el deslinde. No se retira del total: la ruta del 27 de Línea Directa publica una víctima (madre herida) que la cerrajería no tuvo.
+   - Decisión: se conserva, con marca.
+6. **Conclusión 5**: «hasta tres», con posible duplicidad.
+7. **Reynosa**: marcado como candidato de 159, segunda edición, con retirada si llega a 161 sin boletín. Se conserva porque ahora tiene tres republicadores con titular.
+   - El cambio de confianza «No confirmado» → «Bajo» se debe a esos titulares (Hoy Tamaulipas, El Mañana, Milenio).
+8. **Vistos**: † en Anzaldúas y Poza Rica.
+9. **Seguimientos**: se retiran del cartelón los que no traen dato nuevo (Atzitzintla, Juchitán, Peribán).
+10. **«No integrados»**: arma de `-012`, 3 detenidos de `-015` y cartuchos de `-002` en la tarjeta.
+11. **Portada 4 y Conclusión 4**: diferenciadas. La Valoración 3 ya no repite `-009`.
+12. **Índice**: se carga al cierre.
+
+### R1 de procedencia-cifras: `CORREGIR ANTES DE PUBLICAR` (24 de 24)
+
+1. **Hechos omitidos**, ahora fichados:
+   - **`-017`** bar de la Marina, Mazatlán: Línea Directa 2026-11-28; Meganoticias; Quadratín.
+   - **`-018`** Los Ángeles, Culiacán: Línea Directa 2026-11-28, 2 heridos.
+2. **`-002`**: se quita la hora 07:20-07:30 (ver §2); se añade el titular de Canal 44 («salen ilesos»).
+3. **`-004`**: cargo contradicho («director», Excélsior e Infobae, frente a «exdirector», UnoTV y Síntesis). Narcomensaje por titular (Infobae 2026/11/28). Reserva de Telediario (cuerpos calcinados). La Prensa de Coahuila figura como republicador.
+4. **`-001`**: Latinus y El Imparcial del 27 no se reprodujeron; se sustituyen por:
+   - Quinto Poder 2026/11/27;
+   - Línea Directa 2026-11-27 __1746101 (Isla Musala);
+   - Proceso 2026/11/28;
+   - El Diario del Noroeste 2026/nov/28;
+   - UnoTV y Excélsior.
+   - Hora: ~19:00 (Reforma vía El Diario del Noroeste). Las 22:11 de UnoTV son hora de publicación.
+5. **`-003`**: el titular de Quadratín, no reconfirmado, sale de las comillas.
+6. **`-006`**: los titulares de Los Noticieristas y Azteca Sinaloa, no reproducidos, salen de las comillas. La colonia queda como dato de notas sin día.
+7. **`-007`**: segunda fuente parcial (El Sol de Mazatlán, Shimizú). Se declara la diferencia con el balance de Meganoticias.
+8. **`-008`**: el titular de Luz Noticias no se reprodujo. Se sostiene con La Silla Rota y Revista Espejo 2026/11/28 y TV Azteca.
+9. **`-009`**: Los Noticieristas se sustituye por «¡Fue agente de Tránsito!…» (1174293) y Línea Directa 2026-11-27 __1746009. Corporación del agresor contradicha.
+10. **`-013`**: deja de ser fuente única (Proyecto Puente y Tribuna 2026/11/28) → ★★★☆☆.
+11. **`-014`**: titulares de La Razón y Página 3. La ruta del 27 de ABC y el título del boletín 3020 quedan «no reconfirmados».
+12. **`-015`**: posible evento anterior (miércoles y jueves, La Nigua, solo por resumen).
+13. **`-016`**: deja de ser fuente única (El Financiero, Línea Directa, Informador 20261127) → ★★★☆☆.
+14. **Tlajomulco**: se retira «procedimiento abreviado». La reparación del daño queda solo por resumen.
+    - **No se integra**, contra el criterio del agente: desde el bloqueo de egreso la serie no integra ninguna sentencia cuyo cuerpo no se leyó (FGR 846/26, Jiquipilco), y el título no da número de sentenciados ni fecha de la sentencia.
+    - Decisión escrita aquí, como exige CLAUDE.md.
+15. **FGR DPE/5420/2026**: el fragmento del listado lleva 27-nov-2026, pero el buscador lo data «hace 138 días». Año a verificar.
 
 ## 9. Presupuesto de búsqueda
 
@@ -157,10 +203,12 @@
   - Chaparaco, 1;
   - Huimanguillo, 1;
   - El Tiro, hora, 1;
-  - Tapanatepec, 1;
-  - el resto de 18, en la repetición antes de R2.
+  - Tapanatepec, 1.
+  - Total: 18 de 18; no quedó ninguna para repetir la triple consulta antes de R2 (deuda de método).
 - **Ola**: 150 (6 × 25; ninguno sobre el tope).
 - **procedencia-cifras**: R1 24 · R2 6.
+- **Total**: 200 de 200.
+- **Consulta**: última búsqueda a las 17:25 CDMX (cierre de R2).
 
 ## 10. Hallazgos de método (no van al cartelón)
 
@@ -169,3 +217,39 @@
 3. **Tabasco**: una consulta del Golfo usó `OR` entre dominios (regla 5b); armamento de Tabasco `NO REVISADA`.
 4. **Sureste**: sin consulta propia de alto impacto en ninguna de sus cinco entidades; Chis y Yuc siguen como prioridad.
 5. **Noreste**: no hizo `site:` de sentencias en Coah, SLP ni Zac.
+6. **Titulares que no existen literalmente, otra vez**: seis en la fe de erratas de Zinapécuaro y los de Latinus, El Imparcial, Luz Noticias, Los Noticieristas y Azteca Sinaloa no se reprodujeron en R1. Se repite la lección de 159: los equipos parafrasean titulares dentro de comillas.
+7. **Hora atribuida a vecinos sin fuente** (El Tiro): una hora que habría movido un rojo de ventana salió de un resumen que la ronda 1 no reprodujo.
+8. **Homicidios del mismo municipio que la ola no vio**: bar de la Marina (Mazatlán) y Los Ángeles (Culiacán) solo los encontró procedencia-cifras. Las búsquedas por ruta de Luz Noticias del Noroeste devolvieron cero páginas; Línea Directa sí indexa con fecha en la ruta.
+9. **Sin presupuesto para repetir la triple consulta federal antes de R2**: el coordinador gastó sus 18 en desarrollo de rojos.
+
+### R2 de editor-duplicidad (en serie): `CORREGIR ANTES DE PUBLICAR` → corregido
+
+- Todas las correcciones de la ronda 1 constan aplicadas.
+- `-017` y `-018`: sin duplicidad.
+- Aritmética verificada: 18 · 4/9/5 · 9 muertos · 7 heridos · 3 cuerpos · 7 entidades · 14/4 · 5 amarillos en Mazatlán · 10 hechos de Sinaloa.
+- Única corrección: el deslinde de `-017` ahora cita ARG-138-006 y ARG-145-REC-002 (zona de la Marina, octubre).
+
+### R2 de procedencia-cifras (en serie, 6 de 6): `CORREGIR ANTES DE PUBLICAR` → corregido
+
+1. **`-017`**:
+   - Se añade el titular de Noroeste.
+   - Se retira de las comillas el de Quadratín, no reconfirmado.
+   - Hora contradicha: 00:15 o 00:30.
+2. **`-018`**:
+   - Deja de ser fuente única: Noroeste, Luz Noticias 2026-11-28 y Extraoficial. Pasa a ★★★☆☆.
+   - Hecho de la noche del 27 o la madrugada del 28: dentro de ventana en ambos casos.
+3. **`-004`**:
+   - Se quita la hora ~07:30.
+   - Titular de Infobae con «narcomensaje» reconfirmado.
+   - Se añade que El Congresista fecha el hallazgo el 21-nov.
+4. **`-001`**:
+   - Isla Musala, por Zeta.
+   - Se añade La Razón 2026/11/27 (nacional).
+   - Hora contradicha: 18:50 o ~22:00.
+   - El titular de Línea Directa __1746101 no se reprodujo en R2; queda solo como ruta fechada.
+5. **`-002`**:
+   - Ningún titular fija la hora.
+   - Se añade el deslinde de «neutralizados» (Forbes México).
+6. **Fe de erratas de 159-002**:
+   - Media News y Herqles no se reprodujeron en R2. Sí se reprodujeron en R1, con URL y ruta del 27 (medianews.mx/index.php/2026/11/27/…; herqles.com/2026/11/27/…; potosinoticias.com/2026/11/27/…). Se conservan citables por la ronda 1.
+   - Decisión: se mantiene «3 heridos», con las reservas de Meganoticias y Contramuro publicadas.

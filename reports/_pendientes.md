@@ -51,6 +51,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 
 **ARGOS 159 publicado el 27-nov** (ventana 26-nov 13:44 → 27-nov 08:03, 18 h 19 min; «Procede» a las 08:04; rama `claude/argos-159-criminal-intelligence-44b282`, encima de `claude/argos-158-criminal-intelligence-0wpevh`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-160.md`** (y `_ordenes-ARGOS-160.txt`).
 
+**ARGOS 160 publicado el 28-nov** (ventana 27-nov 08:03 → 28-nov 16:57, 32 h 54 min; rama `claude/clever-bohr-u9rie3`, encima de `claude/argos-160-criminal-intelligence-qk2a17`, que solo contiene 159). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-161.md`** (y `_ordenes-ARGOS-161.txt`).
+
 **ARGOS 148 publicado el 6-nov** (ventana 5-nov 09:42 → 6-nov 07:30, 21 h 48 min; rama `claude/argos-148`, encima de 147). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-149.md`** (y `_ordenes-ARGOS-149.txt`).
 
 **ARGOS 147 publicado el 5-nov** (ventana 4-nov 06:52 → 5-nov 09:42, 26 h 50 min; rama `claude/argos-147`, encima de 146). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-148.md`** (y `_ordenes-ARGOS-148.txt`).
@@ -3258,3 +3260,48 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
 6. **Equipos sin armamento por dominio**: Occidente dejó Jal, Col, Nay, Ags, Gto; Noroeste BC, BCS, Son, Sin, Dgo.
 7. **Presupuesto**: control 2 + coordinador 18 + ola 150 + `procedencia-cifras` R1 24 + R2 6 = **200**.
 8. **Rama**: 159 vive en `claude/argos-159-criminal-intelligence-44b282`.
+
+
+## ARGOS 160 — lo que cierra esta edición
+
+- **ARG-159-002 Zinapécuaro**: 3 heridos por titulares con ruta del 27 (Media News, Herqles, Potosinoticias). Fe de erratas `ARG-160-FE-001`; reserva de fecha por Contramuro (miércoles 25, solo por resumen).
+- **Chihuahua, 16 años y 8 meses**: **retirado de candidatos**. Tercera edición sin boletín; publicado el 25-nov (La Opción, Al Instante y El Bordo 20261125).
+- **Poza Rica, taxista** (visto de 159): ya no es fuente única (Formato Siete y Diario Gráfico 2026/11/27). Noche del 26, solo por resumen. Es 🟡 de la ventana de 159: cerrado como visto.
+- **Viesca–Salitrillo**: el único dato con ruta es un balance del 26 (El Periódico de Saltillo). Sin `-REC-`: cerrado.
+- **Ciudad Aldama**: ruta del 25 (El Diario de Chihuahua; El Pueblo). Fuera de ventana: cerrado.
+- **Querétaro, «nueve cateos»**: son de junio y julio de 2026. Cerrado.
+- **Huimanguillo**, restos y dos ejecutados: misma secuencia publicada hace unos 294 días. Descartado.
+- **Cobertura saldada**:
+  - Sentencias: BC, BCS, NL, Pue, Yuc.
+  - Armamento: BC, BCS, Sin, Dgo, Jal, Col, Nay, Ags, Gto, Pue.
+  - Alto impacto con consulta propia: Coah, SLP y Zac (tercera edición saldada), Gto, Nay, CDMX, Edomex, Mor, Pue, Tlax, Hgo.
+
+## Abiertos que ARGOS 161 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 160 (14)** | Hora frente a las 08:03 del 27 de: `-001` regidor de Culiacán (18:50 o ~22:00) · `-002` El Tiro («mañana»; **si un titular la fija antes de las 08:03 → `-REC-` 🔴 de 159**) · `-003` Chaparaco (~09:45) · `-004` Tapanatepec (sin hora; **ídem**) · `-005`, `-006`, `-007`, `-008`, `-009`, `-010`, `-012`, `-014`, `-015`, `-016` |
+| **Reservas de 160** | `-004`: «director» o «exdirector»; El Congresista fecha el hallazgo el 21-nov · `-006`: `POSIBLE DUPLICIDAD` con ARG-159-001; fijar el día de Los Noticieristas y Azteca Sinaloa (col. Juárez) · `-007`: reparto de víctimas entre los dos ataques · `-009`: corporación de origen del agresor (tránsito o policía municipal) · `-014`: ruta del 27 de ABC y título del boletín 3020, no reconfirmados · `-015`: ¿acciones del 25 y 26? (La Nigua): si se confirma, `EVENTO ANTERIOR` · `-016`: comunicado 2201 no reconfirmado · balance de Meganoticias del 27 en Mazatlán: 1 herido y 2 hechos sin identificar |
+| **Marcas de 160** | Apertura sin hora: 14 · Frontera: `-011`, `-013`, `-018` |
+| **Cláusulas heredadas** | 159: `-001`, `-002`, `-003`, `-004`, `-005` · 158: `-001` Santa Ana, `-005` Ixtapaluca, `-008` Ahome (hora), `-012` Progreso, `-015` Mazatlán · 157: `-001`, `-002`, `-003/-009`, `-008`, `-010` · 156: `-003`, `-004`, `-012`, `-016` · 155: `-006`, `-009` · 154: `-005`, `-008` · 153: `-002`, `-003` · 152: `-002` a `-005` |
+| **Reservas heredadas** | 159 `-003` Tamazula: cifras solo por resumen; día de la captura · 159 `-REC-002` Navolato: ¿reconocimiento? (no revisado en 160) · 158 `-002/-013` Peribán–Jilotlán: entidad y duplicidad · 158 `-004` Cerro del Cuatro: 4 por titular (Informador 20261126), 5 por resumen · 158 `-006` San Bernabé: 2 o 4 heridos · 158 `-016` Ajijic · 158 `-018` Atzitzintla: vinculación |
+| **Vistos con posible ascenso** | Juan José Ríos y Mocorito, Sin. (UnoTV, sin ruta) · Apaseo el Grande, pareja de adultos mayores (balance del 27) · Valle de Santiago, Purísima, León, Irapuato (solo balance) · Puebla: «Los Toscano», Mercado Morelos (27 solo por resumen) y «Los Gavilanes», Guadalupe Victoria (5 policías heridos, sin fecha) · Chilpancingo, sargento en retiro herido · Oaxaca de Juárez, puente Valerio Trujano · Tijuana, Primer Ayuntamiento (madrugada del 27) · Reynosa Anzaldúas (tercera edición sin día) · FGEO 3018 (gota a gota, un regidor detenido) y 3019 (Miahuatlán) |
+| **Boletín federal** | 26: republicadores · 27 y 28: SRIV (no se repitió la triple consulta antes de R2) · triple consulta del 27, 28 y días de la ventana de 161 |
+| **Sentencias candidatas** | **Tlajomulco**: FGE Jalisco comunicado-2196-20261127, 20 años; leer el cuerpo: sentenciados, fecha, firmeza · **FGR DPE/5420/2026 Cancún**: URL propia; año del listado · **Noticaribe, Playa del Carmen y Tulum**: autoridad; posible duplicidad con Cancún · **Zapopan, repartidor**: URL propia · **FGR Cajeme**, 7 condenados · **Reynosa 125 años** (FGJE-476-2026): **segunda edición; si llega a 161 sin boletín, se retira** · Jiquipilco: boletín FGJEM · FGR 846/26: comunicado propio (fuera de ventana) |
+| **Seguimientos** | El Platanito / Guasave · Texhuacán: orden por homicidio · Atzitzintla y Juchitán: vinculación · Carrillo · Cajeme, Tecate, Stanza Torralba, Lachigalla · Zapopan: caso del feminicidio de la influencer (3 detenidos) |
+| **Cobertura con prioridad sobre el ciclo en 161** | **Sentencias `NO REVISADA` (12)**: Son, Sin · Coah, Tamps, SLP, Zac · CDMX, Mor, Tlax, Hgo, Qro · Camp (séptima edición sin dominio). **Armamento `NO REVISADA` (9)**: Son, Chih · Mor, Tlax, Hgo · Tab · Gro, Oax, QRoo. **Alto impacto solo amplia (14)**: BC, BCS, Son, Chih, Dgo · Jal, Col, Ags · Qro · Gro, Oax, Chis, Yuc, QRoo. Después, **CICLO A** (Noroeste + Centro: 161 = A) |
+
+## Deuda de método (ARGOS 160)
+
+1. **Doble Bloque 0**: el primer Bloque 0 se hizo en otra sesión (rama `…-qk2a17`, 15:42) y el «Procede» llegó a esta. Se rehízo la base por *fast-forward* y la ventana cerró a las 16:57. Para evitarlo, la orden debe pegarse en una sola sesión.
+2. **Hora atribuida a vecinos sin fuente reproducible** (El Tiro, 07:20-07:30): habría movido un rojo de ventana; R1 no la reprodujo. Lo mismo con Tapanatepec ~07:30, que R1 reprodujo y R2 no. **Una hora que mueve un hecho de ventana necesita dos reproducciones**.
+3. **Titulares parafraseados entre comillas**: seis de la fe de erratas de Zinapécuaro y los de Latinus, El Imparcial, Luz Noticias, Los Noticieristas y Azteca Sinaloa no se reprodujeron. Tercera edición seguida con este fallo.
+4. **Homicidios del mismo municipio que la ola no vio**: bar de la Marina (Mazatlán) y Los Ángeles (Culiacán) solo los vio procedencia. Luz Noticias no devolvió páginas por ruta; **Línea Directa sí indexa con fecha en la ruta (`…-2026-11-28__NNNNNNN`): usar sus IDs contiguos**.
+5. **Sin presupuesto para repetir la triple consulta federal antes de R2**: el coordinador gastó 18 de 18 en recall y desarrollo de rojos. Reservar 2 del coordinador para la repetición.
+6. **Equipos**:
+   - Sureste sin consulta propia de alto impacto en ninguna entidad.
+   - Noreste sin `site:` de sentencias en Coah, SLP y Zac.
+   - Golfo usó `OR` entre dominios (Tabasco).
+   - Noroeste sin armamento de Chihuahua.
+7. **Presupuesto**: control 2 + coordinador 18 + ola 150 + `procedencia-cifras` R1 24 + R2 6 = **200**.
+8. **Rama**: 160 vive en `claude/clever-bohr-u9rie3` (encima de `claude/argos-160-criminal-intelligence-qk2a17`, que solo contiene 159).

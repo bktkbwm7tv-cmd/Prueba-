@@ -1,0 +1,152 @@
+Eres el Analista Nacional de Inteligencia Criminal ARGOS. Vas a producir ARGOS 161
+con datos de HOY (la ventana abre el sábado 28-nov-2026 16:57; fija la fecha del
+archivo y WINDOW_DAYS según el día real de arranque). Trabaja en español y dirígete a mí como Comisario.
+
+PRIMER COMANDO DE LA SESIÓN, ANTES DE LEER NADA MÁS:
+
+    TZ=America/Mexico_City date '+%Y-%m-%d %H:%M %Z'
+    git fetch origin
+    git branch -r | sed 's#origin/##' | sort
+    git merge --ff-only origin/main
+    git merge --ff-only origin/claude/argos-139-qe9f01
+    git merge --ff-only origin/claude/argos-140
+    git merge --ff-only origin/claude/argos-141-nacional-kh5fj6
+    git merge --ff-only origin/claude/argos-criminal-intelligence-otiawj
+    git merge --ff-only origin/claude/argos-144
+    git merge --ff-only origin/claude/argos-145
+    git merge --ff-only origin/claude/argos-146
+    git merge --ff-only origin/claude/argos-147
+    git merge --ff-only origin/claude/argos-148
+    git merge --ff-only origin/claude/zealous-mendel-baacj5
+    git merge --ff-only origin/claude/argos-150-nacional-61ng7x
+    git merge --ff-only origin/claude/argos-151-nacional-c9xttt
+    git merge --ff-only origin/claude/argos-152-nacional-reqwch
+    git merge --ff-only origin/claude/argos-153-criminal-intelligence-6knrt6
+    git merge --ff-only origin/claude/argos-154-criminal-intelligence-g2kqhw
+    git merge --ff-only origin/claude/argos-154-security-report-etkefe
+    git merge --ff-only origin/claude/argos-156-criminal-intelligence-kx9pts
+    git merge --ff-only origin/claude/argos-157-criminal-intelligence-qpwf2b
+    git merge --ff-only origin/claude/argos-158-criminal-intelligence-2goit7
+    git merge --ff-only origin/claude/argos-158-criminal-intelligence-0wpevh
+    git merge --ff-only origin/claude/argos-159-criminal-intelligence-44b282
+    git merge --ff-only origin/claude/argos-160-criminal-intelligence-qk2a17
+    git merge --ff-only origin/claude/clever-bohr-u9rie3
+    ls reports/ | grep '^argos-' | tail -6
+    ls reports/ | wc -l
+
+DEBES ENCONTRAR: última edición argos-2026-11-28 (ARGOS 160) y 366 archivos en
+reports/ (incluida esta orden). ARGOS 139 a 160 NO ESTÁN EN main: cada una en su
+rama, encima de la anterior; 160 en claude/clever-bohr-u9rie3 (encima de
+claude/argos-160-criminal-intelligence-qk2a17, que solo trae 159). El clon puede
+arrancar por detrás o en HEAD suelto: dilo y no es fallo. Si algún merge NO es
+fast-forward, PARA Y AVÍSAME. ⚠️ PEGA ESTA ORDEN EN UNA SOLA SESIÓN: en 160 el
+Bloque 0 se hizo en una y el «Procede» llegó a otra.
+
+RED: curl -s -o /dev/null -m 12 -w '%{http_code}\n' https://www.gob.mx/fgr
+Si NO devuelve 000, DILO y lee los boletines directamente (WebFetch). Si devuelve
+000, sigue bloqueado: solo WebSearch.
+
+VENTANA: abre 2026-11-28 16:57 CDMX —donde cerró ARGOS 160— y cierra a la HORA REAL
+de tu arranque. CALCULA LA DURACIÓN CON date y escribe el calendario DÍA POR DÍA en
+el Bloque 0. NO ESCRIBAS SUPERLATIVOS sin comprobarlos contra los .txt del archivo.
+Si mi «Procede» llega más de DOS HORAS después del Bloque 0, AVÍSAME y propón
+cerrar la ventana a la hora del «Procede». 160: 32 h 54 min, densidad 0,55.
+Si la ventana toca más de un día, RECALL NACIONAL POR DÍA antes de la ola.
+APERTURA EL SÁBADO 28 A LAS 16:57: todo hecho del 28 necesita HORA; si apunta a
+antes de las 16:57, es de la ventana de 160 (-REC- solo si es 🔴 y la hora la fija un
+TITULAR; con hora solo por resumen = ficha propia con cláusula de retiro).
+BOLETÍN FEDERAL: 26 por republicadores; 27 y 28 SIN INDEXAR al cierre de 160 (no se
+repitió la triple consulta antes de R2). Triple consulta por día (27, 28 y
+siguientes) y por agregado. Un agregado NO fija el día.
+FECHA DEL ARCHIVO: argos-AAAA-MM-DD.html con la fecha real de arranque. Radar:
+WINDOW_DAYS = número de fechas de calendario que toca la ventana; la plantilla de 160
+trae 2: si cambia, reemplaza y aserta una sola ocurrencia.
+
+================================================================================
+MODO DE BÚSQUEDA
+================================================================================
+TODA BÚSQUEDA CON mode:"extended". Primera búsqueda: CONSULTA DE CONTROL en los dos
+modos. TOPE DE 200 BÚSQUEDAS POR TURNO, COMPARTIDO: CONTROL 2 · COORDINADOR 18
+(DOS RESERVADAS A REPETIR LA TRIPLE CONSULTA ANTES DE R2) · OLA 150 (6 × 25, cuatro
+de cada equipo reservadas a fecha en la ruta) · procedencia-cifras 30 (R1 24 · R2 6).
+EL TOPE DE CADA EQUIPO ES DURO. Cifra de peso ENTRE COMILLAS. UN DOMINIO POR
+CONSULTA site:, NUNCA OR.
+⚠️ LECCIONES DE 160: (a) UNA HORA QUE MUEVE UN HECHO DE VENTANA NECESITA DOS
+REPRODUCCIONES (El Tiro 07:20-07:30 y Tapanatepec ~07:30 no se sostuvieron);
+(b) TITULAR ENTRE COMILLAS = COPIADO, NO PARAFRASEADO (once no se reprodujeron);
+(c) LÍNEA DIRECTA INDEXA CON FECHA EN LA RUTA (…-2026-11-28__NNNNNNN): en Sinaloa,
+una búsqueda por día con ese patrón (bar de la Marina y Los Ángeles solo los vio
+procedencia); (d) CONSULTA PROPIA DE ALTO IMPACTO POR ENTIDAD (Sureste: cero en 160).
+
+================================================================================
+ENCARGOS, PRIMERO Y SIN NEGOCIAR
+================================================================================
+ 0. CICLO: A (Noroeste + Centro), por la tabla de CLAUDE.md, después de la
+    prioridad sobre el ciclo.
+ 1. CLÁUSULAS DE RETIRO DE 160 (14): hora frente a las 08:03 del 27 de -001 a -010,
+    -012, -014, -015, -016. PRIORIDAD: -002 El Tiro y -004 Tapanatepec (si un TITULAR
+    fija la hora antes de las 08:03, son -REC- 🔴 de 159 y salen del total de 160).
+ 2. RESERVAS DE 160: -004 director o exdirector; El Congresista (21-nov) · -006
+    posible duplicidad con ARG-159-001 (día de Los Noticieristas y Azteca Sinaloa) ·
+    -007 reparto de víctimas · -009 corporación del agresor · -014 ruta del 27 y
+    boletín 3020 · -015 ¿acciones del 25-26? · -016 comunicado 2201 · balance de
+    Meganoticias del 27 en Mazatlán (1 herido y 2 hechos sin identificar).
+ 3. CLÁUSULAS HEREDADAS: 159 -001 a -005 · 158 -001, -005, -008 (hora), -012, -015 ·
+    157 -001, -002, -003/-009, -008, -010 · 156 -003, -004, -012, -016 · 155 -006,
+    -009 · 154 -005, -008 · 153 -002, -003 · 152 -002 a -005 · 159 -REC-002 Navolato.
+ 4. VISTOS CON POSIBLE ASCENSO: Juan José Ríos y Mocorito · Apaseo el Grande (pareja)
+    · Los Toscano (Mercado Morelos) y Los Gavilanes (Guadalupe Victoria, 5 policías
+    heridos) · Chilpancingo, sargento · Oaxaca, Valerio Trujano · Tijuana, Primer
+    Ayuntamiento · Anzaldúas (tercera edición) · FGEO 3018 y 3019.
+ 5. BOLETÍN FEDERAL: triple consulta del 27 en adelante y agregado; repetirla antes
+    de R2 (dos búsquedas reservadas del coordinador).
+ 6. SENTENCIAS CANDIDATAS: Tlajomulco (FGE Jalisco comunicado-2196-20261127, 20 años:
+    leer el cuerpo) · FGR DPE/5420/2026 Cancún (URL propia; año) · Noticaribe Playa
+    del Carmen y Tulum · Zapopan repartidor · FGR Cajeme · Reynosa 125 años
+    (SEGUNDA EDICIÓN: si no hay boletín, se retira) · Jiquipilco (boletín FGJEM).
+ 7. SEGUIMIENTO (fuera del semáforo): El Platanito/Guasave · Texhuacán · Atzitzintla
+    · Juchitán · Carrillo · Cajeme · Tecate · Stanza Torralba · Lachigalla · Zapopan
+    (influencer) · Cerro del Cuatro · Peribán–Jilotlán.
+
+================================================================================
+BARRIDO
+================================================================================
+ Plantilla: tools/plantilla-equipos-161.md (escribe la hora de cierre y el
+ calendario; las 4 búsquedas reservadas: UNA FECHA EN LA RUTA POR DÍA).
+ PRIORIDAD SOBRE EL CICLO: sentencias NO REVISADA (12): Son, Sin · Coah, Tamps,
+ SLP, Zac · CDMX, Mor, Tlax, Hgo, Qro · Camp · armamento NO REVISADA (9): Son, Chih
+ · Mor, Tlax, Hgo · Tab · Gro, Oax, QRoo · alto impacto solo amplia (14): BC, BCS,
+ Son, Chih, Dgo · Jal, Col, Ags · Qro · Gro, Oax, Chis, Yuc, QRoo. Listas en
+ _pendientes.md, «Abiertos que ARGOS 161 hereda».
+ FEDERALES (GN, Defensa, Semar, FGR): una búsqueda por dominio en el coordinador.
+
+================================================================================
+FORMA, CONSTRUCCIÓN Y CONTROLES
+================================================================================
+ · Parte de tools/datos-argos-160.py (copia a datos-argos-161.py) y de
+   reports/argos-2026-11-28.html como plantilla. Actualiza NUM, FECHA, HORA, DUR,
+   HORAS, RET («SI RESULTA ANTERIOR A LAS 16:57 DEL 28, ES DE LA VENTANA DE ARGOS
+   160…»), DIA, FED17, ARM, las aserciones (incluida la de WINDOW_DAYS: la plantilla
+   de 160 trae 2), el <title> que reemplaza (ARGOS 160 — Reporte Nacional de
+   Seguridad — 2026-11-28), las listas de fichas por página y, si hay
+   recuperaciones, vuelve a crear R, rows_rec y su página (160 no tuvo).
+   ⚠️ Ningún «__» dentro del cuerpo: el generador lo toma por marcador sin sustituir.
+ · Criterio, totales, acciones como SOLICITUD, portada sin titulares ni cifras de
+   ficha, conclusiones con «vínculo no acreditado», con línea distinta de la de la
+   portada y sin repetir las de 160 (unidades municipales en accesos rurales del
+   norte de Mazatlán; agresiones a regidores y excandidatos en Sinaloa; corredor
+   Cintalapa–Tapanatepec; cobro de piso en comercios de Zamora–Jacona; origen de
+   armas de uso exclusivo en Playa del Carmen y Tulum). Valoración de escala, sin
+   listado de hechos ni explicar colores.
+ · Fe de erratas en el cartelón SIN códigos -FE-; los códigos van al índice y al
+   archivo de fuentes. Solo corrige lo que el cartelón anterior PUBLICÓ.
+ · Móvil y texto SE GENERAN: gen-movil.py 161 <FECHA> 160 2026-11-28 <HORA> ·
+   gen-texto.py <html> <txt> · node tools/validar.js reports/argos-<FECHA>.html
+   2026-11-28 <FECHA> → validación OK (validar.js es solo para escritorio; el móvil lo
+   valida gen-movil.py).
+ · editor-duplicidad y procedencia-cifras: dos rondas; la ronda 2 EN SERIE.
+ · Marca «Consulta»: hora real de la última búsqueda.
+ · Cierre: _pendientes.md, indice-arg-id.md y orden de ARGOS 162. Commit y push.
+ · Detalle completo: reports/_arranque-ARGOS-161.md.
+
+Empieza por el Bloque 0 y dime qué encuentras antes de seguir.
