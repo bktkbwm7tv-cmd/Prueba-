@@ -3,7 +3,7 @@
 Repositorio: /home/user/Prueba- (lee CLAUDE.md si dudas de una regla).
 
 ## Ventana
-- ABRE: **viernes 27-nov-2026 08:03 CDMX** (donde cerró ARGOS 159). CIERRA: **hora real de arranque de la sesión de ARGOS 160** (o del «Procede») (el coordinador la escribe aquí al copiar la plantilla: ____).
+- ABRE: **viernes 27-nov-2026 08:03 CDMX** (donde cerró ARGOS 159). CIERRA: **hora real de arranque de la sesión de ARGOS 160** (o del «Procede») **sábado 28-nov-2026 16:57 CDMX** (hora del «Procede»; 32 h 54 min). Calendario: **vie 27-nov 08:03 → 23:59 (15 h 57 min) · sáb 28-nov 00:00 → 16:57 (16 h 57 min)**. Fechas en la ruta reservadas: `2026/11/27` y `2026/11/28` (dos por día).
 - Calendario: el coordinador lo escribe día por día; si la ventana toca dos o más fechas, **una fecha en la ruta por día** en las 4 búsquedas reservadas. Comprueba siempre el día de la semana que dice la fuente contra el calendario.
 - **ARGOS 159 (ventana 26-nov 13:44 → 27-nov 08:03) publicó 5 hechos** (`ARG-159-001` a `-005`: Mazatlán cerrajería col. Benito Juárez; Zinapécuaro ataque contra vehículos cerca de Ucareo; Tamazula «El Chapo Félix»; Mazatlán Cerritos; Mazatlán Prados del Sol) y **dos `-REC-`** (yonke de Chihuahua; Navolato). Un hecho del 27-nov antes de las 08:03 que 159 NO publicó es de la ventana de 159: `-REC-` **solo si es 🔴 y la hora la fija un titular**; con hora solo por resumen, ficha propia con cláusula de retiro.
 - Todo hecho del 27 necesita HORA frente a las 08:03. Nunca infieras la hora. «Esta mañana» en un resumen NO fecha un hecho.
