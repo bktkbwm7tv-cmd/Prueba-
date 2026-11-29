@@ -43,8 +43,8 @@ fast-forward, PARA Y AVÍSAME. ⚠️ PEGA ESTA ORDEN EN UNA SOLA SESIÓN: en 16
 Bloque 0 se hizo en una y el «Procede» llegó a otra.
 
 RED: curl -s -o /dev/null -m 12 -w '%{http_code}\n' https://www.gob.mx/fgr
-Si NO devuelve 000, DILO y lee los boletines directamente (WebFetch). Si devuelve
-000, sigue bloqueado: solo WebSearch.
+DEBE devolver 200 (acceso abierto el 29-nov). Si devuelve 000, DILO: la red del
+entorno cambió y vuelve el techo ★★★★☆.
 
 VENTANA: abre 2026-11-28 16:57 CDMX —donde cerró ARGOS 160— y cierra a la HORA REAL
 de tu arranque. CALCULA LA DURACIÓN CON date y escribe el calendario DÍA POR DÍA en
@@ -61,6 +61,21 @@ siguientes) y por agregado. Un agregado NO fija el día.
 FECHA DEL ARCHIVO: argos-AAAA-MM-DD.html con la fecha real de arranque. Radar:
 WINDOW_DAYS = número de fechas de calendario que toca la ventana; la plantilla de 160
 trae 2: si cambia, reemplaza y aserta una sola ocurrencia.
+
+================================================================================
+REDISEÑO DE 160 (CLAUDE.md, «Rediseño ARGOS 160»), OBLIGATORIO DESDE 161
+================================================================================
+ · FICHA = campos LUGAR · CUÁNDO · VÍCTIMAS · AGRESORES · MODUS · ARMAS · AUTORIDAD;
+   trazabilidad en UNA línea. Pide a cada equipo esos siete campos por hecho.
+ · ARMAMENTO: total solo con cifra de autoridad LEÍDA en su portal; tabla aparte
+   «Reportado por medios — no se suma». SENTENCIAS: integra la que tiene comunicado
+   oficial LEÍDO; las demás, en la lista de no integradas.
+ · PANORAMA: tarjetas con icono y tipo de hecho por renglón.
+ · RED: gob.mx, Gabinete, FGR y 41 portales estatales ABIERTOS desde el 29-nov.
+   El Bloque 0 lo comprueba: curl -s -o /dev/null -w '%{http_code}' https://www.gob.mx/fgr
+   debe dar 200. Lee el listado de gob.mx/sspc/archivo/prensa y los boletines de
+   las fiscalías ANTES de declarar un vacío. Portales Angular (Jalisco): Playwright.
+ · Parte de tools/datos-argos-160.py (versión rediseñada).
 
 ================================================================================
 MODO DE BÚSQUEDA

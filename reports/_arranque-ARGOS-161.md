@@ -18,6 +18,10 @@ Los comandos del mensaje de órdenes. **Estado esperado**: última edición `arg
 | Ciclo | **A** (Noroeste + Centro), tras la prioridad sobre el ciclo |
 | Archivo | `argos-<fecha de arranque>.html` · `WINDOW_DAYS` = fechas de calendario que toca la ventana (la plantilla de 160 trae **2**) |
 
+## REDISEÑO DE 160 (obligatorio)
+
+CLAUDE.md, sección **«Rediseño ARGOS 160 — la ficha es criminológica, no de método»**: ficha por campos con icono, trazabilidad en una línea, armamento y sentencias en dos niveles (leído en portal / reportado por medios), panorama con tarjetas e iconos, y **acceso abierto a `gob.mx`, Gabinete, FGR y 41 portales estatales** (el Bloque 0 debe ver `200`).
+
 ## BLOQUE 2 — LECTURA OBLIGATORIA
 
 1. `CLAUDE.md` íntegro.

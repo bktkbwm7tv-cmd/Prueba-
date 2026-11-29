@@ -127,6 +127,47 @@ resumida repita íntegramente el contenido de otra sección resumida de la misma
 titular, mismos datos). Si dos secciones tienden a coincidir en contenido, fusionarlas en una sola
 en vez de mantener ambas.
 
+## Rediseño ARGOS 160 — la ficha es criminológica, no de método
+
+Versión 1.0 — **instrucción directa del destinatario tras revisar ARGOS 160 en teléfono** (29-nov-2026).
+**Prevalece sobre las reglas de forma de la ficha, de los módulos y del panorama que la contradigan.**
+
+*«La esencia del ARGOS se está perdiendo: en vez de enfocarse en la criminología y los datos del delito
+(victimarios, víctima, modus, armas, lugar) se está enfocando en la trazabilidad. Hay mucho texto
+innecesario.»*
+
+1. **El apartado HECHO se escribe en campos fijos, uno por renglón y cada uno con su icono**, en este orden:
+   **LUGAR · CUÁNDO · VÍCTIMAS · AGRESORES · MODUS · ARMAS · AUTORIDAD**. Si un campo no tiene dato, se
+   omite; no se escribe «sin dato». Cada campo lleva el dato criminal (número, sexo y edad de las víctimas;
+   perfil, número, vehículo y huida de los agresores; mecánica del ataque; tipo y calibre del arma). La
+   procedencia se marca en el campo solo con «(resumen)» o «(titular)», nunca con la cita completa.
+2. **La TRAZABILIDAD es una sola línea**: ARG-ID · confianza · recuento de fuentes por tipo · hasta dos
+   fuentes con fecha · estatus · **una reserva de cinco palabras como máximo** · marcas (apertura,
+   frontera, retiro, posible duplicidad) · hora de consulta. **Titulares completos, deslindes largos y
+   cotejos van al archivo de fuentes**, no al cartelón. Las marcas siguen siendo obligatorias: se
+   comprimen, no se quitan.
+3. **Armamento con dos niveles**:
+   - **Integrado al total**: cifra de una autoridad **leída en su portal** (comunicado o boletín). Un
+     aseguramiento anterior a la ventana publicado dentro de ella se integra con la marca
+     `EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE`.
+   - **«Reportado por medios — no se suma al total»**: tabla aparte con la cifra que publican los medios y
+     quién la publica. El mando ve el dato; el total no se contamina.
+4. **Sentencias**: se integra al conteo una sentencia cuyo **comunicado oficial se leyó en el portal de la
+   fiscalía** y dice sentencia o condena con pena. La que solo está en medios, o en un listado sin cuerpo
+   leído, va a «Reportadas por medios o sin comunicado leído — no se integran».
+5. **Panorama con iconos**: los totales se presentan como **tarjetas con icono** (hechos, rojo, amarillo,
+   verde, muertos, heridos, cuerpos, armas, detenidos, sentencias, recuperaciones, entidades), y cada
+   renglón del índice lleva el **icono y el nombre del tipo de hecho** (homicidio, agresión a autoridad,
+   hallazgo de cuerpos, agresión armada, detención, localización de víctimas). Los iconos son SVG de
+   trazo con `class="ico"`, como los de la taxonomía de armamento.
+6. **Acceso a portales oficiales abierto desde el 29-nov-2026**: la red del entorno permite `gob.mx`,
+   `gabinetedeseguridad.gob.mx`, FGR y 41 portales estatales. **Antes de declarar un vacío o un «solo por
+   resumen», se lee el portal** (`curl`; los portales en Angular, como la Fiscalía de Jalisco, se leen
+   con Chromium/Playwright). La sección «Restricción de acceso vigente» queda **superada** para esos
+   dominios; un portal que siga sin responder se registra como `PORTAL NO DISPONIBLE`.
+
+La implementación de referencia es `tools/datos-argos-160.py` (campos `F`, `MED`, `SEN`, función `svg`).
+
 ## Regla de las dos secciones por nota
 
 Versión 2.0 — **instrucción editorial directa del destinatario, dada tras revisar ARGOS 121.**

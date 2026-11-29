@@ -3305,3 +3305,15 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
    - Noroeste sin armamento de Chihuahua.
 7. **Presupuesto**: control 2 + coordinador 18 + ola 150 + `procedencia-cifras` R1 24 + R2 6 = **200**.
 8. **Rama**: 160 vive en `claude/clever-bohr-u9rie3` (encima de `claude/argos-160-criminal-intelligence-qk2a17`, que solo contiene 159).
+
+### Añadido el 29-nov tras el rediseño de ARGOS 160
+
+- **Red abierta**: `gob.mx`, Gabinete, FGR y 41 portales estatales. `fgr.org.mx` sigue en 000: revisar si falla el sitio o hay que añadir otro host.
+- **Cerrados**:
+  - Tlajomulco y Zapopan (repartidor): integrados como ARG-160-SEN-001 y -002.
+  - Tamazula ARG-159-003: cifras oficiales (FE-003).
+  - Boletín federal del 26: leído.
+- **Abierto**:
+  - Chapala `ARG-160-ARM-005` frente a ARG-158-016 (Ajijic): misma operación o no.
+  - Boletín diario del 27 y del 28: no publicado al 29-nov; consultar en 161.
+  - Feminicidio de la influencer (Zapopan, 2025): formulación de imputación del 28 (FGE Jalisco), seguimiento.

@@ -253,3 +253,34 @@
 6. **Fe de erratas de 159-002**:
    - Media News y Herqles no se reprodujeron en R2. Sí se reprodujeron en R1, con URL y ruta del 27 (medianews.mx/index.php/2026/11/27/…; herqles.com/2026/11/27/…; potosinoticias.com/2026/11/27/…). Se conservan citables por la ronda 1.
    - Decisión: se mantiene «3 heridos», con las reservas de Meganoticias y Contramuro publicadas.
+
+## 11. Rediseño posterior al cierre (29-nov, instrucción del destinatario)
+
+- **Estructura**: ficha por campos criminológicos y trazabilidad en una línea; armamento y sentencias en dos niveles; panorama con tarjetas e iconos. Regla escrita en CLAUDE.md («Rediseño ARGOS 160»).
+- **Red**: el 29-nov se abrieron en el entorno `gob.mx`, `gabinetedeseguridad.gob.mx`, FGR y 41 portales estatales. Comprobación con `curl`: `www.gob.mx/fgr` 200; `fiscalia.jalisco.gob.mx` 200; `portal.fgeo.gob.mx` 200; `gabinetedeseguridad.gob.mx` 200; `fgr.org.mx` 000.
+- **Lectura directa** (sin búsquedas; el tope de 200 no cambia):
+  - **gob.mx/sspc, listado de prensa**:
+    - Último boletín diario: el del 26, publicado el **27-nov a las 08:59**, dentro de la ventana.
+    - No hay boletín del 27 ni del 28 → `SIN ACTUALIZACIÓN CONSTATADA`.
+    - Comunicado del **28-nov a las 11:35**: red de tráfico de personas → **ARG-160-019** 🟢 (nuevo).
+  - **Boletín del 26** → armamento integrado con `EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE`:
+    - `ARG-160-ARM-001` San Quintín: 1,103 cartuchos, 49 cargadores.
+    - `-ARM-002` Ocotlán: 1 corta, 1 larga, 1 detenido; una caja de cartuchos sin cifra.
+    - `-ARM-003` Querétaro: 1 larga, 12 cartuchos, 4 detenidos.
+    - `-ARM-004` Escuinapa: 942 cartuchos, 2 cargadores.
+    - `-ARM-005` Chapala: 6 largas, 10 granadas, 2 lanzagranadas, 73 cargadores, 1,507 cartuchos. **No integrado**: posible duplicidad con ARG-158-016 (Ajijic).
+    - **Total** (cálculo propio): 1 corta · 2 largas · 2,057 cartuchos · 51 cargadores · 5 detenidos · 4 entidades.
+  - **Comunicado de la SSPC del 26-nov, 15:31 (Tamazula)**:
+    - Confirma 4 largas, 8 cargadores, 260 cartuchos, 6 chalecos y 4 detenidos (uno menor), cerca de Cupia.
+    - Fe de erratas a ARG-159-003 (`ARG-160-FE-003`): armamento de 159 = 4 largas · 260 cartuchos · 8 cargadores · 4 detenidos.
+  - **FGE Jalisco**:
+    - Comunicado 2196 (27-nov): Tlajomulco, 1 sentenciado, 20 años, procedimiento abreviado, reparación de $579,684; hecho del 30-oct-2023 → **ARG-160-SEN-001**.
+    - Comunicado 2202 (28-nov): Zapopan, 2 sentenciados en juicio oral (20 años y 20 años 3 días), reparación de $508,919 + $75,000, multa de $2,535; hechos de 2019 → **ARG-160-SEN-002**.
+    - Comunicado 2201 (27-nov) → ARG-160-016 pasa a Institucional 1 y ★★★★☆ (aprehensión en la col. Anexo San Rafael, Uruapan; orden del Juzgado Décimo Tercero).
+    - Comunicados del 28 no integrados por delito no prioritario: 2205 (robo a un despacho, 5 años) y la posesión simple de narcótico.
+- **Totales nuevos de 160**:
+  - 19 hechos: 4 🔴 · 9 🟡 · 6 🟢.
+  - 9 muertos · 7 heridos · 3 cuerpos · 8 entidades.
+  - Armamento: 3 armas · 2,057 cartuchos · 51 cargadores · 5 detenidos en aseguramiento.
+  - Sentencias: 2 sentencias · 3 personas · 60 años 3 días · reparación de $1,163,603 (cálculo propio).
+- **No se repitieron los controles editoriales** sobre lo añadido. Todo procede de documentos oficiales leídos íntegros y se transcribió tal cual.
