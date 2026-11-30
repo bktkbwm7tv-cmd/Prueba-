@@ -38,7 +38,7 @@ E = [
   hecho="Irapuato · campos de futbol de la col. San Gabriel, por titular (Milenio) · domingo 29-NOV, por ruta (El Diario de Chihuahua 2026/nov/29: «Matan a dos en cancha de futbol llanero en Irapuato»; Latinus 2026/11/29) · ~17:00, " + RES + " · <b>2 hombres muertos y 3 heridos</b>, por titular (El Universal: «Ataque armado en campos de futbol de Irapuato deja dos muertos y tres heridos; motociclistas disparan contra espectadores») (🔴 homicidio múltiple) · " + NOD,
   panel="<b>2 muertos y 3 heridos</b> en un campo de futbol", inst=SB, nac="El Universal · Milenio · Latinus · MVS", conf="★★★☆☆",
   campo="hora y número de agresores solo por resumen; ninguna fuente institucional", I=0, N=5, R=2, A=0,
-  fechadas=["El Diario de Chihuahua (2026/nov/29)", "Latinus (2026/11/29)", "MVS Noticias (2026/11/30)", "Diario de Yucatán (2026/11/30)"], estatus="Parcialmente corroborado", arm=None,
+  fechadas=["El Diario de Chihuahua (2026/nov/29)", "Latinus (2026/11/29)", "MVS Noticias (2026/11/30; 3 heridos)", "Diario de Yucatán (2026/11/30; 3 heridos)"], estatus="Parcialmente corroborado", arm=None,
   desl="Fresigol y San Gabriel no figuran en ediciones previas; el ataque en los campos «La Estrella» (col. Las Delicias, 22-nov) es otro hecho. Recuento de víctimas en canchas del año (Latinus): no se integra. Identidades: no se reproducen."),
  dict(id="ARG-161-002", estado="MX-MEX", region="Centro", color="rojo", impacto="grande", fecha="2026-11-30", hora="mañana (solo por resumen)", mu=2, he=0, cu=0, hk=10,
   ent="Estado de México", mun="Ecatepec (col. La Veleta)", dia="LUN 30-NOV, POR RUTA",
@@ -62,11 +62,11 @@ E = [
   ent="Sinaloa", mun="Culiacán (canal San Lorenzo)", dia="DOM 29-NOV, POR RUTA",
   fecha_txt="domingo 29-nov, por ruta; hora no fijada",
   title="SINALOA · CULIACÁN — HALLAN SIN VIDA EN EL CANAL SAN LORENZO A UN AGENTE DE LA GUARDIA NACIONAL DESAPARECIDO EN MAZATLÁN",
-  hecho="Culiacán · <code>CANAL SAN LORENZO</code>, por titular (Línea Directa 2026-11-29: «Era agente activo de la Guardia Nacional el hombre localizado en el canal San Lorenzo, en Culiacán») · domingo 29-NOV, por ruta · hora no fijada · <b>1 cuerpo: agente de la Guardia Nacional</b>, por titular (Síntesis 2026/11/30: elemento de la GN desaparecido localizado sin vida en Sinaloa) (🔴 hallazgo de cuerpo; víctima autoridad) · desaparecido desde el 18-nov en Mazatlán, con ficha de búsqueda, " + RES + " · huellas de violencia, " + RES + " · causa de muerte no informada por autoridad: se cuenta como cuerpo · " + NOD,
+  hecho="Culiacán · <code>CANAL SAN LORENZO</code>, por titular (Línea Directa 2026-11-29: «Era agente activo de la Guardia Nacional el hombre localizado en el canal San Lorenzo, en Culiacán») · domingo 29-NOV, por ruta · hora no fijada · <b>1 cuerpo: agente de la Guardia Nacional</b>, por titular (Síntesis 2026/11/30: elemento de la GN desaparecido localizado sin vida en Sinaloa) (🔴 hallazgo de cuerpo; víctima autoridad) · desaparecido desde el 18-nov en Mazatlán, con ficha de búsqueda, " + RES + " · «con huellas de violencia», por titular (La Silla Rota 2026/11/30) frente a «causas naturales» según resultados forenses, sin fuente oficial (Quinto Poder 2026/11/30): contradicho · causa de muerte no informada por autoridad: se cuenta como cuerpo · " + NOD,
   panel="<b>Agente de la GN</b> hallado sin vida en un canal", inst=SB, nac="SDP Noticias · Eje Central", conf="★★★☆☆",
-  campo="causa de muerte no informada por autoridad; hora no fijada", I=0, N=2, R=4, A=0,
-  fechadas=["Línea Directa (2026-11-29)", "Síntesis (2026/11/30)"], estatus="Parcialmente corroborado", arm=None,
-  desl="Canal San Lorenzo no figura en ediciones previas. Desaparición del 18-nov: no fichada en su ventana. Identidad: no se reproduce."),
+  campo="causa de muerte contradicha y no informada por autoridad; hora no fijada", I=0, N=3, R=4, A=0,
+  fechadas=["Línea Directa (2026-11-29)", "Síntesis (2026/11/30)", "La Silla Rota (2026/11/30)"], estatus="Parcialmente corroborado", arm=None,
+  desl="Si la autoridad informa muerte natural, el color se reevalúa. Canal San Lorenzo no figura en ediciones previas. Desaparición del 18-nov: no fichada en su ventana. Identidad: no se reproduce."),
  dict(id="ARG-161-005", estado="MX-MIC", region="Occidente", color="rojo", impacto="grande", fecha="2026-11-28", hora="tarde (solo por resumen)", mu=0, he=0, cu=2, hk=15,
   ent="Michoacán–Jalisco", mun="Peribán (brecha San José Pupátaro–Los Tazumbos, límite con Jalisco)", dia="SÁB 28-NOV, POR RUTA",
   fecha_txt="sábado 28-nov, por ruta; tarde, solo por resumen",
@@ -76,30 +76,39 @@ E = [
   campo="hora no fijada en el día de apertura; identidad no confirmada; ubicación contradicha", I=0, N=3, R=3, A=0,
   fechadas=["Heraldo de México (2026/11/28)", "Latinus (2026/11/28)", "El Independiente (2026/11/29)", "Infobae (2026/11/29)"], estatus="Parcialmente corroborado", arm=None,
   desl="Desarrollo posible del enfrentamiento del 25-nov en Peribán–Jilotlán (ARG-158-013): vínculo no acreditado. San José Pupátaro y Los Tazumbos no figuran en ediciones previas. Identidades: no se reproducen."),
- dict(id="ARG-161-006", estado="MX-ROO", region="Sureste", color="rojo", impacto="mediano", fecha="2026-11-28", hora="no fijada", mu=0, he=0, cu=0, hk=12,
+ dict(id="ARG-161-006", estado="MX-ROO", region="Sureste", color="rojo", impacto="mediano", fecha="2026-11-28", hora="madrugada (solo por resumen)", mu=0, he=0, cu=0, hk=3,
   ent="Quintana Roo", mun="Tulum (carretera Tulum–Cobá)", dia="SÁB 28-NOV, POR RUTA",
   fecha_txt="sábado 28-nov, por ruta; hora no fijada",
   title="QUINTANA ROO · TULUM — ATACAN A BALAZOS LAS OFICINAS DE LA FISCALÍA DEL ESTADO",
-  hecho="Tulum · oficinas de la FGE, carretera Tulum–Cobá, por titular (Sol Quintana Roo: «Atacan a balazos oficinas de la Fiscalía en Tulum; dejan seis impactos») · sábado 28-NOV, por ruta (El Imparcial 2026/11/28: «Atacan a balazos por segunda ocasión la Fiscalía de Quintana Roo en Tulum»; Sociedad Noticias 2026/11/28) · hora no fijada · " + AP + " · " + RET + " · <b>ataque armado contra instalaciones de la Fiscalía</b> (🔴 ataque contra autoridades) · seis o cinco impactos, contradicho por titular (El Buen Tono: cinco) · <b>ningún lesionado</b>, " + RES + " · dos hombres en motocicleta, " + RES + " · " + NOD,
+  hecho="Tulum · oficinas de la FGE, carretera Tulum–Cobá, por titular (Sol Quintana Roo: «Atacan a balazos oficinas de la Fiscalía en Tulum; dejan seis impactos») · sábado 28-NOV, por ruta (El Imparcial 2026/11/28: «Atacan a balazos por segunda ocasión la Fiscalía de Quintana Roo en Tulum»; Sociedad Noticias 2026/11/28) · madrugada, " + RES + ", dos reproducciones: probable ventana de ARGOS 160; ningún titular fija la hora · " + AP + " · " + RET + " · <b>ataque armado contra instalaciones de la Fiscalía</b> (🔴 ataque contra autoridades) · seis o cinco impactos, contradicho por titular (El Buen Tono: cinco) · <b>ningún lesionado</b>, " + RES + " · dos hombres en motocicleta, " + RES + " · " + NOD,
   panel="<b>Ataque a balazos</b> contra oficinas de la Fiscalía", inst=SB, nac="El Imparcial · Telediario", conf="★★★☆☆",
-  campo="hora no fijada en el día de apertura; Fiscalía citada por medios, sin documento", I=0, N=2, R=5, A=0,
+  campo="madrugada solo por resumen: cláusula de retiro probable; agresores e impactos contradichos; Fiscalía citada por medios", I=0, N=2, R=5, A=0,
   fechadas=["El Imparcial (2026/11/28)", "Sociedad Noticias (2026/11/28)"], estatus="Parcialmente corroborado", arm=None,
   desl="Sede atacada antes el 16-mar-2025, " + RES + ": antecedente, no hecho del corte. Manta con amenazas en Chemuyil: sin día, no se integra."),
+ dict(id="ARG-161-017", estado="MX-SIN", region="Noroeste", color="rojo", impacto="grande", fecha="2026-11-30", hora="poco después de las 13:00 o ~13:30 hora de Sinaloa, contradicha (solo por resumen)", mu=0, he=2, cu=0, hk=14,
+  ent="Sinaloa", mun="Mazatlán (fracc. San Marcos)", dia="LUN 30-NOV, POR RUTA",
+  fecha_txt="lunes 30-nov, por ruta; ~13:00 o ~13:30 hora de Sinaloa, contradicha, solo por resumen",
+  title="SINALOA · MAZATLÁN — ATACAN A AGENTES DE INVESTIGACIÓN EN SAN MARCOS: DOS AGENTES HERIDOS Y UN AGRESOR MUERTO",
+  hecho="Mazatlán · <code>FRACC. SAN MARCOS</code>, por titular (Noroeste: «Ataque armado contra agentes de Investigación deja un hombre muerto y dos heridos en el fraccionamiento San Marcos, Mazatlán») · lunes 30-NOV, por ruta (Revista Espejo 2026/11/30: «Deja tiroteo 2 agentes de la FGE heridos y un hombre abatido en Mazatlán»; Los Noticieristas 2026/11/30) · «poco después de la 1:00 de la tarde», Fiscalía citada por Línea Directa, o «alrededor de las 13:30» (Noroeste), hora de Sinaloa, " + RES + ": ~14:00 a ~14:30 CDMX, a ambos lados del cierre · " + FR + " · <b>el grupo armado ataca a agentes de la Policía de Investigación</b>, por titular (🔴 ataque contra autoridades) · <b>2 agentes heridos</b>, por titular · <b>1 agresor muerto</b>, por titular (fuera de muertos por agresión) · detención de una mujer: ARG-161-018",
+  panel="<b>2 agentes heridos</b> en un ataque; un agresor muerto", inst=SB, nac="Yahoo Noticias", conf="★★★☆☆",
+  campo="hora contradicha a ambos lados del cierre; Fiscalía citada por medios, sin documento", I=0, N=1, R=6, A=0,
+  fechadas=["Revista Espejo (2026/11/30)", "Los Noticieristas (2026/11/30)"], estatus="Parcialmente corroborado", arm=None,
+  desl="San Marcos de Mazatlán no figura en ARGOS 158 a 160 por un ataque a agentes. SI UN TITULAR FIJA LA HORA DESPUÉS DE LAS 14:20 CDMX (13:20 HORA DE SINALOA), PASA A ARGOS 162. Delito y detención en la misma ventana: dos fichas (-017 y -018). Identidades: no se reproducen."),
  # ======================= AMARILLOS
- dict(id="ARG-161-007", estado="MX-SIN", region="Noroeste", color="amarillo", impacto="mediano", fecha="2026-11-29", hora="noche (solo por resumen)", mu=1, he=0, cu=0, hk=21,
+ dict(id="ARG-161-007", estado="MX-SIN", region="Noroeste", color="amarillo", impacto="mediano", fecha="2026-11-29", hora="tarde-noche, ~17:30 hora de Sinaloa (solo por resumen)", mu=1, he=0, cu=0, hk=18,
   ent="Sinaloa", mun="Culiacán (col. CNOP)", dia="DOM 29-NOV, POR RUTA",
-  fecha_txt="domingo 29-nov, por ruta; noche, solo por resumen",
+  fecha_txt="domingo 29-nov, por ruta; tarde-noche, solo por resumen",
   title="SINALOA · CULIACÁN — ASESINAN A UN HOMBRE DENTRO DE UNA VIVIENDA DE LA CNOP Y LE DEJAN UN MENSAJE",
-  hecho="Culiacán · vivienda de la <code>COL. CNOP</code>, por titular (Línea Directa 2026-11-29: «Asesinan a balazos a un hombre dentro de una vivienda en la colonia CNOP, en Culiacán») · domingo 29-NOV, por ruta (Línea Directa 2026-11-29; Luz Noticias 2026-11-29) · noche, " + RES + " · <b>1 hombre muerto</b>, por titular (🟡 homicidio doloso único) · <b>mensaje junto al cuerpo</b>, por titular (Luz Noticias: «Asesinan a balazos a un hombre y le dejan un mensaje en una vivienda en la colonia CNOP, en Culiacán»); contenido no publicado · " + NOD,
+  hecho="Culiacán · vivienda de la <code>COL. CNOP</code>, por titular (Línea Directa 2026-11-29: «Asesinan a balazos a un hombre dentro de una vivienda en la colonia CNOP, en Culiacán») · domingo 29-NOV, por ruta (Línea Directa 2026-11-29; Luz Noticias 2026-11-29) · tarde-noche, ~17:30 hora de Sinaloa, " + RES + " · <b>1 hombre muerto</b>, por titular (🟡 homicidio doloso único) · <b>mensaje junto al cuerpo</b>, por titular (Luz Noticias: «Asesinan a balazos a un hombre y le dejan un mensaje en una vivienda en la colonia CNOP, en Culiacán»); contenido no publicado · " + NOD,
   panel="<b>Hombre asesinado</b> en una vivienda; dejan mensaje", inst=SB, nac="—", conf="★★★☆☆",
   campo="hora solo por resumen; ninguna fuente institucional", I=0, N=0, R=3, A=0,
   fechadas=["Línea Directa (2026-11-29)", "Luz Noticias (2026-11-29)"], estatus="Parcialmente corroborado", arm=None,
   desl="La CNOP figura por ARG-148-005 (5-nov): otro hecho. Identidad: no se reproduce."),
- dict(id="ARG-161-008", estado="MX-SIN", region="Noroeste", color="amarillo", impacto="mediano", fecha="2026-11-28", hora="~17:00 (solo por resumen, una fuente)", mu=1, he=0, cu=0, hk=17,
+ dict(id="ARG-161-008", estado="MX-SIN", region="Noroeste", color="amarillo", impacto="mediano", fecha="2026-11-28", hora="~17:00 hora de Sinaloa, ~18:00 CDMX (solo por resumen, una fuente)", mu=1, he=0, cu=0, hk=17,
   ent="Sinaloa", mun="Mazatlán (Libramiento Dos, a la altura del fracc. Misiones)", dia="SÁB 28-NOV, POR RUTA",
-  fecha_txt="sábado 28-nov, por ruta; ~17:00, solo por resumen, una fuente",
+  fecha_txt="sábado 28-nov, por ruta; ~17:00 hora de Sinaloa, solo por resumen, una fuente",
   title="SINALOA · MAZATLÁN — ASESINAN A UN MOTOCICLISTA TRAS PERSEGUIRLO EN EL LIBRAMIENTO DOS",
-  hecho="Mazatlán · Libramiento Dos y av. Óscar Pérez Escobosa, fracc. Misiones, " + RES + " · sábado 28-NOV, por ruta (Línea Directa 2026-11-28: «Motociclista es asesinado tras ser perseguido en Mazatlán; otro ataque armado deja un herido») · ~17:00, " + RES + ", una fuente · " + AP + " · " + RET + " · <b>1 hombre muerto</b>, por titular (🟡 homicidio doloso único) · persecución previa, por titular · " + NOD,
+  hecho="Mazatlán · Libramiento Dos y av. Óscar Pérez Escobosa, fracc. Misiones, " + RES + " · sábado 28-NOV, por ruta (Línea Directa 2026-11-28: «Motociclista es asesinado tras ser perseguido en Mazatlán; otro ataque armado deja un herido») · «a las 17:00 horas» (Meganoticias Culiacán, sin fecha en la ruta), " + RES + ", una fuente; probable hora de Sinaloa (UTC-7) = ~18:00 CDMX · " + AP + " · " + RET + " · <b>1 hombre muerto</b>, por titular (🟡 homicidio doloso único) · persecución previa, por titular · " + NOD,
   panel="<b>Motociclista asesinado</b> tras una persecución", inst=SB, nac="—", conf="★★★☆☆",
   campo="hora solo por resumen, una fuente, junto a la frontera de las 16:57", I=0, N=0, R=3, A=0,
   fechadas=["Línea Directa (2026-11-28)"], estatus="Parcialmente corroborado", arm=None,
@@ -108,11 +117,20 @@ E = [
   ent="Sinaloa", mun="Mazatlán (Rincón de Mazatlán)", dia="SÁB 28-NOV, POR RUTA",
   fecha_txt="sábado 28-nov, por ruta; hora no fijada",
   title="SINALOA · MAZATLÁN — ATAQUE ARMADO EN UN DOMICILIO DE RINCÓN DE MAZATLÁN: UN HERIDO",
-  hecho="Mazatlán · domicilio en Rincón de Mazatlán, " + RES + " · sábado 28-NOV, por ruta (Línea Directa 2026-11-28, titular compartido con ARG-161-008: «…otro ataque armado deja un herido») · hora no fijada · " + AP + " · " + RET + " · <b>1 herido</b>, por titular (🟡 agresión armada sin muertos) · " + NOD,
-  panel="<b>1 herido</b> en un ataque a un domicilio", inst=SB, nac="—", conf="★★☆☆☆",
-  campo="fuente única; lugar solo por resumen; hora no fijada", I=0, N=0, R=1, A=0,
-  fechadas=["Línea Directa (2026-11-28)"], estatus="Pendiente de corroboración", arm=None,
-  desl=FU + " · Rincón de Mazatlán no figura en ARGOS 158 a 160. Identidad: no publicada."),
+  hecho="Mazatlán · domicilio en Rincón de Mazatlán, " + RES + " · frente al Hospital Militar, por titular (Luz Noticias 2026-11-28: «Hombre resulta herido a balazos en colonia frente al Hospital Militar en Mazatlán») · sábado 28-NOV, por ruta (Línea Directa 2026-11-28, titular compartido con ARG-161-008: «…otro ataque armado deja un herido») · hora no fijada, casi a la vez que ARG-161-008 (resumen) · " + AP + " · " + RET + " · <b>1 herido</b>, por titular (🟡 agresión armada sin muertos) · " + NOD,
+  panel="<b>1 herido</b> en un ataque a un domicilio", inst=SB, nac="—", conf="★★★☆☆",
+  campo="hora no fijada; ninguna fuente institucional", I=0, N=0, R=2, A=0,
+  fechadas=["Línea Directa (2026-11-28)", "Luz Noticias (2026-11-28)"], estatus="Parcialmente corroborado", arm=None,
+  desl="Rincón de Mazatlán no figura en ARGOS 158 a 160. Identidad: no publicada."),
+ dict(id="ARG-161-016", estado="MX-SIN", region="Noroeste", color="amarillo", impacto="pequeno", fecha="2026-11-28", hora="noche (solo por resumen)", mu=0, he=1, cu=0, hk=21,
+  ent="Sinaloa", mun="Mazatlán (col. Gabriel Leyva)", dia="SÁB 28-NOV, POR RUTA",
+  fecha_txt="sábado 28-nov, por ruta; noche, solo por resumen",
+  title="SINALOA · MAZATLÁN — HIEREN A BALAZOS A UN HOMBRE EN LA COLONIA GABRIEL LEYVA",
+  hecho="Mazatlán · <code>COL. GABRIEL LEYVA</code>, por titular (Luz Noticias 2026-11-28: «Hombre resulta herido a balazos en la colonia Gabriel Leyva, en Mazatlán») · sábado 28-NOV, por ruta · noche, " + RES + " · " + AP + " · " + RET + " · <b>1 hombre herido</b>, por titular (🟡 agresión armada sin muertos) · " + NOD,
+  panel="<b>1 herido</b> a balazos", inst=SB, nac="—", conf="★★☆☆☆",
+  campo="fuente única; hora solo por resumen", I=0, N=0, R=1, A=0,
+  fechadas=["Luz Noticias (2026-11-28)"], estatus="Pendiente de corroboración", arm=None,
+  desl=FU + " · Frente a ARG-161-009 (frente al Hospital Militar): otra nota de Luz Noticias, otra colonia: hechos distintos. Gabriel Leyva no figura en ARGOS 158 a 160. Identidad: no publicada."),
  # ======================= VERDES
  dict(id="ARG-161-010", estado="MX-SIN", region="Noroeste", color="verde", impacto="grande", fecha="2026-11-30", hora="comunicado publicado a las 08:26; día de los cateos no fijado", mu=0, he=0, cu=0, hk=8,
   ent="Sinaloa", mun="Mazatlán (cinco domicilios)", dia="PUBL. LUN 30-NOV 08:26",
@@ -145,7 +163,7 @@ E = [
   ent="Nuevo León", mun="Galeana (carretera a Rayones, ejido San Lucas)", dia="PUBL. DOM 29-NOV, POR RUTA",
   fecha_txt="detención del sábado 28-nov por la tarde, solo por resumen; publicación del domingo 29-nov, por ruta",
   title="NUEVO LEÓN · GALEANA — FUERZA CIVIL DETIENE A DOS IMPLICADOS EN EL ATAQUE A UNA FAMILIA",
-  hecho="Galeana · carretera a Rayones, " + RES + " · <b>2 detenidos</b>, por titular (ABC Noticias 2026/11/29: «Fuerza Civil detiene a dos implicados en ataque a familia en Galeana»; El Heraldo de Saltillo 2026/11/29) · Fuerza Civil, por titular · publicación domingo 29-NOV, por ruta · detención del sábado 28 por la tarde, " + DSR + " · " + AP + " · " + RET + " · 2 armas largas, 4 cargadores, 51 cartuchos, " + RES + ": en «reportado por medios» · ataque a una familia del 16-nov: ARG-152-001 (🟢 detención)",
+  hecho="Galeana · carretera a Rayones, " + RES + " · <b>2 detenidos</b>, por titular (ABC Noticias 2026/11/29: «Fuerza Civil detiene a dos implicados en ataque a familia en Galeana»; El Heraldo de Saltillo 2026/11/29) · Fuerza Civil, por titular · publicación domingo 29-NOV, por ruta · detención del sábado 28 por la tarde, " + DSR + " · " + AP + " · " + RET + " · 2 armas largas, 4 cargadores, 51 cartuchos, " + RES + ": en «reportado por medios» · ataque a una familia del 15 o 16-nov (fuentes divergentes): ARG-152-001 (🟢 detención)",
   panel="<b>2 detenidos</b> por el ataque a una familia", inst=SB, nac="—", conf="★★★☆☆",
   campo="día de la detención solo por resumen; cifras de armas solo por resumen; Fuerza Civil citada por medios", I=0, N=0, R=4, A=0,
   fechadas=["ABC Noticias (2026/11/29)", "El Mañana (2026/11/29)", "El Heraldo de Saltillo (2026/11/29)", "La Prensa de Coahuila (2026/11/29)"], estatus="Parcialmente corroborado", arm=None, cual=True,
@@ -154,7 +172,7 @@ E = [
   ent="Veracruz", mun="Texhuacán (Fiscalía Regional de Córdoba)", dia="PUBL. LUN 30-NOV, POR RUTA",
   fecha_txt="publicación lunes 30-nov, por ruta; día de la detención no fijado",
   title="VERACRUZ · TEXHUACÁN — DETIENEN A UN EXALCALDE DE TLAQUILPA POR EL ASESINATO DE UNA REGIDORA Y UN DIRIGENTE",
-  hecho="Texhuacán · <b>1 detenido, exalcalde de Tlaquilpa</b>, por titular (La Silla Rota 2026/11/30: «Detienen a exalcalde de Tlaquilpa y excandidato del PT por crimen de regidora de Texhuacan») · <b>4 con orden por homicidio</b>, por titular (Heraldo de México 2026/11/30: «Detienen a cuatro por asesinato de regidora de San Juan Texhuacán en Veracruz»); tres ya detenidos antes, " + RES + " · FGE Veracruz, Fiscalía Regional de Córdoba, " + RES + " · publicación lunes 30-NOV, por ruta · día de la detención no fijado · " + FR + " · homicidio del 14-nov: ARG-151-001 (🟢 orden de aprehensión cumplimentada)",
+  hecho="Texhuacán · <b>exalcalde de Tlaquilpa detenido</b>, por titular (La Silla Rota 2026/11/30: «Detienen a exalcalde de Tlaquilpa y excandidato del PT por crimen de regidora de Texhuacan») · <b>4 detenidos</b>, por titular (Heraldo de México 2026/11/30: «Detienen a cuatro por asesinato de regidora de San Juan Texhuacán en Veracruz»); órdenes cumplimentadas y tres detenidos antes, " + RES + " · FGE Veracruz, Fiscalía Regional de Córdoba, " + RES + " · publicación lunes 30-NOV, por ruta · detención del domingo 29 ~20:15 en Córdoba (resumen) o del lunes 30 (Meganoticias): contradicho · " + FR + " · homicidio del 14-nov: ARG-151-001 (🟢 orden de aprehensión cumplimentada)",
   panel="<b>Exalcalde detenido</b> por el asesinato de una regidora", inst=SB, nac="La Silla Rota · Heraldo de México · Infobae", conf="★★★☆☆",
   campo="día de la detención no fijado; FGE citada por medios", I=0, N=3, R=2, A=0,
   fechadas=["La Silla Rota (2026/11/30)", "Heraldo de México (2026/11/30)", "Infobae (2026/11/30)", "Formato 7 (2026/11/30)"], estatus="Parcialmente corroborado", arm=None,
@@ -163,30 +181,42 @@ E = [
   ent="Chihuahua", mun="Chihuahua (col. 3 de Mayo)", dia="PUBL. LUN 30-NOV, POR RUTA",
   fecha_txt="publicación lunes 30-nov, por ruta; día de la detención no fijado",
   title="CHIHUAHUA · CHIHUAHUA — TRAS UN REPORTE DE DISPAROS, LA POLICÍA MUNICIPAL DETIENE A TRES ELEMENTOS DE LA GUARDIA NACIONAL",
-  hecho="Chihuahua · col. 3 de Mayo, " + RES + " · <b>3 elementos de la GN detenidos</b>, por titular (El Diario de Chihuahua 2026/nov/30: «Tras reporte de disparos, detienen a tres de la GN»); una mujer también detenida, " + RES + " · Policía Municipal, " + RES + " · publicación lunes 30-NOV, por ruta · día no fijado · " + FR + " · 1 pistola, 2 cargadores y 15 cartuchos, " + RES + ": en «reportado por medios» (🟢 detención)",
-  panel="<b>3 elementos de la GN detenidos</b> tras disparos", inst=SB, nac="—", conf="★★☆☆☆",
-  campo="fuente única; día y cifras solo por resumen", I=0, N=0, R=1, A=0,
-  fechadas=["El Diario de Chihuahua (2026/nov/30)"], estatus="Pendiente de corroboración", arm=None, cual=True,
-  desl=FU + " · Col. 3 de Mayo no figura en ediciones previas. «Detienen a 3, aseguran armas, droga y dinero en efectivo» (El Diario de Chihuahua 2026/nov/30): no acreditado si es el mismo hecho. Identidades: no publicadas."),
+  hecho="Chihuahua · col. 3 de Mayo, por titular (Entre Líneas 2026/11/30: «Reporte de disparos termina con cuatro detenidos y armas aseguradas en la 3 de Mayo; son agentes de la GN») · <b>3 elementos de la GN detenidos</b>, por titular (El Diario de Chihuahua 2026/nov/30: «Tras reporte de disparos, detienen a tres de la GN»); <b>4 detenidos</b> con una mujer, por titular (Entre Líneas) · Policía Municipal, " + RES + " · publicación lunes 30-NOV, por ruta · noche del domingo 29, ~23:30, " + RES + " · " + FR + " · 1 o 2 pistolas 9 mm, cargadores y 15 cartuchos, " + RES + ", contradicho: en «reportado por medios» (🟢 detención)",
+  panel="<b>3 elementos de la GN detenidos</b> tras disparos", inst=SB, nac="—", conf="★★★☆☆",
+  campo="hora y armas solo por resumen; Policía Municipal citada por medios", I=0, N=0, R=9, A=0,
+  fechadas=["El Diario de Chihuahua (2026/nov/30)", "Entre Líneas (2026/11/30)", "diario.mx (2026/nov/30)"], estatus="Parcialmente corroborado", arm=None, cual=True,
+  desl="Col. 3 de Mayo no figura en ediciones previas. «Detienen a 3, aseguran armas, droga y dinero en efectivo» (El Diario de Chihuahua 2026/nov/30): no acreditado si es el mismo hecho. Identidades: no publicadas."),
+ dict(id="ARG-161-018", estado="MX-SIN", region="Noroeste", color="verde", impacto="pequeno", fecha="2026-11-30", hora="la del hecho asociado, contradicha (solo por resumen)", mu=0, he=0, cu=0, hk=14,
+  ent="Sinaloa", mun="Mazatlán (fracc. San Marcos)", dia="LUN 30-NOV, POR RUTA",
+  fecha_txt="lunes 30-nov, por la ruta del hecho asociado; hora contradicha",
+  title="SINALOA · MAZATLÁN — DETIENEN EN FLAGRANCIA A UNA MUJER TRAS EL ATAQUE A AGENTES EN SAN MARCOS",
+  hecho="Mazatlán · San Marcos · <b>1 mujer detenida en flagrancia</b>, por titular (Viva la Noticia: «Un muerto y una mujer detenida tras ataque a elementos de Vicefiscalía en la zona sur en Mazatlán»; Sinaloa Hoy: «Ataque en San Marcos deja un civil sin vida y una mujer detenida; hay dos agentes involucrados») · Fiscalía de Sinaloa, " + RES + " · lunes 30-NOV, por la ruta del hecho asociado · " + FR + " · dos vehículos abandonados, " + RES + " (🟢 detención)",
+  panel="<b>1 detenida</b> tras el ataque a agentes", inst=SB, nac="—", conf="★★★☆☆",
+  campo="día solo por la ruta del hecho asociado; Fiscalía citada por medios", I=0, N=0, R=2, A=0,
+  fechadas=["Revista Espejo (2026/11/30)"], estatus="Parcialmente corroborado", arm=None,
+  desl="Detención asociada a ARG-161-017: dos fichas por regla. Viva la Noticia sitúa el hecho en la «zona sur» y Noroeste en el norte de Mazatlán: contradicción de ubicación. Identidad: no se reproduce."),
 ]
 
 # ---------------------------------------------------------------- CAMPOS CRIMINOLÓGICOS (lo que lee el mando)
 F = {
- "001": dict(tipo="homicidio", lug="Campos de futbol Fresigol, calle Constituyentes, col. San Gabriel, Irapuato (resumen)", cuando="Dom 29-nov · ~17:00, al terminar un partido (resumen)", vic="<b>2 hombres muertos</b> (25 y 34 años, resumen) y <b>3 heridos</b>, espectadores", agr="Motociclistas, dos en una moto o cuatro (contradicho, resumen) · huyeron · <b>0 detenidos</b>", modus="Entran a la cancha y <b>disparan contra las gradas</b>", armas="Arma de fuego; tipo y calibre no publicados", aut="Fiscalía de Guanajuato (diligencias, resumen)", rsv="hora y agresores por resumen"),
+ "001": dict(tipo="homicidio", lug="Campos de futbol Fresigol, calle Constituyentes, col. San Gabriel, Irapuato (resumen)", cuando="Dom 29-nov · ~17:00, al terminar un partido (resumen)", vic="<b>2 hombres muertos</b> (25 y 34 años, resumen) y <b>3 heridos</b>, espectadores (titular: El Universal; MVS y Diario de Yucatán 2026/11/30)", agr="Motociclistas, dos en una moto o cuatro (contradicho, resumen) · huyeron · <b>0 detenidos</b>", modus="Entran a la cancha y <b>disparan contra las gradas</b>", armas="Arma de fuego; tipo y calibre no publicados", aut="Fiscalía de Guanajuato (diligencias, resumen)", rsv="hora y agresores por resumen"),
  "002": dict(tipo="homicidio", lug="Calle Faisán Norte, col. La Veleta, Ecatepec (resumen)", cuando="Lun 30-nov · mañana (resumen)", vic="<b>2 muertos</b>, hombre y mujer, a bordo de un taxi", agr="<b>2 en una motocicleta</b>; huyeron (resumen) · <b>0 detenidos</b>", modus="Emparejan el taxi y <b>disparan</b>; el taxi choca contra una camioneta (resumen)", armas="Arma de fuego; calibre no publicado", aut="Fiscalía del Edomex; GN y Marina en el lugar (resumen)", rsv="hora por resumen"),
  "003": dict(tipo="homicidio", lug="Vivienda en zona de invasiones junto al canal El 7, cerca de Valles del Sol, sur de Culiacán", cuando="Dom 29-nov · noche (resumen)", vic="<b>1 hombre y 1 mujer muertos</b>", agr="No identificados · <b>0 detenidos</b>", modus="Ataque a balazos <b>dentro de la vivienda</b>", armas="Arma de fuego; calibre no publicado", aut="Fiscalía de Sinaloa (escena)", rsv="hora por resumen"),
- "004": dict(tipo="hallazgo", lug="Compuertas de un puente del canal San Lorenzo, sur de Culiacán", cuando="Dom 29-nov · hora no fijada", vic="1 hombre de 28 años, <b>agente activo de la Guardia Nacional</b>, desaparecido en Mazatlán desde el 18-nov (resumen)", agr="No identificados", modus="Cuerpo en el canal con huellas de violencia (resumen); causa de muerte <b>no informada</b>", armas="—", aut="Bomberos de Culiacán (recuperación) · Semefo", rsv="causa no oficial"),
- "005": dict(tipo="hallazgo", lug="Brecha San José Pupátaro (Peribán, Mich.)–Los Tazumbos (Jal.)", cuando="Sáb 28-nov · tarde (resumen); <b>hora frente a las 16:57 no fijada</b>", vic="<b>2 hombres</b> de 25 a 30 años, <b>baleados</b>; uno sería un mando del Cártel de Los Reyes (titular, sin confirmar)", agr="No identificados", modus="Cuerpos en camino de terracería, con impactos de bala (resumen)", armas="Arma de fuego; calibre no publicado", aut="Fiscalía de Michoacán (levantamiento, resumen)", rsv="identidad sin confirmar"),
- "006": dict(tipo="autoridad", lug="Oficinas de la Fiscalía del Estado, carretera Tulum–Cobá", cuando="Sáb 28-nov · hora no fijada", vic="Instalaciones de la Fiscalía · <b>ningún lesionado</b>", agr="<b>2 hombres en motocicleta</b>; huyeron (resumen) · <b>0 detenidos</b>", modus="<b>Disparos contra la fachada</b>: 6 o 5 impactos (titulares)", armas="Arma de fuego; calibre no publicado", aut="Fiscalía de Quintana Roo (citada por medios)", rsv="hora no fijada"),
- "007": dict(tipo="homicidio", lug="Vivienda de la col. CNOP, Culiacán", cuando="Dom 29-nov · noche (resumen)", vic="<b>1 hombre muerto</b>", agr="No identificados · <b>0 detenidos</b>", modus="Disparos dentro de la vivienda; <b>cartulina con mensaje</b> (titular)", armas="Arma de fuego; calibre no publicado", aut="Personal federal halló el cuerpo (resumen) · Fiscalía de Sinaloa", rsv="contenido del mensaje no publicado"),
- "008": dict(tipo="homicidio", lug="Libramiento Dos y av. Óscar Pérez Escobosa, fracc. Misiones, Mazatlán (resumen)", cuando="Sáb 28-nov · ~17:00 (resumen, una fuente)", vic="<b>1 hombre muerto</b>, motociclista, ~38 años (resumen)", agr="Perseguidores en vehículo (resumen) · <b>0 detenidos</b>", modus="<b>Persecución y disparos</b> (titular)", armas="Arma de fuego; calibre no publicado", aut="—", rsv="hora junto a la frontera"),
- "009": dict(tipo="agresion", lug="Domicilio en Rincón de Mazatlán (resumen)", cuando="Sáb 28-nov · hora no fijada", vic="<b>1 herido</b>; estado no informado", agr="No identificados · <b>0 detenidos</b>", modus="Ataque a balazos en un domicilio", armas="Arma de fuego", aut="—", rsv="fuente única"),
+ "004": dict(tipo="hallazgo", lug="Compuertas de un puente del canal San Lorenzo, sur de Culiacán", cuando="Dom 29-nov · hora no fijada", vic="1 hombre, 28 años (resumen), <b>agente activo de la Guardia Nacional</b>, desaparecido en Mazatlán desde el 18-nov (resumen)", agr="No identificados", modus="Cuerpo en el canal; «con huellas de violencia» (titular, La Silla Rota) frente a «causas naturales» (Quinto Poder, sin fuente oficial); causa <b>no informada por autoridad</b>", armas="—", aut="Bomberos de Culiacán (recuperación) · Semefo (resumen)", rsv="causa contradicha"),
+ "005": dict(tipo="hallazgo", lug="Brecha San José Pupátaro (Peribán, Mich.)–Los Tazumbos (Jal.)", cuando="Sáb 28-nov · tarde (resumen); <b>hora frente a las 16:57 no fijada</b>", vic="<b>2 hombres</b>, de 25 a 30 años (resumen), <b>baleados</b>; uno sería un mando del Cártel de Los Reyes (titular, sin confirmar)", agr="No identificados", modus="Cuerpos en camino de terracería, con impactos de bala (resumen)", armas="Arma de fuego; calibre no publicado", aut="Fiscalía de Michoacán (levantamiento, resumen)", rsv="identidad sin confirmar"),
+ "006": dict(tipo="autoridad", lug="Oficinas de la Fiscalía del Estado, carretera Tulum–Cobá", cuando="Sáb 28-nov · <b>madrugada</b> (resumen, dos reproducciones): <b>probable ventana de ARGOS 160</b>", vic="Instalaciones de la Fiscalía · <b>ningún lesionado</b>", agr="2 en motocicleta (Grupo Pirámide) o 3 hombres armados (Telediario): contradicho · huyeron · <b>0 detenidos</b>", modus="<b>Disparos contra la fachada</b>: 6 impactos (Sol Quintana Roo, en la ruta) o 5 (titular de El Buen Tono)", armas="Arma de fuego; calibre no publicado", aut="Fiscalía de Quintana Roo (citada por medios)", rsv="madrugada: probable retiro"),
+ "007": dict(tipo="homicidio", lug="Vivienda de la col. CNOP, Culiacán", cuando="Dom 29-nov · tarde-noche, ~17:30 hora de Sinaloa (resumen)", vic="<b>1 hombre muerto</b>", agr="No identificados · <b>0 detenidos</b>", modus="Disparos dentro de la vivienda; <b>cartulina con mensaje</b> (titular: Noroeste; Luz Noticias)", armas="Arma de fuego; calibre no publicado", aut="Personal federal halló el cuerpo (resumen) · Fiscalía de Sinaloa", rsv="contenido del mensaje no publicado"),
+ "008": dict(tipo="homicidio", lug="Libramiento Dos y av. Óscar Pérez Escobosa, fracc. Misiones, Mazatlán (resumen)", cuando="Sáb 28-nov · ~17:00 hora de Sinaloa, ~18:00 CDMX (resumen, una fuente)", vic="<b>1 hombre muerto</b>, motociclista, ~38 o ~40 años (resumen, contradicho)", agr="Dos hombres en otra motocicleta (resumen) · <b>0 detenidos</b>", modus="<b>Persecución</b> (titular) y disparos", armas="Arma de fuego; calibre no publicado", aut="—", rsv="hora junto a la frontera"),
+ "009": dict(tipo="agresion", lug="Domicilio frente al Hospital Militar, Rincón de Mazatlán", cuando="Sáb 28-nov · hora no fijada", vic="<b>1 hombre herido</b>, 31 años, dos impactos (resumen)", agr="No identificados · <b>0 detenidos</b>", modus="Ataque a balazos en un domicilio", armas="Arma de fuego", aut="—", rsv="hora no fijada"),
  "010": dict(tipo="detencion", lug="Cinco domicilios de Mazatlán", cuando="Comunicado lun 30-nov · 08:26 · cateos del sáb 28 (resumen)", vic="—", agr="<b>10 detenidos</b>, entre ellos un señalado líder de célula de narcomenudeo y homicidios (comunicado)", modus="Cinco cateos con orden judicial tras ubicar la zona de movilidad de la célula", armas="<b>9 armas de fuego</b>, cartuchos de uso exclusivo con antiblindaje .50, <b>1 lanzagranadas</b>, mochila antidron (comunicado)", aut="SSPC · Marina · FGR (AIC, FEMDO) · Defensa · GN · CNI", rsv="día de los cateos por resumen"),
  "011": dict(tipo="detencion", lug="Acapulco", cuando="Sáb 28-nov (comunicado) · publicado 18:23", vic="Hombre herido a balazos en un bar de la Costera, fracc. Condesa, el 19-sep; murió en el hospital", agr="<b>1 detenido</b>, señalado como integrante de «Los Rusos»", modus="Agresión armada en grupo dentro de un bar", armas="Arma de fuego", aut="FGE Guerrero · Defensa · GN · Semar · SSPC · SSP Guerrero", rsv="hora no fijada"),
  "012": dict(tipo="detencion", lug="Bahía de Banderas, Nay. (secuestro en La Unión, Gro.)", cuando="Sáb 28-nov (comunicado) · publicado 22:07", vic="Empleado de una tienda secuestrado el 6-ago-2024; <b>asesinado pese al pago</b>; cuerpo en Lázaro Cárdenas, Mich.", agr="<b>1 detenido</b>", modus="Privación de la libertad en una tienda; exigencia de rescate", armas="—", aut="FGE Guerrero (Fiscalía contra el Secuestro) · FGE Nayarit · Defensa · GN", rsv="hora no fijada"),
- "013": dict(tipo="detencion", lug="Carretera a Rayones, ejido San Lucas, Galeana (resumen)", cuando="Sáb 28-nov · tarde (resumen) · publicado dom 29", vic="Familia atacada el 16-nov (ARG-152-001)", agr="<b>2 detenidos</b>, de 23 y 29 años, señalados de integrar una célula de sicarios (resumen)", modus="Detención en carretera", armas="2 largas, 4 cargadores, 51 cartuchos, 2 chalecos (resumen; no se suman)", aut="Fuerza Civil · Fiscalía de Nuevo León", rsv="día por resumen"),
- "014": dict(tipo="detencion", lug="Sierra de Zongolica (Texhuacán y Tlaquilpa)", cuando="Publicado lun 30-nov · día no fijado", vic="Regidora y dirigente municipal asesinados el 14-nov en la carretera Apoxteca–Aticpac (ARG-151-001)", agr="<b>Exalcalde de Tlaquilpa detenido</b>; 4 con orden por homicidio y lesiones calificadas (titular)", modus="Órdenes de aprehensión; internos en el penal de La Toma (resumen)", armas="—", aut="FGE Veracruz, Fiscalía Regional de Córdoba (resumen)", rsv="día no fijado"),
- "015": dict(tipo="detencion", lug="Col. 3 de Mayo, Chihuahua (resumen)", cuando="Publicado lun 30-nov · día no fijado", vic="—", agr="<b>3 elementos de la GN</b> y una mujer detenidos (titular y resumen)", modus="Reporte ciudadano de disparos", armas="1 pistola, 2 cargadores, 15 cartuchos (resumen; no se suman)", aut="Policía Municipal de Chihuahua (resumen)", rsv="fuente única"),
+ "013": dict(tipo="detencion", lug="Carretera a Rayones, ejido San Lucas, Galeana (resumen)", cuando="Sáb 28-nov · tarde (resumen) · publicado dom 29", vic="Familia atacada el 15 o 16-nov, fuentes divergentes (ARG-152-001, <code>HEREDADO — NO REVERIFICADO</code>)", agr="<b>2 detenidos</b>, de 23 y 29 años, señalados de integrar una célula de sicarios (resumen)", modus="Detención en carretera", armas="2 largas, 4 cargadores, 51 cartuchos, 2 chalecos (resumen; no se suman)", aut="Fuerza Civil · Fiscalía de Nuevo León", rsv="día por resumen"),
+ "014": dict(tipo="detencion", lug="Sierra de Zongolica (Texhuacán y Tlaquilpa)", cuando="Publicado lun 30-nov · detención dom 29 ~20:15 o lun 30 (contradicho, resumen)", vic="Regidora y dirigente municipal asesinados el 14-nov en la carretera Apoxteca–Aticpac (ARG-151-001)", agr="<b>4 detenidos</b>, entre ellos el <b>exalcalde de Tlaquilpa</b> (titular); órdenes por homicidio y lesiones calificadas (resumen)", modus="Órdenes de aprehensión; internos en el penal de La Toma (resumen)", armas="—", aut="FGE Veracruz, Fiscalía Regional de Córdoba (resumen)", rsv="día contradicho"),
+ "015": dict(tipo="detencion", lug="Col. 3 de Mayo, Chihuahua (resumen)", cuando="Noche del dom 29 · ~23:30 (resumen) · publicado lun 30", vic="—", agr="<b>3 elementos de la GN</b> y una mujer: <b>4 detenidos</b> (titulares)", modus="Reporte ciudadano de disparos", armas="1 o 2 pistolas 9 mm, cargadores, 15 cartuchos (resumen, contradicho; no se suman)", aut="Policía Municipal de Chihuahua (resumen)", rsv="armas contradichas"),
+ "016": dict(tipo="agresion", lug="Col. Gabriel Leyva, Mazatlán", cuando="Sáb 28-nov · noche (resumen)", vic="<b>1 hombre herido</b>", agr="No identificados · <b>0 detenidos</b>", modus="Ataque a balazos", armas="Arma de fuego", aut="—", rsv="fuente única"),
+ "017": dict(tipo="autoridad", lug="Calle San Alejandro, fracc. San Marcos, norte de Mazatlán (resumen)", cuando="Lun 30-nov · ~13:00 o ~13:30 hora de Sinaloa (resumen, contradicho): <b>a ambos lados del cierre</b>", vic="<b>2 agentes de la Policía de Investigación heridos</b> (titular)", agr="<b>1 agresor muerto</b> en el lugar · 1 mujer detenida · Kia Río y Nissan Versa abandonados (resumen)", modus="<b>Ataque armado contra agentes</b> que realizaban trabajos de investigación (titular y resumen)", armas="Arma de fuego; calibre no publicado", aut="Fiscalía de Sinaloa (citada por medios)", rsv="hora contradicha"),
+ "018": dict(tipo="detencion", lug="Fracc. San Marcos, Mazatlán", cuando="Lun 30-nov · hora del ataque, contradicha", vic="—", agr="<b>1 mujer detenida en flagrancia</b> (titular)", modus="Detención en el lugar del ataque a agentes (ARG-161-017)", armas="—", aut="Fiscalía de Sinaloa (resumen)", rsv="hora contradicha"),
 }
 for x in E:
     x["F"] = F[x["id"][-3:]]
@@ -243,7 +273,7 @@ ARM = [
 # REPORTADO POR MEDIOS: cifras publicadas por medios y no leídas en fuente primaria. NUNCA se suman al total.
 MED = [
  ("ARG-161-013", "Nuevo León", "Galeana", "2 armas largas · 4 cargadores · 51 cartuchos · 2 chalecos · 2 detenidos", "ABC Noticias, El Mañana y El Heraldo de Saltillo (2026/11/29); cifras de armas por resumen"),
- ("ARG-161-015", "Chihuahua", "Chihuahua, col. 3 de Mayo", "1 pistola · 2 cargadores · 15 cartuchos · 4 detenidos", "El Diario de Chihuahua (2026/nov/30); cifras por resumen"),
+ ("ARG-161-015", "Chihuahua", "Chihuahua, col. 3 de Mayo", "1 o 2 pistolas 9 mm (contradicho) · cargadores · 15 cartuchos · 4 detenidos", "El Diario de Chihuahua y Entre Líneas (2026/11/30); armas por resumen"),
  ("ARG-161-ARM-011", "Puebla", "Guadalupe Victoria", "1 fusil M-4 · 1 rifle .22 · 2 pistolas 9 mm · 17 detenidos en 8 cateos", "FGE Puebla citada por Infobae (2026/11/29) y Diario Cambio; cifras por resumen; mismo operativo"),
  ("—", "Chiapas", "Ocozocoautla (Lucio Cabañas)", "5 armas largas · 2 cortas · 19 cargadores · 580 cartuchos · 5 detenidos", "El Sol del Soconusco (2026/11/29), nota de la vinculación a proceso; día del aseguramiento no fijado; posible duplicidad con un comunicado de la GN"),
 ]
@@ -271,14 +301,14 @@ for a in ARM:
     g[0] += sum(a["c"][:4]); g[1] += a["c"][4]; g[2] += a["c"][5]; g[3] += a["c"][9]
 assert TOT == [1, 9, 15, 2, 1525, 66, 0, 0, 0, 30] and ARMAS == 27, (TOT, ND)
 assert AREG == {"Noroeste": [18, 823, 25, 15], "Occidente": [3, 37, 32, 1], "Sureste": [2, 33, 1, 2], "Centro": [4, 55, 4, 10], "Noreste": [0, 577, 4, 2]}, AREG
-assert cnt == {"rojo": 6, "amarillo": 3, "verde": 6}, cnt
+assert cnt == {"rojo": 7, "amarillo": 4, "verde": 7}, cnt
 assert cnt_rec == {"rojo": 0, "amarillo": 0, "verde": 0}, cnt_rec
-assert (MU, HE, CU) == (8, 4, 3), (MU, HE, CU)
-assert DENS == "0,33" and RPH == "0,13", (DENS, RPH)
-assert (NAP, NFR, NRET) == (7, 3, 7), (NAP, NFR, NRET)
+assert (MU, HE, CU) == (8, 7, 3), (MU, HE, CU)
+assert DENS == "0,40" and RPH == "0,15", (DENS, RPH)
+assert (NAP, NFR, NRET) == (8, 5, 8), (NAP, NFR, NRET)
 assert len(ENT) == 9 and len(ENT_ROJO) == 5, (ENT, ENT_ROJO)
-assert RREG == {"Noroeste": 2, "Noreste": 0, "Occidente": 2, "Centro": 1, "Golfo": 0, "Sureste": 1}, RREG
-assert SINA == 6, SINA
+assert RREG == {"Noroeste": 3, "Noreste": 0, "Occidente": 2, "Centro": 1, "Golfo": 0, "Sureste": 1}, RREG
+assert SINA == 9, SINA
 assert sorted(e["id"] for e in E) == [f"ARG-161-{i+1:03d}" for i in range(len(E))]
 for x in E:
     assert x["I"] + x["N"] + x["R"] + x["A"] + x.get("O", 0) > 0 and (x["fechadas"] or x["conf"] == "★★☆☆☆"), x["id"]
@@ -444,7 +474,7 @@ port = f'''<section class="page">
 ORD = {"rojo": 0, "amarillo": 1, "verde": 2}
 rows_own = "\n".join(prow(e) for e in sorted(E, key=lambda x: (ORD[x["color"]], [-ord(ch) for ch in x["fecha"]], -x["hk"])))
 DIA = {d: sum(1 for e in E if e["fecha"] == d) for d in ("2026-11-28", "2026-11-29", "2026-11-30")}
-assert DIA == {"2026-11-28": 7, "2026-11-29": 4, "2026-11-30": 4}, DIA
+assert DIA == {"2026-11-28": 8, "2026-11-29": 4, "2026-11-30": 6}, DIA
 def ptile(k, lbl, num, sub=""):
     cero = " cero" if num in (0, "0", "n/d") else ""
     return f'    <div class="tile{cero}">{svg(k, 22)}<span class="lbl">{lbl}</span><span class="num">{num}</span><span class="sub">{sub}</span></div>'
@@ -453,7 +483,7 @@ ptiles = "\n".join([
  ptile("homicidio", "🔴 Alto impacto", cnt["rojo"], "homicidio, cuerpos, autoridad"),
  ptile("agresion", "🟡 Violencia operativa", cnt["amarillo"], "homicidio único, agresión"),
  ptile("detencion", "🟢 Acción institucional", cnt["verde"], "detenciones y cateos"),
- ptile("muertos", "Muertos por agresión", MU, "cálculo propio"),
+ ptile("muertos", "Muertos por agresión", MU, "agresor muerto en San Marcos, fuera"),
  ptile("heridos", "Heridos", HE, "cálculo propio"),
  ptile("cuerpos", "Cuerpos hallados", CU, "sin causa oficial"),
  ptile("armas", "Armas aseguradas", ARMAS, f"{fmt(TOT[4])} cartuchos · {TOT[5]} cargadores"),
@@ -482,17 +512,17 @@ panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
   </div>
   <p class="muted-note" style="margin:6px 0 0 0;">
     <b>Armamento</b>: {ARMAS} armas, {fmt(TOT[4])} cartuchos, {TOT[5]} cargadores y {TOT[9]} detenidos, cifras <b>leídas</b> en el boletín federal del 27 al 29 (publicado el 30 a las 10:59) y en el comunicado de Mazatlán del 30 (08:26); el agregado no fija el día de cada acción; detalle en la página de armamento · <b>muertos por agresión</b>: {MU}, cálculo propio · <b>heridos</b>: {HE}, cálculo propio · <b>cuerpos</b>: {CU}, sin causa de muerte informada por autoridad (canal San Lorenzo; Peribán)
-    <br><code>BALANCES, NO SE INTEGRAN</code>: Mazatlán, «Dos asesinados y dos heridos dejan ataques en Mazatlán» (Meganoticias, 28-nov; incluye el bar de la Marina, ARG-160-017) · Sinaloa, «Jornada violenta en Sinaloa con seis asesinatos; se reportaron ataques armados y un feminicidio este sábado» (Zócalo) · Guanajuato, recuento de 21 víctimas en canchas en el año (Latinus 2026/11/29).
-    <br><b>Vistos, fuera de totales</b>: <b>Mazatlán, fracc. San Marcos</b>, ataque a agentes de Investigación: 2 agentes heridos, 1 agresor muerto, 1 mujer detenida, lun 30 ~13:30 hora de Sinaloa, {RES} (≈14:30 CDMX, <b>posterior al cierre</b>; publicaciones desde las 15:23 CDMX): pasa a ARGOS 162 · <b>Zaachila, Oax.</b>, carretera a San Miguel Peras, 1 hombre muerto, dom 29 por la tarde {RES} (ninguna ruta con día) · <b>Xel-Há–Chemuyil, Q. Roo</b>, camioneta baleada e incendiada: día contradicho («este viernes» en nota con ruta del 30) · <b>Cuautla, Mor.</b>, disparos contra un negocio, sin lesionados: sin día · <b>Temixco, Mor.</b>, cateo con 3 armas: sin día · <b>Ventana de 160</b>: Guadalupe Victoria, Pue., cateo con 5 policías heridos (madrugada del 28, Retodiario y Síntesis 2026/11/28; 🟡) · Villanueva, Zac., 3 asaltantes abatidos (27-nov; 🟡) · Oaxaca, puente Valerio Trujano, 1 muerto y 1 herida (madrugada del 28, {RES}) · <b>Posteriores al cierre</b>: FGE Guerrero, detenidos por un homicidio en Iguala (14:54) · aduana de Ciudad Hidalgo, 400 kg de cocaína (SSPC, 15:14).
+    <br><code>BALANCES, NO SE INTEGRAN</code>: Mazatlán, «Dos asesinados y dos heridos dejan ataques en Mazatlán» (Meganoticias, 28-nov; incluye el bar de la Marina, ARG-160-017) · Guanajuato, «suman 21 víctimas en agresiones similares» (Latinus 2026/11/29; alcance no precisado; N+ da 18 solo en Irapuato).
+    <br><b>Vistos, fuera de totales</b>: <b>Zaachila, Oax.</b>, carretera a San Miguel Peras, 1 hombre muerto, dom 29 por la tarde {RES} (ninguna ruta con día) · <b>Xel-Há–Chemuyil, Q. Roo</b>, camioneta baleada e incendiada: día contradicho («este viernes» en nota con ruta del 30) · <b>Cuautla, Mor.</b>, disparos contra un negocio, sin lesionados: sin día · <b>Temixco, Mor.</b>, cateo con 3 armas: sin día · <b>Ventana de 160</b>: Guadalupe Victoria, Pue., cateo con 5 policías heridos (madrugada del 28, Retodiario y Síntesis 2026/11/28; 🟡) · Villanueva, Zac., 3 asaltantes abatidos (27-nov; 🟡) · Oaxaca, puente Valerio Trujano, 1 muerto y 1 herida (madrugada del 28, {RES}) · <b>Mazatlán, col. Gabriel Leyva</b>: ver ARG-161-016 · <b>Posteriores al cierre</b>: FGE Guerrero, detenidos por un homicidio en Iguala (14:54) · aduana de Ciudad Hidalgo, 400 kg de cocaína (SSPC, 15:14).
     <br><code>FE DE ERRATAS — ARGOS 160</code>: <b>Tapanatepec (ARG-160-004)</b>: la víctima era <b>exdirector</b> de Protección Civil de Cintalapa, por mayoría de titulares (Tribuna y Sociedad Noticias 2026/11/28; El Sol del Soconusco 2026/11/29) frente a «director» (Excélsior); la fecha de El Congresista es la de la desaparición; sin efecto en totales · <b>San Antonio de la Cal (ARG-160-014)</b>: boletín 3020 <b>leído</b> en portal.fgeo.gob.mx, publicado el 27; sin armas; día del cateo no fijado en el texto · <b>Coatzacoalcos y Omealca (ARG-160-015)</b>: acciones del miércoles 25 y el jueves 26, {RES}; la cifra «1 corta, 1 larga, 3 detenidos» de «reportado por medios» puede ser de otro boletín: <b>deja de citarse</b> · <b>El Tiro (ARG-160-002)</b>: el inventario sin cifra tiene ya cifra de autoridad: ARG-161-ARM-002 · <b>Chapala (ARG-160-ARM-005)</b>: mismas cifras que el balance federal del 25 (ARG-158-016): duplicidad confirmada; sigue fuera del total.
     <br><b>Seguimiento, fuera del semáforo</b>: <b>Mazatlán, cerrajería (ARG-159-001)</b>: imputación a un detenido por los cuatro homicidios (Línea Directa 2026-11-30) · <b>Magdalena de Kino (ARG-144-001)</b>: condena por el homicidio del agente de la AMIC, por medios (página de sentencias) · <b>Atzitzintla</b>, <b>Juchitán</b>, <b>Lachigalla</b>, <b>Zapopan (influencer)</b>: sin novedad indexada · <b>Anzaldúas, Reynosa</b>: restos óseos del 23-nov; sin hecho en ventana: se cierra el visto.
   </p>
 '''
 
 byid = {e["id"]: e for e in E}
-co1 = "\n".join(ficha(byid[f"ARG-161-{i:03d}"]) for i in (1, 2, 3, 4, 5, 6))
-co2 = "\n".join(ficha(byid[f"ARG-161-{i:03d}"]) for i in (7, 8, 9))
-co3 = "\n".join(ficha(byid[f"ARG-161-{i:03d}"]) for i in (10, 11, 12, 13, 14, 15))
+co1 = "\n".join(ficha(byid[f"ARG-161-{i:03d}"]) for i in (1, 2, 3, 4, 17, 5, 6))
+co2 = "\n".join(ficha(byid[f"ARG-161-{i:03d}"]) for i in (7, 8, 9, 16))
+co3 = "\n".join(ficha(byid[f"ARG-161-{i:03d}"]) for i in (10, 18, 11, 12, 13, 14, 15))
 assert sorted(re.findall(r'id="(ARG-161-0\d\d)"', co1 + co2 + co3)) == sorted(byid)
 
 ico = re.findall(r'<div class="tile[^"]*"><svg class="ico ico-lg"[^>]*>.*?</svg>', tpl)
@@ -588,8 +618,8 @@ sent = f'''  <div class="conteo">
     <thead><tr><th>Entidad · Municipio</th><th>Caso</th><th>Pena publicada</th><th>Autoridad</th><th>Por qué NO se integra</th><th>Confianza</th></tr></thead>
     <tbody>
       <tr><td><b>Sonora</b><br>Magdalena de Kino</td><td>Homicidio de un agente de la AMIC en el ataque a sus instalaciones (ARG-144-001); procedimiento abreviado (El Imparcial 2026/11/30: «Condenan a 25 años de prisión a cada uno de los dos responsables del homicidio de un agente de la AMIC en Magdalena de Kino»)</td><td>25 años a cada uno de 2, por titular</td><td>Fiscalía de Sonora {RES}</td><td><code>PENDIENTE DE CONFIRMACIÓN OFICIAL</code> · portal de la fiscalía sin respuesta · fecha de la sentencia no publicada</td><td>Bajo</td></tr>
-      <tr><td><b>Nuevo León</b><br>General Terán</td><td>Detenido con arsenal en enero de 2024 (MVS 2026/11/30: «Condenan a 8 años a hombre detenido con arsenal en General Terán»)</td><td>8 años, por titular</td><td>No nombrada en el titular</td><td><code>PENDIENTE DE CONFIRMACIÓN OFICIAL</code> · fuente periodística única · comunicado no localizado</td><td>Bajo</td></tr>
-      <tr><td><b>San Luis Potosí</b></td><td>Portación de armas sin licencia (Potosinoticias 2026/11/29: «Sentencian a dos hombres a cuatro años de prisión por portar armas sin licencia en SLP»)</td><td>4 años a cada uno de 2, por titular</td><td>FGR {RES}</td><td><code>PENDIENTE DE CONFIRMACIÓN OFICIAL</code> · fuente periodística única</td><td>Bajo</td></tr>
+      <tr><td><b>Nuevo León</b><br>General Terán</td><td>Detenido con arsenal en enero de 2024 (MVS 2026/11/30: «Condenan a 8 años a hombre detenido con arsenal en General Terán»; General Bravo, una sola arma y juicio oral, {RES}: contradicho)</td><td>8 años, por titular</td><td>No nombrada en el titular</td><td><code>PENDIENTE DE CONFIRMACIÓN OFICIAL</code> · fuente periodística única · comunicado no localizado</td><td>Bajo</td></tr>
+      <tr><td><b>San Luis Potosí</b></td><td>Portación de armas sin licencia (Potosinoticias 2026/11/29, título por la ruta: «Sentencian a dos hombres a cuatro años de prisión por portar armas sin licencia en SLP»)</td><td>4 años a cada uno de 2, por titular</td><td>FGR {RES}</td><td><code>PENDIENTE DE CONFIRMACIÓN OFICIAL</code> · fuente periodística única</td><td>Bajo</td></tr>
       <tr><td><b>Estado de México</b><br>Chicoloapan y Metepec</td><td>Desaparición cometida por particulares, 4 sentenciados (NotiMx, ruta sin día) · feminicidio, conductor de plataforma (Capital México, sin fecha)</td><td>35 años y 40 años, por titular</td><td>FGJEM {RES}</td><td><code>PENDIENTE DE CONFIRMACIÓN OFICIAL</code> · portal de la FGJEM sin respuesta · día de publicación no fijado</td><td>No confirmado</td></tr>
       <tr><td><b>Sonora</b><br>Cajeme</td><td>Siete hombres detenidos con fusiles en 2023 (NX Noticias; Hoy Tamaulipas: «Dan hasta 17 años de cárcel a siete por arsenal en Sonora»; sin fecha en la ruta)</td><td>14 años 6 meses a 17 años, por resumen</td><td>FGR {RES}</td><td><code>PENDIENTE DE CONFIRMACIÓN OFICIAL</code> · difundida el sábado 28 {RES}, hora no fijada · sin URL propia</td><td>Bajo</td></tr>
       <tr><td colspan="6"><b>Fuera de ventana</b>: Querétaro, 196 años por cuatro homicidios (fiscaliageneralqro.gob.mx, 27-nov, leído) · Guerrero, 40 años por feminicidio en Tlapa (26-nov) · Jiquipilco, Edomex, 181 años (26-nov) · FGR DPE/5420 y 5421, Cancún (27-nov) y Noticaribe, Tulum y Playa del Carmen (2026/11/27): misma pena, posible duplicidad. <b>Retirado de candidatos</b>: Reynosa, 125 años (FGJE-476-2026): segunda edición sin boletín en <code>fgjtam.gob.mx</code> y publicado el 26 o 27-nov.</td></tr>
@@ -616,11 +646,11 @@ sent = f'''  <div class="conteo">
 cierre = f'''  <div class="alerta contexto">
     <div class="flag">VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL</div>
     <p>
-      <b>1.</b> <b>Alto impacto</b>: {cnt["rojo"]} eventos en {len(ENT_ROJO)} entidades (ARG-161-001 a -006); {RPH} rojos por hora (cálculo propio).
+      <b>1.</b> <b>Alto impacto</b>: {cnt["rojo"]} eventos en {len(ENT_ROJO)} entidades (ARG-161-001 a -006 y -017); {RPH} rojos por hora (cálculo propio).
       <br><b>2.</b> <b>Rojos por región</b>: Noroeste {RREG["Noroeste"]} · Occidente {RREG["Occidente"]} · Centro {RREG["Centro"]} · Sureste {RREG["Sureste"]} · Noreste y Golfo 0 (cálculo propio).
-      <br><b>3.</b> <b>Violencia operativa</b>: {cnt["amarillo"]} eventos, todos en Sinaloa; un agente de la Guardia Nacional hallado sin vida, causa no oficial.
+      <br><b>3.</b> <b>Violencia operativa</b>: {cnt["amarillo"]} eventos, todos en Mazatlán y Culiacán; dos agentes heridos y un agente de la GN hallado sin vida entre los rojos.
       <br><b>4.</b> <b>Respuesta institucional</b>: {cnt["verde"]} acciones; {ARMAS} armas, {fmt(TOT[4])} cartuchos y {TOT[9]} detenidos con cifra de autoridad; {NSEN} sentencia (Yucatán).
-      <br><b>5.</b> <code>TOTALES NO COMPARABLES SIN MÁS CON LOS DE OTRAS EDICIONES: VENTANA DE 45 H 23 MIN FRENTE A 32 H 54 MIN DE ARGOS 160; SIETE HECHOS DEL DÍA DE APERTURA SIN HORA; ARMAMENTO DE UN AGREGADO DE TRES DÍAS. CÁLCULO PROPIO.</code>
+      <br><b>5.</b> <code>TOTALES NO COMPARABLES SIN MÁS CON LOS DE OTRAS EDICIONES: VENTANA DE 45 H 23 MIN FRENTE A 32 H 54 MIN DE ARGOS 160; OCHO HECHOS DEL DÍA DE APERTURA SIN HORA (TULUM, PROBABLE MADRUGADA DEL 28); ARMAMENTO DE UN AGREGADO DE TRES DÍAS. CÁLCULO PROPIO.</code>
     </p>
   </div>
 
@@ -628,10 +658,10 @@ cierre = f'''  <div class="alerta contexto">
     <div class="flag">CONCLUSIONES DE INTELIGENCIA CRIMINAL</div>
     <p>
       <b>1. ATAQUES DESDE MOTOCICLETA CONTRA PÚBLICO DE CANCHAS EN IRAPUATO</b> (ARG-161-001): segundo ataque en una cancha de la ciudad en una semana, con disparos a las gradas; vínculo no acreditado. Línea: <b>vigilar los campos de futbol llanero de Irapuato en jornada dominical</b>.
-      <br><b>2. HOMICIDIOS DENTRO DE VIVIENDAS EN EL SUR DE CULIACÁN</b> (ARG-161-003 y -007): dos ataques domiciliarios la noche del domingo 29, uno con mensaje escrito; vínculo no acreditado. Línea: <b>solicitar a la Fiscalía de Sinaloa el contenido y la atribución del mensaje de la CNOP</b>.
-      <br><b>3. PERSONAL DE LA GUARDIA NACIONAL COMO VÍCTIMA Y COMO DETENIDO</b> (ARG-161-004 y -015): agente desaparecido en Mazatlán hallado en Culiacán y tres elementos detenidos tras disparos en Chihuahua; vínculo no acreditado. Línea: <b>solicitar a la GN el registro de personal ausente o procesado en Sinaloa y Chihuahua en noviembre</b>.
+      <br><b>2. HOMICIDIOS DENTRO DE VIVIENDAS EN EL SUR DE CULIACÁN</b> (ARG-161-003 y -007): dos ataques domiciliarios la tarde-noche del domingo 29, uno con mensaje escrito; vínculo no acreditado. Línea: <b>solicitar a la Fiscalía de Sinaloa el contenido y la atribución del mensaje de la CNOP</b>.
+      <br><b>3. PERSONAL DE SEGURIDAD COMO VÍCTIMA Y COMO DETENIDO</b> (ARG-161-004, -015 y -017): agente de la GN desaparecido en Mazatlán hallado en Culiacán, dos agentes de Investigación heridos en Mazatlán y tres elementos de la GN detenidos en Chihuahua; vínculo no acreditado. Línea: <b>solicitar a la GN el registro de personal ausente o procesado en Sinaloa y Chihuahua en noviembre</b>.
       <br><b>4. CAPACIDAD DE FUEGO DE ALTO PODER EN SINALOA</b> (ARG-161-ARM-001 a -004): cartuchos antiblindaje .50, lanzagranadas, ametralladora y {fmt(AREG["Noroeste"][1])} cartuchos en el Noroeste (cálculo propio). Línea: <b>cotejar los calibres asegurados con los casquillos de las agresiones a policías en Mazatlán</b>.
-      <br><b>5. PERIBÁN–JILOTLÁN TRAS EL ENFRENTAMIENTO DEL 25-NOV</b> (ARG-161-005; ARG-158-013): dos cuerpos baleados en la brecha limítrofe tres días después, uno atribuido por un medio a un mando del Cártel de Los Reyes; vínculo no acreditado. Línea: <b>vigilar la recomposición de células en la franja Peribán–Los Reyes–Jilotlán</b>.
+      <br><b>5. PERIBÁN–JILOTLÁN TRAS EL ENFRENTAMIENTO DEL 25-NOV</b> (ARG-161-005; enfrentamiento por Infobae 2026/11/29; detenciones en ARG-158-013): dos cuerpos baleados en la brecha limítrofe tres días después, uno atribuido por un medio a un mando del Cártel de Los Reyes; vínculo no acreditado. Línea: <b>vigilar la recomposición de células en la franja Peribán–Los Reyes–Jilotlán</b>.
     </p>
   </div>
 
@@ -648,9 +678,9 @@ sent = sent.replace("__FED17C__", FED17)
 
 body = (port
  + page("PANORAMA DEL CORTE — ÍNDICE EJECUTIVO POR ENTIDAD", panorama_body)
- + page("CRIMEN ORGANIZADO (I) — ALTO IMPACTO: IRAPUATO, ECATEPEC, CULIACÁN, PERIBÁN Y TULUM", co1)
+ + page("CRIMEN ORGANIZADO (I) — ALTO IMPACTO: IRAPUATO, ECATEPEC, CULIACÁN, MAZATLÁN, PERIBÁN Y TULUM", co1)
  + page("CRIMEN ORGANIZADO (II) — VIOLENCIA OPERATIVA: CULIACÁN Y MAZATLÁN", co2)
- + page("CRIMEN ORGANIZADO (III) — ACCIONES INSTITUCIONALES: MAZATLÁN, GUERRERO, NUEVO LEÓN, VERACRUZ Y CHIHUAHUA", co3)
+ + page("CRIMEN ORGANIZADO (III) — ACCIONES INSTITUCIONALES: MAZATLÁN (DOS), GUERRERO, NUEVO LEÓN, VERACRUZ Y CHIHUAHUA", co3)
  + page("CONTEO NACIONAL DE ARMAMENTO Y ARTEFACTOS EXPLOSIVOS ASEGURADOS", arm1 + arm2)
  + page("RASTREO NACIONAL DE SENTENCIAS Y RESULTADOS JUDICIALES", sent)
  + page("VALORACIÓN ARGOS, CONCLUSIONES E INDICADORES", cierre)
