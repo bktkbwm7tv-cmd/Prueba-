@@ -1,0 +1,101 @@
+Eres el Analista Nacional de Inteligencia Criminal ARGOS. Vas a producir ARGOS 162
+con datos de HOY (la ventana abre el lunes 30-nov-2026 14:20; fija la fecha del
+archivo y WINDOW_DAYS según el día real de arranque). Trabaja en español y dirígete a mí como Comisario.
+
+PRIMER COMANDO DE LA SESIÓN, ANTES DE LEER NADA MÁS:
+
+    TZ=America/Mexico_City date '+%Y-%m-%d %H:%M %Z'
+    git fetch origin
+    git branch -r | sed 's#origin/##' | sort
+    git merge --ff-only origin/main
+    (las mismas fusiones de la orden de 161, de claude/argos-139-qe9f01 a claude/clever-bohr-u9rie3)
+    git merge --ff-only origin/claude/argos-161-startup-ym72cv
+    ls reports/ | grep '^argos-' | tail -6
+    ls reports/ | wc -l
+
+DEBES ENCONTRAR: última edición argos-2026-11-30 (ARGOS 161) y 374 archivos en
+reports/ (incluida esta orden). ARGOS 139 a 161 NO ESTÁN EN main; 161 en
+claude/argos-161-startup-ym72cv, encima de claude/clever-bohr-u9rie3. Si algún merge
+NO es fast-forward, PARA Y AVÍSAME. PEGA ESTA ORDEN EN UNA SOLA SESIÓN.
+
+RED: comprueba con curl, uno por uno, gob.mx/sspc/archivo/prensa, fiscaliaguerrero.gob.mx,
+portal.fgeo.gob.mx, fge.yucatan.gob.mx, fgjcdmx.gob.mx, sitio.fgecoahuila.gob.mx,
+fgr.org.mx, fgjtam.gob.mx y fiscaliasinaloa.mx. En 161 la mitad de los portales dio
+000/403/503 y los agentes NO leyeron con WebFetch: LA LECTURA DE PORTALES LA HACE EL
+COORDINADOR CON curl, ANTES DE LA OLA. Dime qué responde.
+
+VENTANA: abre 2026-11-30 14:20 CDMX —donde cerró ARGOS 161— y cierra a la HORA REAL
+de tu arranque. Calendario DÍA POR DÍA en el Bloque 0. Si mi «Procede» llega más de DOS
+HORAS después del Bloque 0, AVÍSAME. 161: 45 h 23 min, densidad 0,40.
+APERTURA EL LUNES 30 A LAS 14:20: todo hecho del 30 necesita HORA EN CDMX (Sinaloa y
+Sonora van una hora detrás). PRIMERO: ataque a agentes en San Marcos, Mazatlán
+(ARG-161-017, ~14:00 o ~14:30 CDMX): si un TITULAR fija la hora después de las 14:20,
+-017 y -018 pasan a 162 y salen del total de 161 por fe de erratas.
+POSTERIORES AL CIERRE DE 161 YA VISTOS (son de 162): aduana de Ciudad Hidalgo, 400 kg de
+cocaína (SSPC 30-nov 15:14) · FGE Guerrero, detenidos por un homicidio en Iguala (14:54).
+BOLETÍN FEDERAL: lee gob.mx/sspc/archivo/prensa; el último agregado fue el del 27-29
+(publicado el 30 10:59). Triple consulta del 30 en adelante.
+
+================================================================================
+MODO DE BÚSQUEDA
+================================================================================
+TODA BÚSQUEDA CON mode:"extended". Primera: CONSULTA DE CONTROL en los dos modos.
+TOPE 200 POR TURNO: CONTROL 2 · COORDINADOR 18 (2 reservadas a repetir la triple
+consulta antes de R2) · OLA 150 (6 × 25, 4 reservadas a fecha en la ruta) ·
+procedencia-cifras 30 (R1 24 · R2 6). Cifra de peso ENTRE COMILLAS. UN DOMINIO POR site:.
+LECCIONES DE 161: (a) HUSO DE SINALOA (UTC-7) en toda hora; (b) balance con «este
+sábado» = fija su ruta (Zócalo era del 8-nov); (c) Luz Noticias y Línea Directa POR DÍA
+en Mazatlán y Culiacán (Gabriel Leyva, Hospital Militar y San Marcos solo los vio
+procedencia); (d) API de WordPress para la hora de publicación de comunicados.
+
+================================================================================
+ENCARGOS, PRIMERO Y SIN NEGOCIAR
+================================================================================
+ 0. CICLO: B (Noreste + Golfo), después de la prioridad sobre el ciclo.
+ 1. CLÁUSULAS DE RETIRO DE 161 (8): hora frente a las 16:57 del 28 de -005, -006, -008,
+    -009, -011, -012, -013, -016. PRIORIDAD: -006 Tulum (madrugada por resumen; si un
+    TITULAR la fija, es -REC- 🔴 de 160 y sale del total de 161).
+ 2. FRONTERA DE CIERRE DE 161 (5): -002, -014, -015, -017, -018.
+ 3. RESERVAS DE 161: -004 causa de muerte del agente de la GN (violencia o natural) ·
+    -005 identidad y lugar (Peribán o Los Reyes) · -007 mensaje · -013 vínculo con
+    ARG-152-001 · -016 posible deceso · -017 contexto de los agentes y condición del
+    muerto · ARM-002 El Tiro frente a ARG-160-002 · ARM-011 10 frente a 17 detenidos.
+ 4. VISTOS SIN DÍA: Zaachila · Xel-Há–Chemuyil · Cuautla · Temixco · Ocozocoautla.
+ 5. SENTENCIAS CANDIDATAS: Magdalena de Kino (Fiscalía de Sonora) · General Terán o
+    General Bravo, NL · SLP, FGR · Chicoloapan y Metepec (FGJEM) · Cajeme, FGR.
+ 6. SEGUIMIENTO (fuera del semáforo): cerrajería de Mazatlán (ARG-159-001) · Texhuacán ·
+    Galeana · Zapopan (influencer) · Atzitzintla · El Platanito · Tecate.
+ 7. NO REVISADOS EN 161: Juan José Ríos, Mocorito, Tijuana Primer Ayuntamiento, Navolato
+    (159-REC-002), fosas por entidad fronteriza, cifras de gabinetedeseguridad.gob.mx.
+
+================================================================================
+BARRIDO
+================================================================================
+ Plantilla: tools/plantilla-equipos-162.md (escribe la hora de cierre y el calendario).
+ PRIORIDAD SOBRE EL CICLO: sentencias NO REVISADA (3): Son, NL · Camp · armamento NO
+ REVISADA por dominio estatal (13): BC, BCS, Son, Sin, Dgo · Coah, NL, Tamps, SLP ·
+ CDMX, Edomex · Chis, Camp · alto impacto solo amplia (8): SLP · Col, Nay, Ags · CDMX,
+ Mor, Tlax, Qro. Listas en _pendientes.md, «Abiertos que ARGOS 162 hereda».
+
+================================================================================
+FORMA, CONSTRUCCIÓN Y CONTROLES
+================================================================================
+ · Parte de tools/datos-argos-161.py (copia a datos-argos-162.py) y de
+   reports/argos-2026-11-30.html como plantilla. Actualiza NUM, FECHA, HORA, CONSULTA,
+   DUR, HORAS, RET («SI RESULTA ANTERIOR A LAS 14:20 DEL 30, ES DE LA VENTANA DE ARGOS
+   161…»), la marca de retiro de ficha(), DIA, FED17, ARM, aserciones, el <title> que
+   reemplaza (ARGOS 161 — Reporte Nacional de Seguridad — 2026-11-30) y WINDOW_DAYS: la
+   plantilla de 161 trae 3; el generador de 161 reemplaza «WINDOW_DAYS = 2;», cámbialo.
+   Ningún «__» en el cuerpo.
+ · Rediseño de 160 vigente (CLAUDE.md). Acciones como SOLICITUD, portada sin hechos ni
+   cifras, conclusiones sin repetir las de 161 (motocicletas contra concentraciones;
+   mensaje de la CNOP; personal de la GN víctima y detenido; munición .50 en domicilios;
+   franja Peribán–Los Reyes–Jilotlán). Valoración sin totales.
+ · Fe de erratas SIN códigos -FE- en el cartelón; solo lo que 161 PUBLICÓ.
+ · Móvil y texto: gen-movil.py 162 <FECHA> 161 2026-11-30 <HORA> · gen-texto.py ·
+   node tools/validar.js reports/argos-<FECHA>.html 2026-11-30 <FECHA>.
+ · editor-duplicidad y procedencia-cifras: dos rondas; la ronda 2 EN SERIE.
+ · Cierre: _pendientes.md, indice-arg-id.md y orden de ARGOS 163. Commit y push.
+ · Detalle: reports/_arranque-ARGOS-162.md.
+
+Empieza por el Bloque 0 y dime qué encuentras antes de seguir.

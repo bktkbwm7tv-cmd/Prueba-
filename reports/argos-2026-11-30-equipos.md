@@ -1,7 +1,7 @@
 # ARGOS 161 — Informes de los equipos (condensado del coordinador)
 
 Ventana: sáb 28-nov 16:57 → lun 30-nov 14:20 CDMX (45 h 23 min). Ciclo **A** (Noroeste + Centro encabezan el triaje judicial), tras la prioridad sobre el ciclo (sentencias `NO REVISADA` de 160 y armamento `NO REVISADA`).
-Presupuesto: control 2 · coordinador 10 de 18 al cierre del borrador · ola 149 de 150 (Noroeste 25, Noreste 25, Occidente 25, Centro 25, Golfo 24, Sureste 25).
+Presupuesto: control 2 · coordinador 9 de 18 · ola 149 de 150 (Noroeste 25, Noreste 25, Occidente 25, Centro 25, Golfo 24, Sureste 25).
 **Red**: los agentes de la ola NO pudieron leer portales por WebFetch (ENOTFOUND, 403, 503) salvo `portal.fgeo.gob.mx`, `fiscaliaguerrero.gob.mx`, `fge.yucatan.gob.mx`, `fgjcdmx.gob.mx`, `fiscaliageneralqro.gob.mx/portal/2026/11/` y `sitio.fgecoahuila.gob.mx`. El coordinador leyó con `curl`: `gob.mx/sspc` (listado, agregado del 27-29 y comunicado de Mazatlán), listados de `gob.mx/semar`, `gob.mx/defensa`, `gob.mx/guardianacional`, `fiscaliaguerrero.gob.mx` (API de WordPress con hora de publicación: 30-nov 14:54 Iguala; 28-nov 22:07 «El Barber»; 28-nov 18:23 «El Abuelo»; 28-nov 11:38 Querétaro), `fge.yucatan.gob.mx` (listado y sentencia del 30-nov).
 
 ## Fuentes de cada ficha (URL completa)

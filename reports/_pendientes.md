@@ -3317,3 +3317,31 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
   - Chapala `ARG-160-ARM-005` frente a ARG-158-016 (Ajijic): misma operación o no.
   - Boletín diario del 27 y del 28: no publicado al 29-nov; consultar en 161.
   - Feminicidio de la influencer (Zapopan, 2025): formulación de imputación del 28 (FGE Jalisco), seguimiento.
+
+## ARGOS 161 — lo que cierra esta edición
+
+- Ventana 28-nov 16:57 → 30-nov 14:20 (45 h 23 min): 18 hechos · 6 🔴 · 5 🟡 · 7 🟢 · 9 entidades · 25 armas, 1,525 cartuchos, 30 detenidos (boletín federal del 27-29 leído) · 1 sentencia leída (Yucatán).
+- Cerrados: Reynosa 125 años (retirado de candidatos, segunda edición sin boletín) · Anzaldúas (restos del 23-nov; sin hecho en ventana) · Tapanatepec «exdirector» (ARG-161-FE-001) · Chapala = Ajijic (FE-004) · Querétaro, sentencia omitida en 160 (FE-005) · ARG-160-014 boletín 3020 leído (FE-002) · Boletín federal del 27 y 28: no hubo diario; agregado del 27-29 leído.
+
+## Abiertos que ARGOS 162 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 161 (8)** | Hora frente a las 16:57 del 28 de `-005` Peribán (tarde), `-006` **Tulum (madrugada por resumen: si un TITULAR la fija, es `-REC-` 🔴 de 160 y sale del total de 161)**, `-008` (17:00 Sinaloa = 18:00 CDMX, una fuente), `-009`, `-011`, `-012` (comunicados de Guerrero: hora de la detención), `-013` Galeana, `-016` |
+| **Frontera de cierre de 161 (5)** | Hora frente a las 14:20 del 30 de `-002` Ecatepec (~08:00 resumen), `-014` Texhuacán (dom 29 ~20:15 o lun 30), `-015` Chihuahua (dom 29 ~23:30 resumen), **`-017` San Marcos (~14:00 o ~14:30 CDMX: si un titular la fija después de las 14:20, pasa a 162 con `-018`)**, `-018` |
+| **Reservas de 161** | `-004` GN: causa de muerte (huellas de violencia frente a causas naturales) — si es natural, se reevalúa el rojo · `-005`: identidad del presunto mando de Los Reyes; Peribán o Los Reyes · `-007`: contenido del mensaje · `-013`: vínculo con ARG-152-001 · `-016`: posible deceso en el hospital (Noroeste, sin fecha) · `-017`: contexto de los agentes y condición del muerto (agresor o civil) · ARM-002 El Tiro: identidad con ARG-160-002 · ARM-011: 10 frente a 17 detenidos |
+| **Posteriores al cierre de 161 (son hechos de 162)** | Aduana de Ciudad Hidalgo, 400 kg de cocaína (SSPC 30-nov 15:14) · FGE Guerrero, dos detenidos por el homicidio de un chofer en Iguala (30-nov 14:54) · ataque de San Marcos si su hora resulta posterior |
+| **Vistos sin día** | Zaachila, Oax. (1 muerto, dom 29 por resumen) · Xel-Há–Chemuyil (camioneta baleada e incendiada; día contradicho) · Cuautla y Temixco, Mor. · Ocozocoautla, Chis. (580 cartuchos, vinculación del 29) · manta en Chemuyil |
+| **Sentencias candidatas** | Magdalena de Kino (25 años c/u, 2; Fiscalía de Sonora: leer comunicado) · General Terán o General Bravo, NL (8 años) · SLP, FGR (4 años c/u, 2) · Chicoloapan (35 años, 4) y Metepec (40 años), FGJEM · Cajeme, FGR (7, hasta 17 años) |
+| **Seguimientos** | Mazatlán, cerrajería ARG-159-001 (imputación) · Texhuacán (4 detenidos) · Galeana · Zapopan (influencer) · Atzitzintla · El Platanito/Guasave · Tecate |
+| **No revisados en 161** | Juan José Ríos, Mocorito, Tijuana Primer Ayuntamiento, 159-REC-002 Navolato, cláusulas heredadas de 152 a 159, fosas por entidad fronteriza, cifras de `gabinetedeseguridad.gob.mx` |
+| **Cobertura con prioridad sobre el ciclo en 162** | **Sentencias `NO REVISADA` (3)**: Son, NL · Camp (octava edición sin dominio). **Armamento `NO REVISADA` por dominio estatal (13)**: BC, BCS, Son, Sin, Dgo · Coah, NL, Tamps, SLP · CDMX, Edomex · Chis, Camp. **Alto impacto solo amplia (8)**: SLP · Col, Nay, Ags · CDMX, Mor, Tlax, Qro. Después, **ciclo B** (Noreste + Golfo) |
+
+## Deuda de método (ARGOS 161)
+
+1. **Red**: el acceso abierto del 29-nov no se sostiene para la mitad de los portales (lista en `argos-2026-11-30-fuentes.md` §10). Los agentes no leen con WebFetch; el coordinador sí lee con `curl`. Asignar al coordinador la lectura de listados (gob.mx, Guerrero, Oaxaca, Yucatán, CDMX, Coahuila, Querétaro) antes de la ola.
+2. **API de WordPress** para la hora de publicación (Guerrero): extender a otros portales WordPress.
+3. **Huso de Sinaloa (UTC-7)**: convertir a CDMX toda hora de medios sinaloenses.
+4. **Balances con «este sábado»**: fijar la ruta antes de citarlos (Zócalo era del 8-nov).
+5. **Tres hechos nuevos entraron en procedencia R1** (Gabriel Leyva, San Marcos, detenida): Mazatlán del 28 y del 30 no se agotó en la ola; búsqueda «Luz Noticias 2026-11-DD» por día en Sinaloa.
+6. **Presupuesto**: 190 de 200 (coordinador 9 de 18).
