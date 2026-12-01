@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 159 (corte 2026-11-27; ventana 26-nov 13:44 → 27-nov 08:03, 18 h 19 min).
+**Última actualización**: ARGOS 162 (corte 2026-12-01; ventana 30-nov 14:20 → 1-dic 08:11, 17 h 51 min).
 
 ---
 
@@ -52,6 +52,10 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 **ARGOS 159 publicado el 27-nov** (ventana 26-nov 13:44 → 27-nov 08:03, 18 h 19 min; «Procede» a las 08:04; rama `claude/argos-159-criminal-intelligence-44b282`, encima de `claude/argos-158-criminal-intelligence-0wpevh`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-160.md`** (y `_ordenes-ARGOS-160.txt`).
 
 **ARGOS 160 publicado el 28-nov** (ventana 27-nov 08:03 → 28-nov 16:57, 32 h 54 min; rama `claude/clever-bohr-u9rie3`, encima de `claude/argos-160-criminal-intelligence-qk2a17`, que solo contiene 159). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-161.md`** (y `_ordenes-ARGOS-161.txt`).
+
+**ARGOS 161 publicado el 30-nov** (ventana 28-nov 16:57 → 30-nov 14:20, 45 h 23 min; rama `claude/argos-161-startup-ym72cv`, encima de `claude/clever-bohr-u9rie3`).
+
+**ARGOS 162 publicado el 1-dic** (ventana 30-nov 14:20 → 1-dic 08:11, 17 h 51 min; «Procede» a las 08:11; rama `claude/argos-162-startup-uajgir`, encima de `claude/argos-161-startup-ym72cv`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-163.md`** (y `_ordenes-ARGOS-163.txt`).
 
 **ARGOS 148 publicado el 6-nov** (ventana 5-nov 09:42 → 6-nov 07:30, 21 h 48 min; rama `claude/argos-148`, encima de 147). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-149.md`** (y `_ordenes-ARGOS-149.txt`).
 
@@ -3345,3 +3349,28 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
 4. **Balances con «este sábado»**: fijar la ruta antes de citarlos (Zócalo era del 8-nov).
 5. **Tres hechos nuevos entraron en procedencia R1** (Gabriel Leyva, San Marcos, detenida): Mazatlán del 28 y del 30 no se agotó en la ola; búsqueda «Luz Noticias 2026-11-DD» por día en Sinaloa.
 6. **Presupuesto**: 190 de 200 (coordinador 9 de 18).
+
+## Cerrados recientemente (ARGOS 162)
+
+- ARG-161-016 Gabriel Leyva: el herido murió (ARG-162-FE-001) · ARG-161-014 Texhuacán: detención dom 29 20:15 (ARG-162-FE-002) · ARG-161-015: dom 29 ~23:30, ya publicado · Montebello (Misael «N»): mismo detenido del 27, orden cumplida el 30 (seguimiento de ARG-160-009/-012) · Cajeme FGR: 28/29-nov, fuera · SLP FGR 4 años: 29-nov, fuera · Zaachila y Xel-Há–Chemuyil: dom 29, fuera · Posteriores al cierre de 161 (Ciudad Hidalgo, Iguala): fichados como ARG-162-009 y -010 · Campeche: dominio de la fiscalía hallado (`fgecam.campeche.gob.mx`; el proxy lo rechaza).
+
+## Abiertos que ARGOS 163 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 162 (4)** | Hora frente a las 14:20 del 30 de `-003` **Tecpan (día dom 29 por resumen: si un TITULAR fija el domingo, es `-REC-` 🔴 de 161 y sale del total de 162)**, `-007` Azcapotzalco (tarde), `-008` León Vista Hermosa (~14:00 por resumen), **`-011` Corerepe (mañana por resumen: si un titular fija la mañana, es `-REC-` 🔴 de 161)** |
+| **Frontera de cierre de 162 (1)** | `-005` Culiacán, col. Francisco Villa (medianoche del 30, hora de Sinaloa, por resumen) |
+| **Reservas de 162** | `-001` Salamanca: saldo 5 o 2 heridos (saldo oficial) · `-003`: identidad del lesionado; El Rinconcito (Ajuchitlán) mismo patrón · `-008`: condición del adolescente (si ajeno, 🔴) · `-011`: lugar contradicho (GN sin cuerpos en calles 300 y 7) · `-002`: hora por resumen |
+| **Arrastradas de 161** | San Marcos -017/-018 (hora, huso no determinado) · -004 GN causa de muerte · -005 identidad «El Maníaco» sin comunicado · -006 Tulum (Quadratín ~5:45 por resumen) · ARM-002 El Tiro · ARM-011 10 frente a 17 |
+| **Sentencias candidatas** | D'Bar, Tabasco, 121 años (boletín de la FGET o del Poder Judicial) · Magdalena de Kino (comunicado de la Fiscalía de Sonora) · General Terán (FGR) · Chicoloapan y Metepec (FGJEM) |
+| **Seguimientos** | Zapopan, vinculación del 2-dic 15:30 · Texhuacán, vinculación · Iguala (-010), vinculación · Huixtla (-009), situación jurídica del conductor · Tecpan, ataques con drones en la sierra y en El Balcón · cerrajería de Mazatlán (ARG-159-001) · El Platanito · Tecate · Peribán, comunicado de identidad |
+| **No revisados en 162** | Juan José Ríos, Mocorito, Tijuana Primer Ayuntamiento, Navolato (159-REC-002) — **tercera edición sin revisar** · Loma de Rodriguera (Culiacán, visto) · basurón de Mazatlán (cuerpo) · SSP Michoacán 25-26 nov (posible cifra de ARG-158-013) |
+| **Cobertura con prioridad sobre el ciclo en 163** | **Sentencias `NO REVISADA` (6)**: BC, BCS, Son, Chih, Sin · Camp. **Armamento `NO REVISADA` por dominio (12)**: BCS, Son, Sin · Coah · Edomex, Pue, Mor, Tlax, Hgo, Qro · Oax, Gro. **Alto impacto solo amplia (11)**: BCS, Son, Dgo · Mor, Tlax, Hgo, Qro · Ver, Tab, Camp · Jal. Después, **ciclo C** (Occidente + Sureste) |
+
+## Deuda de método (ARGOS 162)
+
+1. **Umbral de «víctimas múltiples» con un solo muerto** sin regla escrita (práctica: 1 + 1 = 🟡; 1 + 5 con menor = 🔴). Proponer redacción para CLAUDE.md.
+2. **Sinaloa por día en dos medios**: Luz Noticias (`2026-12-01`) y Los Noticieristas (`2026/12/1`, día sin cero); Corerepe y Hacienda del Valle solo los vio procedencia.
+3. **API de WordPress**: Oaxaca expone los comunicados en `/wp-json/wp/v2/noticias`, no en `posts`.
+4. **Primera edición sin armamento con cifra de autoridad**: si se repite, revisar si el boletín federal dejó de publicar agregados.
+5. **Presupuesto**: 193 de 200 (coordinador 11 de 18).

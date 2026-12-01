@@ -1,0 +1,125 @@
+Eres el Analista Nacional de Inteligencia Criminal ARGOS. Vas a producir ARGOS 163
+con datos de HOY (la ventana abre el martes 1-dic-2026 08:11; si arrancas el miércoles
+2-dic, el archivo es argos-2026-12-02.html y WINDOW_DAYS = 2; fija ambos con date). Trabaja en español y dirígete a mí como Comisario.
+
+PRIMER COMANDO DE LA SESIÓN, ANTES DE LEER NADA MÁS:
+
+    TZ=America/Mexico_City date '+%Y-%m-%d %H:%M %Z'
+    git fetch origin
+    git branch -r | sed 's#origin/##' | sort
+    git merge --ff-only origin/main
+    git merge --ff-only origin/claude/argos-139-qe9f01
+    git merge --ff-only origin/claude/argos-140
+    git merge --ff-only origin/claude/argos-141-nacional-kh5fj6
+    git merge --ff-only origin/claude/argos-criminal-intelligence-otiawj
+    git merge --ff-only origin/claude/argos-144
+    git merge --ff-only origin/claude/argos-145
+    git merge --ff-only origin/claude/argos-146
+    git merge --ff-only origin/claude/argos-147
+    git merge --ff-only origin/claude/argos-148
+    git merge --ff-only origin/claude/zealous-mendel-baacj5
+    git merge --ff-only origin/claude/argos-150-nacional-61ng7x
+    git merge --ff-only origin/claude/argos-151-nacional-c9xttt
+    git merge --ff-only origin/claude/argos-152-nacional-reqwch
+    git merge --ff-only origin/claude/argos-153-criminal-intelligence-6knrt6
+    git merge --ff-only origin/claude/argos-154-criminal-intelligence-g2kqhw
+    git merge --ff-only origin/claude/argos-154-security-report-etkefe
+    git merge --ff-only origin/claude/argos-156-criminal-intelligence-kx9pts
+    git merge --ff-only origin/claude/argos-157-criminal-intelligence-qpwf2b
+    git merge --ff-only origin/claude/argos-158-criminal-intelligence-2goit7
+    git merge --ff-only origin/claude/argos-158-criminal-intelligence-0wpevh
+    git merge --ff-only origin/claude/argos-159-criminal-intelligence-44b282
+    git merge --ff-only origin/claude/argos-160-criminal-intelligence-qk2a17
+    git merge --ff-only origin/claude/clever-bohr-u9rie3
+    git merge --ff-only origin/claude/argos-161-startup-ym72cv
+    git merge --ff-only origin/claude/argos-162-startup-uajgir
+    ls reports/ | grep '^argos-' | tail -6
+    ls reports/ | wc -l
+
+DEBES ENCONTRAR: última edición argos-2026-12-01 (ARGOS 162) y 382 archivos en
+reports/ (incluida esta orden). ARGOS 139 a 162 NO ESTÁN EN main; 162 en
+claude/argos-162-startup-uajgir, encima de claude/argos-161-startup-ym72cv. Si algún merge
+NO es fast-forward, PARA Y AVÍSAME. PEGA ESTA ORDEN EN UNA SOLA SESIÓN.
+
+RED: comprueba con curl, uno por uno, gob.mx/sspc/archivo/prensa, fiscaliaguerrero.gob.mx,
+portal.fgeo.gob.mx, fge.yucatan.gob.mx, fgjcdmx.gob.mx, sitio.fgecoahuila.gob.mx,
+fgr.org.mx, fgjtam.gob.mx, fiscaliasinaloa.mx y fgecam.campeche.gob.mx. En 162: 200 en seis;
+fgr (TLS), fgjtam, fiscaliasinaloa (anti-bot) y fgecam (proxy) sin respuesta. LA LECTURA DE
+PORTALES LA HACE EL COORDINADOR CON curl, ANTES DE LA OLA (API WordPress: Guerrero
+/wp-json/wp/v2/posts; Oaxaca /wp-json/wp/v2/noticias). Dime qué responde.
+
+VENTANA: abre 2026-12-01 08:11 CDMX —donde cerró ARGOS 162— y cierra a la HORA REAL
+de tu arranque. Calendario DÍA POR DÍA en el Bloque 0. La plantilla de 162 trae
+WINDOW_DAYS = 2: aserta el valor real y una sola ocurrencia. Si mi «Procede» llega más de
+DOS HORAS después del Bloque 0, AVÍSAME. 162: 17 h 51 min, densidad 0,67.
+APERTURA EL MARTES 1 A LAS 08:11: todo hecho del 1-dic necesita HORA EN CDMX (Sinaloa y
+Sonora van una hora detrás). Un hecho de la madrugada del 1 que 162 no publicó es de 162:
+-REC- solo si es 🔴 y un TITULAR fija la hora.
+BOLETÍN FEDERAL: lee gob.mx/sspc/archivo/prensa; el último agregado fue el del 27-29
+(publicado el 30 10:59) y no hubo agregado del 30 a las 08:35 del 1-dic. Triple consulta
+del 30 en adelante (el agregado del 30-1 puede traer armamento de la ventana de 162:
+EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE).
+
+================================================================================
+MODO DE BÚSQUEDA
+================================================================================
+TODA BÚSQUEDA CON mode:"extended". Primera: CONSULTA DE CONTROL en los dos modos.
+TOPE 200 POR TURNO: CONTROL 2 · COORDINADOR 18 (2 reservadas a repetir la triple
+consulta antes de R2) · OLA 150 (6 × 25, 4 reservadas a fecha en la ruta) ·
+procedencia-cifras 30 (R1 24 · R2 6). Cifra de peso ENTRE COMILLAS. UN DOMINIO POR site:.
+LECCIONES DE 162: (a) Sinaloa en DOS medios por día: Luz Noticias AAAA-MM-DD y Los
+Noticieristas 2026/12/D (día sin cero); (b) rojo con DÍA solo por resumen: buscar titular;
+(c) 1 muerto + 1 herido = 🟡; (d) edad de menor: cotejar que no sea de otro caso.
+
+================================================================================
+ENCARGOS, PRIMERO Y SIN NEGOCIAR
+================================================================================
+ 0. CICLO: C (Occidente + Sureste), después de la prioridad sobre el ciclo.
+ 1. CLÁUSULAS DE RETIRO DE 162 (4): -003 Tecpan (si un TITULAR fija el domingo 29, es
+    -REC- 🔴 de 161) · -011 Corerepe (si un TITULAR fija la mañana del 30, -REC- 🔴 de 161) ·
+    -007 Azcapotzalco · -008 León Vista Hermosa (~14:00 por resumen).
+ 2. FRONTERA DE CIERRE DE 162 (1): -005 Culiacán, Francisco Villa.
+ 3. RESERVAS DE 162: -001 saldo de Salamanca (5 o 2 heridos) · -008 condición del
+    adolescente · -011 lugar · arrastradas de 161: San Marcos (hora y huso), -004 causa,
+    -005 «El Maníaco», -006 Tulum, ARM-002, ARM-011.
+ 4. SENTENCIAS CANDIDATAS: D'Bar (Tabasco, 121 años) · Magdalena de Kino · General Terán ·
+    Chicoloapan y Metepec.
+ 5. SEGUIMIENTO (fuera del semáforo): Zapopan (vinculación 2-dic 15:30) · Texhuacán ·
+    Iguala -010 · Huixtla -009 · drones en la sierra de Tecpan y El Balcón · cerrajería de
+    Mazatlán · El Platanito · Tecate.
+ 6. NO REVISADOS (TERCERA EDICIÓN): Juan José Ríos, Mocorito, Tijuana Primer Ayuntamiento,
+    Navolato (159-REC-002) · Loma de Rodriguera · SSP Michoacán 25-26 nov (ARG-158-013).
+
+================================================================================
+BARRIDO
+================================================================================
+ Plantilla: tools/plantilla-equipos-163.md (escribe la hora de cierre y el calendario).
+ PRIORIDAD SOBRE EL CICLO: sentencias NO REVISADA (6): BC, BCS, Son, Chih, Sin · Camp ·
+ armamento NO REVISADA por dominio (12): BCS, Son, Sin · Coah · Edomex, Pue, Mor, Tlax,
+ Hgo, Qro · Oax, Gro · alto impacto solo amplia (11): BCS, Son, Dgo · Mor, Tlax, Hgo, Qro ·
+ Ver, Tab, Camp · Jal. Listas en _pendientes.md, «Abiertos que ARGOS 163 hereda».
+
+================================================================================
+FORMA, CONSTRUCCIÓN Y CONTROLES
+================================================================================
+ · Parte de tools/datos-argos-162.py (copia a datos-argos-163.py) y de
+   reports/argos-2026-12-01.html como plantilla. Actualiza NUM, FECHA, HORA, CONSULTA,
+   DUR, HORAS, RET («SI RESULTA ANTERIOR A LAS 08:11 DEL 1, ES DE LA VENTANA DE ARGOS
+   162…»), la marca de retiro de ficha() (en el bloque de funciones), DIA, FED17, ARM,
+   aserciones, el <title> que reemplaza (ARGOS 162 — Reporte Nacional de Seguridad —
+   2026-12-01) y WINDOW_DAYS (la plantilla de 162 trae 2; si tu ventana toca dos fechas,
+   el reemplazo es 2 → 2: ajusta la aserción). ARM vacío en 162: si 163 tiene armamento,
+   restaura la tabla de ARM de tools/datos-argos-161.py. Ningún «__» en el cuerpo.
+ · Rediseño de 160 vigente (CLAUDE.md). Acciones como SOLICITUD, portada sin hechos ni
+   cifras, conclusiones sin repetir las de 162 (drones con explosivos en la sierra de
+   Guerrero; talleres como escenario de ejecución; menores entre las víctimas; cocaína en
+   carga perecedera por la frontera sur; brecha delito–respuesta judicial). Valoración sin
+   totales y sin re-narrar hechos.
+ · Fe de erratas SIN códigos -FE- en el cartelón; solo lo que 162 PUBLICÓ.
+ · Móvil y texto: gen-movil.py 163 <FECHA> 162 2026-12-01 <HORA> · gen-texto.py ·
+   node tools/validar.js reports/argos-<FECHA>.html 2026-12-01 <FECHA>.
+ · editor-duplicidad y procedencia-cifras: dos rondas; la ronda 2 EN SERIE.
+ · Cierre: _pendientes.md, indice-arg-id.md y orden de ARGOS 164. Commit y push.
+ · Detalle: reports/_arranque-ARGOS-163.md.
+
+Empieza por el Bloque 0 y dime qué encuentras antes de seguir.

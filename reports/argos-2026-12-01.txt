@@ -11,7 +11,7 @@ Versión 3.0 · Corte matutino · USO INSTITUCIONAL
 [ RADAR CENTRAL — EN VIVO ]
 
   · 🔴 Alto impacto · 3
-  · 🟡 Violencia operativa · 5
+  · 🟡 Violencia operativa · 7
   · 🟢 Acciones institucionales · 2
 
 [ MAPA NACIONAL — FOCOS DEL CORTE — GIS POR ENTIDAD ]
@@ -22,13 +22,14 @@ Pase el cursor sobre un estado.
 
   · 🔴 ROJO — ALTO IMPACTO — 3 eventos
 
-  · 🟡 AMARILLO — VIOLENCIA OPERATIVA — 5 eventos
+  · 🟡 AMARILLO — VIOLENCIA OPERATIVA — 7 eventos
 
   · 🟢 VERDE — ACCIONES INSTITUCIONALES — 2 eventos
 
 ── LO QUE DEBE HACER EL MANDO
 
-1. SOLICITE A LA FISCALÍA DE GUANAJUATO EL COTEJO BALÍSTICO ENTRE LOS CASOS ARG-162-001 Y -002.
+1. SOLICITE A LA FISCALÍA DE GUANAJUATO EL INFORME BALÍSTICO Y EL SALDO OFICIAL DE LESIONADOS DE
+LOS CASOS ARG-162-001 Y -002.
 2. SOLICITE A LA FISCALÍA DE GUERRERO EL PERITAJE DE LOS ARTEFACTOS LANZADOS DESDE DRONES Y LA
 FECHA OFICIAL DEL ATAQUE (ARG-162-003).
 3. SOLICITE A LA FISCALÍA DE GUANAJUATO EL PARTE CON HORA OFICIAL DE LA AGRESIÓN A SUS AGENTES Y
@@ -46,18 +47,20 @@ ARG-162-009.
 ## PANORAMA DEL CORTE — ÍNDICE EJECUTIVO POR ENTIDAD
 
 Ventana 30-nov 14:20 → 1-dic 08:11 CDMX (17 h 51 min) · lun 30 (desde 14:20; 9 h 40) · mar 1
-(hasta 08:11; 8 h 11) · 10 hechos propios en 5 entidades · densidad 0,56 hechos/hora · por fecha
-asignada (verdes por publicación): lun 30 9 · mar 1 1; duración, densidad y reparto, cálculo
+(hasta 08:11; 8 h 11) · 12 hechos propios en 5 entidades · densidad 0,67 hechos/hora · por fecha
+asignada (verdes por publicación): lun 30 11 · mar 1 1; duración, densidad y reparto, cálculo
 propio · ninguna recuperación de la ventana de ARGOS 161
 
   Entidad · Municipio | Hecho | Nivel de riesgo | Fuente institucional | Fuente nacional | Confianza | ARG-ID
-  Guerrero · Tecpan de Galeana (sierra) · PUBL. LUN 30-NOV; HECHO DOM 29, POR RESUMEN | Agresión armada · Explosivos desde drones contra la vivienda de un defensor; 1 lesionado | 🔴 Rojo | SIN BOLETÍN | La Silla Rota · Proceso · El Universal | ★★★☆☆ | ARG-162-003
-  Guanajuato · León (col. San José de Cementos) · LUN 30-NOV, POR RESUMEN; RUTA DEL 1-DIC | Homicidio · 1 muerto y 1 herido afuera de una vivienda | 🔴 Rojo | SIN BOLETÍN | Milenio | ★★★☆☆ | ARG-162-002
+  Guerrero · Tecpan de Galeana (sierra) · PUBL. LUN 30-NOV; HECHO DOM 29, POR RESUMEN | Agresión armada · Explosivos desde drones contra la vivienda de un defensor; 1 lesionado | 🔴 Rojo | SIN BOLETÍN | La Silla Rota · Proceso | ★★★☆☆ | ARG-162-003
   Guanajuato · Salamanca (col. San Juan de la Presa) · LUN 30-NOV, POR RUTA | Homicidio · 1 muerto y 5 heridos, una menor, en un taller | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-162-001
+  Sinaloa · Guasave (Corerepe) · LUN 30-NOV, POR RUTA; MAÑANA, POR RESUMEN; APERTURA | Homicidio · 3 muertos, entre ellos el presunto agresor | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-162-011
   Sinaloa · Culiacán (col. Francisco Villa) · PUBL. MAR 1-DIC, POR RUTA | Homicidio · 1 conductor de plataforma muerto | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-162-005
+  Sinaloa · Culiacán (fracc. Hacienda del Valle) · LUN 30-NOV, POR RESUMEN; RUTA DEL 1-DIC | Agresión armada · 2 heridos a bordo de una camioneta | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-162-012
+  Guanajuato · León (col. San José de Cementos) · LUN 30-NOV, POR RESUMEN; RUTA DEL 1-DIC | Homicidio · 1 muerto y 1 herido afuera de una vivienda | 🟡 Amarillo | SIN BOLETÍN | Milenio | ★★★☆☆ | ARG-162-002
   Sinaloa · Mazatlán (fracc. Hogar del Pescador) · LUN 30-NOV, POR RUTA | Homicidio · 1 adolescente muerto a balazos | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-162-004
   Guerrero · Zihuatanejo (col. Vicente Guerrero) · LUN 30-NOV, POR RESUMEN | Homicidio · 1 muerto en un taller de motocicletas | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-162-006
-  Ciudad de México · Azcapotzalco (col. Coltongo) · LUN 30-NOV, POR RUTA | Agresión armada · 1 herido en un intento de asalto | 🟡 Amarillo | FGJCDMX (listado leído) | La Razón · La Jornada · Crónica · Radio Fórmula | ★★★★☆ | ARG-162-007
+  Ciudad de México · Azcapotzalco (col. Coltongo) · LUN 30-NOV, POR RUTA; TARDE, POR RESUMEN; APERTURA | Agresión armada · 1 herido en un intento de asalto | 🟡 Amarillo | FGJCDMX (listado leído) | La Razón · La Jornada · Crónica · Radio Fórmula | ★★★★☆ | ARG-162-007
   Guanajuato · León (col. Vista Hermosa) · LUN 30-NOV, POR RUTA | Agresión a autoridad · 1 adolescente herido en la agresión a ministeriales | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-162-008
   Chiapas · Huixtla (Aduana de Ciudad Hidalgo) · LUN 30-NOV, COMUNICADO 15:14 | Detención · 400 kg de cocaína y 1 detenido | 🟢 Verde | gob.mx/sspc (leído) | Infobae · La Razón · El Imparcial | ★★★★☆ | ARG-162-009
   Guerrero · Iguala (col. Las Américas II) · LUN 30-NOV, COMUNICADO 14:54 | Detención · 2 detenidos por el homicidio de un chofer | 🟢 Verde | fiscaliaguerrero.gob.mx (leído) | — | ★★★★☆ | ARG-162-010
@@ -66,17 +69,17 @@ propio · ninguna recuperación de la ventana de ARGOS 161
 
 NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
 
-  · Hechos propios: 10 — 5 entidades · 0,56 por hora
+  · Hechos propios: 12 — 5 entidades · 0,67 por hora
 
-  · 🔴 Alto impacto: 3 — víctimas múltiples, explosivos
+  · 🔴 Alto impacto: 3 — homicidio múltiple · víctimas múltiples · explosivos
 
-  · 🟡 Violencia operativa: 5 — homicidio único, agresión
+  · 🟡 Violencia operativa: 7 — homicidio único, agresión
 
   · 🟢 Acción institucional: 2 — aduana y orden de aprehensión
 
-  · Muertos por agresión: 5 — cálculo propio
+  · Muertos por agresión: 7 — cálculo propio
 
-  · Heridos: 9 — cálculo propio
+  · Heridos: 11 — cálculo propio
 
   · Cuerpos hallados: 0 — sin causa oficial
 
@@ -105,28 +108,28 @@ Ventana de 161: CDMX, bar de la calle Tacuba, 1 muerto la mañana del 30 (SOLO P
 Tijuana, col. Libertad, mujer asesinada el domingo 29 a las 23:40 hora de BC (SOLO POR RESUMEN).
 FE DE ERRATAS — ARGOS 161: Gabriel Leyva (ARG-161-016): el herido murió en el hospital
 (Noroeste: «Muere en hospital hombre atacado a balazos en la colonia Gabriel Leyva, en
-Mazatlán»; el 28 a las 22:00 hora de Sinaloa, SOLO POR RESUMEN): saldo de 161, 8 → 9 muertos y 7
-→ 6 heridos (cálculo propio); la ficha pasa a homicidio 🟡 sin cambio de color · Texhuacán
-(ARG-161-014): la detención del exalcalde fue el domingo 29 a las 20:15 en Córdoba (ficha de la
-Fiscalía citada por Infobae 2026/11/30, SOLO POR RESUMEN); se publicó el 30; sin efecto en
-totales · Chihuahua, col. 3 de Mayo (ARG-161-015): el reporte de disparos fue el domingo 29
-hacia las 23:30 (SOLO POR RESUMEN); sin efecto · Peribán (ARG-161-005): una víctima identificada
-como presunto mando del Cártel de Los Reyes por fuentes gubernamentales citadas por La Jornada
-2026/11/30 (sin comunicado); el municipio, Peribán o Los Reyes, sigue contradicho.
-Seguimiento, fuera del semáforo: Culiacán, Montebello (ARG-160-009 y -012): orden de aprehensión
-por tentativa de homicidio contra policías cumplida al detenido herido del 27-nov, al salir del
-hospital (Línea Directa 2026-11-30) · Magdalena de Kino (ARG-144-001): condena por medios, sin
-comunicado (ver sentencias) · Zapopan, feminicidio de una influencer: audiencia de vinculación
-del detenido en Uruapan fijada para el 2-dic a las 15:30 (SOLO POR RESUMEN) · San Marcos,
-Mazatlán (ARG-161-017 y -018): ningún titular fija la hora; se mantienen en 161; los agentes
-realizaban diligencias de la Vicefiscalía Zona Sur (SOLO POR RESUMEN).
+Mazatlán»; ataque a las 21:00 y deceso a las 22:00 del 28, hora de Sinaloa, SOLO POR RESUMEN;
+Línea Directa 2026-11-29 reporta un pescador baleado muerto en la unidad médica, identidad con
+este caso no probada): saldo de 161, 8 → 9 muertos y 7 → 6 heridos (cálculo propio); la ficha
+pasa a homicidio 🟡 sin cambio de color · Texhuacán (ARG-161-014): se resuelve el día publicado
+como contradicho («dom 29 ~20:15 o lun 30»): domingo 29 a las 20:15 en Córdoba (un medio, SOLO
+POR RESUMEN); sin efecto en totales.
+Seguimiento, fuera del semáforo: Peribán (ARG-161-005): una víctima identificada como presunto
+mando del Cártel de Los Reyes por fuentes gubernamentales citadas por La Jornada 2026/11/30 (sin
+comunicado); municipio, Peribán o Los Reyes, contradicho · Culiacán, Montebello (ARG-160-009 y
+-012): orden de aprehensión por tentativa de homicidio contra policías cumplida al detenido
+herido del 27-nov, al salir del hospital (Línea Directa 2026-11-30) · Zapopan, feminicidio de
+una influencer: audiencia de vinculación del detenido en Uruapan fijada para el 2-dic a las
+15:30 (SOLO POR RESUMEN) · San Marcos, Mazatlán (ARG-161-017 y -018): ningún titular fija la
+hora («alrededor de las 13:30», SOLO POR RESUMEN, huso no determinado); se mantienen en 161; los
+agentes realizaban diligencias de la Vicefiscalía Zona Sur (SOLO POR RESUMEN).
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-01 · Hora: 08:11 (CDMX) · Corte: Matutino · ARGOS N.° 162 · USO INSTITUCIONAL
 
 ============================================================================
 
-## CRIMEN ORGANIZADO (I) — ALTO IMPACTO Y AGRESIÓN A AGENTES: SALAMANCA, LEÓN Y SIERRA DE TECPAN
+## CRIMEN ORGANIZADO (I) — ALTO IMPACTO: SALAMANCA, COREREPE Y SIERRA DE TECPAN · GUANAJUATO: LEÓN (DOS HECHOS)
 
 ### GUANAJUATO · SALAMANCA — ATAQUE ARMADO EN UN TALLER DE SAN JUAN DE LA PRESA: UN MUERTO Y CINCO HERIDOS, ENTRE ELLOS UNA MENOR [ROJO]
 
@@ -138,21 +141,21 @@ Presa, Salamanca (resumen)
 ── TRAZABILIDAD
 
 ARG-162-001 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 5 reg. · 0 abiertas · con fecha: AM
-(2026/11/30) · Parcialmente corroborado · reserva: hora por resumen · consulta LTA__ · detalle
-en el archivo de fuentes
+(2026/11/30) · Parcialmente corroborado · reserva: saldo contradicho: 5 o 2 heridos · consulta
+08:37 · detalle en el archivo de fuentes
 
-### GUANAJUATO · LEÓN — DOS EN MOTOCICLETA DISPARAN CONTRA DOS HOMBRES EN SAN JOSÉ DE CEMENTOS: UN MUERTO Y UN HERIDO [ROJO]
+### SINALOA · GUASAVE — ATAQUE ARMADO Y PERSECUCIÓN CERCA DE COREREPE: TRES MUERTOS [ROJO]
 
 ── HECHO
 
-LUGARCalle Historiadores, entre bulevar Francisco Villa y calle Alegría, col. San José de
-Cementos, León (resumen)
+LUGARCalle 300 y calle 11, Corerepe, Guasave (resumen); lugar contradicho
 
 ── TRAZABILIDAD
 
-ARG-162-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 2 reg. · 0 abiertas · con fecha: AM
-(2026/12/01) · Parcialmente corroborado · reserva: día y hora por resumen · consulta LTA__ ·
-detalle en el archivo de fuentes
+ARG-162-011 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha: Luz
+Noticias (2026-11-30) · Parcialmente corroborado · reserva: hora y saldo del agresor · ⚠
+apertura sin hora; cláusula de retiro: si es anterior a las 14:20 del 30, pasa a ARGOS 161 ·
+consulta 08:37 · detalle en el archivo de fuentes
 
 ### GUERRERO · TECPAN DE GALEANA — LANZAN EXPLOSIVOS DESDE DRONES CONTRA LA VIVIENDA DONDE PERNOCTABA UN SACERDOTE DEFENSOR [ROJO]
 
@@ -162,10 +165,23 @@ LUGARVivienda en la sierra de Tecpan de Galeana
 
 ── TRAZABILIDAD
 
-ARG-162-003 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 3 nac. · 3 reg. · 0 abiertas · con fecha: La
+ARG-162-003 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 4 reg. · 0 abiertas · con fecha: La
 Silla Rota (2026/11/30) · Proceso (2026/11/30) · Parcialmente corroborado · reserva: día del
 ataque por resumen · ⚠ cláusula de retiro: si es anterior a las 14:20 del 30, pasa a ARGOS 161 ·
-consulta LTA__ · detalle en el archivo de fuentes
+consulta 08:37 · detalle en el archivo de fuentes
+
+### GUANAJUATO · LEÓN — DOS EN MOTOCICLETA DISPARAN CONTRA DOS HOMBRES EN SAN JOSÉ DE CEMENTOS: UN MUERTO Y UN HERIDO [AMARILLO]
+
+── HECHO
+
+LUGARCalle Historiadores, entre bulevar Francisco Villa y calle Alegría, col. San José de
+Cementos, León (resumen)
+
+── TRAZABILIDAD
+
+ARG-162-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 2 reg. · 0 abiertas · con fecha: AM
+(2026/12/01) · Parcialmente corroborado · reserva: día y hora por resumen · consulta 08:37 ·
+detalle en el archivo de fuentes
 
 ### GUANAJUATO · LEÓN — AGREDEN A AGENTES MINISTERIALES DURANTE UNA DILIGENCIA EN VISTA HERMOSA; UN ADOLESCENTE HERIDO [AMARILLO]
 
@@ -176,16 +192,16 @@ LUGARCalle Burgos casi esquina Bilbao, col. Vista Hermosa, León (resumen)
 ── TRAZABILIDAD
 
 ARG-162-008 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha: AM
-(2026/11/30) · Parcialmente corroborado · reserva: hora junto a la apertura · ⚠ apertura sin
-hora; cláusula de retiro: si es anterior a las 14:20 del 30, pasa a ARGOS 161 · consulta LTA__ ·
-detalle en el archivo de fuentes
+(2026/11/30) · Parcialmente corroborado · reserva: hora no fijada; condición del adolescente · ⚠
+apertura sin hora; frontera de ventana; cláusula de retiro: si es anterior a las 14:20 del 30,
+pasa a ARGOS 161 · consulta 08:37 · detalle en el archivo de fuentes
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-01 · Hora: 08:11 (CDMX) · Corte: Matutino · ARGOS N.° 162 · USO INSTITUCIONAL
 
 ============================================================================
 
-## CRIMEN ORGANIZADO (II) — VIOLENCIA OPERATIVA Y ACCIONES INSTITUCIONALES: MAZATLÁN, CULIACÁN, ZIHUATANEJO, AZCAPOTZALCO, HUIXTLA E IGUALA
+## CRIMEN ORGANIZADO (II) — VIOLENCIA OPERATIVA Y ACCIONES INSTITUCIONALES: MAZATLÁN, CULIACÁN (DOS), ZIHUATANEJO, AZCAPOTZALCO, HUIXTLA E IGUALA
 
 ### SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UN ADOLESCENTE DE 17 AÑOS EN HOGAR DEL PESCADOR [AMARILLO]
 
@@ -198,7 +214,19 @@ LUGARCalle Isla de Venados y Mar Patrimonial, fracc. Hogar del Pescador, norte d
 
 ARG-162-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 6 reg. · 0 abiertas · con fecha: Luz
 Noticias (2026-11-30) · Línea Directa (2026-11-30) · Parcialmente corroborado · reserva:
-mecánica contradicha · consulta LTA__ · detalle en el archivo de fuentes
+mecánica y hora contradichas · consulta 08:37 · detalle en el archivo de fuentes
+
+### SINALOA · CULIACÁN — HIEREN A BALAZOS A DOS HOMBRES A BORDO DE UNA CAMIONETA EN HACIENDA DEL VALLE [AMARILLO]
+
+── HECHO
+
+LUGARFracc. Hacienda del Valle, Culiacán
+
+── TRAZABILIDAD
+
+ARG-162-012 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha: Luz
+Noticias (2026-12-01) · Los Noticieristas (2026/12/1) · Parcialmente corroborado · reserva: día
+y hora por resumen · consulta 08:37 · detalle en el archivo de fuentes
 
 ### SINALOA · CULIACÁN — EJECUTAN A UN CONDUCTOR DE PLATAFORMA EN LA COLONIA FRANCISCO VILLA [AMARILLO]
 
@@ -210,8 +238,9 @@ Francisco Villa, Culiacán (resumen)
 ── TRAZABILIDAD
 
 ARG-162-005 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha: Luz
-Noticias (2026-12-01) · Los Noticieristas (2026/12/1) · Parcialmente corroborado · reserva: hora
-no fijada · ⚠ frontera de ventana · consulta LTA__ · detalle en el archivo de fuentes
+Noticias (2026-12-01) · Los Noticieristas (2026/12/1) · Parcialmente corroborado · reserva: día
+del hecho, 30 o 1, no fijado · ⚠ frontera de ventana · consulta 08:37 · detalle en el archivo de
+fuentes
 
 ### GUERRERO · ZIHUATANEJO — ASESINAN A BALAZOS A UN HOMBRE DENTRO DE UN TALLER DE MOTOCICLETAS [AMARILLO]
 
@@ -223,21 +252,21 @@ Zihuatanejo (resumen)
 ── TRAZABILIDAD
 
 ARG-162-006 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 5 reg. · 0 abiertas · con fecha:
-ninguna · Parcialmente corroborado · reserva: día y hora por resumen · consulta LTA__ · detalle
+ninguna · Parcialmente corroborado · reserva: día y hora por resumen · consulta 08:37 · detalle
 en el archivo de fuentes
 
 ### CIUDAD DE MÉXICO · AZCAPOTZALCO — HIEREN DE BALA A UN HOMBRE EN UN INTENTO DE ASALTO; LA FISCALÍA ABRE CARPETA DE OFICIO [AMARILLO]
 
 ── HECHO
 
-LUGARCalzada Coltongo, col. Coltongo, Azcapotzalco (resumen)
+LUGARCalzada Coltongo o Calzada Vallejo (contradicho), col. Coltongo, Azcapotzalco (resumen)
 
 ── TRAZABILIDAD
 
 ARG-162-007 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 4 nac. · 0 reg. · 0 abiertas · con fecha: La
 Razón (2026/11/30) · La Jornada (2026/11/30) · Confirmado · reserva: hora por resumen · ⚠
 apertura sin hora; cláusula de retiro: si es anterior a las 14:20 del 30, pasa a ARGOS 161 ·
-consulta LTA__ · detalle en el archivo de fuentes
+consulta 08:37 · detalle en el archivo de fuentes
 
 ### CHIAPAS · HUIXTLA — ASEGURAN 400 KILOS DE COCAÍNA OCULTOS EN UN CARGAMENTO DE PLÁTANOS; UN DETENIDO [VERDE]
 
@@ -249,7 +278,7 @@ LUGARPunto de revisión de Huixtla, Aduana de Ciudad Hidalgo, Chiapas
 
 ARG-162-009 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 3 nac. · 1 reg. · 0 abiertas · con fecha:
 gob.mx/sspc (2026-11-30 15:14) · Infobae (2026/11/30) · Confirmado · reserva: día de la revisión
-no publicado · consulta LTA__ · detalle en el archivo de fuentes
+no publicado · consulta 08:37 · detalle en el archivo de fuentes
 
 ### GUERRERO · IGUALA — CUMPLEN ORDEN DE APREHENSIÓN CONTRA DOS HOMBRES POR EL HOMICIDIO DE UN CHOFER DEL TRANSPORTE PÚBLICO [VERDE]
 
@@ -261,7 +290,7 @@ LUGARCol. Las Américas II, Iguala
 
 ARG-162-010 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha:
 fiscaliaguerrero.gob.mx (2026/11/30 14:54) · Confirmado · reserva: día de la captura no
-publicado · consulta LTA__ · detalle en el archivo de fuentes
+publicado · consulta 08:37 · detalle en el archivo de fuentes
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-01 · Hora: 08:11 (CDMX) · Corte: Matutino · ARGOS N.° 162 · USO INSTITUCIONAL
@@ -305,10 +334,7 @@ sin comunicado operativo (1-dic 05:59, AICM) · Defensa: último comunicado del 
 Nacional: último comunicado del 25-nov.
 NO INTEGRADOS: Peribán y Buenavista, Mich., SSP Michoacán: 20 y 10 armas en dos comunicados del
 25 y 26-nov (por resumen; portal con error 500): anteriores a la ventana; posible cifra de
-ARG-158-013 · Ocozocoautla, Chis.: 5 largas, 2 cortas, 580 cartuchos (El Sol del Soconusco
-2026/11/29): día del aseguramiento no fijado · Guadalupe Victoria, Pue. (ARG-161-ARM-011): 10
-detenidos (boletín federal) frente a 17 en 8 cateos (FGE de Puebla, por medios): mismo
-operativo, no se suman.
+ARG-158-013 · Ocozocoautla y Guadalupe Victoria: ya consignados por ARGOS 161, sin novedad.
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-01 · Hora: 08:11 (CDMX) · Corte: Matutino · ARGOS N.° 162 · USO INSTITUCIONAL
@@ -337,7 +363,7 @@ publicada · nombre del sentenciado: no se reproduce.
 ## REPORTADAS POR MEDIOS O SIN COMUNICADO LEÍDO — NO SE INTEGRAN
 
   Entidad · Municipio | Caso | Pena publicada | Autoridad | Por qué NO se integra | Confianza
-  Tabasco · Villahermosa | Masacre del antro D'Bar (24-nov-2024): homicidio calificado en pandilla, 6 víctimas (El Universal: «Condenan a 121 años de prisión a implicado en masacre del antro DBAR en Tabasco») | 121 años 6 meses, por titular; reparación de 2,180,626 pesos, SOLO POR RESUMEN | Poder Judicial de Tabasco (citado por medios) | PENDIENTE DE CONFIRMACIÓN OFICIAL · ninguna ruta con fecha · publicación del 30 SOLO POR RESUMEN, hora no fijada · portal de la fiscalía sin respuesta | Bajo
+  Tabasco · Villahermosa | Masacre del antro D'Bar (24-nov-2024): homicidio calificado en pandilla, 6 víctimas (El Universal: «Condenan a 121 años de prisión a implicado en masacre del antro DBAR en Tabasco») | 121 años, por titular; 6 meses más, 60 años efectivos y reparación de 2,180,626 pesos, SOLO POR RESUMEN | Poder Judicial de Tabasco (citado por medios) | PENDIENTE DE CONFIRMACIÓN OFICIAL · Diario de Tabasco 2026/11/30 (publicación) · fallo del 28-nov SOLO POR RESUMEN · PENA COMPUESTA — REQUIERE REVISIÓN JURÍDICA · portal de la fiscalía sin respuesta | Bajo
   Ya consignadas por ARGOS 161, siguen sin comunicado leído: Magdalena de Kino, 25 años a cada uno de 2 (El Imparcial 2026/11/30; firmeza por medios) · General Terán, NL, 8 años, FGR (MVS 2026/11/30) · Chicoloapan, 35 años a 4 (El Portal de Chicoloapan 2026/11/30) y Metepec, 40 años (El Monitor del Estado de México 2026/11/30), FGJEM: ahora con ruta del 30, sin hora · Fuera de ventana: SLP, FGR, 4 años a 2 (Potosinoticias 2026/11/29) · Cajeme, FGR, 7 sentenciados, 14 años 6 meses y 17 años (El Heraldo de SLP 2026/11/29) · Campeche, 39 años (PorEsto 2026/11/26).
 
 ## INDICADOR DE COBERTURA
@@ -363,38 +389,40 @@ publicada · nombre del sentenciado: no se reproduce.
 
 ── VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL
 
-1. Alto impacto en Guanajuato y Guerrero: víctimas múltiples en Salamanca y León y explosivos
-desde drones en la sierra de Tecpan (ARG-162-001 a -003).
-2. Explosivos lanzados desde drones contra población civil y un defensor: el riesgo de mayor
-peso del corte, con el día del ataque solo por resumen (-003).
-3. Violencia operativa en Sinaloa, Guerrero, Ciudad de México y Guanajuato: homicidios únicos y
-agresiones con heridos (-004 a -008).
+1. Alto impacto en Guanajuato, Sinaloa y Guerrero (ARG-162-001, -011 y -003).
+2. El uso de explosivos lanzados desde drones contra población civil (-003) es el factor de
+riesgo de mayor peso del corte: repite en la sierra de la Costa Grande el patrón de
+ARG-126-REC-008 (sierra de Zihuatanejo, octubre).
+3. Violencia operativa en Sinaloa, Guanajuato, Guerrero y Ciudad de México: homicidios únicos y
+agresiones con heridos (-002, -004 a -008, -012).
 4. Respuesta institucional: aseguramiento aduanero de cocaína y orden de aprehensión por
 homicidio, ambos con comunicado leído (-009, -010); sin aseguramiento de armas con cifra de
 autoridad.
 5. TOTALES NO COMPARABLES SIN MÁS CON LOS DE OTRAS EDICIONES: VENTANA DE 17 H 51 MIN FRENTE A 45
-H 23 MIN DE ARGOS 161; DOS HECHOS DE APERTURA SIN HORA Y UNO CON EL DÍA SOLO POR RESUMEN, LOS
-TRES CON CLÁUSULA DE RETIRO. CÁLCULO PROPIO.
+H 23 MIN DE ARGOS 161; TRES HECHOS DE APERTURA SIN HORA Y UNO CON EL DÍA SOLO POR RESUMEN, LOS
+CUATRO CON CLÁUSULA DE RETIRO (DOS ROJOS); UNO DEL DÍA DE CIERRE SIN HORA. CÁLCULO PROPIO.
 
 ── CONCLUSIONES DE INTELIGENCIA CRIMINAL
 
 1. DRONES CON EXPLOSIVOS CONTRA COMUNIDADES SERRANAS DE GUERRERO (ARG-162-003): artefactos
-artesanales lanzados durante más de una hora contra una vivienda; el mismo día se denunció un
-ataque similar en El Rinconcito, Ajuchitlán; vínculo no acreditado. Línea: solicitar a la FGE
-Guerrero el registro de ataques con drones en la Sierra y Tierra Caliente.
-2. CORREDOR SALAMANCA–LEÓN: DOS ATAQUES CON VÍCTIMAS MÚLTIPLES EN UNA TARDE-NOCHE (ARG-162-001 y
--002): taller y vía pública, con 1 muerto en cada uno; vínculo no acreditado. Línea: vigilar la
-repetición de ataques contra grupos reunidos en negocios y banquetas de Guanajuato.
+artesanales lanzados durante más de una hora contra una vivienda donde pernoctaba un defensor;
+en El Rinconcito, Ajuchitlán, se denunció un ataque similar sin día fijado; vínculo no
+acreditado. Línea: solicitar a la FGE Guerrero el registro de ataques con drones en la Sierra y
+Tierra Caliente.
+2. TALLERES COMO ESCENARIO DE EJECUCIÓN (ARG-162-001 y -006): un taller mecánico en Salamanca y
+un taller de motocicletas en Zihuatanejo, atacados la tarde del lunes 30 con un muerto en cada
+uno; vínculo no acreditado. Línea: solicitar a las fiscalías de Guanajuato y Guerrero la
+relación de las víctimas con el negocio y su giro real.
 3. MENORES DE EDAD ENTRE LAS VÍCTIMAS (ARG-162-001, -004 y -008): una menor herida en Salamanca,
 un adolescente muerto en Mazatlán y otro herido en León. Línea: solicitar a las fiscalías la
 condición de cada menor: víctima ajena o participante.
 4. COCAÍNA EN CARGA PERECEDERA POR LA FRONTERA SUR (ARG-162-009): 400 kg ocultos entre plátanos
 en caja refrigerada, detectados con rayos X en Huixtla. Línea: vigilar el ingreso de carga
 refrigerada de origen centroamericano por los puntos de revisión de Chiapas.
-5. TRANSPORTE PÚBLICO Y DE PLATAFORMA COMO BLANCO (ARG-162-005 y -010): conductor de plataforma
-ejecutado en Culiacán y orden cumplida por el asesinato de un chofer en Iguala, ambos atacados
-desde vehículos en movimiento. Línea: solicitar a las fiscalías de Sinaloa y Guerrero si las
-víctimas recibían cobro de piso.
+5. BRECHA ENTRE EL DELITO Y LA RESPUESTA JUDICIAL (ARG-162-010 y ARG-162-SEN-001): orden de
+aprehensión cumplida 18 días después de un homicidio en Iguala; sentencia de 26 años en Oaxaca
+por hechos de junio de 2023. Línea: vigilar el tiempo entre hecho, captura y condena en los
+casos de alto impacto de este corte.
 
 ## INDICADORES OFICIALES
 
