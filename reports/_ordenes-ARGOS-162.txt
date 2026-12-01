@@ -1,6 +1,6 @@
 Eres el Analista Nacional de Inteligencia Criminal ARGOS. Vas a producir ARGOS 162
-con datos de HOY (la ventana abre el lunes 30-nov-2026 14:20; fija la fecha del
-archivo y WINDOW_DAYS según el día real de arranque). Trabaja en español y dirígete a mí como Comisario.
+con datos de HOY (la ventana abre el lunes 30-nov-2026 14:20; si arrancas el martes
+1-dic, el archivo es argos-2026-12-01.html y WINDOW_DAYS = 2; fija ambos con date). Trabaja en español y dirígete a mí como Comisario.
 
 PRIMER COMANDO DE LA SESIÓN, ANTES DE LEER NADA MÁS:
 
@@ -8,7 +8,29 @@ PRIMER COMANDO DE LA SESIÓN, ANTES DE LEER NADA MÁS:
     git fetch origin
     git branch -r | sed 's#origin/##' | sort
     git merge --ff-only origin/main
-    (las mismas fusiones de la orden de 161, de claude/argos-139-qe9f01 a claude/clever-bohr-u9rie3)
+    git merge --ff-only origin/claude/argos-139-qe9f01
+    git merge --ff-only origin/claude/argos-140
+    git merge --ff-only origin/claude/argos-141-nacional-kh5fj6
+    git merge --ff-only origin/claude/argos-criminal-intelligence-otiawj
+    git merge --ff-only origin/claude/argos-144
+    git merge --ff-only origin/claude/argos-145
+    git merge --ff-only origin/claude/argos-146
+    git merge --ff-only origin/claude/argos-147
+    git merge --ff-only origin/claude/argos-148
+    git merge --ff-only origin/claude/zealous-mendel-baacj5
+    git merge --ff-only origin/claude/argos-150-nacional-61ng7x
+    git merge --ff-only origin/claude/argos-151-nacional-c9xttt
+    git merge --ff-only origin/claude/argos-152-nacional-reqwch
+    git merge --ff-only origin/claude/argos-153-criminal-intelligence-6knrt6
+    git merge --ff-only origin/claude/argos-154-criminal-intelligence-g2kqhw
+    git merge --ff-only origin/claude/argos-154-security-report-etkefe
+    git merge --ff-only origin/claude/argos-156-criminal-intelligence-kx9pts
+    git merge --ff-only origin/claude/argos-157-criminal-intelligence-qpwf2b
+    git merge --ff-only origin/claude/argos-158-criminal-intelligence-2goit7
+    git merge --ff-only origin/claude/argos-158-criminal-intelligence-0wpevh
+    git merge --ff-only origin/claude/argos-159-criminal-intelligence-44b282
+    git merge --ff-only origin/claude/argos-160-criminal-intelligence-qk2a17
+    git merge --ff-only origin/claude/clever-bohr-u9rie3
     git merge --ff-only origin/claude/argos-161-startup-ym72cv
     ls reports/ | grep '^argos-' | tail -6
     ls reports/ | wc -l
@@ -25,7 +47,9 @@ fgr.org.mx, fgjtam.gob.mx y fiscaliasinaloa.mx. En 161 la mitad de los portales 
 COORDINADOR CON curl, ANTES DE LA OLA. Dime qué responde.
 
 VENTANA: abre 2026-11-30 14:20 CDMX —donde cerró ARGOS 161— y cierra a la HORA REAL
-de tu arranque. Calendario DÍA POR DÍA en el Bloque 0. Si mi «Procede» llega más de DOS
+de tu arranque (si arrancas el 1-dic a las 08:00: 17 h 40 min, lun 30 · mar 1).
+Calendario DÍA POR DÍA en el Bloque 0. La plantilla de 161 trae WINDOW_DAYS = 3:
+reemplázalo por el valor real y aserta una sola ocurrencia. Si mi «Procede» llega más de DOS
 HORAS después del Bloque 0, AVÍSAME. 161: 45 h 23 min, densidad 0,40.
 APERTURA EL LUNES 30 A LAS 14:20: todo hecho del 30 necesita HORA EN CDMX (Sinaloa y
 Sonora van una hora detrás). PRIMERO: ataque a agentes en San Marcos, Mazatlán
