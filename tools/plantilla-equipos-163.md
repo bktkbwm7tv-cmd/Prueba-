@@ -3,7 +3,7 @@
 Repositorio: /home/user/Prueba- (lee CLAUDE.md si dudas de una regla).
 
 ## Ventana
-- ABRE: **martes 1-dic-2026 08:11 CDMX** (donde cerró ARGOS 162). CIERRA: **hora real de arranque de la sesión de ARGOS 163** (o del «Procede») (el coordinador la escribe aquí al copiar la plantilla: ____).
+- ABRE: **martes 1-dic-2026 08:11 CDMX** (donde cerró ARGOS 162). CIERRA: **hora real de arranque de la sesión de ARGOS 163** (o del «Procede») (**jueves 3-dic-2026 06:28 CDMX**; ventana de 46 h 17 min. Calendario: mar 1 08:11–24:00 · mié 2 completo · jue 3 00:00–06:28).
 - Calendario: el coordinador lo escribe día por día; si la ventana toca dos o más fechas, **una fecha en la ruta por día** en las 4 búsquedas reservadas. Comprueba siempre el día de la semana que dice la fuente contra el calendario.
 - **ARGOS 162 (ventana 30-nov 14:20 → 1-dic 08:11) publicó 12 hechos** (`ARG-162-001` a `-012`: Salamanca, taller de San Juan de la Presa; León, San José de Cementos; Tecpan, drones con explosivos; Mazatlán, Hogar del Pescador; Culiacán, Francisco Villa; Zihuatanejo, taller de motos; Azcapotzalco, Coltongo; León, Vista Hermosa, ministeriales; Huixtla, 400 kg de cocaína; Iguala, 2 detenidos; Guasave, Corerepe; Culiacán, Hacienda del Valle) y **ninguna `-REC-`**. Un hecho del 1-dic antes de las 08:11 que 162 NO publicó es de la ventana de 162: `-REC-` **solo si es 🔴 y la hora la fija un titular**.
 - Todo hecho del 1-dic necesita HORA frente a las 08:11, **en hora CDMX** (Sinaloa, Sonora, Nayarit y BCS van una hora detrás; BC, dos). Nunca infieras la hora. «Esta mañana» en un resumen NO fecha un hecho.
