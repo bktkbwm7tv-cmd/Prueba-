@@ -76,7 +76,7 @@ E = [
   panel="<b>1 muerto</b> afuera de una tienda de conveniencia", inst=SB, nac="—", conf="★★★☆☆",
   campo="hora y edad solo por resumen; ninguna fuente institucional", I=0, N=0, R=4, A=0,
   fechadas=["Luz Noticias (2026-12-01)", "Línea Directa (2026-12-01)"], estatus="Parcialmente corroborado", arm=None,
-  desl="Distinto de ARG-163-006 (otra colonia, dentro de la tienda). La col. Benito Juárez de ARG-161-ARM-003 es de Salvador Alvarado. Identidad: no se reproduce."),
+  desl="Distinto de ARG-163-006 (otra colonia, dentro de la tienda). La col. Benito Juárez de ARG-161-ARM-003 es de Salvador Alvarado. ARG-160-006 (Benito Juárez, 27-nov, 1 muerto y 1 herida) y ARG-159-001 (cerrajería, 26-nov): otras fechas, calles y saldos. Identidad: no se reproduce."),
  dict(id="ARG-163-006", estado="MX-SIN", region="Noroeste", color="amarillo", impacto="mediano", fecha="2026-12-01", hora="tarde o noche (solo por resumen, contradicho)", mu=1, he=0, cu=0, hk=18,
   ent="Sinaloa", mun="Mazatlán (col. Gabriel Leyva, Ciudad Perdida)", dia="MAR 1-DIC, POR RUTA",
   fecha_txt="martes 1-dic, por ruta; tarde o noche, solo por resumen",
@@ -85,7 +85,7 @@ E = [
   panel="<b>1 muerto</b> dentro de una tienda", inst=SB, nac="—", conf="★★★☆☆",
   campo="hora solo por resumen; ninguna fuente institucional", I=0, N=0, R=3, A=0,
   fechadas=["Luz Noticias (2026-12-01)", "Los Noticieristas (2026/12/1)"], estatus="Parcialmente corroborado", arm=None,
-  desl="Gabriel Leyva en ARG-161-016: herido del 28-nov, otro hecho. Distinto de ARG-163-005 (Meganoticias: sin relación establecida). «El Rótulo» asesinado en una tienda del Centro (Línea Directa 2026-12-01): identidad con este hecho por resumen, no se cuenta aparte."),
+  desl="Gabriel Leyva en ARG-161-016: ataque del 28-nov en la calle, la víctima murió en el hospital (fe de erratas de 162): otro hecho. Distinto de ARG-163-005 (Meganoticias: sin relación establecida). «El Rótulo» asesinado en una tienda del Centro (Línea Directa 2026-12-01): identidad con este hecho por resumen, no se cuenta aparte."),
  dict(id="ARG-163-007", estado="MX-MEX", region="Centro", color="amarillo", impacto="mediano", fecha="2026-12-01", hora="~23:00 (solo por resumen)", mu=1, he=1, cu=0, hk=23,
   ent="Estado de México", mun="Ixtapaluca (bazar de San Buenaventura)", dia="MAR 1-DIC, NOCHE, POR RESUMEN; RUTA DEL 2",
   fecha_txt="martes 1-dic, ~23:00, solo por resumen; ruta del 2-dic",
@@ -198,9 +198,9 @@ E = [
  dict(id="ARG-163-019", estado="MX-GRO", region="Sureste", color="verde", impacto="pequeno", fecha="2026-12-02", hora="comunicado del 2-dic a las 20:49", mu=0, he=0, cu=0, hk=20,
   ent="Guerrero", mun="Iguala (col. Centro)", dia="MIÉ 2-DIC, COMUNICADO",
   fecha_txt="miércoles 2-dic, comunicado",
-  title="GUERRERO · IGUALA — TERCER DETENIDO POR EL HOMICIDIO DE UN CHOFER DEL TRANSPORTE PÚBLICO",
+  title="GUERRERO · IGUALA — TERCER DETENIDO POR EL HOMICIDIO DE UN CHOFER DEL TRANSPORTE PÚBLICO (CASO DE ARG-162-010)",
   hecho="Iguala · <code>COL. CENTRO</code> · miércoles 2-DIC (comunicado de la FGE Guerrero, 20:49, leído: «este 2 de diciembre») · orden de aprehensión cumplida por FGE, Defensa, GN y SSP Guerrero · <b>1 detenido: Alan «N»</b>, por homicidio calificado del chofer asesinado el 12-nov · suman 3 detenidos por el caso (comunicado)",
-  panel="<b>3.er detenido</b> por el homicidio de un chofer", inst="FGE Guerrero (comunicado leído)", nac="—", conf="★★★★☆",
+  panel="<b>3.er detenido</b> por el homicidio de un chofer (caso de ARG-162-010)", inst="FGE Guerrero (comunicado leído)", nac="—", conf="★★★★☆",
   campo="hora de la captura no publicada", I=1, N=0, R=0, A=0,
   fechadas=["fiscaliaguerrero.gob.mx (2026/12/02)"], estatus="Confirmado", arm=None,
   desl="Seguimiento de ARG-162-010 (2 detenidos, 30-nov): hecho nuevo, la captura del 2-dic. El comunicado ubica el homicidio en la col. Chapultepec; 162 publicó Las Américas II por el comunicado del 30: lugar contradicho entre comunicados."),
@@ -254,7 +254,7 @@ F = {
  "016": dict(tipo="detencion", lug="Puesto de atención ciudadana, carretera federal libre 15 Mazatlán–Culiacán, km 33+450", cuando="Comunicado mié 2-dic · 16:19 · día del hecho no publicado", vic="—", agr="<b>1 detenido</b>, conductor del tractocamión (comunicado)", modus="<b>26,000 l de precursor</b> para drogas sintéticas en bidones sin etiquetado, <b>declarados como solventes</b> (comunicado)", armas="—", aut="SSPC · Defensa · Marina · GN · FGR", rsv="día del hecho no publicado"),
  "017": dict(tipo="detencion", lug="Inmediaciones de Bucerías, Bahía de Banderas", cuando="Comunicado mié 2-dic · 14:45 · día de la captura no publicado", vic="—", agr="<b>1 detenido: Óscar «N», «Tagayas»</b>, tercer nivel de una estructura vinculada con «El Jardinero» (comunicado)", modus="<b>Dos órdenes de cateo</b>; inmueble asegurado; traslado aéreo a la Ciudad de México (comunicado)", armas="—", aut="Semar · FGR (AIC, FEMDO) · SSPC", rsv="día no publicado"),
  "018": dict(tipo="detencion", lug="Av. del Imán, Coyoacán (resumen)", cuando="Mié 2-dic · hora no fijada", vic="—", agr="<b>1 detenido: David «N», «El Pistache»</b>, presunto líder de «La Unión Tepito» (comunicado, titular)", modus="Captura (cuerpo del comunicado no leído)", armas="No leídas", aut="FGJCDMX", rsv="cuerpo del comunicado no leído"),
- "019": dict(tipo="detencion", lug="Col. Centro, Iguala", cuando="Mié 2-dic · comunicado 20:49", vic="Chofer del transporte público asesinado el 12-nov en la col. Chapultepec (comunicado)", agr="<b>1 detenido: Alan «N»</b>; suman 3 por el caso (comunicado)", modus="Tres hombres en <b>dos motocicletas</b> interceptan la unidad y disparan (comunicado)", armas="Arma de fuego", aut="FGE Guerrero · Defensa · GN · SSP Guerrero", rsv="lugar del homicidio contradicho"),
+ "019": dict(tipo="detencion", lug="Col. Centro, Iguala", cuando="Mié 2-dic · comunicado 20:49", vic="Chofer del transporte público asesinado el 12-nov en la col. Chapultepec (comunicado)", agr="<b>1 detenido: Alan «N»</b>; suman 3 por el caso (comunicado)", modus="Tres hombres en <b>dos motocicletas</b> interceptan la unidad y disparan (comunicado)", armas="Arma de fuego", aut="FGE Guerrero · Defensa · GN · SSP Guerrero", rsv="homicidio en col. Chapultepec (comunicado) o Las Américas II (ARG-162-010)"),
  "020": dict(tipo="detencion", lug="Calles de la 1.ª sección de la col. Centro, Juchitán", cuando="Boletín mié 2-dic · 11:41 · día de la detención no publicado", vic="—", agr="<b>1 detenido: «El Pollo», 22 años</b>, segunda línea de mando de «Los Cromos»; asignaba encomiendas a sicarios y extorsionadores (boletín)", modus="Recorridos e investigación de la AEI (boletín)", armas="<b>1 fusil AR-15 Colt sin matrícula</b> · <b>651 cartuchos 7.62 y 360 cartuchos 5.56</b> (boletín)", aut="FGE Oaxaca · SEMAR · DEFENSA · GN · Policía Estatal", rsv="día no publicado"),
  "021": dict(tipo="explosivo", lug="Entrada a la comunidad El Chique, Villanueva (comunicado)", cuando="Mar 1-dic · «un par de horas» después de las ~06:30 (comunicado); hora aproximada", vic="<b>1 persona lesionada</b>, fuera de peligro (comunicado; un párrafo dice «dos»)", agr="No identificados; <b>1 detenido</b> (ARG-163-022)", modus="<b>Artefacto explosivo detonado</b> a la entrada de la comunidad; segundo estallido del día en el municipio (comunicado)", armas="<b>Artefacto explosivo</b>; tipo y carga no publicados (peritajes de la FGJE)", aut="SSP Zacatecas · Mesa Estatal de Construcción de Paz · FGJE Zacatecas", rsv="hora aproximada; fuente única"),
  "022": dict(tipo="detencion", lug="Villanueva (comunicado)", cuando="Mar 1-dic · antes de las 16:51 (comunicado)", vic="—", agr="<b>1 detenido: Kevin Abel «N»</b>, identificado por cámaras de seguridad (comunicado)", modus="Captura tras revisar cámaras de la zona; búsqueda del resto de los responsables (comunicado)", armas="No publicadas", aut="Instituciones federales · Mesa Estatal de Construcción de Paz · SSP Zacatecas", rsv="fuente única"),
@@ -290,7 +290,7 @@ for r in R:
 # cortas, largas, sincat, especial, cartuchos, cargadores, granadas, aei, explosivos, detenidos
 BF1 = "gob.mx/sspc, «El Gabinete de Seguridad del Gobierno de México informa acciones relevantes del 1 de diciembre de 2026», publicado el 2-dic 09:31 (leído)"
 BF30 = "gob.mx/sspc, «…acciones relevantes del 30 de noviembre de 2026», publicado el 1-dic 09:11 (leído)"
-D1 = "mar 1-dic, boletín · hora no publicada"
+D1 = "mar 1-dic, boletín · hora no publicada · <code>APERTURA — SI ES ANTERIOR A LAS 08:11 DEL 1, PASA A ARGOS 162</code>"
 D30 = "30-nov, boletín · " + EAP
 def A(i, est, reg, ent, mun, c, corp, nota, fecha="2026-12-01", ftxt=D1, nd=None, ficha=None, fuentes=None, color="verde"):
     d = dict(id=f"ARG-163-ARM-{i:03d}", estado=est, region=reg, color=color, ent=ent, mun=mun, fecha=fecha, hora="no publicada", fecha_txt=ftxt,
@@ -321,13 +321,15 @@ ARM = [
  A(9, "MX-MIC", "Occidente", "Michoacán", "Arteaga (Linda Vista)", [0, 6, 0, 0, 1195, 38, 0, 0, 0, 0], "Ejército y GN (reconocimientos)",
    "fuente oficial única; «una ametralladora» contada en largas con las otras 5; 6 chalecos", fecha="2026-11-30", ftxt=D30, fuentes=[BF30]),
  A(10, "MX-SIN", "Noroeste", "Sinaloa", "Mazatlán (col. San Marcos)", [1, 0, 0, 0, 7, 0, 0, 0, 0, 1], "Marina",
-   "fuente oficial única; 1 vehículo; relación con ARG-161-017 (San Marcos) no acreditada", fecha="2026-11-30", ftxt=D30, fuentes=[BF30]),
+   "fuente oficial única; 1 vehículo · " + PD + ": coincide con ARG-161-018 (San Marcos, 30-nov, 1 detenida tras el ataque a agentes) en fecha, municipio, colonia y número de detenidos; corporación distinta (Marina frente a FGE)", fecha="2026-11-30", ftxt=D30, fuentes=[BF30]),
  A(11, "MX-VER", "Golfo", "Veracruz", "Mecatlán (col. Francisco I. Madero)", [0, 0, 0, 5, 0, 0, 0, 0, 0, 0], "Ejército, Marina, GN, Fiscalía y Policía Estatal (2 cateos)",
    "fuente oficial única; <b>5 morteros artesanales</b> en «especial»; el resumen del boletín añade «tres objetos explosivos» que el renglón estatal no repite: " + CND + ", no se integran; 4 kg de cristal y 245 kg de marihuana", fecha="2026-11-30", ftxt=D30, fuentes=[BF30]),
  A(12, "MX-OAX", "Sureste", "Oaxaca", "Santa María Colotepec (col. Marinero)", [1, 0, 0, 0, 0, 0, 0, 0, 0, 4], "FGE Oaxaca (AEI) y Fiscalía de Chiapas",
    "boletín 3,030 (1-dic 11:30, leído; fechado el 27-nov); pistola Glock 9 mm «abastecida con cartuchos»: " + CND + "; 4 detenidos por orden de Chiapas", fecha="2026-11-27", ftxt="27-nov, boletín · " + EAP, nd=[4],
    fuentes=["portal.fgeo.gob.mx, boletín 3,030, 1-dic 11:30 (leído)"]),
 ]
+for a in ARM:
+    if a["id"] == "ARG-163-ARM-010": a["integra"] = False
 # REPORTADO POR MEDIOS: cifras publicadas por medios y no leídas en fuente primaria. NUNCA se suman al total.
 MED = [
  ("ARG-163-011", "Nayarit", "Ahuacatlán", "4 detenidos · 9 vehículos · 8 armas", "Ejército, citado por ntv (2026/12/02); cifras por resumen; mismo operativo"),
@@ -354,14 +356,14 @@ RPH = f"{cnt['rojo'] / HORAS:.2f}".replace(".", ",")
 ENT_ROJO = sorted(set(e["estado"] for e in E if e["color"] == "rojo"))
 RREG = {g: sum(1 for e in E if e["color"] == "rojo" and e["region"] == g) for g in ("Noroeste", "Noreste", "Occidente", "Centro", "Golfo", "Sureste")}
 AREG = {}
-for a in ARM:
+for a in [a for a in ARM if a["integra"]]:
     g = AREG.setdefault(a["region"], [0, 0, 0, 0])
     g[0] += sum(a["c"][:3]); g[1] += a["c"][4]; g[2] += a["c"][5]; g[3] += a["c"][9]
-EAPN = sum(sum(a["c"][:3]) for a in ARM if "EVENTO ANTERIOR" in a["fecha_txt"])
+EAPN = sum(sum(a["c"][:3]) for a in ARM if a["integra"] and "EVENTO ANTERIOR" in a["fecha_txt"])
 DETV = sum(1 for e in E if e["color"] == "verde" and e["F"]["tipo"] in ("detencion", "rescate"))
-assert TOT == [10, 20, 0, 5, 5680, 141, 0, 0, 0, 16] and ARMAS == 30, (TOT, ND)
-assert EAPN == 16, EAPN
-assert AREG == {"Occidente": [12, 1257, 39, 4], "Noroeste": [6, 3343, 93, 1], "Golfo": [6, 10, 5, 2], "Sureste": [6, 1070, 4, 9]}, AREG
+assert TOT == [9, 20, 0, 5, 5673, 141, 0, 0, 0, 15] and ARMAS == 29, (TOT, ND)
+assert EAPN == 15, EAPN
+assert AREG == {"Occidente": [12, 1257, 39, 4], "Noroeste": [5, 3336, 93, 0], "Golfo": [6, 10, 5, 2], "Sureste": [6, 1070, 4, 9]}, AREG
 assert cnt == {"rojo": 5, "amarillo": 6, "verde": 11}, cnt
 assert cnt_rec == {"rojo": 1, "amarillo": 0, "verde": 0}, cnt_rec
 assert (MU, HE, CU) == (10, 5, 4), (MU, HE, CU)
@@ -562,7 +564,7 @@ ptiles = "\n".join([
 ])
 panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
     Ventana <b>1-dic 08:11 → 3-dic 06:28 CDMX</b> (<b>{DUR}</b>) · mar 1 (desde 08:11; 15 h 49) · mié 2 (24 h) · jue 3 (hasta 06:28; 6 h 28) · <b>{len(E)} hechos propios</b> en <b>{len(ENT)} entidades</b> ·
-    <b>densidad {DENS} hechos/hora</b> · por fecha asignada (verdes sin día publicado, por publicación): mar 1 <b>{DIA["2026-12-01"]}</b> · mié 2 <b>{DIA["2026-12-02"]}</b> · jue 3 <b>{DIA["2026-12-03"]}</b>; duración, densidad y reparto, <b>cálculo propio</b> · <b>ninguna recuperación de la ventana de ARGOS 162</b>
+    <b>densidad {DENS} hechos/hora</b> · por fecha asignada (verdes sin día publicado, por publicación): mar 1 <b>{DIA["2026-12-01"]}</b> · mié 2 <b>{DIA["2026-12-02"]}</b> · jue 3 <b>{DIA["2026-12-03"]}</b>; duración, densidad y reparto, <b>cálculo propio</b> · <b>1 recuperación de la ventana de ARGOS 162</b> (ARG-163-REC-001), fuera de los totales
   </p>
   <div class="table-wrap"><table class="exec">
     <thead><tr><th>Entidad · Municipio</th><th>Hecho</th><th>Nivel de riesgo</th><th>Fuente institucional</th><th>Fuente nacional</th><th>Confianza</th><th>ARG-ID</th></tr></thead>
@@ -582,8 +584,8 @@ panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
   <p class="muted-note" style="margin:6px 0 0 0;">
     <b>Detenidos</b>: suma de las fichas verdes (Ahuacatlán con la cifra desglosada del comunicado, 3) · <b>armas</b>: total de la página de armamento · <b>cuerpos</b>: sin causa de muerte informada por autoridad
     <br><code>BALANCES, NO SE INTEGRAN</code>: Sinaloa, noviembre, 164 homicidios y feminicidios según la FGE (Luz Noticias 2026-12-01, {RES}) · Nayarit, 31 vehículos calcinados, 7 dañados y 8 robados en 9 municipios según la fiscal estatal (Infobae 2026/12/03, {RES}).
-    <br><b>Vistos, fuera de totales</b>: <b>Culiacán, col. Esperanza</b>, motociclista perseguido y baleado (Luz Noticias 2026-12-01; saldo no fijado) · <b>Azcapotzalco, Clavería</b>, motociclista de 19 años muerto tras una riña vial la noche del 2 (El Heraldo de México 2026/12/3; fuente única) · <b>Campeche, col. Bellavista</b>, hombre asesinado afuera de un expendio, «primer ejecutado de diciembre» (Lainoticias; sin fecha en la ruta) · <b>Celaya</b>, «Dos ataques armados…», 3 muertos y 5 heridos (El Universal; sin fecha en la ruta) · <b>Guasave</b>: la camioneta con cuerpos calcinados frente a una primaria es del 21-nov (Luz Noticias 2026-11-21); la del 2-dic fue asegurada sin cuerpos (Los Noticieristas 2026/12/2) · <b>Tlaquepaque, Huerta de Peña</b>: casa de seguridad con restos hallada por Hasta Encontrarlos, publicada el 30-nov (La Razón y MVS 2026/11/30); ventana de 162 sin hora por titular, no se recupera · <b>Viesca, Salitrillo</b>: fosas en búsqueda desde octubre; última ruta fechada, 26-nov (23 fosas, Periódico de Saltillo); sin hallazgo fechado en la ventana.
-    <br><code>FE DE ERRATAS — ARGOS 162</code>: <b>Texhuacán (ARG-161-014)</b>: 162 dio por resuelto el día de la detención («domingo 29 a las 20:15», un medio); vuelve a <b>contradicho, 29 o 30-nov</b> (El Financiero 2026/11/30) y el detenido es identificado como <b>exalcalde de Tlaquilpa</b> (La Silla Rota 2026/12/1); sin efecto en totales.
+    <br><b>Vistos, fuera de totales</b>: <b>Culiacán, col. Esperanza</b>, motociclista perseguido y baleado (Luz Noticias 2026-12-01; saldo no fijado; otra colonia que ARG-162-005 y -012) · <b>Azcapotzalco, Clavería</b>, motociclista de 19 años muerto tras una riña vial la noche del 2 (El Heraldo de México 2026/12/3; fuente única) · <b>Campeche, col. Bellavista</b>, hombre asesinado afuera de un expendio, «primer ejecutado de diciembre» (Lainoticias; sin fecha en la ruta) · <b>Celaya</b>, «Dos ataques armados…», 3 muertos y 5 heridos (El Universal; sin fecha en la ruta) · <b>Guasave</b>: la camioneta con cuerpos calcinados frente a una primaria es del 21-nov (Luz Noticias 2026-11-21); la del 2-dic fue asegurada sin cuerpos (Los Noticieristas 2026/12/2) · <b>Tlaquepaque, Huerta de Peña</b>: casa de seguridad con restos hallada por Hasta Encontrarlos, publicada el 30-nov (La Razón y MVS 2026/11/30): ventana de 162 · <b>Viesca, Salitrillo</b>: fosas en búsqueda desde octubre; última ruta fechada, 26-nov (23 fosas, Periódico de Saltillo); sin hallazgo fechado en la ventana.
+    <br><code>FE DE ERRATAS — ARGOS 162</code>: <b>Texhuacán (ARG-161-014)</b>: 162 dio por resuelto el día de la detención («domingo 29 a las 20:15», un medio); vuelve a <b>contradicho, 29 o 30-nov</b> (El Financiero 2026/11/30) ; sin efecto en totales.
     <br><b>Seguimiento, fuera del semáforo</b>: <b>Salamanca (ARG-162-001)</b>: el saldo de 5 heridos queda sostenido por titulares posteriores (La Silla Rota 2026/12/1; Debate 20261201); el de 2 era el primer parte · <b>Corerepe (ARG-162-011)</b>: la SSC de Guasave y la GN niegan haber hallado cuerpos ({RES}): <code>EXISTENCIA CONTRADICHA</code>; se mantiene en 162 con su cláusula · <b>Francisco Villa (ARG-162-005)</b>: «noche del lunes 30» ({RES}): queda en 162 · <b>Tecpan (ARG-162-003)</b> y <b>Vista Hermosa (ARG-162-008)</b>: sin titular nuevo; condición del adolescente no informada · <b>Texhuacán</b>: 4 imputados el 1-dic, prisión preventiva oficiosa ({RES}); vinculación no confirmada · <b>Peribán (ARG-161-005)</b>: «El Maníaco», entre los dos cuerpos del 28-nov (El Heraldo de México 2026/12/2) · <b>Zapopan</b>: audiencia del 2-dic sin resultado indexado.
   </p>
 '''
@@ -703,12 +705,12 @@ sent = f'''  <div class="conteo">
       <tr><td><b>Fiscalías revisadas en sentencias</b></td><td><b>27 de 32</b>; lectura directa del portal: Oaxaca, Guerrero, Yucatán, CDMX y Coahuila</td></tr>
       <tr><td><b>Fiscalías con sentencia publicada en la ventana</b></td><td><b>1</b>: Oaxaca, boletín del 2-dic, <b>leído en el portal</b></td></tr>
       <tr><td><code>SIN ACTUALIZACIÓN CONSTATADA</code></td><td><b>4</b>: Guerrero, CDMX (listados leídos; ninguna sentencia en la ventana) · Coahuila (último boletín de agosto) · Yucatán (un titular de sentencia, caso homónimo)</td></tr>
-      <tr><td><code>SIN RESULTADO INDEXADO EN VENTANA</code></td><td><b>22</b>: BC, BCS, Chih, Sin · NL, Tamps, SLP, Zac · Jal, Nay, Col, Ags, Mich, Gto · Edomex, Pue, Qro, Mor · Ver, Tab · Chis, QRoo</td></tr>
+      <tr><td><code>SIN RESULTADO INDEXADO EN VENTANA</code></td><td><b>22</b>: BC, BCS (comunicado 1051 leído, publicación no fijada), Chih, Sin · NL, Tamps (FGJE-498 y Matamoros: candidatos sin comunicado leído), SLP, Zac · Jal, Nay, Col, Ags, Mich, Gto · Edomex, Pue, Qro, Mor · Ver, Tab · Chis, QRoo</td></tr>
       <tr><td><code>NO REVISADA</code> — sentencias</td><td><b>5</b>: Son (dominio sin páginas indexadas) · Dgo · Tlax, Hgo · Camp (<code>fgecam.campeche.gob.mx</code> sin respuesta)</td></tr>
       <tr><td><b>Páginas no disponibles · errores de acceso</b></td><td>Respuesta 200 por <code>curl</code>: <code>gob.mx</code> (SSPC, Semar, Defensa, GN), <code>fiscaliaguerrero.gob.mx</code>, <code>portal.fgeo.gob.mx</code>, <code>fge.yucatan.gob.mx</code>, <code>fgjcdmx.gob.mx</code>, <code>sitio.fgecoahuila.gob.mx</code>, <code>ssp.zacatecas.gob.mx</code>, <code>pgjebcs.gob.mx</code>, <code>fiscalia-aguascalientes.gob.mx</code>, <code>seguridad.slp.gob.mx</code>, <code>ssp.yucatan.gob.mx</code> · <b>sin respuesta</b>: <code>fgr.org.mx</code> (TLS), <code>fgjtam.gob.mx</code> y <code>fgecam.campeche.gob.mx</code> (proxy), <code>fiscaliasinaloa.mx</code> (403): <code>PORTAL NO DISPONIBLE</code></td></tr>
       <tr><td><b>Alto impacto y armamento</b></td><td><b>Alto impacto</b>: <b>consulta propia</b> en 30 entidades; solo consulta amplia en 2 —Col, Ags— · <b>armamento: 22 de 32 por dominio oficial</b> más los boletines federales · <code>NO REVISADA</code> por dominio (10): BC, Chih, Dgo · Jal, Col, Nay, Ags, Gto · Chis, QRoo</td></tr>
       <tr><td><b>Boletín federal</b></td><td>ver página de armamento</td></tr>
-      <tr><td><b>Techo de confianza del producto</b></td><td><b>★★★★☆</b>: documento oficial leído en 10 fichas, 12 renglones de armamento y 1 sentencia, sin dos medios nacionales y un regional en ninguna</td></tr>
+      <tr><td><b>Techo de confianza del producto</b></td><td><b>★★★★☆</b>: documento oficial leído en 11 fichas y en la recuperación (en -018 solo el listado), 11 renglones de armamento integrados y 1 sentencia, sin dos medios nacionales y un regional en ninguna</td></tr>
     </tbody>
   </table></div>
 '''
@@ -717,9 +719,9 @@ cierre = f'''  <div class="alerta contexto">
     <div class="flag">VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL</div>
     <p>
       <b>1.</b> <b>Alto impacto</b> en Nayarit, Chiapas, Guanajuato, Guerrero y Zacatecas (ARG-163-001 a -004 y -021).
-      <br><b>2.</b> <b>La respuesta armada contra autoridades en funciones</b> (-001 y -002) es el factor de riesgo de mayor peso del corte: intercepción de agentes ministeriales, bloqueos para impedir el despliegue y fuego contra un operativo con una baja estatal; en Villanueva, un artefacto explosivo junto a una patrulla (-021).
+      <br><b>2.</b> <b>Los ataques contra autoridades en funciones y el uso de explosivos</b> (-001, -002 y -021) pesan más que el número de víctimas: el grupo inicia la agresión, hay una baja de personal y hay artefactos en vía pública, tres agravantes de la escala ARGOS.
       <br><b>3.</b> <b>Violencia operativa</b> en Sinaloa, Estado de México y Veracruz: homicidios únicos (-005 a -010).
-      <br><b>4.</b> <b>Respuesta institucional</b>: capturas de mandos de célula en cuatro entidades, cocaína en altamar, huachicol, precursor y rescate de migrantes, con documento oficial leído en diez de once fichas (-011 a -020 y -022).
+      <br><b>4.</b> <b>Respuesta institucional</b>: capturas de mandos de célula en cuatro entidades, cocaína en altamar, huachicol, precursor y rescate de migrantes, con documento oficial leído en nueve de once fichas (-011 a -020 y -022).
       <br><b>5.</b> <code>TOTALES NO COMPARABLES SIN MÁS CON LOS DE OTRAS EDICIONES: VENTANA DE 46 H 17 MIN FRENTE A 17 H 51 MIN DE ARGOS 162; OCHO HECHOS DEL DÍA DE APERTURA SIN HORA FIJADA (TRES ROJOS) Y UN ROJO CON EL DÍA SOLO POR RESUMEN, LOS NUEVE CON CLÁUSULA DE RETIRO; TRES VERDES SIN DÍA DEL HECHO PUBLICADO. CÁLCULO PROPIO.</code>
     </p>
   </div>
@@ -730,7 +732,7 @@ cierre = f'''  <div class="alerta contexto">
       <b>1. BLOQUEOS COMO REACCIÓN A LA CAPTURA DE UN MANDO</b> (ARG-163-001 y -011): tras detener a «El Chino», vehículos incendiados en al menos cuatro municipios de Nayarit y narcomanta del CJNG en Tuxpan. Línea: <b>vigilar los corredores Tepic–Guadalajara y Tepic–Mazatlán en las 72 horas siguientes a cada captura en la entidad</b>.
       <br><b>2. FUEGO CONTRA OPERATIVOS EN COMUNIDADES INDÍGENAS DE LOS ALTOS</b> (ARG-163-002 y -012): disparos desde las montañas contra un despliegue de más de 800 elementos en Tzanembolom; el abatido sería el presunto autor del homicidio de un defensor en octubre (ARG-144-004). Línea: <b>solicitar a la FGE Chiapas el peritaje balístico y su cotejo con ese homicidio</b>.
       <br><b>3. EJECUCIÓN DE NÚCLEOS FAMILIARES COMPLETOS</b> (ARG-163-003 y -004): tres mujeres de tres generaciones asesinadas en su vivienda de Irapuato y una madre, su hijo y su pareja con tiro de gracia en La Montaña. Línea: <b>solicitar a las fiscalías de Guanajuato y Guerrero si las víctimas tenían denuncias o vínculos previos con un grupo criminal</b>.
-      <br><b>4. ARTEFACTOS EXPLOSIVOS EN ACCESOS DE VILLANUEVA, ZACATECAS</b> (ARG-163-021, -022 y -REC-001): un vehículo con explosivos a la entrada de la cabecera y, un par de horas después, un segundo estallido junto a una patrulla en El Chique; un detenido identificado por cámaras. Línea: <b>vigilar la carretera federal 54 y los accesos a las comunidades del municipio, y solicitar a la SSP Zacatecas los registros de cámaras de ambos puntos</b>.
+      <br><b>4. ARTEFACTOS EXPLOSIVOS EN ACCESOS DE VILLANUEVA, ZACATECAS</b> (ARG-163-021, -022 y -REC-001): dos puntos de acceso atacados con artefactos en una misma mañana, el segundo junto a una patrulla; la captura salió de cámaras de vigilancia. Línea: <b>vigilar los accesos a la cabecera y a las comunidades del municipio, y solicitar a la SSP Zacatecas los registros de cámaras de ambos puntos</b>.
       <br><b>5. INSUMOS DE LA CADENA CRIMINAL POR CARRETERA Y MAR</b> (ARG-163-016, -013 y -020): 26,000 litros de precursor declarados como solventes, cerca de 2.9 t de cocaína en altamar y 1,011 cartuchos de fusil de asalto con un mando de «Los Cromos». Línea: <b>solicitar a la FGR la empresa remitente y el destino del precursor, y el rastreo del lote de cartuchos de Juchitán</b>.
     </p>
   </div>
