@@ -213,6 +213,25 @@ E = [
   campo="día de la detención no publicado", I=1, N=0, R=2, A=0,
   fechadas=["portal.fgeo.gob.mx (2-dic)"], estatus="Confirmado", arm="ARG-163-ARM-006",
   desl="«Los Cromos» en ARG-156-015 y -016 (7 detenidos, 19 y 21-nov): otras capturas de la misma célula."),
+ # ======================= VILLANUEVA, ZACATECAS (añadidos tras la lectura del portal de la SSP de Zacatecas, 3-dic 06:55)
+ dict(id="ARG-163-021", estado="MX-ZAC", region="Noreste", color="rojo", impacto="grande", fecha="2026-12-01", hora="«un par de horas» después de las ~06:30 (comunicado); hora aproximada", mu=0, he=1, cu=0, hk=8,
+  ent="Zacatecas", mun="Villanueva (entrada a la comunidad El Chique)", dia="MAR 1-DIC, COMUNICADO; APERTURA",
+  fecha_txt="martes 1-dic, por comunicado; «un par de horas» después de las ~06:30: hora aproximada",
+  title="ZACATECAS · VILLANUEVA — ESTALLA UN ARTEFACTO EXPLOSIVO A LA ENTRADA DE EL CHIQUE: UN LESIONADO Y UNA PATRULLA DAÑADA",
+  hecho="Villanueva · <code>ENTRADA A LA COMUNIDAD EL CHIQUE</code> · martes 1-DIC (comunicado de la SSP de Zacatecas, 1-dic 16:51, leído) · «un par de horas» después del primer estallido de las ~06:30 (comunicado): hora aproximada · " + AP + " · " + RET + " · <b>1 artefacto explosivo detonado</b> (🔴 ataque con explosivos) · <b>1 persona lesionada, fuera de peligro</b> (comunicado; un párrafo dice «dos persona») · daños a una <b>patrulla de la Policía Vial Preventiva</b> y a una vagoneta · 1 detenido (ARG-163-022)",
+  panel="<b>Artefacto explosivo</b> detonado: 1 lesionado, patrulla dañada", inst="SSP Zacatecas (comunicado leído)", nac="—", conf="★★☆☆☆",
+  campo="una sola fuente; hora aproximada", I=1, N=0, R=0, A=1,
+  fechadas=["ssp.zacatecas.gob.mx (1-dic 16:51)"], estatus="Pendiente de corroboración", arm=None,
+  desl="<code>FUENTE ÚNICA</code> institucional. Villanueva figura por la agresión a la FRIZ del 27-nov (ventana de 160): otro hecho. El primer estallido del 1-dic (~06:30, cabecera) es de la ventana de 162: ARG-163-REC-001. Madison Intelligence (2-dic, abierta, NO OFICIAL) lo llama «cuarto coche bomba de 2026»: no se integra."),
+ dict(id="ARG-163-022", estado="MX-ZAC", region="Noreste", color="verde", impacto="pequeno", fecha="2026-12-01", hora="antes de las 16:51 (comunicado)", mu=0, he=0, cu=0, hk=16,
+  ent="Zacatecas", mun="Villanueva", dia="MAR 1-DIC, COMUNICADO",
+  fecha_txt="martes 1-dic, por comunicado de las 16:51",
+  title="ZACATECAS · VILLANUEVA — DETIENEN A UN PROBABLE RESPONSABLE DE LAS DOS DETONACIONES, IDENTIFICADO POR CÁMARAS",
+  hecho="Villanueva · martes 1-DIC (comunicado de la SSP de Zacatecas, 16:51, leído) · instituciones federales y Mesa Estatal de Construcción de Paz · <b>1 detenido: Kevin Abel «N»</b>, identificado por cámaras de seguridad · despliegue para localizar al resto de los responsables · FGJE Zacatecas integra las carpetas · " + NOD.replace("ningún detenido publicado", "armas no publicadas"),
+  panel="<b>Kevin Abel «N» detenido</b> por las detonaciones", inst="SSP Zacatecas (comunicado leído)", nac="—", conf="★★☆☆☆",
+  campo="una sola fuente", I=1, N=0, R=0, A=0,
+  fechadas=["ssp.zacatecas.gob.mx (1-dic 16:51)"], estatus="Pendiente de corroboración", arm=None,
+  desl="<code>FUENTE ÚNICA</code> institucional. Delito y captura en la misma ventana: dos fichas (ARG-163-021 y esta). Sin ficha previa de este detenido."),
 ]
 
 # ---------------------------------------------------------------- CAMPOS CRIMINOLÓGICOS (lo que lee el mando)
@@ -237,6 +256,9 @@ F = {
  "018": dict(tipo="detencion", lug="Av. del Imán, Coyoacán (resumen)", cuando="Mié 2-dic · hora no fijada", vic="—", agr="<b>1 detenido: David «N», «El Pistache»</b>, presunto líder de «La Unión Tepito» (comunicado, titular)", modus="Captura (cuerpo del comunicado no leído)", armas="No leídas", aut="FGJCDMX", rsv="cuerpo del comunicado no leído"),
  "019": dict(tipo="detencion", lug="Col. Centro, Iguala", cuando="Mié 2-dic · comunicado 20:49", vic="Chofer del transporte público asesinado el 12-nov en la col. Chapultepec (comunicado)", agr="<b>1 detenido: Alan «N»</b>; suman 3 por el caso (comunicado)", modus="Tres hombres en <b>dos motocicletas</b> interceptan la unidad y disparan (comunicado)", armas="Arma de fuego", aut="FGE Guerrero · Defensa · GN · SSP Guerrero", rsv="lugar del homicidio contradicho"),
  "020": dict(tipo="detencion", lug="Calles de la 1.ª sección de la col. Centro, Juchitán", cuando="Boletín mié 2-dic · 11:41 · día de la detención no publicado", vic="—", agr="<b>1 detenido: «El Pollo», 22 años</b>, segunda línea de mando de «Los Cromos»; asignaba encomiendas a sicarios y extorsionadores (boletín)", modus="Recorridos e investigación de la AEI (boletín)", armas="<b>1 fusil AR-15 Colt sin matrícula</b> · <b>651 cartuchos 7.62 y 360 cartuchos 5.56</b> (boletín)", aut="FGE Oaxaca · SEMAR · DEFENSA · GN · Policía Estatal", rsv="día no publicado"),
+ "021": dict(tipo="explosivo", lug="Entrada a la comunidad El Chique, Villanueva (comunicado)", cuando="Mar 1-dic · «un par de horas» después de las ~06:30 (comunicado); hora aproximada", vic="<b>1 persona lesionada</b>, fuera de peligro (comunicado; un párrafo dice «dos»)", agr="No identificados; <b>1 detenido</b> (ARG-163-022)", modus="<b>Artefacto explosivo detonado</b> a la entrada de la comunidad; segundo estallido del día en el municipio (comunicado)", armas="<b>Artefacto explosivo</b>; tipo y carga no publicados (peritajes de la FGJE)", aut="SSP Zacatecas · Mesa Estatal de Construcción de Paz · FGJE Zacatecas", rsv="hora aproximada; fuente única"),
+ "022": dict(tipo="detencion", lug="Villanueva (comunicado)", cuando="Mar 1-dic · antes de las 16:51 (comunicado)", vic="—", agr="<b>1 detenido: Kevin Abel «N»</b>, identificado por cámaras de seguridad (comunicado)", modus="Captura tras revisar cámaras de la zona; búsqueda del resto de los responsables (comunicado)", armas="No publicadas", aut="Instituciones federales · Mesa Estatal de Construcción de Paz · SSP Zacatecas", rsv="fuente única"),
+ "REC-001": dict(tipo="explosivo", lug="Entrada a la cabecera municipal de Villanueva (comunicado)", cuando="Mar 1-dic · <b>~06:30</b> (comunicado) · ventana de ARGOS 162", vic="Sin lesionados informados en este punto; <b>varios inmuebles dañados</b> (comunicado)", agr="No identificados; 1 detenido por los dos hechos (ARG-163-022)", modus="<b>Artefactos explosivos colocados en un vehículo gris</b> (comunicado): coche bomba", armas="<b>Artefactos explosivos</b>; tipo no publicado", aut="SSP Zacatecas · FGJE Zacatecas", rsv="fuente única"),
 }
 for x in E:
     x["F"] = F[x["id"][-3:]]
@@ -248,7 +270,19 @@ NSEN = len(SEN); NPERS = sum(x["n"] for x in SEN)
 assert (NSEN, NPERS) == (1, 3)
 
 # ---------------------------------------------------------------- RECUPERACIONES (fuera de todos los totales)
-R = []
+R = [
+ dict(id="ARG-163-REC-001", estado="MX-ZAC", region="Noreste", fecha="2026-12-01", hora="~06:30 (comunicado)", orig="ARGOS 162", col_orig="rojo", mu=0, he=0, cu=0,
+  ent="Zacatecas", mun="Villanueva (entrada a la cabecera)", dia="MAR 1-DIC, ~06:30, COMUNICADO",
+  fecha_txt="martes 1-dic, ~06:30, por comunicado: ventana de ARGOS 162",
+  title="ZACATECAS · VILLANUEVA — ESTALLAN ARTEFACTOS EXPLOSIVOS COLOCADOS EN UN VEHÍCULO A LA ENTRADA DE LA CABECERA: INMUEBLES DAÑADOS",
+  hecho="<code>VENTANA DE ORIGEN: ARGOS 162</code> (~06:30 del 1, por comunicado; ARGOS 162 cerró a las 08:11 del 1 sin este hecho) · Villanueva · <code>ENTRADA A LA CABECERA MUNICIPAL</code> · <b>artefactos explosivos colocados en un vehículo gris</b> (comunicado de la SSP de Zacatecas, 1-dic 16:51, leído) (🔴 ataque con explosivos) · <b>varios inmuebles dañados</b>: fracturas, puertas y ventanas rotas · 1 detenido por los dos hechos (ARG-163-022) · no entra en los totales de este corte",
+  panel="<b>Vehículo con explosivos</b>: inmuebles dañados", inst="SSP Zacatecas (comunicado leído)", nac="—",
+  conf="★★☆☆☆", campo="una sola fuente", I=1, N=0, R=0, A=1,
+  fechadas=["ssp.zacatecas.gob.mx (1-dic 16:51)"], estatus="Pendiente de corroboración",
+  desl="<code>FUENTE ÚNICA</code> institucional. No figura en ARGOS 162. Segundo estallido del mismo día: ARG-163-021."),
+]
+for r in R:
+    r["F"] = F["REC-001"] if r["id"].endswith("REC-001") else None
 for r in R:
     r["color"] = "rec"; r["impacto"] = "grande" if r["col_orig"] == "rojo" else "mediano"
 
@@ -328,13 +362,13 @@ DETV = sum(1 for e in E if e["color"] == "verde" and e["F"]["tipo"] in ("detenci
 assert TOT == [10, 20, 0, 5, 5680, 141, 0, 0, 0, 16] and ARMAS == 30, (TOT, ND)
 assert EAPN == 16, EAPN
 assert AREG == {"Occidente": [12, 1257, 39, 4], "Noroeste": [6, 3343, 93, 1], "Golfo": [6, 10, 5, 2], "Sureste": [6, 1070, 4, 9]}, AREG
-assert cnt == {"rojo": 4, "amarillo": 6, "verde": 10}, cnt
-assert cnt_rec == {"rojo": 0, "amarillo": 0, "verde": 0}, cnt_rec
-assert (MU, HE, CU) == (10, 4, 4), (MU, HE, CU)
-assert DENS == "0,43" and RPH == "0,09", (DENS, RPH)
-assert (NAP, NFR, NRET) == (7, 0, 8), (NAP, NFR, NRET)
-assert len(ENT) == 12 and len(ENT_ROJO) == 4, (ENT, ENT_ROJO)
-assert RREG == {"Noroeste": 0, "Noreste": 0, "Occidente": 2, "Centro": 0, "Golfo": 0, "Sureste": 2}, RREG
+assert cnt == {"rojo": 5, "amarillo": 6, "verde": 11}, cnt
+assert cnt_rec == {"rojo": 1, "amarillo": 0, "verde": 0}, cnt_rec
+assert (MU, HE, CU) == (10, 5, 4), (MU, HE, CU)
+assert DENS == "0,48" and RPH == "0,11", (DENS, RPH)
+assert (NAP, NFR, NRET) == (8, 0, 9), (NAP, NFR, NRET)
+assert len(ENT) == 13 and len(ENT_ROJO) == 5, (ENT, ENT_ROJO)
+assert RREG == {"Noroeste": 0, "Noreste": 1, "Occidente": 2, "Centro": 0, "Golfo": 0, "Sureste": 2}, RREG
 assert sorted(e["id"] for e in E) == [f"ARG-163-{i+1:03d}" for i in range(len(E))]
 
 for x in E:
@@ -361,6 +395,7 @@ _P = {
  "agresion": '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',
  "detencion": '<circle cx="8" cy="12" r="3.5"/><circle cx="16" cy="12" r="3.5"/><path d="M11.5 12h1"/>',
  "rescate": '<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
+ "explosivo": '<path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M5 19l3-3M16 8l3-3"/><circle cx="12" cy="12" r="3"/>',
  "hechos": '<path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/>',
  "muertos": '<path d="M12 3v18M7 8h10"/>',
  "heridos": '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',
@@ -372,7 +407,7 @@ _P = {
 }
 def svg(k, w=14):
     return f'<svg class="ico" width="{w}" height="{w}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;flex:none;">{_P[k]}</svg>'
-TIPO_TXT = {"homicidio": "Homicidio", "autoridad": "Agresión a autoridad", "hallazgo": "Hallazgo de cuerpos", "agresion": "Agresión armada", "detencion": "Detención", "rescate": "Localización de víctimas"}
+TIPO_TXT = {"homicidio": "Homicidio", "autoridad": "Agresión a autoridad", "hallazgo": "Hallazgo de cuerpos", "agresion": "Agresión armada", "detencion": "Detención", "rescate": "Localización de víctimas", "explosivo": "Ataque con explosivos"}
 CAMPOS = [("lug", "LUGAR"), ("cuando", "CUÁNDO"), ("vic", "VÍCTIMAS"), ("agr", "AGRESORES"), ("modus", "MODUS"), ("armas", "ARMAS"), ("aut", "AUTORIDAD")]
 
 def ficha(e, rec=False):
@@ -493,7 +528,7 @@ port = f'''<section class="page">
       <br><b>2. SOLICITE A LA FISCALÍA DE CHIAPAS EL PARTE DE LA AGRESIÓN EN TZANEMBOLOM, EL ESTADO DE LOS DOS POLICÍAS HERIDOS Y LA SITUACIÓN JURÍDICA DE LOS CINCO DETENIDOS</b> (ARG-163-002 Y -012).
       <br><b>3. SOLICITE A LA FISCALÍA DE GUANAJUATO EL INFORME BALÍSTICO DEL ATAQUE DE SAN MIGUEL EL BRETE Y SU COTEJO CON LOS DEMÁS ATAQUES ARMADOS DE IRAPUATO</b> (ARG-163-003).
       <br><b>4. SOLICITE A LA FISCALÍA DE GUERRERO EL DÍA Y LA HORA OFICIALES DEL HALLAZGO DE CUALÁC Y LA IDENTIFICACIÓN DE LA TERCERA VÍCTIMA</b> (ARG-163-004).
-      <br><b>5. SOLICITE A LA FGR EL ORIGEN Y EL DESTINO DEL PRECURSOR ASEGURADO EN MAZATLÁN Y DE LA COCAÍNA ASEGURADA FRENTE A LÁZARO CÁRDENAS</b> (ARG-163-016 Y -013).
+      <br><b>5. SOLICITE A LA FISCALÍA DE ZACATECAS EL PERITAJE DE LOS ARTEFACTOS DE VILLANUEVA Y EL CHIQUE —TIPO, CARGA E INICIACIÓN— Y LA HORA DE CADA ESTALLIDO</b> (ARG-163-021 Y -REC-001).
     </p>
   </div>
 
@@ -501,12 +536,13 @@ port = f'''<section class="page">
 '''
 
 ORD = {"rojo": 0, "amarillo": 1, "verde": 2}
+rows_rec = "\n".join(prow(r, True) for r in R)
 rows_own = "\n".join(prow(e) for e in sorted(E, key=lambda x: (ORD[x["color"]], [-ord(ch) for ch in x["fecha"]], -x["hk"])))
 DIA = {d: sum(1 for e in E if e["fecha"] == d) for d in ("2026-12-01", "2026-12-02", "2026-12-03")}
-assert DIA == {"2026-12-01": 12, "2026-12-02": 8, "2026-12-03": 0}, DIA
-DETF = {"011": 3, "012": 5, "014": 12, "015": 2, "016": 1, "017": 1, "018": 1, "019": 1, "020": 1}
+assert DIA == {"2026-12-01": 14, "2026-12-02": 8, "2026-12-03": 0}, DIA
+DETF = {"011": 3, "012": 5, "014": 12, "015": 2, "016": 1, "017": 1, "018": 1, "019": 1, "020": 1, "022": 1}
 NDETF = sum(DETF.values())
-assert NDETF == 27 and all({e["id"]: e for e in E}[f"ARG-163-{k}"]["color"] == "verde" for k in DETF)
+assert NDETF == 28 and all({e["id"]: e for e in E}[f"ARG-163-{k}"]["color"] == "verde" for k in DETF)
 def ptile(k, lbl, num, sub=""):
     cero = " cero" if num in (0, "0", "n/d") else ""
     return f'    <div class="tile{cero}">{svg(k, 22)}<span class="lbl">{lbl}</span><span class="num">{num}</span><span class="sub">{sub}</span></div>'
@@ -532,6 +568,7 @@ panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
     <thead><tr><th>Entidad · Municipio</th><th>Hecho</th><th>Nivel de riesgo</th><th>Fuente institucional</th><th>Fuente nacional</th><th>Confianza</th><th>ARG-ID</th></tr></thead>
     <tbody>
 {rows_own}
+{rows_rec}
     </tbody>
   </table></div>
 
@@ -552,9 +589,10 @@ panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
 '''
 
 byid = {e["id"]: e for e in E}
-co1 = "\n".join(ficha(byid[f"ARG-163-{i:03d}"]) for i in (1, 11, 2, 12, 3, 4))
+co1 = "\n".join(ficha(byid[f"ARG-163-{i:03d}"]) for i in (1, 11, 2, 12, 3, 4, 21, 22)) + "\n" + "\n".join(ficha(r, True) for r in R)
 co2 = "\n".join(ficha(byid[f"ARG-163-{i:03d}"]) for i in (5, 6, 8, 7, 9, 10, 13, 14, 15, 16, 17, 18, 19, 20))
 assert sorted(re.findall(r'id="(ARG-163-0\d\d)"', co1 + co2)) == sorted(byid)
+assert re.findall(r'id="(ARG-163-REC-\d\d\d)"', co1) == [r["id"] for r in R]
 
 ico = re.findall(r'<div class="tile[^"]*"><svg class="ico ico-lg"[^>]*>.*?</svg>', tpl)
 icos = [re.search(r'<svg.*</svg>', x).group(0) for x in ico]
@@ -678,11 +716,11 @@ sent = f'''  <div class="conteo">
 cierre = f'''  <div class="alerta contexto">
     <div class="flag">VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL</div>
     <p>
-      <b>1.</b> <b>Alto impacto</b> en Nayarit, Chiapas, Guanajuato y Guerrero (ARG-163-001 a -004).
-      <br><b>2.</b> <b>La respuesta armada contra autoridades en funciones</b> (-001 y -002) es el factor de riesgo de mayor peso del corte: intercepción de agentes ministeriales, bloqueos para impedir el despliegue y fuego contra un operativo con una baja estatal.
+      <b>1.</b> <b>Alto impacto</b> en Nayarit, Chiapas, Guanajuato, Guerrero y Zacatecas (ARG-163-001 a -004 y -021).
+      <br><b>2.</b> <b>La respuesta armada contra autoridades en funciones</b> (-001 y -002) es el factor de riesgo de mayor peso del corte: intercepción de agentes ministeriales, bloqueos para impedir el despliegue y fuego contra un operativo con una baja estatal; en Villanueva, un artefacto explosivo junto a una patrulla (-021).
       <br><b>3.</b> <b>Violencia operativa</b> en Sinaloa, Estado de México y Veracruz: homicidios únicos (-005 a -010).
-      <br><b>4.</b> <b>Respuesta institucional</b>: capturas de mandos de célula en cuatro entidades, cocaína en altamar, huachicol, precursor y rescate de migrantes, con documento oficial leído en nueve de diez fichas (-011 a -020).
-      <br><b>5.</b> <code>TOTALES NO COMPARABLES SIN MÁS CON LOS DE OTRAS EDICIONES: VENTANA DE 46 H 17 MIN FRENTE A 17 H 51 MIN DE ARGOS 162; SIETE HECHOS DEL DÍA DE APERTURA SIN HORA (DOS ROJOS) Y UN ROJO CON EL DÍA SOLO POR RESUMEN, LOS OCHO CON CLÁUSULA DE RETIRO; TRES VERDES SIN DÍA DEL HECHO PUBLICADO. CÁLCULO PROPIO.</code>
+      <br><b>4.</b> <b>Respuesta institucional</b>: capturas de mandos de célula en cuatro entidades, cocaína en altamar, huachicol, precursor y rescate de migrantes, con documento oficial leído en diez de once fichas (-011 a -020 y -022).
+      <br><b>5.</b> <code>TOTALES NO COMPARABLES SIN MÁS CON LOS DE OTRAS EDICIONES: VENTANA DE 46 H 17 MIN FRENTE A 17 H 51 MIN DE ARGOS 162; OCHO HECHOS DEL DÍA DE APERTURA SIN HORA FIJADA (TRES ROJOS) Y UN ROJO CON EL DÍA SOLO POR RESUMEN, LOS NUEVE CON CLÁUSULA DE RETIRO; TRES VERDES SIN DÍA DEL HECHO PUBLICADO. CÁLCULO PROPIO.</code>
     </p>
   </div>
 
@@ -692,7 +730,7 @@ cierre = f'''  <div class="alerta contexto">
       <b>1. BLOQUEOS COMO REACCIÓN A LA CAPTURA DE UN MANDO</b> (ARG-163-001 y -011): tras detener a «El Chino», vehículos incendiados en al menos cuatro municipios de Nayarit y narcomanta del CJNG en Tuxpan. Línea: <b>vigilar los corredores Tepic–Guadalajara y Tepic–Mazatlán en las 72 horas siguientes a cada captura en la entidad</b>.
       <br><b>2. FUEGO CONTRA OPERATIVOS EN COMUNIDADES INDÍGENAS DE LOS ALTOS</b> (ARG-163-002 y -012): disparos desde las montañas contra un despliegue de más de 800 elementos en Tzanembolom; el abatido sería el presunto autor del homicidio de un defensor en octubre (ARG-144-004). Línea: <b>solicitar a la FGE Chiapas el peritaje balístico y su cotejo con ese homicidio</b>.
       <br><b>3. EJECUCIÓN DE NÚCLEOS FAMILIARES COMPLETOS</b> (ARG-163-003 y -004): tres mujeres de tres generaciones asesinadas en su vivienda de Irapuato y una madre, su hijo y su pareja con tiro de gracia en La Montaña. Línea: <b>solicitar a las fiscalías de Guanajuato y Guerrero si las víctimas tenían denuncias o vínculos previos con un grupo criminal</b>.
-      <br><b>4. EJECUCIONES EN TIENDAS DE CONVENIENCIA DE MAZATLÁN A PLENA LUZ</b> (ARG-163-005 y -006): dos el mismo martes, una frente a oficinas de la Fiscalía y del Registro Civil. Línea: <b>solicitar a la FGE Sinaloa el cotejo balístico entre ambas y con los homicidios de la zona centro de noviembre</b>.
+      <br><b>4. ARTEFACTOS EXPLOSIVOS EN ACCESOS DE VILLANUEVA, ZACATECAS</b> (ARG-163-021, -022 y -REC-001): un vehículo con explosivos a la entrada de la cabecera y, un par de horas después, un segundo estallido junto a una patrulla en El Chique; un detenido identificado por cámaras. Línea: <b>vigilar la carretera federal 54 y los accesos a las comunidades del municipio, y solicitar a la SSP Zacatecas los registros de cámaras de ambos puntos</b>.
       <br><b>5. INSUMOS DE LA CADENA CRIMINAL POR CARRETERA Y MAR</b> (ARG-163-016, -013 y -020): 26,000 litros de precursor declarados como solventes, cerca de 2.9 t de cocaína en altamar y 1,011 cartuchos de fusil de asalto con un mando de «Los Cromos». Línea: <b>solicitar a la FGR la empresa remitente y el destino del precursor, y el rastreo del lote de cartuchos de Juchitán</b>.
     </p>
   </div>
@@ -709,7 +747,7 @@ arm2 = arm2.replace("__FED17__", FED17)
 
 body = (port
  + page("PANORAMA DEL CORTE — ÍNDICE EJECUTIVO POR ENTIDAD", panorama_body)
- + page("CRIMEN ORGANIZADO (I) — ALTO IMPACTO: AHUACATLÁN, CHENALHÓ, IRAPUATO Y CUALÁC", co1)
+ + page("CRIMEN ORGANIZADO (I) — ALTO IMPACTO: AHUACATLÁN, CHENALHÓ, IRAPUATO, CUALÁC Y VILLANUEVA · RECUPERACIÓN DE LA VENTANA DE 162", co1)
  + page("CRIMEN ORGANIZADO (II) — VIOLENCIA OPERATIVA Y ACCIONES INSTITUCIONALES: MAZATLÁN, CULIACÁN, IXTAPALUCA, ECATEPEC, OMEALCA · COCAÍNA, MIGRANTES, HUACHICOL, PRECURSOR Y CAPTURAS", co2)
  + page("CONTEO NACIONAL DE ARMAMENTO Y ARTEFACTOS EXPLOSIVOS ASEGURADOS", arm1 + arm2)
  + page("RASTREO NACIONAL DE SENTENCIAS Y RESULTADOS JUDICIALES", sent)
