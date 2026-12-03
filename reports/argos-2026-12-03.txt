@@ -124,12 +124,12 @@ casa de seguridad con restos hallada por Hasta Encontrarlos, publicada el 30-nov
 fechada, 26-nov (23 fosas, Periódico de Saltillo); sin hallazgo fechado en la ventana.
 FE DE ERRATAS — ARGOS 162: Texhuacán (ARG-161-014): 162 dio por resuelto el día de la detención
 («domingo 29 a las 20:15», un medio); vuelve a contradicho, 29 o 30-nov (El Financiero
-2026/11/30) ; sin efecto en totales. · Corerepe, Guasave (ARG-162-011): la GN y la policía
-municipal desmienten el hallazgo de tres cuerpos, por titular (Luz Noticias 2026-11-30: «Guardia
-Nacional descarta reporte de tres cuerpos en Corerepe, Guasave»; «Desmiente jefe policiaco
-balaceras y hallazgo de tres cuerpos en Guasave…»): se retira de ARGOS 162; su saldo pasa a
-CANTIDAD NO DETERMINADA — NO SE INTEGRA AL TOTAL NUMÉRICO (162: 3 → 2 rojos; 7 → 5 muertos,
-cálculo propio).
+2026/11/30) ; sin efecto en totales. · Corerepe, Guasave (ARG-162-011): lo que 162 publicó como
+ataque armado y persecución con 3 muertos lo desmienten la GN y el jefe policiaco —balaceras y
+cuerpos—, por titular (Luz Noticias 2026-11-30: «Guardia Nacional descarta reporte de tres
+cuerpos en Corerepe, Guasave»; «Desmiente jefe policiaco balaceras y hallazgo de tres cuerpos en
+Guasave…»): se retira de ARGOS 162; su saldo pasa a CANTIDAD NO DETERMINADA — NO SE INTEGRA AL
+TOTAL NUMÉRICO (162: 3 → 2 rojos; 7 → 5 muertos, cálculo propio).
 Seguimiento, fuera del semáforo: Salamanca (ARG-162-001): el saldo de 5 heridos queda sostenido
 por titulares posteriores (La Silla Rota 2026/12/1; Debate 20261201); el de 2 era el primer
 parte · Francisco Villa (ARG-162-005): «noche del lunes 30» (SOLO POR RESUMEN): queda en 162 ·
@@ -149,22 +149,37 @@ vinculación no confirmada · Peribán (ARG-161-005): «El Maníaco», entre los
 
 ── HECHO
 
-LUGARDestacamento de la FGE en Ahuacatlán (resumen); bloqueos en la carretera Ahuacatlán–Santa
+LUGAR: Destacamento de la FGE en Ahuacatlán (resumen); bloqueos en la carretera Ahuacatlán–Santa
 María del Oro (comunicado), la autopista Tepic–Guadalajara cerca de Chapalilla y otros tramos
 (resumen)
+CUÁNDO: Mar 1-dic · hora no fijada
+VÍCTIMAS: Agentes de la FGE Nayarit interceptados; lesionados no informados · 1 cuerpo calcinado
+(titular) · un chofer de tráiler muerto (titular); posible identidad con el calcinado
+AGRESORES: Personal armado de la delincuencia organizada (comunicado); célula atribuida al CJNG
+por medios
+MODUS: Intercepción de agentes; tras la captura, bloqueos con vehículos incendiados para impedir
+el despliegue (comunicado); 48 vehículos dañados, 31 calcinados (titulares); 8 o 9 municipios
+ARMAS: Armas de fuego (3 largas y 2 cortas aseguradas, ARG-163-ARM-001)
+AUTORIDAD: Semar (Sector Naval de Boca de Chila) · FGE Nayarit · Policía Estatal · GN
 
 ── TRAZABILIDAD
 
 ARG-163-001 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 4 nac. · 2 reg. · 0 abiertas · con fecha: La
-Razón (2026/12/01) · El Heraldo de México (2026/12/2) · Confirmado · reserva: hora no fijada;
-saldo de bloqueos contradicho · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las
-08:11 del 1, pasa a ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
+Razón (2026/12/01) · El Heraldo de México (2026/12/2) · Confirmado · reserva: saldo de bloqueos
+contradicho · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 08:11 del 1, pasa a
+ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
 
 ### NAYARIT · AHUACATLÁN — MARINA DETIENE A «EL CHINO» Y A DOS HOMBRES MÁS; ASEGURA 3 ARMAS LARGAS Y 2 CORTAS [VERDE]
 
 ── HECHO
 
-LUGARAhuacatlán; localidad Heriberto Jara (resumen)
+LUGAR: Ahuacatlán; localidad Heriberto Jara (resumen)
+CUÁNDO: Mar 1-dic · hora no fijada (detención ~8:17, huso no dicho, resumen)
+AGRESORES: 3 detenidos: Carlos Alberto «N», «El Chino», presunto tercer nivel de la célula,
+Carlos Manuel «N» y Silvano «N» (comunicado); 4 según el boletín federal
+MODUS: Apoyo naval a la FGE tras la intercepción de sus agentes (comunicado)
+ARMAS: 3 armas largas y 2 cortas, 2 vehículos, equipo de comunicación y táctico (comunicado)
+AUTORIDAD: Semar · FGE Nayarit · SSPC · GN
 
 ── TRAZABILIDAD
 
@@ -177,33 +192,54 @@ consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGARComunidad de Tzanembolom, Chenalhó, Altos de Chiapas (resumen)
+LUGAR: Comunidad de Tzanembolom, Chenalhó, Altos de Chiapas (resumen)
+CUÁNDO: Mar 1-dic · hora no fijada
+VÍCTIMAS: 1 guardia estatal muerto (titular); 2 policías heridos (resumen)
+AGRESORES: Hombres armados; disparos desde las montañas (resumen) · 1 presunto agresor abatido
+(titular: Milenio)
+MODUS: Agresión armada contra un operativo de 800 elementos (titular: Infobae) que cumplía
+órdenes en Pantelhó y Tzanembolom (resumen)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: Secretaría de Seguridad del Pueblo · FGE Chiapas · Ejército · GN
 
 ── TRAZABILIDAD
 
 ARG-163-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 4 nac. · 3 reg. · 0 abiertas · con fecha: MVS
-(2026/12/1) · Síntesis (2026/12/02) · Parcialmente corroborado · reserva: hora no fijada;
-heridos por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 08:11 del 1,
-pasa a ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
+(2026/12/1) · Síntesis (2026/12/02) · Parcialmente corroborado · reserva: heridos por resumen ·
+⚠ apertura sin hora; cláusula de retiro: si es anterior a las 08:11 del 1, pasa a ARGOS 162 ·
+consulta LTA__ · detalle en el archivo de fuentes
 
 ### CHIAPAS · CHENALHÓ — CINCO DETENIDOS EN EL OPERATIVO DE LOS ALTOS, ENTRE ELLOS EL PRESUNTO AUTOR DEL HOMICIDIO DEL GUARDIA [VERDE]
 
 ── HECHO
 
-LUGARChenalhó y Pantelhó, Altos de Chiapas
+LUGAR: Chenalhó y Pantelhó, Altos de Chiapas
+CUÁNDO: Mar 1-dic · hora no fijada
+AGRESORES: 5 detenidos (titular) u 8 con 3 funcionarios municipales (Chiapas Paralelo, titular);
+José «N», «La Sombra» o «El Diablo», presunto autor material del homicidio del guardia (resumen)
+MODUS: Detenciones durante el operativo agredido (ARG-163-002)
+ARMAS: No publicadas
+AUTORIDAD: Secretaría de Seguridad del Pueblo · FGE Chiapas · Ejército · GN
 
 ── TRAZABILIDAD
 
 ARG-163-012 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 2 reg. · 0 abiertas · con fecha: El
-Heraldo de México (2026/12/2) · La Razón (2026/12/03) · Parcialmente corroborado · reserva: sin
-comunicado leído; 5 u 8 detenidos · ⚠ apertura sin hora; cláusula de retiro: si es anterior a
-las 08:11 del 1, pasa a ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
+Heraldo de México (2026/12/2) · La Razón (2026/12/03) · Parcialmente corroborado · reserva: 5 u
+8 detenidos · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 08:11 del 1, pasa a
+ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
 
 ### GUANAJUATO · IRAPUATO — COMANDO ASESINA EN SU CASA A UNA BEBÉ, SU MADRE Y SU ABUELA EN SAN MIGUEL EL BRETE; UNA NIÑA GRAVE [ROJO]
 
 ── HECHO
 
-LUGARVivienda en San Miguel El Brete, cerca de Pueblo Nuevo, Irapuato
+LUGAR: Vivienda en San Miguel El Brete, cerca de Pueblo Nuevo, Irapuato
+CUÁNDO: Mar 1-dic · ~22:00 (resumen)
+VÍCTIMAS: 3 muertas: bebé de 1 año, su madre adolescente y su abuela (titular; edades por
+resumen) · 1 niña herida grave (titular)
+AGRESORES: Comando armado en 2 vehículos; huyó (resumen) · 0 detenidos
+MODUS: Irrupción en el domicilio cuando la familia se preparaba para dormir; disparos (resumen)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: Fiscalía de Guanajuato: carpeta abierta (citada por medios)
 
 ── TRAZABILIDAD
 
@@ -215,7 +251,14 @@ y edades por resumen · consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGARCarretera Olinalá–Huamuxtitlán, crucero a la cabecera de Cualác, La Montaña (resumen)
+LUGAR: Carretera Olinalá–Huamuxtitlán, crucero a la cabecera de Cualác, La Montaña (resumen)
+CUÁNDO: Mar 1-dic · ~19:40 o ~20:00 (resumen); día solo por resumen
+VÍCTIMAS: 3 cuerpos: mujer de 50 años, su hijo (menor, por titular de Quadratín; 27 años por
+resumen) y la pareja de ella, vecinos de Tlapa (titular; edades por resumen)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Tiro de gracia (titular); huellas de tortura (resumen)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: Policía estatal · FGE Guerrero (Semefo) (resumen)
 
 ── TRAZABILIDAD
 
@@ -227,34 +270,55 @@ solo por resumen · consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGAREntrada a la comunidad El Chique, Villanueva (comunicado)
+LUGAR: Entrada a la comunidad El Chique, Villanueva (comunicado)
+CUÁNDO: Mar 1-dic · «un par de horas» después de las ~06:30 (comunicado); hora aproximada
+VÍCTIMAS: 1 o 2 lesionados, fuera de peligro (comunicado contradictorio; «dos heridos»,
+titulares)
+AGRESORES: No identificados; 1 detenido (ARG-163-022)
+MODUS: Artefacto explosivo detonado a la entrada de la comunidad; segundo estallido del día en
+el municipio (comunicado)
+ARMAS: Artefacto explosivo; tipo y carga no publicados (peritajes de la FGJE)
+AUTORIDAD: SSP Zacatecas · Mesa Estatal de Construcción de Paz · FGJE Zacatecas
 
 ── TRAZABILIDAD
 
 ARG-163-021 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 9 nac. · 2 reg. · 1 abiertas · con fecha:
-ssp.zacatecas.gob.mx (1-dic 16:51) · Proceso (2026/12/1) · Confirmado · reserva: 1 o 2
-lesionados; hora aproximada; municipio de El Chique contradicho (Villanueva o Tabasco) · ⚠
-apertura sin hora; cláusula de retiro: si es anterior a las 08:11 del 1, pasa a ARGOS 162 ·
-consulta LTA__ · detalle en el archivo de fuentes
+ssp.zacatecas.gob.mx (1-dic 16:51) · Proceso (2026/12/1) · Confirmado · reserva: lesionados y
+municipio contradichos · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 08:11 del
+1, pasa a ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
 
 ### ZACATECAS · VILLANUEVA — DETIENEN A UN PROBABLE RESPONSABLE DE LAS EXPLOSIONES, IDENTIFICADO POR CÁMARAS [VERDE]
 
 ── HECHO
 
-LUGARVillanueva (comunicado)
+LUGAR: Villanueva (comunicado)
+CUÁNDO: Mar 1-dic · antes de las 16:51 (comunicado)
+AGRESORES: 1 detenido: Kevin Abel «N», identificado por cámaras de seguridad (comunicado);
+alcance: una o dos explosiones, contradicho
+MODUS: Captura tras revisar cámaras de la zona; búsqueda del resto de los responsables
+(comunicado)
+ARMAS: No publicadas
+AUTORIDAD: Instituciones federales · Mesa Estatal de Construcción de Paz · SSP Zacatecas
 
 ── TRAZABILIDAD
 
 ARG-163-022 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 6 nac. · 0 reg. · 0 abiertas · con fecha:
 ssp.zacatecas.gob.mx (1-dic 16:51) · El Financiero (2026/12/01) · Confirmado · reserva: alcance
-contradicho; hora no publicada · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las
+de la imputación contradicho · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las
 08:11 del 1, pasa a ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
 
 ### ZACATECAS · VILLANUEVA — ESTALLAN ARTEFACTOS EXPLOSIVOS COLOCADOS EN UN VEHÍCULO A LA ENTRADA DE LA CABECERA: INMUEBLES DAÑADOS [RECUPERACIÓN]
 
 ── HECHO
 
-LUGAREntrada a la cabecera municipal de Villanueva (comunicado)
+LUGAR: Entrada a la cabecera municipal de Villanueva (comunicado)
+CUÁNDO: Mar 1-dic · ~06:30 (comunicado) · ventana de ARGOS 162
+VÍCTIMAS: Sin lesionados informados en este punto; varios inmuebles dañados (comunicado); 11 en
+los dos puntos (titular)
+AGRESORES: No identificados; 1 detenido por los dos hechos (ARG-163-022)
+MODUS: Artefactos explosivos colocados en un vehículo gris (comunicado): coche bomba
+ARMAS: Artefactos explosivos; tipo no publicado
+AUTORIDAD: SSP Zacatecas · FGJE Zacatecas
 
 ── TRAZABILIDAD
 
@@ -273,8 +337,13 @@ aproximada · consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGARAfuera de una tienda de conveniencia, av. Insurgentes y calle 13 de Abril, frente al
+LUGAR: Afuera de una tienda de conveniencia, av. Insurgentes y calle 13 de Abril, frente al
 Registro Civil y la Fiscalía, col. Benito Juárez, Mazatlán (resumen)
+CUÁNDO: Mar 1-dic · después de las 13:00 hora de Sinaloa, ~14:00 CDMX (resumen)
+VÍCTIMAS: 1 hombre muerto (titular), ~25 años (resumen)
+AGRESORES: Sujetos armados en un vehículo (resumen) · 0 detenidos
+MODUS: Disparos desde un vehículo en varias ocasiones (resumen)
+ARMAS: Arma de fuego; calibre no publicado
 
 ── TRAZABILIDAD
 
@@ -286,7 +355,13 @@ por resumen · consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGARTienda en Zaragoza y Gabriel Leyva, col. Gabriel Leyva (Ciudad Perdida), Mazatlán (resumen)
+LUGAR: Tienda en Zaragoza y Gabriel Leyva, col. Gabriel Leyva (Ciudad Perdida), Mazatlán
+(resumen)
+CUÁNDO: Mar 1-dic · tarde o noche (resumen, contradicho)
+VÍCTIMAS: 1 hombre muerto (titular), poco más de 30 años (resumen)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque dentro de la tienda mientras compraba (titular y resumen)
+ARMAS: Arma de fuego; calibre no publicado
 
 ── TRAZABILIDAD
 
@@ -298,7 +373,12 @@ contradicha · consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGARCalle Luis G. Monzón, col. Gustavo Díaz Ordaz, sur de Culiacán (resumen)
+LUGAR: Calle Luis G. Monzón, col. Gustavo Díaz Ordaz, sur de Culiacán (resumen)
+CUÁNDO: Mié 2-dic · reporte minutos antes de las 17:30 hora de Sinaloa, ~18:30 CDMX (resumen)
+VÍCTIMAS: 1 hombre de 65 años muerto, sentado en su domicilio (titular)
+AGRESORES: Motociclistas (titular: Los Noticieristas); huyeron · 0 detenidos
+MODUS: Disparos desde la motocicleta; 6 o 7 impactos (resumen)
+ARMAS: Arma de fuego; calibre no publicado
 
 ── TRAZABILIDAD
 
@@ -310,7 +390,13 @@ por resumen · consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGARBazar de San Buenaventura, Ixtapaluca
+LUGAR: Bazar de San Buenaventura, Ixtapaluca
+CUÁNDO: Mar 1-dic · ~23:00 (resumen)
+VÍCTIMAS: 1 hombre muerto y 1 mujer herida (titular); posible policía de franco (resumen, sin
+confirmar)
+AGRESORES: 1 detenido (resumen)
+MODUS: Ataque a balazos en el bazar (titular)
+ARMAS: Arma de fuego; calibre no publicado
 
 ── TRAZABILIDAD
 
@@ -322,7 +408,12 @@ detenido por resumen · consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGARSan Agustín, Ecatepec
+LUGAR: San Agustín, Ecatepec
+CUÁNDO: Mié 2-dic · hora no fijada
+VÍCTIMAS: 1 hombre muerto, lavador de autos (titular)
+AGRESORES: 1 detenido de 23 años (resumen)
+MODUS: Agresión tras una riña (resumen)
+ARMAS: No publicadas
 
 ── TRAZABILIDAD
 
@@ -334,7 +425,12 @@ mecánica por resumen · consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGARTaller mecánico en Mata Tenatito, Omealca (resumen)
+LUGAR: Taller mecánico en Mata Tenatito, Omealca (resumen)
+CUÁNDO: Mié 2-dic · mañana (resumen)
+VÍCTIMAS: 1 hombre muerto, mecánico (titular)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Disparos dentro de su taller (titular) o en motocicleta (N+): contradicho
+ARMAS: Arma de fuego; calibre no publicado
 
 ── TRAZABILIDAD
 
@@ -346,7 +442,12 @@ mecánica contradicha · consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGAROcéano Pacífico, 160 millas náuticas (296 km) al SO de Lázaro Cárdenas
+LUGAR: Océano Pacífico, 160 millas náuticas (296 km) al SO de Lázaro Cárdenas
+CUÁNDO: Mar 1-dic (boletín federal) · hora no publicada
+AGRESORES: Ningún detenido publicado
+MODUS: 64 bultos localizados en patrullaje marítimo: 61 de ~47 kg y 3 de ~25 kg; ~2,942 kg de
+presunta cocaína (comunicado)
+AUTORIDAD: Semar (Octava Región Naval) · FGR · SSPC
 
 ── TRAZABILIDAD
 
@@ -359,7 +460,13 @@ detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGARInmueble en el barrio de Santa María Xixitla, San Pedro Cholula
+LUGAR: Inmueble en el barrio de Santa María Xixitla, San Pedro Cholula
+CUÁNDO: Mar 1-dic (boletín federal) · hora no publicada
+VÍCTIMAS: 343 migrantes rescatados (boletín)
+AGRESORES: 12 detenidos, 3 de ellos extranjeros (boletín)
+MODUS: Cateo; resguardo de migrantes en un inmueble; 1 tractocamión y 4 vehículos asegurados
+(boletín)
+AUTORIDAD: FGR · GN · Ejército · SSPC
 
 ── TRAZABILIDAD
 
@@ -372,21 +479,31 @@ ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGARInmueble en la localidad Alvarado, Villahermosa (boletín); ranchería Alvarado Guardacosta
+LUGAR: Inmueble en la localidad Alvarado, Villahermosa (boletín); ranchería Alvarado Guardacosta
 (medios)
+CUÁNDO: Mar 1-dic (boletín federal) · hora no publicada
+AGRESORES: 2 detenidos (boletín)
+MODUS: Almacenamiento de hidrocarburo: 104,190 l de gasolina, 21 frac tank, maquinaria pesada y
+1 autotanque (boletín)
+AUTORIDAD: GN · FGR · SSPC
 
 ── TRAZABILIDAD
 
 ARG-163-015 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
-gob.mx/sspc (2-dic) · Confirmado · reserva: «gasolina» o «hidrocarburo» · ⚠ apertura sin hora;
-cláusula de retiro: si es anterior a las 08:11 del 1, pasa a ARGOS 162 · consulta LTA__ ·
-detalle en el archivo de fuentes
+gob.mx/sspc (2-dic) · Confirmado · reserva: producto contradicho · ⚠ apertura sin hora; cláusula
+de retiro: si es anterior a las 08:11 del 1, pasa a ARGOS 162 · consulta LTA__ · detalle en el
+archivo de fuentes
 
 ### SINALOA · MAZATLÁN — 26,000 LITROS DE PRECURSOR PARA METANFETAMINA TRANSPORTADOS COMO «SOLVENTES»; DETENIDO EL CONDUCTOR [VERDE]
 
 ── HECHO
 
-LUGARPuesto de atención ciudadana, carretera federal libre 15 Mazatlán–Culiacán, km 33+450
+LUGAR: Puesto de atención ciudadana, carretera federal libre 15 Mazatlán–Culiacán, km 33+450
+CUÁNDO: Comunicado mié 2-dic · 16:19 · día del hecho no publicado
+AGRESORES: 1 detenido, conductor del tractocamión (comunicado)
+MODUS: 26,000 l de precursor para drogas sintéticas en bidones sin etiquetado, declarados como
+solventes (comunicado)
+AUTORIDAD: SSPC · Defensa · Marina · GN · FGR
 
 ── TRAZABILIDAD
 
@@ -398,7 +515,13 @@ publicado · consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGARInmediaciones de Bucerías, Bahía de Banderas
+LUGAR: Inmediaciones de Bucerías, Bahía de Banderas
+CUÁNDO: Comunicado mié 2-dic · 14:45 · día de la captura no publicado
+AGRESORES: 1 detenido: Óscar «N», «Tagayas», tercer nivel de una estructura vinculada con «El
+Jardinero» (comunicado)
+MODUS: Dos órdenes de cateo; inmueble asegurado; traslado aéreo a la Ciudad de México
+(comunicado)
+AUTORIDAD: Semar · FGR (AIC, FEMDO) · SSPC
 
 ── TRAZABILIDAD
 
@@ -410,7 +533,13 @@ archivo de fuentes
 
 ── HECHO
 
-LUGARAv. del Imán, Coyoacán (resumen)
+LUGAR: Av. del Imán, Coyoacán (resumen)
+CUÁNDO: Mié 2-dic · hora no fijada
+AGRESORES: 1 detenido: David «N», «El Pistache», presunto líder de «La Unión Tepito»
+(comunicado, titular)
+MODUS: Captura (cuerpo del comunicado no leído)
+ARMAS: No leídas
+AUTORIDAD: FGJCDMX
 
 ── TRAZABILIDAD
 
@@ -422,19 +551,31 @@ leído · consulta LTA__ · detalle en el archivo de fuentes
 
 ── HECHO
 
-LUGARCol. Centro, Iguala
+LUGAR: Col. Centro, Iguala
+CUÁNDO: Mié 2-dic · comunicado 20:49
+VÍCTIMAS: Chofer del transporte público asesinado el 12-nov en la col. Chapultepec (comunicado)
+AGRESORES: 1 detenido: Alan «N»; suman 3 por el caso (comunicado)
+MODUS: Tres hombres en dos motocicletas interceptan la unidad y disparan (comunicado)
+ARMAS: Arma de fuego
+AUTORIDAD: FGE Guerrero · Defensa · GN · SSP Guerrero
 
 ── TRAZABILIDAD
 
 ARG-163-019 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
-fiscaliaguerrero.gob.mx (2026/12/02) · Confirmado · reserva: homicidio en col. Chapultepec
-(comunicado) o Las Américas II (ARG-162-010) · consulta LTA__ · detalle en el archivo de fuentes
+fiscaliaguerrero.gob.mx (2026/12/02) · Confirmado · reserva: lugar del homicidio contradicho ·
+consulta LTA__ · detalle en el archivo de fuentes
 
 ### OAXACA · JUCHITÁN — DETIENEN A «EL POLLO», SEGUNDO MANDO DE «LOS CROMOS», CON UN AR-15 Y 1,011 CARTUCHOS [VERDE]
 
 ── HECHO
 
-LUGARCalles de la 1.ª sección de la col. Centro, Juchitán
+LUGAR: Calles de la 1.ª sección de la col. Centro, Juchitán
+CUÁNDO: Boletín mié 2-dic · 11:41 · día de la detención no publicado
+AGRESORES: 1 detenido: «El Pollo», 22 años, segunda línea de mando de «Los Cromos»; asignaba
+encomiendas a sicarios y extorsionadores (boletín)
+MODUS: Recorridos e investigación de la AEI (boletín)
+ARMAS: 1 fusil AR-15 Colt sin matrícula · 651 cartuchos 7.62 y 360 cartuchos 5.56 (boletín)
+AUTORIDAD: FGE Oaxaca · SEMAR · DEFENSA · GN · Policía Estatal
 
 ── TRAZABILIDAD
 
@@ -556,12 +697,12 @@ sentenciados: no se reproducen; alias, en el boletín.
   Fiscalías revisadas en sentencias | 27 de 32; lectura directa del portal: Oaxaca, Guerrero, Yucatán, CDMX y Coahuila
   Fiscalías con sentencia publicada en la ventana | 1: Oaxaca, boletín del 2-dic, leído en el portal
   SIN ACTUALIZACIÓN CONSTATADA | 4: Guerrero, CDMX (listados leídos; ninguna sentencia en la ventana) · Coahuila (último boletín de agosto) · Yucatán (un titular de sentencia, caso homónimo)
-  SIN RESULTADO INDEXADO EN VENTANA | 22: BC, BCS (comunicado 1051 leído, publicación no fijada), Chih, Sin · NL, Tamps (FGJE-498 y Matamoros: candidatos sin comunicado leído), SLP, Zac · Jal, Nay, Col, Ags, Mich, Gto · Edomex, Pue, Qro, Mor · Ver, Tab · Chis, QRoo
+  SIN RESULTADO INDEXADO EN VENTANA | 22: BC, BCS (comunicado 1051 leído, publicación no fijada), Chih, Sin (portal no disponible) · NL, Tamps (portal no disponible; FGJE-498 y Matamoros: candidatos sin comunicado leído), SLP, Zac · Jal, Nay, Col, Ags, Mich, Gto · Edomex, Pue, Qro, Mor · Ver, Tab · Chis, QRoo
   NO REVISADA — sentencias | 5: Son (dominio sin páginas indexadas) · Dgo · Tlax, Hgo · Camp (fgecam.campeche.gob.mx sin respuesta)
   Páginas no disponibles · errores de acceso | Respuesta 200 por curl: gob.mx (SSPC, Semar, Defensa, GN), fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx, fgjcdmx.gob.mx, sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx, pgjebcs.gob.mx, fiscalia-aguascalientes.gob.mx, seguridad.slp.gob.mx, ssp.yucatan.gob.mx · sin respuesta: fgr.org.mx (TLS), fgjtam.gob.mx y fgecam.campeche.gob.mx (proxy), fiscaliasinaloa.mx (403): PORTAL NO DISPONIBLE
   Alto impacto y armamento | Alto impacto: consulta propia en 30 entidades; solo consulta amplia en 2 —Col, Ags— · armamento: 22 de 32 por dominio oficial más los boletines federales · NO REVISADA por dominio (10): BC, Chih, Dgo · Jal, Col, Nay, Ags, Gto · Chis, QRoo
   Boletín federal | ver página de armamento
-  Techo de confianza del producto | ★★★★☆: documento oficial leído en 11 fichas y en la recuperación (en -018 solo el listado), 11 renglones de armamento integrados y 1 sentencia, sin dos medios nacionales y un regional en ninguna
+  Techo de confianza del producto | ★★★★☆: documento oficial leído en 11 fichas y en la recuperación (en -018 solo el listado), 11 renglones de armamento integrados y 1 sentencia, sin fotografía ni documento íntegro verificado, o con un campo contradicho, en todas
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-03 · Hora: 06:28 (CDMX) · Corte: Matutino · ARGOS N.° 163 · USO INSTITUCIONAL
@@ -575,12 +716,11 @@ sentenciados: no se reproducen; alias, en el boletín.
 1. Alto impacto en Nayarit, Chiapas, Guanajuato, Guerrero y Zacatecas (ARG-163-001 a -004 y
 -021).
 2. Los ataques contra autoridades en funciones y el uso de explosivos (-001, -002 y -021) pesan
-más que el número de víctimas: el grupo inicia la agresión, hay una baja de personal y hay
-artefactos en vía pública, tres agravantes de la escala ARGOS.
+más que el número de víctimas.
 3. Violencia operativa en Sinaloa, Estado de México y Veracruz: homicidios únicos (-005 a -010).
-4. Respuesta institucional: capturas de mandos de célula en cuatro entidades, cocaína en
-altamar, huachicol, precursor y rescate de migrantes, con documento oficial leído en nueve de
-once fichas (-011 a -020 y -022).
+4. Respuesta institucional: capturas de mandos de célula en tres entidades, cocaína en altamar,
+huachicol, precursor y rescate de migrantes, con documento oficial leído en nueve de once fichas
+(-011 a -020 y -022).
 5. TOTALES NO COMPARABLES SIN MÁS CON LOS DE OTRAS EDICIONES: VENTANA DE 46 H 17 MIN FRENTE A 17
 H 51 MIN DE ARGOS 162; NUEVE HECHOS DEL DÍA DE APERTURA SIN HORA FIJADA (TRES ROJOS) Y UN ROJO
 CON EL DÍA SOLO POR RESUMEN, LOS DIEZ CON CLÁUSULA DE RETIRO; TRES VERDES SIN DÍA DEL HECHO
@@ -594,9 +734,9 @@ Tuxpan. Línea: vigilar los corredores Tepic–Guadalajara y Tepic–Mazatlán e
 siguientes a cada captura en la entidad.
 2. FUEGO CONTRA OPERATIVOS EN COMUNIDADES INDÍGENAS DE LOS ALTOS (ARG-163-002 y -012): disparos
 desde las montañas contra un despliegue de 800 elementos; el abatido es señalado por medios como
-asesino de un activista, cuya identidad con la víctima de octubre (ARG-144-004) está por
-cotejar. Línea: solicitar a la FGE Chiapas el peritaje balístico y su cotejo con el homicidio de
-octubre en Yabteclum.
+asesino de un activista, cuya identidad con la víctima de octubre (ARG-144-004; 2 detenidos en
+ARG-146-020) está por cotejar. Línea: solicitar a la FGE Chiapas el peritaje balístico y su
+cotejo con el homicidio de octubre en Yabteclum.
 3. EJECUCIÓN DE NÚCLEOS FAMILIARES COMPLETOS (ARG-163-003 y -004): tres mujeres de tres
 generaciones asesinadas en su vivienda de Irapuato y una madre, su hijo y su pareja con tiro de
 gracia en La Montaña. Línea: solicitar a las fiscalías de Guanajuato y Guerrero si las víctimas

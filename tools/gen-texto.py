@@ -134,8 +134,12 @@ for pag in re.findall(r'<section class="page">(.*?)</section>', s, re.S):
         h3 = limpia(h3m.group(1), False)
         flag = re.search(r'class="risk-flag [^"]*">(.*?)</span>', cuerpo, re.S)
         ls = [f"### {h3}" + (f" [{limpia(flag.group(1))}]" if flag else ""), ""]
-        for ap in re.findall(r'<div class="apartado"><span class="k">(.*?)</span>(.*?)</div>', cuerpo, re.S):
-            ls += [f"── {limpia(ap[0])}", ""] + plegar(limpia(ap[1])) + [""]
+        # Desde el rediseño de 160 el apartado HECHO lleva un <div> por campo
+        # (LUGAR, CUÁNDO, VÍCTIMAS…): cortar en el primer </div> dejaba solo LUGAR.
+        for ap in re.findall(r'<div class="apartado"><span class="k">(.*?)</span>(.*?)(?=<div class="apartado">|$)', cuerpo, re.S):
+            c = re.sub(r'</span>\s*<span style="flex:1;">', ": ", ap[1])
+            c = re.sub(r"</div>", "<br>", c)
+            ls += [f"── {limpia(ap[0])}", ""] + plegar(limpia(c)) + [""]
         pon(m.start(), ls)
 
     # Tablas.
