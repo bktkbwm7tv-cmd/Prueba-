@@ -39,7 +39,7 @@ PRIMER COMANDO DE LA SESIÓN, ANTES DE LEER NADA MÁS:
     ls reports/ | grep '^argos-' | tail -6
     ls reports/ | wc -l
 
-DEBES ENCONTRAR: última edición argos-2026-12-03 (ARGOS 163) y __NARCH__ archivos en
+DEBES ENCONTRAR: última edición argos-2026-12-03 (ARGOS 163) y 390 archivos en
 reports/ (incluida esta orden). ARGOS 139 a 163 NO ESTÁN EN main; 163 en
 claude/argos-163-nacional-9hrgbk, encima de claude/argos-162-startup-uajgir. Si algún merge
 NO es fast-forward, PARA Y AVÍSAME. PEGA ESTA ORDEN EN UNA SOLA SESIÓN.

@@ -3,7 +3,7 @@
 El mensaje para pegar está en `reports/_ordenes-ARGOS-164.txt`. Continuidad: `CLAUDE.md`, `reports/_pendientes.md` («Abiertos que ARGOS 164 hereda», «Deuda de método (ARGOS 163)»), `reports/argos-2026-12-03-fuentes.md` y `-equipos.md`.
 
 ## BLOQUE 0
-Última edición `argos-2026-12-03` (ARGOS 163), **__NARCH__ archivos** en `reports/`. 163 vive en `claude/argos-163-nacional-9hrgbk`, encima de `claude/argos-162-startup-uajgir`. Todas las fusiones *fast-forward*. Comprobar la red portal por portal con `curl` (ver §5 del archivo de fuentes de 163). **Si se arranca el mismo jueves 3-dic, el nombre del archivo choca con 163: parar y avisar.**
+Última edición `argos-2026-12-03` (ARGOS 163), **390 archivos** en `reports/`. 163 vive en `claude/argos-163-nacional-9hrgbk`, encima de `claude/argos-162-startup-uajgir`. Todas las fusiones *fast-forward*. Comprobar la red portal por portal con `curl` (ver §5 del archivo de fuentes de 163). **Si se arranca el mismo jueves 3-dic, el nombre del archivo choca con 163: parar y avisar.**
 
 ## BLOQUE 1 — IDENTIDAD
 | Campo | Valor |
