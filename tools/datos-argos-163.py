@@ -548,7 +548,7 @@ def ptile(k, lbl, num, sub=""):
     return f'    <div class="tile{cero}">{svg(k, 22)}<span class="lbl">{lbl}</span><span class="num">{num}</span><span class="sub">{sub}</span></div>'
 ptiles = "\n".join([
  ptile("hechos", "Hechos propios", len(E), f"{len(ENT)} entidades · {DENS} por hora"),
- ptile("homicidio", "🔴 Alto impacto", cnt["rojo"], "agresión a autoridad · narcobloqueo · homicidio múltiple"),
+ ptile("homicidio", "🔴 Alto impacto", cnt["rojo"], "agresión a autoridad · narcobloqueo · homicidio múltiple · explosivos"),
  ptile("agresion", "🟡 Violencia operativa", cnt["amarillo"], "homicidio único"),
  ptile("detencion", "🟢 Acción institucional", cnt["verde"], "capturas · cocaína · huachicol · migrantes · precursor"),
  ptile("muertos", "Muertos por agresión", MU, "1 guardia estatal; cálculo propio"),
@@ -742,7 +742,7 @@ cierre = f'''  <div class="alerta contexto">
   </p>
 '''
 
-FED17 = os.environ.get("ARGOS_FED17", "«acciones relevantes del 30 de noviembre» (publicado el 1-dic 09:11) y «del 1 de diciembre» (2-dic 09:31), leídos en <code>gob.mx/sspc</code>; el de las acciones del 2-dic no figuraba en el listado leído a las 06:39 del 3-dic · Semar y SSPC: comunicados de Ahuacatlán, Lázaro Cárdenas, Bucerías y Mazatlán (2-dic); 3-dic, balance anual de Colima (no es hecho) · Defensa: último comunicado del 28-nov · Guardia Nacional: sin comunicado operativo en la ventana")
+FED17 = os.environ.get("ARGOS_FED17", "«acciones relevantes del 30 de noviembre» (publicado el 1-dic 09:11) y «del 1 de diciembre» (2-dic 09:31), leídos en <code>gob.mx/sspc</code>; el de las acciones del 2-dic no figuraba en el listado releído a las 06:51 del 3-dic ni por rango ni por título (<code>SIN RESULTADO INDEXADO EN VENTANA</code>) · Semar y SSPC: comunicados de Ahuacatlán, Lázaro Cárdenas, Bucerías y Mazatlán (2-dic); 3-dic, balance anual de Colima (no es hecho) · Defensa: último comunicado del 28-nov · Guardia Nacional: sin comunicado operativo en la ventana")
 arm2 = arm2.replace("__FED17__", FED17)
 
 body = (port

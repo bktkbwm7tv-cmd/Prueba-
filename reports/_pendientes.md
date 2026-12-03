@@ -3374,3 +3374,26 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
 3. **API de WordPress**: Oaxaca expone los comunicados en `/wp-json/wp/v2/noticias`, no en `posts`.
 4. **Primera edición sin armamento con cifra de autoridad**: si se repite, revisar si el boletín federal dejó de publicar agregados.
 5. **Presupuesto**: 193 de 200 (coordinador 11 de 18).
+
+## Cerrados recientemente (ARGOS 163)
+
+- 162-005 Francisco Villa: «noche del lunes 30» (Tribuna 2026/12/01; Los Noticieristas 2026/12/1, resumen): **se queda en 162** · 162-001 Salamanca: **5 heridos sostenido** (La Silla Rota 2026/12/1; AM 2026/11/30); el 2 era primer parte · Texhuacán: imputación del 1-dic con prisión preventiva oficiosa; detenido «exalcalde de Tlaquilpa»; día de la detención 29 o 30 (fe de erratas `ARG-163-FE-001`) · Peribán: «El Maníaco» hallado muerto el 28-nov (Debate 20261130; Heraldo 2026/12/2) · Iguala (162-010): tercer detenido, 2-dic 20:49 (ARG-163-019) · Guasave «camioneta con cuerpos calcinados»: hecho del 21-nov, descartado · Tijuana Primer Ayuntamiento: 27-nov, fuera · Magdalena de Kino: publicación 30-nov, fuera · Mecatlán F.I. Madero (30-nov): 5 morteros artesanales integrados como EAP (ARM-011).
+
+## Abiertos que ARGOS 164 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 163 (9)** | Hora frente a las 08:11 del 1 de `-001` Ahuacatlán (La Voz: detención 8:17 por resumen, huso no dicho), `-002` Chenalhó (tarde por resumen), **`-021` Villanueva El Chique («un par de horas» después de las ~06:30: si un medio fija antes de las 08:11, es `-REC-` 🔴 de 162 y sale del total)**, `-011` y `-012` (capturas de Ahuacatlán y Chenalhó), `-013` Lázaro Cárdenas, `-014` Xixitla, `-015` Alvarado (boletín del 1 sin hora) · **`-004` Cualác: día solo por resumen (martes 1, ~19:40/20:00); si una ruta lo saca de la ventana, se retira** |
+| **Reservas de 163** | `-001`: saldo oficial de los bloqueos (1 cuerpo calcinado por titular; 31 vehículos en 9 municipios por resumen), 3 frente a 4 detenidos · `-002`: estado de los 2 policías heridos; posible solape de 2 detenidos con la Pakal · `-003`: hora (~21:30 o ~22:00 por resumen) · `-004`: edad del hijo (27 o menor) · `-007`: víctima posible policía de franco · `-010`: fuente única · `-021`: 1 o 2 lesionados; peritaje de los artefactos · `-018` «El Pistache»: aseguramientos (CS2026-425 sin cuerpo legible) |
+| **Arrastradas de 162** | `-011` Corerepe: **existencia contradicha** (SSC Guasave «eran cohetes de una fiesta yoreme», Noroeste; GN sin cuerpos): si un comunicado lo confirma, fe de erratas a 162 · `-003` Tecpan: sin titular con día · `-008` Vista Hermosa: estado del adolescente |
+| **Sentencias candidatas** | D'Bar, Tabasco (fallo 28-nov, 121 a 6 m, pena compuesta; boletín FGET o Poder Judicial) · General Terán/Bravo (FGR, 8 años) · FGJE Tamaulipas 498-2026 (4 años, delito no fijado) · PGJE BCS 1051-2026 (fecha de publicación) · Yucatán 10 años (`POSIBLE CASO HOMÓNIMO`) · Chicoloapan y Metepec (FGJEM) · Matamoros halcones (4 a 8 m, medio) |
+| **Seguimientos** | Ahuacatlán: situación jurídica de «El Chino» y narcomanta del CJNG en Tuxpan · Chenalhó: vinculación de los 5 y cotejo con el homicidio del defensor (ARG-144-004) · Villanueva: peritaje, más detenidos · Zapopan, vinculación del 2-dic · Texhuacán, vinculación · Viesca/Salitrillo (hallazgo en curso desde octubre) · Tlaquepaque Huerta de Peña (30-nov, ventana de 162, sin hora por titular) · Tecoanapa (9 detenidos, armas y 10 explosivos artesanales: solo medios, sin día por ruta) · SSP Michoacán Peribán (20 y 10 armas, *slugs* sin fecha) |
+| **No revisados** | Juan José Ríos, Mocorito, Navolato — **cuarta edición sin revisar** · Sinaloa del 3-dic: Luz Noticias y Los Noticieristas sin ruta del 3 en la ola |
+| **Cobertura con prioridad sobre el ciclo en 164** | **Sentencias `NO REVISADA` (5)**: Son, Dgo, Tlax, Hgo, Camp. **Armamento `NO REVISADA` por dominio (10)**: BC, Chih, Dgo · Jal, Col, Nay, Ags, Gto · Chis, QRoo. **Alto impacto solo amplia (2)**: Col, Ags. Después, **ciclo A** (Noroeste + Centro) |
+
+## Deuda de método (ARGOS 163)
+
+1. **Leer el cuerpo de los comunicados de las SSP estatales con «operativo», «despliegue», «hechos» o «agresión» en el título**: el rojo de Villanueva estaba en `ssp.zacatecas.gob.mx` desde el 1-dic 16:51 bajo un título sin la palabra «explosivo»; ni la ola ni la primera lectura del coordinador lo vieron.
+2. **Edición sin boletín federal del último día**: el agregado del 2-dic no estaba publicado a las 06:51 del 3. Si 164 lo encuentra, sus renglones son `EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE`.
+3. **Umbral de «víctimas múltiples» con un solo muerto**: sigue sin regla escrita (heredado de 162).
+4. **Reinicio del contenedor a mitad de R1**: relanzar controles desde el borrador en el repositorio; no depender del estado en `/tmp`.
