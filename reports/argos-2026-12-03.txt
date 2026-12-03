@@ -31,7 +31,8 @@ Pase el cursor sobre un estado.
 1. SOLICITE A LA FISCALÍA DE NAYARIT EL PARTE CON HORA DE LA INTERCEPCIÓN DE SUS AGENTES Y EL
 SALDO OFICIAL DE LOS BLOQUEOS: VÍCTIMAS, VEHÍCULOS Y MUNICIPIOS (ARG-163-001).
 2. SOLICITE A LA FISCALÍA DE CHIAPAS EL PARTE DE LA AGRESIÓN EN TZANEMBOLOM, EL ESTADO DE LOS
-DOS POLICÍAS HERIDOS Y LA SITUACIÓN JURÍDICA DE LOS CINCO DETENIDOS (ARG-163-002 Y -012).
+DOS POLICÍAS HERIDOS Y LA CIFRA Y LA SITUACIÓN JURÍDICA DE LOS DETENIDOS (5 U 8) (ARG-163-002 Y
+-012).
 3. SOLICITE A LA FISCALÍA DE GUANAJUATO EL INFORME BALÍSTICO DEL ATAQUE DE SAN MIGUEL EL BRETE Y
 SU COTEJO CON LOS DEMÁS ATAQUES ARMADOS DE IRAPUATO (ARG-163-003).
 4. SOLICITE A LA FISCALÍA DE GUERRERO EL DÍA Y LA HORA OFICIALES DEL HALLAZGO DE CUALÁC Y LA
@@ -57,10 +58,10 @@ duración, densidad y reparto, cálculo propio · 1 recuperación de la ventana 
   Guerrero · Cualác (crucero a Olinalá, La Montaña) · MAR 1-DIC, NOCHE, SOLO POR RESUMEN | Hallazgo de cuerpos · 3 cuerpos con tiro de gracia: mujer, hijo y pareja | 🔴 Rojo | SIN BOLETÍN | Milenio | ★★★☆☆ | ARG-163-004
   Chiapas · Chenalhó (Tzanembolom) y Pantelhó · MAR 1-DIC, POR RUTA; APERTURA | Agresión a autoridad · 1 guardia estatal muerto y 2 heridos en un operativo | 🔴 Rojo | SIN BOLETÍN | MVS · Milenio · La Razón · Infobae | ★★★☆☆ | ARG-163-002
   Nayarit · Ahuacatlán y Santa María del Oro (bloqueos en varios municipios) · MAR 1-DIC, POR RUTA; APERTURA | Agresión a autoridad · Agentes de la FGE interceptados; bloqueos con vehículos incendiados; 1 cuerpo calcinado | 🔴 Rojo | Semar · SSPC (comunicado leído) | La Razón · Reporte Índigo · La Jornada · Infobae | ★★★★☆ | ARG-163-001
-  Zacatecas · Villanueva (entrada a la comunidad El Chique) · MAR 1-DIC, COMUNICADO; APERTURA | Ataque con explosivos · Artefacto explosivo detonado: 1 lesionado, patrulla dañada | 🔴 Rojo | SSP Zacatecas (comunicado leído) | — | ★★☆☆☆ | ARG-163-021
+  Zacatecas · Villanueva (entrada a la comunidad El Chique) · MAR 1-DIC, COMUNICADO; APERTURA | Ataque con explosivos · Segundo artefacto explosivo: 1 o 2 lesionados, patrulla dañada | 🔴 Rojo | SSP Zacatecas (comunicado leído) | La Jornada · El Financiero · Infobae · Proceso | ★★★★☆ | ARG-163-021
   Sinaloa · Culiacán (col. Gustavo Díaz Ordaz) · MIÉ 2-DIC, POR RUTA | Homicidio · 1 adulto mayor muerto en su domicilio | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-163-008
   Estado de México · Ecatepec (San Agustín) · MIÉ 2-DIC, POR RUTA | Homicidio · 1 muerto tras una riña | 🟡 Amarillo | SIN BOLETÍN | El Heraldo de México · N+ | ★★★☆☆ | ARG-163-009
-  Veracruz · Omealca (Mata Tenatito) · MIÉ 2-DIC, POR RUTA | Homicidio · 1 mecánico muerto en su taller | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-163-010
+  Veracruz · Omealca (Mata Tenatito) · MIÉ 2-DIC, POR RUTA | Homicidio · 1 mecánico muerto | 🟡 Amarillo | SIN BOLETÍN | La Silla Rota | ★★★☆☆ | ARG-163-010
   Estado de México · Ixtapaluca (bazar de San Buenaventura) · MAR 1-DIC, NOCHE, POR RESUMEN; RUTA DEL 2 | Homicidio · 1 muerto y 1 herida en un bazar | 🟡 Amarillo | SIN BOLETÍN | El Universal | ★★★☆☆ | ARG-163-007
   Sinaloa · Mazatlán (col. Gabriel Leyva, Ciudad Perdida) · MAR 1-DIC, POR RUTA | Homicidio · 1 muerto dentro de una tienda | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-163-006
   Sinaloa · Mazatlán (col. Benito Juárez) · MAR 1-DIC, POR RUTA | Homicidio · 1 muerto afuera de una tienda de conveniencia | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-163-005
@@ -69,13 +70,13 @@ duración, densidad y reparto, cálculo propio · 1 recuperación de la ventana 
   Nayarit · Bahía de Banderas (Bucerías) · PUBL. MIÉ 2-DIC; DÍA DEL HECHO NO PUBLICADO | Detención · «Tagayas» detenido en dos cateos | 🟢 Verde | Semar · SSPC (comunicado leído) | Infobae | ★★★★☆ | ARG-163-017
   Ciudad de México · Coyoacán (av. del Imán) · MIÉ 2-DIC, POR RUTA | Detención · «El Pistache» detenido | 🟢 Verde | FGJCDMX (listado leído) | El Heraldo de México · MVS · Radio Fórmula · Publimetro | ★★★★☆ | ARG-163-018
   Oaxaca · Juchitán de Zaragoza (1.ª sección, col. Centro) · PUBL. MIÉ 2-DIC; DÍA DEL HECHO NO PUBLICADO | Detención · «El Pollo» detenido: 1 AR-15 y 1,011 cartuchos | 🟢 Verde | FGE Oaxaca (boletín leído) | — | ★★★★☆ | ARG-163-020
-  Zacatecas · Villanueva · MAR 1-DIC, COMUNICADO | Detención · Kevin Abel «N» detenido por las detonaciones | 🟢 Verde | SSP Zacatecas (comunicado leído) | — | ★★☆☆☆ | ARG-163-022
+  Zacatecas · Villanueva · MAR 1-DIC, COMUNICADO | Detención · Kevin Abel «N» detenido por las explosiones | 🟢 Verde | SSP Zacatecas (comunicado leído) | El Financiero · Infobae · Radio Fórmula · El Informador | ★★★★☆ | ARG-163-022
   Chiapas · Chenalhó y Pantelhó · MAR 1-DIC, POR RUTA; APERTURA | Detención · 5 detenidos en el operativo | 🟢 Verde | SIN BOLETÍN | El Heraldo de México · Milenio | ★★★☆☆ | ARG-163-012
   Nayarit · Ahuacatlán · MAR 1-DIC, POR RUTA; APERTURA | Detención · «El Chino» y 2 más detenidos; 5 armas | 🟢 Verde | Semar · SSPC (comunicado y boletín leídos) | La Razón · La Jornada · Infobae | ★★★★☆ | ARG-163-011
   Michoacán · Altamar, 160 millas náuticas al SO de Lázaro Cárdenas · MAR 1-DIC, BOLETÍN FEDERAL; APERTURA | Detención · ~2,942 kg de cocaína en altamar | 🟢 Verde | Semar · SSPC (comunicado y boletín leídos) | — | ★★★★☆ | ARG-163-013
   Puebla · San Pedro Cholula (barrio de Santa María Xixitla) · MAR 1-DIC, BOLETÍN FEDERAL; APERTURA | Localización de víctimas · 343 migrantes rescatados; 12 detenidos | 🟢 Verde | SSPC (boletín leído) | Excélsior · Debate | ★★★★☆ | ARG-163-014
   Tabasco · Centro (Villahermosa, ranchería Alvarado) · MAR 1-DIC, BOLETÍN FEDERAL; APERTURA | Detención · 104,190 l de gasolina; 2 detenidos | 🟢 Verde | SSPC (boletín leído) | — | ★★★★☆ | ARG-163-015
-  Zacatecas · Villanueva (entrada a la cabecera) · VENTANA ARGOS 162 | Ataque con explosivos · Vehículo con explosivos: inmuebles dañados | 🔴 Rojo (en su ventana) | SSP Zacatecas (comunicado leído) | — | ★★☆☆☆ | ARG-163-REC-001
+  Zacatecas · Villanueva (entrada a la cabecera) · VENTANA ARGOS 162 | Ataque con explosivos · Vehículo con explosivos: inmuebles dañados | 🔴 Rojo (en su ventana) | SSP Zacatecas (comunicado leído) | La Jornada · El Financiero · Infobae · Proceso | ★★★★☆ | ARG-163-REC-001
 
 ## TOTALES DEL CORTE — CÁLCULO PROPIO DE ARGOS
 
@@ -89,15 +90,15 @@ NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
 
   · 🟢 Acción institucional: 11 — capturas · cocaína · huachicol · migrantes · precursor
 
-  · Muertos por agresión: 10 — 1 guardia estatal; cálculo propio
+  · Muertos por agresión: 10 — 1 guardia estatal; sin abatidos ni el chofer de Nayarit; cálculo propio
 
-  · Heridos: 5 — cálculo propio
+  · Heridos: 5 — 6 si en Villanueva son 2; cálculo propio
 
   · Cuerpos hallados: 4 — Cualác 3 · Nayarit 1 calcinado
 
   · Armas aseguradas: 29 — cifra de autoridad; 15 de hechos anteriores
 
-  · Detenidos: 28 — en fichas verdes; cálculo propio
+  · Detenidos: 28 — en fichas verdes; 32 si Ahuacatlán son 4 y Chenalhó 8; cálculo propio
 
   · Sentencias: 1 — 3 personas · Oaxaca, firme
 
@@ -123,16 +124,19 @@ casa de seguridad con restos hallada por Hasta Encontrarlos, publicada el 30-nov
 fechada, 26-nov (23 fosas, Periódico de Saltillo); sin hallazgo fechado en la ventana.
 FE DE ERRATAS — ARGOS 162: Texhuacán (ARG-161-014): 162 dio por resuelto el día de la detención
 («domingo 29 a las 20:15», un medio); vuelve a contradicho, 29 o 30-nov (El Financiero
-2026/11/30) ; sin efecto en totales.
+2026/11/30) ; sin efecto en totales. · Corerepe, Guasave (ARG-162-011): la GN y la policía
+municipal desmienten el hallazgo de tres cuerpos, por titular (Luz Noticias 2026-11-30: «Guardia
+Nacional descarta reporte de tres cuerpos en Corerepe, Guasave»; «Desmiente jefe policiaco
+balaceras y hallazgo de tres cuerpos en Guasave…»): se retira de ARGOS 162; su saldo pasa a
+CANTIDAD NO DETERMINADA — NO SE INTEGRA AL TOTAL NUMÉRICO (162: 3 → 2 rojos; 7 → 5 muertos,
+cálculo propio).
 Seguimiento, fuera del semáforo: Salamanca (ARG-162-001): el saldo de 5 heridos queda sostenido
 por titulares posteriores (La Silla Rota 2026/12/1; Debate 20261201); el de 2 era el primer
-parte · Corerepe (ARG-162-011): la SSC de Guasave y la GN niegan haber hallado cuerpos (SOLO POR
-RESUMEN): EXISTENCIA CONTRADICHA; se mantiene en 162 con su cláusula · Francisco Villa
-(ARG-162-005): «noche del lunes 30» (SOLO POR RESUMEN): queda en 162 · Tecpan (ARG-162-003) y
-Vista Hermosa (ARG-162-008): sin titular nuevo; condición del adolescente no informada ·
-Texhuacán: 4 imputados el 1-dic, prisión preventiva oficiosa (SOLO POR RESUMEN); vinculación no
-confirmada · Peribán (ARG-161-005): «El Maníaco», entre los dos cuerpos del 28-nov (El Heraldo
-de México 2026/12/2) · Zapopan: audiencia del 2-dic sin resultado indexado.
+parte · Francisco Villa (ARG-162-005): «noche del lunes 30» (SOLO POR RESUMEN): queda en 162 ·
+Tecpan (ARG-162-003) y Vista Hermosa (ARG-162-008): sin titular nuevo; condición del adolescente
+no informada · Texhuacán: 4 imputados el 1-dic, prisión preventiva oficiosa (SOLO POR RESUMEN);
+vinculación no confirmada · Peribán (ARG-161-005): «El Maníaco», entre los dos cuerpos del
+28-nov (El Heraldo de México 2026/12/2) · Zapopan: audiencia del 2-dic sin resultado indexado.
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-03 · Hora: 06:28 (CDMX) · Corte: Matutino · ARGOS N.° 163 · USO INSTITUCIONAL
@@ -152,9 +156,9 @@ María del Oro (comunicado), la autopista Tepic–Guadalajara cerca de Chapalill
 ── TRAZABILIDAD
 
 ARG-163-001 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 4 nac. · 2 reg. · 0 abiertas · con fecha: La
-Razón (2026/12/01) · Infobae (2026/12/02) · Confirmado · reserva: hora no fijada; saldo de
-bloqueos contradicho · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 08:11 del
-1, pasa a ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
+Razón (2026/12/01) · El Heraldo de México (2026/12/2) · Confirmado · reserva: hora no fijada;
+saldo de bloqueos contradicho · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las
+08:11 del 1, pasa a ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
 
 ### NAYARIT · AHUACATLÁN — MARINA DETIENE A «EL CHINO» Y A DOS HOMBRES MÁS; ASEGURA 3 ARMAS LARGAS Y 2 CORTAS [VERDE]
 
@@ -192,8 +196,8 @@ LUGARChenalhó y Pantelhó, Altos de Chiapas
 
 ARG-163-012 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 2 reg. · 0 abiertas · con fecha: El
 Heraldo de México (2026/12/2) · La Razón (2026/12/03) · Parcialmente corroborado · reserva: sin
-comunicado leído · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 08:11 del 1,
-pasa a ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
+comunicado leído; 5 u 8 detenidos · ⚠ apertura sin hora; cláusula de retiro: si es anterior a
+las 08:11 del 1, pasa a ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
 
 ### GUANAJUATO · IRAPUATO — COMANDO ASESINA EN SU CASA A UNA BEBÉ, SU MADRE Y SU ABUELA EN SAN MIGUEL EL BRETE; UNA NIÑA GRAVE [ROJO]
 
@@ -219,7 +223,7 @@ ARG-163-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 4 r
 ninguna · Pendiente de corroboración · reserva: día solo por resumen · ⚠ cláusula de retiro: día
 solo por resumen · consulta LTA__ · detalle en el archivo de fuentes
 
-### ZACATECAS · VILLANUEVA — ESTALLA UN ARTEFACTO EXPLOSIVO A LA ENTRADA DE EL CHIQUE: UN LESIONADO Y UNA PATRULLA DAÑADA [ROJO]
+### ZACATECAS · VILLANUEVA — ESTALLA UN SEGUNDO ARTEFACTO EXPLOSIVO A LA ENTRADA DE EL CHIQUE: LESIONADOS Y UNA PATRULLA DAÑADA [ROJO]
 
 ── HECHO
 
@@ -227,12 +231,13 @@ LUGAREntrada a la comunidad El Chique, Villanueva (comunicado)
 
 ── TRAZABILIDAD
 
-ARG-163-021 · 🟠 Bajo ★★☆☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 1 abiertas · con fecha:
-ssp.zacatecas.gob.mx (1-dic 16:51) · Pendiente de corroboración · reserva: hora aproximada;
-fuente única · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 08:11 del 1, pasa a
-ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
+ARG-163-021 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 9 nac. · 2 reg. · 1 abiertas · con fecha:
+ssp.zacatecas.gob.mx (1-dic 16:51) · Proceso (2026/12/1) · Confirmado · reserva: 1 o 2
+lesionados; hora aproximada; municipio de El Chique contradicho (Villanueva o Tabasco) · ⚠
+apertura sin hora; cláusula de retiro: si es anterior a las 08:11 del 1, pasa a ARGOS 162 ·
+consulta LTA__ · detalle en el archivo de fuentes
 
-### ZACATECAS · VILLANUEVA — DETIENEN A UN PROBABLE RESPONSABLE DE LAS DOS DETONACIONES, IDENTIFICADO POR CÁMARAS [VERDE]
+### ZACATECAS · VILLANUEVA — DETIENEN A UN PROBABLE RESPONSABLE DE LAS EXPLOSIONES, IDENTIFICADO POR CÁMARAS [VERDE]
 
 ── HECHO
 
@@ -240,9 +245,10 @@ LUGARVillanueva (comunicado)
 
 ── TRAZABILIDAD
 
-ARG-163-022 · 🟠 Bajo ★★☆☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
-ssp.zacatecas.gob.mx (1-dic 16:51) · Pendiente de corroboración · reserva: fuente única ·
-consulta LTA__ · detalle en el archivo de fuentes
+ARG-163-022 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 6 nac. · 0 reg. · 0 abiertas · con fecha:
+ssp.zacatecas.gob.mx (1-dic 16:51) · El Financiero (2026/12/01) · Confirmado · reserva: alcance
+contradicho; hora no publicada · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las
+08:11 del 1, pasa a ARGOS 162 · consulta LTA__ · detalle en el archivo de fuentes
 
 ### ZACATECAS · VILLANUEVA — ESTALLAN ARTEFACTOS EXPLOSIVOS COLOCADOS EN UN VEHÍCULO A LA ENTRADA DE LA CABECERA: INMUEBLES DAÑADOS [RECUPERACIÓN]
 
@@ -252,9 +258,9 @@ LUGAREntrada a la cabecera municipal de Villanueva (comunicado)
 
 ── TRAZABILIDAD
 
-ARG-163-REC-001 · 🟠 Bajo ★★☆☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 1 abiertas · con fecha:
-ssp.zacatecas.gob.mx (1-dic 16:51) · Pendiente de corroboración · reserva: fuente única ·
-consulta LTA__ · detalle en el archivo de fuentes
+ARG-163-REC-001 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 9 nac. · 2 reg. · 1 abiertas · con fecha:
+ssp.zacatecas.gob.mx (1-dic 16:51) · La Jornada (2026/12/01) · Confirmado · reserva: hora
+aproximada · consulta LTA__ · detalle en el archivo de fuentes
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-03 · Hora: 06:28 (CDMX) · Corte: Matutino · ARGOS N.° 163 · USO INSTITUCIONAL
@@ -332,9 +338,9 @@ LUGARTaller mecánico en Mata Tenatito, Omealca (resumen)
 
 ── TRAZABILIDAD
 
-ARG-163-010 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha:
-Imagen del Golfo (20261202) · Pendiente de corroboración · reserva: fuente única con fecha ·
-consulta LTA__ · detalle en el archivo de fuentes
+ARG-163-010 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 2 reg. · 0 abiertas · con fecha: La
+Silla Rota (2026/12/2) · Golpe Político (2026/12/02) · Parcialmente corroborado · reserva:
+mecánica contradicha · consulta LTA__ · detalle en el archivo de fuentes
 
 ### MICHOACÁN · ALTAMAR FRENTE A LÁZARO CÁRDENAS — MARINA ASEGURA 64 BULTOS, CERCA DE 2,942 KG DE PRESUNTA COCAÍNA [VERDE]
 
@@ -523,12 +529,12 @@ detenidos (8, 10 o 3 según el emisor).
 
   · Pena acumulada: 210 años — 70 a cada uno (boletín)
 
-  · Reparación del daño: 89,586 — pesos, daño material
+  · Reparación del daño: 89,586 — pesos, daño material; total o por sentenciado, no especificado
 
   · Fiscalías con resultado: 1 — Oaxaca
 
   ARG-ID | Fiscalía | Entidad | Delito | Sentenciados | Pena | Multa | Reparación del daño | Tipo de sentencia | Firmeza | Fuente oficial | Confianza
-  ARG-163-SEN-001 | FGE Oaxaca · boletín 3,033 del 2-dic 08:00 (leído) | Oaxaca · Santa Cruz Xoxocotlán (col. Mi Ranchito) | Violación tumultuaria y homicidio calificado con premeditación y ventaja contra una adolescente (hechos del 8-may-2011) | 3 | 70 años a cada uno; 210 en conjunto (boletín) | multa individual; monto no publicado | 89,586 pesos (daño material) | Sentencia condenatoria del 15-dic-2025, confirmada en segunda instancia el 18-nov-2026 (toca penal 07/2026) | firme (boletín) | Fuente oficial leída | Medio
+  ARG-163-SEN-001 | FGE Oaxaca · boletín 3,033 del 2-dic 08:00 (leído) | Oaxaca · Santa Cruz Xoxocotlán (col. Mi Ranchito) | Violación tumultuaria y homicidio calificado con premeditación y ventaja contra una adolescente (hechos del 8-may-2011) | 3 | 70 años a cada uno; 210 en conjunto (boletín) | multa individual; monto no publicado | 89,586 pesos (daño material; total o por sentenciado, no especificado) | Sentencia condenatoria del 15-dic-2025, confirmada en segunda instancia el 18-nov-2026 (toca penal 07/2026) | firme (boletín) | Fuente oficial leída | Medio
 
 ARG-163-SEN-001: publicada el miércoles 2-dic a las 08:00, dentro de la ventana (hora del
 portal) · la firmeza la da la resolución de segunda instancia del 18-nov · nombres de los
@@ -576,8 +582,8 @@ artefactos en vía pública, tres agravantes de la escala ARGOS.
 altamar, huachicol, precursor y rescate de migrantes, con documento oficial leído en nueve de
 once fichas (-011 a -020 y -022).
 5. TOTALES NO COMPARABLES SIN MÁS CON LOS DE OTRAS EDICIONES: VENTANA DE 46 H 17 MIN FRENTE A 17
-H 51 MIN DE ARGOS 162; OCHO HECHOS DEL DÍA DE APERTURA SIN HORA FIJADA (TRES ROJOS) Y UN ROJO
-CON EL DÍA SOLO POR RESUMEN, LOS NUEVE CON CLÁUSULA DE RETIRO; TRES VERDES SIN DÍA DEL HECHO
+H 51 MIN DE ARGOS 162; NUEVE HECHOS DEL DÍA DE APERTURA SIN HORA FIJADA (TRES ROJOS) Y UN ROJO
+CON EL DÍA SOLO POR RESUMEN, LOS DIEZ CON CLÁUSULA DE RETIRO; TRES VERDES SIN DÍA DEL HECHO
 PUBLICADO. CÁLCULO PROPIO.
 
 ── CONCLUSIONES DE INTELIGENCIA CRIMINAL
@@ -587,9 +593,10 @@ Chino», vehículos incendiados en al menos cuatro municipios de Nayarit y narco
 Tuxpan. Línea: vigilar los corredores Tepic–Guadalajara y Tepic–Mazatlán en las 72 horas
 siguientes a cada captura en la entidad.
 2. FUEGO CONTRA OPERATIVOS EN COMUNIDADES INDÍGENAS DE LOS ALTOS (ARG-163-002 y -012): disparos
-desde las montañas contra un despliegue de más de 800 elementos en Tzanembolom; el abatido sería
-el presunto autor del homicidio de un defensor en octubre (ARG-144-004). Línea: solicitar a la
-FGE Chiapas el peritaje balístico y su cotejo con ese homicidio.
+desde las montañas contra un despliegue de 800 elementos; el abatido es señalado por medios como
+asesino de un activista, cuya identidad con la víctima de octubre (ARG-144-004) está por
+cotejar. Línea: solicitar a la FGE Chiapas el peritaje balístico y su cotejo con el homicidio de
+octubre en Yabteclum.
 3. EJECUCIÓN DE NÚCLEOS FAMILIARES COMPLETOS (ARG-163-003 y -004): tres mujeres de tres
 generaciones asesinadas en su vivienda de Irapuato y una madre, su hijo y su pareja con tiro de
 gracia en La Montaña. Línea: solicitar a las fiscalías de Guanajuato y Guerrero si las víctimas
@@ -600,9 +607,10 @@ la captura salió de cámaras de vigilancia. Línea: vigilar los accesos a la ca
 comunidades del municipio, y solicitar a la SSP Zacatecas los registros de cámaras de ambos
 puntos.
 5. INSUMOS DE LA CADENA CRIMINAL POR CARRETERA Y MAR (ARG-163-016, -013 y -020): 26,000 litros
-de precursor declarados como solventes, cerca de 2.9 t de cocaína en altamar y 1,011 cartuchos
-de fusil de asalto con un mando de «Los Cromos». Línea: solicitar a la FGR la empresa remitente
-y el destino del precursor, y el rastreo del lote de cartuchos de Juchitán.
+de precursor declarados como solventes, cerca de 2.9 t de cocaína en altamar (redondeo propio de
+2,942 kg) y 1,011 cartuchos de fusil de asalto con un mando de «Los Cromos». Línea: solicitar a
+la FGR la empresa remitente y el destino del precursor, y el rastreo del lote de cartuchos de
+Juchitán.
 
 ## INDICADORES OFICIALES
 
