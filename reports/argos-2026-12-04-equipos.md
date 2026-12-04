@@ -19,3 +19,34 @@ OCCIDENTE 25/25. Ahuacatlán: hora de la agresión NO fijada; captura de «El Ch
 ## GOLFO
 
 GOLFO 25/25. Sin 🔴. D'Bar: sin boletín FGET ni del Poder Judicial; rutas del 1-dic o anteriores; «El Cubano», pena compuesta 121 a 6 m (máximo efectivo 60 años, SDP), reparación 2,180,626.80 por resumen → fuera de ventana, PENDIENTE. Texhuacán: imputación del 1-dic (o 2), prisión preventiva, proceso 696/2026; vinculación sin resultado; La Jornada Veracruz: detención «lunes 30-nov» (resumen). Acayucan/Zongolica: replican el boletín. Omealca: mecánica contradicha; Gobernantes «jueves 3, 08:45» solo resumen, contradice rutas del 2 → no se ficha. Ciudad del Carmen, Camp.: hombre asesinado en gasolinera de Periférica Norte (PorEsto 2026/12/3 «Ataque armado en gasolinera deja un hombre sin vida en Ciudad del Carmen, Campeche»; La Revista Peninsular; La Noticias), día 2 por resumen, hora no fijada 🟡. Poza Rica: día no fijado. Puerto de Veracruz: cuerpo sin causa → visto. Ajeno: Imagen Zacatecas «Condenan a dos personas por portar explosivo y cartuchos en Tabasco, Zacatecas» (FGR, 3-dic por resumen; sin fecha en la ruta). Campeche sentencias por PorEsto (6-nov, 26-nov), fuera. Cobertura: armamento SRIV Ver (FGE, SSP), Tab (FGET), Camp (SPSC); SSP Tab NO REV; sentencias SRIV Ver, Tab, Camp (con reserva, ucs.campeche).
+
+## SURESTE
+
+SURESTE 25/25. **Sin 🔴 fichable.**
+
+**Hechos nuevos**
+- **Juquila, Oax.**: asesinado el secretario de Bienes Comunales, barrio La Asunción, «mañana del jueves 3» (resumen). Carpeta 27303/JUQUILA/2026 (resumen). Sin detenidos.
+  - Rutas del 3-dic: Infobae 2026/12/03; MVS 2026/12/3; La Silla Rota 2026/12/3; Aristegui 0312.
+  - Propone 🔴. **Coordinador: 🟡 por precedente ARG de 16-oct (Patamban, representante de bienes comunales = 🟡; la autoridad agraria no es servidor público).** APERTURA — HORA NO FIJADA.
+- **Cancún, Valle Verde**: Noticaribe 2026/12/03 «BALAZOS A MEDIA TARDE: Ejecutan a mujer… hay dos heridos y sin detenidos».
+  - Quinta Fuerza (sin fecha) da otra versión: menor muerto y mujer lesionada. Saldo en conflicto.
+  - «Media tarde» por titular → dentro de ventana. 🟡.
+- **Chenalhó/Pantelhó**: el fiscal informó el 3-dic 3 detenidos de «Los Sirines» (suman 8). Día de la captura no fijado.
+  - Rutas: Infobae 2026/12/03; La Razón 2026/12/04; Diario de Yucatán 2026/12/03.
+  - Desarrollo de 163-012. Meganoticias: Fuerza Pakal, 2 detenidos por homicidio de policía, solape no determinado.
+
+**Encargos**
+- Chenalhó heridos: 2, «fuera de peligro» (resumen); corporación en discrepancia (Policía Estatal / AIIM). Sin vinculación de los 5.
+- Cualác: día no fijado, sin edad del hijo (mantener).
+- Tecpan 162-003: día no fijado (UnoTV «inicio de diciembre» sin ruta).
+- Tecoanapa: 9 det, 7 largas, 1 corta, 13 carg., 302 cart., 10 explosivos artesanales. Todo por resumen; rutas solo «2026/12». Visto en 163 → sin integrar.
+- Mérida montaje: hecho del 1-dic, descartado por ventana.
+- Yucatán 10 años: POSIBLE CASO HOMÓNIMO, se mantiene.
+
+**Rojos sin ruta fechada**: Cochoapa El Grande, Gro. Matrimonio asesinado e hija sustraída, «miércoles 2-dic 21:33» solo por resumen (Quadratín y Milenio sin fecha) → ventana de 163, sin titular que fije la hora → no -REC-; a pendientes.
+
+**Ajenos**: Bahía de Banderas, presidente del ejido de La Cruz de Huanacaxtle (SDP, sin fecha).
+
+**Cobertura**
+- Armamento: SRIV Chis, Yuc, QRoo (ssc), Oax. NO REVISADA ssp.guerrero (el buscador ignoró site:) y fgeqroo.
+- Sentencias: SRIV Chis, Yuc, QRoo.
