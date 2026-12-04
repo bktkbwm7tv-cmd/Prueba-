@@ -11,8 +11,8 @@ Versión 3.0 · Corte matutino · USO INSTITUCIONAL
 [ RADAR CENTRAL — EN VIVO ]
 
   · 🔴 Alto impacto · 0
-  · 🟡 Violencia operativa · 6
-  · 🟢 Acciones institucionales · 5
+  · 🟡 Violencia operativa · 7
+  · 🟢 Acciones institucionales · 6
 
 [ MAPA NACIONAL — FOCOS DEL CORTE — GIS POR ENTIDAD ]
 
@@ -22,9 +22,9 @@ Pase el cursor sobre un estado.
 
   · 🔴 ROJO — ALTO IMPACTO — 0 eventos
 
-  · 🟡 AMARILLO — VIOLENCIA OPERATIVA — 6 eventos
+  · 🟡 AMARILLO — VIOLENCIA OPERATIVA — 7 eventos
 
-  · 🟢 VERDE — ACCIONES INSTITUCIONALES — 5 eventos
+  · 🟢 VERDE — ACCIONES INSTITUCIONALES — 6 eventos
 
 ── LO QUE DEBE HACER EL MANDO
 
@@ -37,8 +37,9 @@ OPERACIÓN ENJAMBRE Y LA SITUACIÓN JURÍDICA DE CADA DETENIDO (ARG-164-007).
 DESLINDE CON LAS DETENCIONES DE LA FUERZA PAKAL EN CHENALHÓ (ARG-164-010).
 4. SOLICITE A LA FISCALÍA DE SINALOA EL PARTE CON HORA Y CALIBRE DE LOS HOMICIDIOS DE CULIACÁN Y
 MAZATLÁN, Y SU COTEJO BALÍSTICO (ARG-164-001 A -003).
-5. SOLICITE A LA FISCALÍA DE QUINTANA ROO EL SALDO OFICIAL DEL ATAQUE DE VALLE VERDE: VÍCTIMAS,
-EDADES Y LESIONADOS (ARG-164-005).
+5. SOLICITE A LA FISCALÍA DE QUINTANA ROO EL SALDO OFICIAL DE VALLE VERDE, Y A LA SSP DE
+MICHOACÁN EL PARTE DE LA AGRESIÓN DE APATZINGÁN: PATRULLAJE U OPERATIVO, HORA Y ARMAMENTO
+ASEGURADO (ARG-164-005 y -013).
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-04 · Hora: 08:00 (CDMX) · Corte: Matutino · ARGOS N.° 164 · USO INSTITUCIONAL
@@ -48,20 +49,22 @@ EDADES Y LESIONADOS (ARG-164-005).
 ## PANORAMA DEL CORTE — ÍNDICE EJECUTIVO POR ENTIDAD
 
 Ventana 3-dic 06:28 → 4-dic 08:00 CDMX (25 h 32 min) · jue 3 (desde 06:28; 17 h 32) · vie 4
-(hasta 08:00; 8 h) · 11 hechos propios en 6 entidades · densidad 0,43 hechos/hora · por fecha
-asignada (verdes sin día publicado, por publicación): jue 3 11 · vie 4 0; duración, densidad y
+(hasta 08:00; 8 h) · 13 hechos propios en 7 entidades · densidad 0,51 hechos/hora · por fecha
+asignada (verdes sin día publicado, por publicación): jue 3 13 · vie 4 0; duración, densidad y
 reparto, cálculo propio · ninguna recuperación
 
   Entidad · Municipio | Hecho | Nivel de riesgo | Fuente institucional | Fuente nacional | Confianza | ARG-ID
   Veracruz · Tuxpan (col. Centro, inmediaciones del rastro municipal) · JUE 3-DIC, NOCHE, SOLO POR RESUMEN | Homicidio · 1 muerto en la vía pública | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-164-006
-  Sinaloa · Mazatlán (col. Constitución) · JUE 3-DIC, POR RUTA | Homicidio · 1 muerto dentro de una vivienda | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-164-002
+  Sinaloa · Mazatlán (col. Constitución u Olímpica, contradicho) · JUE 3-DIC, POR RUTA | Homicidio · 1 muerto en su domicilio | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-164-002
   Sinaloa · Mazatlán (col. Shimizu) · JUE 3-DIC, POR RUTA | Homicidio · 1 muerto tras ser baleado afuera de una panadería | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-164-003
-  Quintana Roo · Cancún, Benito Juárez (col. Valle Verde) · JUE 3-DIC, POR RUTA | Homicidio · 1 muerto y al menos 1 herido en una vivienda | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-164-005
+  Quintana Roo · Cancún, Benito Juárez (col. Valle Verde) · JUE 3-DIC, POR RUTA | Homicidio · 1 muerta y al menos 1 herida en una vivienda | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-164-005
   Sinaloa · Culiacán (fracc. Centenario, sector Barrancos) · JUE 3-DIC, POR RUTA | Homicidio · 1 muerto al llegar a su domicilio | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-164-001
+  Michoacán · Apatzingán · JUE 3-DIC, SOLO POR RESUMEN; APERTURA | Agresión a autoridad · Agresión a fuerzas de seguridad; 2 detenidos | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-164-013
   Oaxaca · Santa Catarina Juquila (barrio La Asunción) · JUE 3-DIC, POR RUTA; APERTURA | Homicidio · 1 muerto: secretario de Bienes Comunales | 🟡 Amarillo | SIN BOLETÍN | Infobae · MVS · La Silla Rota · Aristegui · Excélsior | ★★★☆☆ | ARG-164-004
   Sinaloa · Mazatlán · PUBL. JUE 3-DIC; APERTURA | Detención · 1 detenido por el ataque a agentes de la FGE | 🟢 Verde | SIN BOLETÍN | — | ★★★☆☆ | ARG-164-011
   Chiapas · Chenalhó y Pantelhó · PUBL. JUE 3-DIC; APERTURA | Detención · 3 detenidos de «Los Sirines» | 🟢 Verde | SIN BOLETÍN | Infobae · La Razón · Diario de Yucatán | ★★★☆☆ | ARG-164-010
   Estado de México · Coacalco, Tultitlán y Nextlalpan (célula de Ecatepec) · PUBL. JUE 3-DIC 11:17; APERTURA | Detención · 5 detenidos, «El Golden»; 2 armas de fuego | 🟢 Verde | SSPC · Semar (comunicado leído) | Infobae · Radio Fórmula · La Jornada | ★★★★☆ | ARG-164-008
+  Michoacán · Morelia (tenencia de Tiripetío); policía de Acuitzio · PUBL. JUE 3-DIC; APERTURA | Detención · 5 detenidos con uniforme de policía municipal | 🟢 Verde | SIN BOLETÍN | La Razón · TV Azteca | ★★★☆☆ | ARG-164-012
   Oaxaca · Oaxaca de Juárez (inmediaciones de Plaza Oaxaca) · PUBL. JUE 3-DIC 08:39; APERTURA | Detención · 5 detenidos; 2 armas de fuego y 3 cargadores | 🟢 Verde | FGE Oaxaca (boletín leído) | — | ★★★★☆ | ARG-164-009
   Estado de México · Valle de Bravo, Jilotzingo, Villa Guerrero, Texcaltitlán, Malinalco, Zumpahuacán, Tenango del Valle, Tezoyuca, Calimaya, San Mateo Atenco y Cocotitlán · PUBL. JUE 3-DIC 07:17; APERTURA | Detención · 13 servidores y exservidores detenidos: 4 alcaldes en funciones | 🟢 Verde | SSPC (comunicado leído) | El Financiero · La Jornada · La Razón | ★★★★☆ | ARG-164-007
 
@@ -69,13 +72,13 @@ reparto, cálculo propio · ninguna recuperación
 
 NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
 
-  · Hechos propios: 11 — 6 entidades · 0,43 por hora
+  · Hechos propios: 13 — 7 entidades · 0,51 por hora
 
   · 🔴 Alto impacto: 0 — ningún hecho rojo fichable en la ventana
 
-  · 🟡 Violencia operativa: 6 — homicidio único
+  · 🟡 Violencia operativa: 7 — homicidio único y agresión a fuerzas de seguridad
 
-  · 🟢 Acción institucional: 5 — Operación Enjambre · extorsión · robo con violencia · capturas
+  · 🟢 Acción institucional: 6 — detenciones y capturas de seguimiento
 
   · Muertos por agresión: 6 — cálculo propio
 
@@ -85,61 +88,59 @@ NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
 
   · Armas aseguradas: 24 — cifra de autoridad; 20 de hechos del 2-dic
 
-  · Detenidos: 26 — en fichas verdes; Enjambre sin Valle de Bravo; 4 por medios; cálculo propio
+  · Detenidos: 27 — en fichas verdes; 5 de ellos por medios; sin las dos fichas en posible duplicidad; cálculo propio
 
   · Sentencias: 2 — 2 personas · Oaxaca y CDMX
 
   · Recuperaciones: 0 — ninguna
 
-  · Entidades: 6 — con hechos propios
+  · Entidades: 7 — con hechos propios
 
 Detenidos: suma de las fichas verdes (Enjambre, 12 de los 13 del comunicado: la alcaldesa de
-Valle de Bravo fue detenida el 2-dic) · armas: total de la página de armamento · heridos:
-Cancún, cifra menor de dos titulares contradichos
+Valle de Bravo fue detenida el 2-dic; sin ARG-164-010 ni -011, en posible duplicidad) · armas:
+total de la página de armamento · heridos: Cancún, cifra menor de dos titulares contradichos
 Vistos, fuera de totales: Cochoapa El Grande, Gro., matrimonio asesinado e hija sustraída,
-«miércoles 2, 21:33» (SOLO POR RESUMEN; Quadratín y Milenio, sin fecha en la ruta): ventana de
-163; sin titular ni comunicado que fije la hora, no se recupera · Tiripetío, Morelia: 5
-detenidos que se ostentaban como policías de Acuitzio, ligados al homicidio del jefe de tenencia
-de Santiago Undameo (Línea Directa 2026-12-03; Grupo Marmor 2026/12/03); detenidos el miércoles
-2 (SOLO POR RESUMEN): ventana de 163 · Ciudad del Carmen, hombre asesinado en una gasolinera de
-la Periférica Norte (PorEsto 2026/12/3); miércoles 2 (SOLO POR RESUMEN): ventana de 163 ·
-Tlacotepec de Benito Juárez, Pue., hombre de 40 años asesinado en su casa por un comando
-(retodiario 2026/12/03; FUENTE ÚNICA); «madrugada» (SOLO POR RESUMEN): hora no fijada, probable
-ventana de 163 · Culiacán, bebé sin vida en el basurón (Línea Directa 2026-12-03); causa no
-informada · Bahía de Banderas, presidente del ejido de La Cruz de Huanacaxtle asesinado (SDP;
-sin fecha en la ruta).
+miércoles 2, ~21:30 o ~21:33 (SOLO POR RESUMEN; Quadratín y Milenio, sin fecha en la ruta):
+ventana de 163; sin titular ni comunicado que fije la hora, no se recupera · Ciudad del Carmen,
+hombre asesinado en una gasolinera de la Periférica Norte (PorEsto 2026/12/3); miércoles 2 (SOLO
+POR RESUMEN): ventana de 163 · Tlacotepec de Benito Juárez, Pue., hombre asesinado en su casa
+por un comando (retodiario 2026/12/03; FUENTE ÚNICA; 40 años, SOLO POR RESUMEN); «madrugada»
+(SOLO POR RESUMEN): hora no fijada, probable ventana de 163 · Culiacán, bebé sin vida en el
+basurón (Línea Directa 2026-12-03); causa no informada · Bahía de Banderas, presidente del ejido
+de La Cruz de Huanacaxtle asesinado (SDP; sin fecha en la ruta).
 FE DE ERRATAS — ARGOS 163: Villanueva (ARG-163-021): 163 publicó «1 o 2 lesionados» en El Chique
 y la comunidad en el municipio de Villanueva; el comunicado de la SSP de Zacatecas del 3-dic,
 13:43 (leído) da 5 personas con lesiones menores en los dos hechos, sin reparto por punto,
 ninguna muerte y 11 inmuebles afectados en Villanueva (4 con daños de consideración), y ubica la
-comunidad de El Chique en el municipio de Tabasco. 163 neto: heridos de 5 a 9 como máximo, sin
-reparto entre ARG-163-021 y -REC-001 (cálculo propio).
-Seguimiento, fuera del semáforo: Nayarit (ARG-163-001 y -011): la fiscal estatal da 31 vehículos
-calcinados, 7 dañados y 8 robados (La Silla Rota 2026/12/3, titular «Un chofer asesinado y 31
-autos quemados…»); detenidos siguen contradichos (3, 4 o 7); hora de la intercepción no fijada ·
-Jala, Nay.: entre los 12 detenidos del 2-dic, «El Cachorro», señalado operador financiero del
-CJNG (Infobae y El Financiero 2026/12/03) · Villanueva: el detenido, de 23 años, a disposición
-de la FGR (comunicado del 3-dic); 400 elementos desplegados · Chenalhó (ARG-163-002): 2 policías
-heridos «fuera de peligro», corporación contradicha (SOLO POR RESUMEN) · Cualác (-004) e
-Irapuato (-003): sin titular nuevo; día, hora y edades siguen por resumen · Ixtapaluca (-007):
-víctima policía de franco solo en El Universal; sigue 🟡 · Texhuacán: proceso 696/2026, prisión
-preventiva; detención «lunes 30» (La Jornada Veracruz, SOLO POR RESUMEN): sigue contradicho ·
-Zapopan: vinculación a proceso del 2-dic (El Financiero 2026/12/03) · Tecpan (ARG-162-003),
-Vista Hermosa (-008) y Tecoanapa: sin ruta con día.
+comunidad de El Chique en el municipio de Tabasco; el detenido, de 23 años, quedó a disposición
+de la FGR. 163 neto: heridos de 5 a 9 como máximo, sin reparto entre ARG-163-021 y -REC-001
+(cálculo propio).
+Seguimiento, fuera del semáforo: Nayarit (ARG-163-001 y -011): 31 vehículos calcinados, por
+titular (La Silla Rota 2026/12/3: «Un chofer asesinado y 31 autos quemados…»); 31 calcinados, 7
+dañados, 8 robados y 2 abandonados, 48, según la Fiscalía (SOLO POR RESUMEN); detenidos 3 o 7,
+por titulares de El Sol de Nayarit, y 4 sin verificar; hora de la intercepción no fijada ·
+Chenalhó (ARG-163-002): 2 policías heridos «fuera de peligro», corporación contradicha (SOLO POR
+RESUMEN) · Cualác (-004) e Irapuato (-003): sin titular nuevo; día, hora y edades siguen por
+resumen · Ixtapaluca (-007): víctima policía de franco solo en El Universal; sigue 🟡 · Texhuacán
+(ARG-161-014): cuatro imputados en prisión preventiva desde el 1-dic; proceso 696/2026 y día de
+la detención (30 o 20-nov) SOLO POR RESUMEN: sigue contradicho · Zapopan (ARG-160-016):
+vinculación a proceso de un segundo implicado (El Financiero 2026/12/03, titular); audiencia del
+2-dic SOLO POR RESUMEN · Tecpan (ARG-162-003), Vista Hermosa (-008) y Tecoanapa (tabla de medios
+de 163): sin ruta con día.
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-04 · Hora: 08:00 (CDMX) · Corte: Matutino · ARGOS N.° 164 · USO INSTITUCIONAL
 
 ============================================================================
 
-## CRIMEN ORGANIZADO (I) — VIOLENCIA OPERATIVA: CULIACÁN, MAZATLÁN, JUQUILA, CANCÚN Y TUXPAN
+## CRIMEN ORGANIZADO (I) — VIOLENCIA OPERATIVA: CULIACÁN, MAZATLÁN, JUQUILA, CANCÚN, TUXPAN Y APATZINGÁN
 
 ### SINALOA · CULIACÁN — ASESINAN A UN CHOFER DE PLATAFORMA AL LLEGAR A SU DOMICILIO EN EL SECTOR BARRANCOS [AMARILLO]
 
 ── HECHO
 
 LUGAR: Afuera de su domicilio, fracc. Centenario, sector Barrancos, sur de Culiacán (resumen)
-CUÁNDO: Jue 3-dic · ~15:30 (resumen; huso no dicho)
+CUÁNDO: Jue 3-dic · ~15:30 o ~15:50 (resumen, contradicho; huso no dicho)
 VÍCTIMAS: 1 hombre muerto (titular), 31 años, chofer de plataforma (resumen)
 AGRESORES: No identificados · 0 detenidos
 MODUS: Ataque a balazos al llegar a su domicilio (titular)
@@ -151,22 +152,23 @@ ARG-164-001 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 r
 Línea Directa (2026-12-03) · Los Noticieristas (2026/12/3) · Parcialmente corroborado · reserva:
 hora y edad por resumen · consulta LTA__ · detalle en el archivo de fuentes
 
-### SINALOA · MAZATLÁN — ASESINAN A UN HOMBRE DENTRO DE SU VIVIENDA EN LA COLONIA CONSTITUCIÓN [AMARILLO]
+### SINALOA · MAZATLÁN — ASESINAN A UN HOMBRE EN SU DOMICILIO EN LA COLONIA CONSTITUCIÓN U OLÍMPICA [AMARILLO]
 
 ── HECHO
 
-LUGAR: Vivienda en la col. Constitución, Mazatlán (resumen)
+LUGAR: Domicilio en la col. Constitución (Línea Directa) u Olímpica (Los Noticieristas, Luz
+Noticias), Mazatlán
 CUÁNDO: Jue 3-dic · tarde (resumen)
-VÍCTIMAS: 1 hombre muerto (titular)
+VÍCTIMAS: 1 hombre muerto en su domicilio (titular)
 AGRESORES: No identificados · 0 detenidos
-MODUS: Disparos dentro de una vivienda (resumen)
+MODUS: Ataque a balazos en su domicilio (titular)
 ARMAS: Arma de fuego; calibre no publicado
 
 ── TRAZABILIDAD
 
-ARG-164-002 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha:
-Línea Directa (2026-12-03) · Pendiente de corroboración · reserva: fuente única · consulta LTA__
-· detalle en el archivo de fuentes
+ARG-164-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
+Línea Directa (2026-12-03) · Los Noticieristas (2026/12/3) · Parcialmente corroborado · reserva:
+colonia contradicha · consulta LTA__ · detalle en el archivo de fuentes
 
 ### SINALOA · MAZATLÁN — BALEAN A UN HOMBRE AFUERA DE UNA PANADERÍA EN LA COLONIA SHIMIZU; MUERE EN EL HOSPITAL [AMARILLO]
 
@@ -174,7 +176,7 @@ Línea Directa (2026-12-03) · Pendiente de corroboración · reserva: fuente ú
 
 LUGAR: Afuera de una panadería, col. Shimizu, Mazatlán (resumen)
 CUÁNDO: Jue 3-dic · tarde (resumen)
-VÍCTIMAS: 1 hombre de 44 años muerto en el hospital (resumen)
+VÍCTIMAS: 1 hombre muerto en el hospital; 44 o 42 años (resumen, contradicho)
 AGRESORES: No identificados · 0 detenidos
 MODUS: Ataque a balazos en la calle; muere cerca de una hora después (resumen)
 ARMAS: Arma de fuego; calibre no publicado
@@ -206,21 +208,21 @@ Infobae (2026/12/03) · MVS (2026/12/3) · Parcialmente corroborado · reserva: 
 apertura sin hora; cláusula de retiro: si es anterior a las 06:28 del 3, pasa a ARGOS 163 ·
 consulta LTA__ · detalle en el archivo de fuentes
 
-### QUINTANA ROO · CANCÚN — ATAQUE A BALAZOS CONTRA UNA VIVIENDA EN VALLE VERDE: UN MUERTO Y AL MENOS UN HERIDO [AMARILLO]
+### QUINTANA ROO · CANCÚN — ATAQUE A BALAZOS CONTRA UNA VIVIENDA EN VALLE VERDE: UNA MUERTA Y AL MENOS UNA HERIDA [AMARILLO]
 
 ── HECHO
 
 LUGAR: Vivienda en la col. Valle Verde, Cancún (titular)
-CUÁNDO: Jue 3-dic · media tarde (titular)
-VÍCTIMAS: 1 muerto: una mujer (Noticaribe) o un menor (Quinta Fuerza) · 1 o 2 heridos
-(titulares, contradicho)
+CUÁNDO: Jue 3-dic · media tarde (titular); ~12:50 a ~13:00 (resumen)
+VÍCTIMAS: 1 muerta: una mujer (Noticaribe) o una adolescente (Grupo Animal, Quinta Fuerza) · 1 o
+2 heridos (titulares, contradicho)
 AGRESORES: Atacantes en motocicleta (resumen) · 0 detenidos (titular)
 MODUS: ~18 disparos contra una vivienda (resumen)
 ARMAS: Arma de fuego; calibre no publicado
 
 ── TRAZABILIDAD
 
-ARG-164-005 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
+ARG-164-005 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
 Noticaribe (2026/12/03) · Parcialmente corroborado · reserva: saldo contradicho · consulta LTA__
 · detalle en el archivo de fuentes
 
@@ -241,12 +243,33 @@ ARG-164-006 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 re
 Imagen del Golfo (20261204) · Pendiente de corroboración · reserva: fuente única · ⚠ cláusula de
 retiro: día solo por resumen · consulta LTA__ · detalle en el archivo de fuentes
 
+### MICHOACÁN · APATZINGÁN — AGREDEN A BALAZOS A FUERZAS DE SEGURIDAD; DOS DETENIDOS CON ARMAS DE FUEGO [AMARILLO]
+
+── HECHO
+
+LUGAR: Apatzingán (titulares); punto no publicado
+CUÁNDO: Jue 3-dic (resumen); hora no publicada
+VÍCTIMAS: Personal de Guardia Civil, Ejército, GN y Policía Municipal (resumen); sin heridos
+(resumen)
+AGRESORES: 2 detenidos con armas de fuego (titulares); demás agresores, sin dato
+MODUS: Ataque a balazos contra fuerzas de seguridad, repelido (titulares); si fue patrullaje u
+operativo, no publicado
+ARMAS: 2 fusiles 7.62×39, 418 cartuchos, 14 cargadores (resumen) · «explosivo» (titular de
+Péndulo Informativo), sin tipo · cifras de medios, no integradas
+
+── TRAZABILIDAD
+
+ARG-164-013 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
+ninguna · Parcialmente corroborado · reserva: contexto no publicado · ⚠ apertura sin hora;
+cláusula de retiro: si es anterior a las 06:28 del 3, pasa a ARGOS 163 · consulta LTA__ ·
+detalle en el archivo de fuentes
+
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-04 · Hora: 08:00 (CDMX) · Corte: Matutino · ARGOS N.° 164 · USO INSTITUCIONAL
 
 ============================================================================
 
-## CRIMEN ORGANIZADO (II) — ACCIONES INSTITUCIONALES: OPERACIÓN ENJAMBRE, EXTORSIÓN A TRANSPORTISTAS, ROBO CON VIOLENCIA Y CAPTURAS EN CHIAPAS Y SINALOA
+## CRIMEN ORGANIZADO (II) — ACCIONES INSTITUCIONALES: OPERACIÓN ENJAMBRE, EXTORSIÓN A TRANSPORTISTAS, ROBO CON VIOLENCIA, POLICÍAS SIN REGISTRO EN MICHOACÁN Y CAPTURAS EN CHIAPAS Y SINALOA
 
 ### ESTADO DE MÉXICO · OPERACIÓN ENJAMBRE — DETENIDOS CUATRO ALCALDES EN FUNCIONES Y OTROS NUEVE SERVIDORES Y EXSERVIDORES PÚBLICOS [VERDE]
 
@@ -311,14 +334,35 @@ portal.fgeo.gob.mx (3-dic 08:39) · Confirmado · reserva: día no publicado · 
 cláusula de retiro: si es anterior a las 06:28 del 3, pasa a ARGOS 163 · consulta LTA__ ·
 detalle en el archivo de fuentes
 
+### MICHOACÁN · TIRIPETÍO — DETIENEN A CINCO CON UNIFORME DE LA POLICÍA DE ACUITZIO, LIGADOS AL HOMICIDIO DE UN JEFE DE TENENCIA [VERDE]
+
+── HECHO
+
+LUGAR: Tenencia de Tiripetío, Morelia; portaban uniforme de la policía de Acuitzio (titulares)
+CUÁNDO: Anunciado jue 3-dic · miércoles 2 (resumen); día no fijado
+VÍCTIMAS: Jefe de tenencia de Santiago Undameo asesinado (resumen; homicidio anterior)
+AGRESORES: 5 detenidos (titular), entre ellos una mujer (resumen); 4 con uniforme sin alta en el
+SNSP (titular de La Voz)
+MODUS: Uso de uniformes y funciones de policía municipal sin registro; investigados por
+homicidio, usurpación de funciones y delitos contra la salud (resumen)
+ARMAS: Armas largas y cortas; cifra contradicha entre medios
+AUTORIDAD: FGE Michoacán (vicefiscal citado por medios)
+
+── TRAZABILIDAD
+
+ARG-164-012 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 4 reg. · 0 abiertas · con fecha:
+Línea Directa (2026-12-03) · Grupo Marmor (2026/12/03) · Parcialmente corroborado · reserva: día
+por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:28 del 3, pasa a
+ARGOS 163 · consulta LTA__ · detalle en el archivo de fuentes
+
 ### CHIAPAS · CHENALHÓ Y PANTELHÓ — TRES DETENIDOS DE «LOS SIRINES»; SUMAN OCHO EN EL OPERATIVO AGREDIDO EL 1-DIC [VERDE]
 
 ── HECHO
 
 LUGAR: Chenalhó y Pantelhó, Altos de Chiapas
 CUÁNDO: Informado jue 3-dic · día de las capturas no publicado
-AGRESORES: 3 detenidos, presuntos integrantes de «Los Sirines» (titular); suman 8 en el
-operativo (titular)
+AGRESORES: 3 detenidos, presuntos integrantes de «Los Sirines» (resumen); el operativo «suma
+ocho detenidos» (titular)
 MODUS: Órdenes por secuestro agravado (2021) y homicidio calificado; un detenido con arma de
 fuego, a la FGR (resumen)
 ARMAS: 1 arma de fuego, sin tipo (resumen)
@@ -327,9 +371,9 @@ AUTORIDAD: FGE Chiapas (fiscal citado por medios)
 ── TRAZABILIDAD
 
 ARG-164-010 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 3 nac. · 1 reg. · 0 abiertas · con fecha:
-Infobae (2026/12/03) · La Razón (2026/12/04) · Parcialmente corroborado · reserva: sin
-comunicado leído · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:28 del 3,
-pasa a ARGOS 163 · consulta LTA__ · detalle en el archivo de fuentes
+Infobae (2026/12/03) · La Razón (2026/12/04) · Parcialmente corroborado · reserva: posible
+duplicidad con 163-012 · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:28 del
+3, pasa a ARGOS 163; posible duplicidad · consulta LTA__ · detalle en el archivo de fuentes
 
 ### SINALOA · MAZATLÁN — MARINA DETIENE A OTRO PRESUNTO IMPLICADO EN EL ATAQUE A AGENTES DE LA FISCALÍA EN SAN MARCOS [VERDE]
 
@@ -347,8 +391,9 @@ AUTORIDAD: Marina
 
 ARG-164-011 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-03) · Revista Espejo (2026/12/03) · Parcialmente corroborado · reserva:
-comunicado no leído · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:28 del 3,
-pasa a ARGOS 163 · consulta LTA__ · detalle en el archivo de fuentes
+posible duplicidad (ARM-010) · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las
+06:28 del 3, pasa a ARGOS 163; posible duplicidad · consulta LTA__ · detalle en el archivo de
+fuentes
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-04 · Hora: 08:00 (CDMX) · Corte: Matutino · ARGOS N.° 164 · USO INSTITUCIONAL
@@ -396,23 +441,27 @@ cargadores, 5 detenidos · Centro 2 armas, 0 cartuchos, 0 cargadores, 5 detenido
 ## REPORTADO POR MEDIOS — NO SE SUMA AL TOTAL
 
   Ficha | Entidad · Municipio | Cifra publicada | Quién la publica
-  ARG-164-010 | Chiapas · Chenalhó y Pantelhó | 1 arma de fuego · 3 detenidos | Fiscal de Chiapas citado por Infobae (2026/12/03) y Diario de Yucatán (2026/12/03); arma por resumen
-  ARG-164-011 | Sinaloa · Mazatlán | 1 arma con cargador y munición, sin cifra · 1 detenido | Comunicado de Marina citado por Línea Directa (2026-12-03) y Revista Espejo (2026/12/03); por resumen
-  visto, sin ficha | Michoacán · Tiripetío, Morelia (policías de Acuitzio) | 5 detenidos · 4 largas y 4 cortas (Videa) o 3 rifles .223 y 4 pistolas .38 Súper (Línea Directa 2026-12-03) | FGE Michoacán citada por medios; detención del miércoles 2, por resumen: ventana de 163; cifras contradichas
+  ARG-164-010 | Chiapas · Chenalhó y Pantelhó | 1 arma de fuego · 3 detenidos | Fiscal de Chiapas citado por Infobae (2026/12/03) y Diario de Yucatán (2026/12/03); arma y número de detenidos por resumen · POSIBLE DUPLICIDAD — NO INTEGRAR AL TOTAL HASTA VALIDACIÓN
+  ARG-164-011 | Sinaloa · Mazatlán | 1 arma con cargador y munición, sin cifra · 1 detenido | Comunicado de Marina citado por Línea Directa (2026-12-03) y Revista Espejo (2026/12/03); por resumen · POSIBLE DUPLICIDAD — NO INTEGRAR AL TOTAL HASTA VALIDACIÓN con ARG-163-ARM-010
+  ARG-164-013 | Michoacán · Apatzingán | 2 fusiles 7.62×39 · 418 cartuchos · 14 cargadores (resumen) · «explosivo» sin tipo (titular de Péndulo Informativo) · 2 detenidos | Medios regionales sin fecha en la ruta (contramuro, A Tiempo, La Voz de Michoacán, Péndulo Informativo); sin comunicado oficial; hecho 🟡, no de aseguramiento verde
+  ARG-164-012 | Michoacán · Tiripetío, Morelia (uniforme de policía de Acuitzio) | 5 detenidos · 4 largas y 4 cortas (Videa) · 3 rifles .223 y 4 pistolas .38 Súper (Línea Directa 2026-12-03) · «ocho armas de fuego» (FGE, citada; resumen) | Medios; cifras contradichas entre sí; comunicado de la FGE no leído (portal sin respuesta)
 
 BOLETÍN FEDERAL: «acciones relevantes del 02 de diciembre» (publicado el 3-dic 10:43), leído en
 gob.mx/sspc; el de las acciones del 3-dic no figuraba en el listado releído a las 08:20 del
 4-dic · Semar y SSPC: comunicados de Enjambre (3-dic 07:17) y de Ecatepec (3-dic 11:17); balance
-de Colima (3-dic 05:58) y Operación Salvavidas (4-dic 06:03), no son hechos · Defensa: Jala
-(3-dic 20:56; hecho del 2-dic) · Guardia Nacional: sin comunicado operativo en la ventana.
+de Colima (3-dic 05:58) y Operación Salvavidas (4-dic 06:03), no son hechos · Defensa: sin hecho
+nuevo (3-dic 20:56, del 2-dic, ya en el agregado) · Guardia Nacional: sin comunicado operativo
+en la ventana.
 Acciones de los mismos boletines sin armamento (2-dic, EVENTO ANTERIOR PUBLICADO DURANTE EL
 CORTE): Iztapalapa, 1 detenido y droga · Juchitán, Gro., orden de aprehensión por homicidio
-calificado · Jala, Nay., Coapan, 12 detenidos, 16 vehículos y 2 motocicletas · Nuevo Laredo, 50
+calificado · Jala, Nay., Coapan, 12 detenidos (entre ellos «El Cachorro», señalado operador
+financiero del CJNG: Infobae 2026/12/03), 16 vehículos y 2 motocicletas · Nuevo Laredo, 50
 ponchallantas y 3 radios · Bucerías, Juchitán, Oax., y Mazatlán: ya en ARGOS 163 · Leída en la
 ventana, sin armas: San Agustín Etla, Oax., «Juan Diablo», narcomenudeo (boletín 3,039, 3-dic
 17:30).
 NO INTEGRADOS: ARG-163-ARM-010 (San Marcos, Mazatlán): sigue en POSIBLE DUPLICIDAD — NO INTEGRAR
-AL TOTAL HASTA VALIDACIÓN con ARG-161-018; la captura de ARG-164-011 es otra.
+AL TOTAL HASTA VALIDACIÓN con ARG-161-018; ARG-164-011 queda en posible duplicidad con ambos: el
+mismo detenido podría ser el de ARM-010.
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-04 · Hora: 08:00 (CDMX) · Corte: Matutino · ARGOS N.° 164 · USO INSTITUCIONAL
@@ -442,8 +491,8 @@ hora en el portal; el listado leído por ARGOS 163 terminaba en CS2026-425 · no
 ## REPORTADAS POR MEDIOS O SIN COMUNICADO LEÍDO — NO SE INTEGRAN
 
   Entidad · Municipio | Caso | Pena publicada | Autoridad | Por qué NO se integra | Confianza
-  Morelos · Atlatlahucan | Comunicado 11716 en fiscaliamorelos.gob.mx: feminicidio y robo de vehículo; publicado el 3-dic (SOLO POR RESUMEN) | 55 años, SOLO POR RESUMEN | FGE Morelos | PENDIENTE DE CONFIRMACIÓN OFICIAL · portal con acceso denegado (403) | No confirmado
-  Morelos · Cuernavaca | Comunicado 11712 en el mismo portal (SOLO POR RESUMEN) | 16 años 8 meses, SOLO POR RESUMEN | FGE Morelos | PENDIENTE DE CONFIRMACIÓN OFICIAL · portal con acceso denegado (403); fecha no fijada | No confirmado
+  Morelos · Atlatlahucan | Comunicado 11716 en fiscaliamorelos.gob.mx: feminicidio y robo de vehículo; publicado el 3-dic (SOLO POR RESUMEN) | 55 años, por titular del portal localizado por el buscador; 40 + 15, SOLO POR RESUMEN: PENA COMPUESTA — REQUIERE REVISIÓN JURÍDICA | FGE Morelos | PENDIENTE DE CONFIRMACIÓN OFICIAL · cuerpo no leído: portal con acceso denegado (403) | Titular oficial, cuerpo no leído
+  Morelos · Cuernavaca | Comunicado 11712 en el mismo portal: homicidio, procedimiento abreviado (SOLO POR RESUMEN) | 16 años 8 meses, por titular del portal localizado por el buscador | FGE Morelos | PENDIENTE DE CONFIRMACIÓN OFICIAL · cuerpo no leído (403); fecha de publicación no fijada | Titular oficial, cuerpo no leído
   Zacatecas · Tabasco | «Condenan a dos personas por portar explosivo y cartuchos en Tabasco, Zacatecas» (Imagen Zacatecas; sin fecha en la ruta) | no publicada en el titular | FGR, citada | PENDIENTE DE CONFIRMACIÓN OFICIAL · solo medio; día 3-dic SOLO POR RESUMEN | Bajo
   Yucatán · Mérida | «Sentenciado a 10 años por violencia familiar», listado del 2-dic | 10 años, por titular | FGE Yucatán | Sigue POSIBLE CASO HOMÓNIMO — NO INTEGRAR HASTA VALIDACIÓN; además, publicado antes de la ventana | Bajo
   Ya consignadas, fuera de ventana o sin comunicado leído: Tabasco, masacre del D'Bar, PENA COMPUESTA — REQUIERE REVISIÓN JURÍDICA, sin boletín de la FGET ni del Poder Judicial; rutas del 1-dic o anteriores · General Bravo, NL (no General Terán), FGR, juicio oral, portación de arma de uso exclusivo (MVS 2026/11/30) · FGJE Tamaulipas 498-2026 (2-dic) · Chicoloapan (28-nov) y Metepec (30-nov), FGJEM · PGJE BCS 1051-2026: sin fecha de publicación indexada · Durango, abuso sexual agravado, 2-dic (SOLO POR RESUMEN; portal sin respuesta).
@@ -455,12 +504,12 @@ hora en el portal; el listado leído por ARGOS 163 terminaba en CS2026-425 · no
   Fiscalías revisadas en sentencias | 29 de 32; lectura directa del portal: Oaxaca, CDMX, Guerrero, Yucatán y Coahuila
   Fiscalías con sentencia publicada en la ventana | 2: Oaxaca y CDMX, leídas en el portal
   SIN ACTUALIZACIÓN CONSTATADA | 3: Guerrero (API leída) · Yucatán (listado leído; un titular del 2-dic, caso homónimo) · Coahuila (último boletín de agosto)
-  SIN RESULTADO INDEXADO EN VENTANA | 24: BC, BCS, Son, Chih, Dgo · NL, Tamps, SLP, Zac · Jal, Col, Ags, Gto · Edomex, Pue, Qro, Tlax, Hgo, Mor (dos candidatos con portal denegado) · Ver, Tab, Camp · Chis, QRoo
+  SIN RESULTADO INDEXADO EN VENTANA | 24: BC, BCS, Son, Chih, Dgo · NL, Tamps, SLP, Zac (candidato de medios no integrado) · Jal, Col, Ags, Gto · Edomex, Pue, Qro, Tlax, Hgo, Mor (dos candidatos no integrados, portal denegado) · Ver, Tab, Camp · Chis, QRoo
   NO REVISADA — sentencias | 3: Sin · Nay, Mich
-  Páginas no disponibles · errores de acceso | Respuesta 200 por curl: gob.mx (SSPC, Semar, Defensa, GN), fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx, fgjcdmx.gob.mx, sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx · sin respuesta o denegado: fiscaliamorelos.gob.mx y fgenay.gob.mx (403), comunicacion.fiscaliamichoacan.gob.mx y fiscalia.durango.gob.mx (sin respuesta): PORTAL NO DISPONIBLE
+  Páginas no disponibles · errores de acceso | Respuesta 200 por curl: gob.mx (SSPC, Semar, Defensa, GN), fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx, fgjcdmx.gob.mx, sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx, ssp.michoacan.gob.mx (último comunicado del 1-dic) · sin respuesta o denegado: fiscaliamorelos.gob.mx y fgenay.gob.mx (403), comunicacion.fiscaliamichoacan.gob.mx y fiscalia.durango.gob.mx (sin respuesta): PORTAL NO DISPONIBLE
   Alto impacto y armamento | Alto impacto: consulta propia en 26 entidades; solo consulta amplia en 6 —CDMX, Hgo, Qro, Tlax, BCS, Dgo— · armamento: 26 de 32 por dominio oficial más los boletines federales · NO REVISADA por dominio (6): BCS, Son, Sin · Mor, Qro · Gro
   Boletín federal | ver página de armamento
-  Techo de confianza del producto | ★★★★☆: documento oficial leído en 3 fichas, 5 renglones de armamento integrados y 2 sentencias, sin fotografía ni documento íntegro verificado, o con un campo sin publicar, en todas
+  Techo de confianza del producto | ★★★★☆: documento oficial leído en 3 fichas (13 en total), 5 renglones de armamento integrados y 2 sentencias, sin fotografía ni documento íntegro verificado, o con un campo sin publicar, en todas
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-04 · Hora: 08:00 (CDMX) · Corte: Matutino · ARGOS N.° 164 · USO INSTITUCIONAL
@@ -474,38 +523,38 @@ hora en el portal; el listado leído por ARGOS 163 terminaba en CS2026-425 · no
 1. Sin hecho de alto impacto acreditado en la ventana: el corte se lee en violencia operativa,
 no en escalamiento estratégico.
 2. Violencia operativa concentrada en Sinaloa (Culiacán y Mazatlán), con focos en Oaxaca,
-Quintana Roo y Veracruz: homicidios únicos con arma de fuego (ARG-164-001 a -006).
+Quintana Roo y Veracruz: homicidios únicos con arma de fuego (ARG-164-001 a -006), y una
+agresión a fuerzas de seguridad en Apatzingán, Michoacán, sin contexto publicado (-013).
 3. Respuesta institucional dirigida a la protección política del delito y a la extorsión en el
-Estado de México, y capturas de seguimiento en Chiapas y Sinaloa (-007 a -011).
+Estado de México, y a la suplantación de policía municipal en Michoacán (-007 a -009 y -012).
 4. La ausencia de rojo no es descenso del riesgo: los rojos de 163 en Nayarit, Chiapas y
 Zacatecas siguen sin saldo oficial cerrado, y un rojo de la ventana anterior (Cochoapa El
 Grande) queda sin hora fijada.
 5. TOTALES NO COMPARABLES SIN MÁS CON LOS DE OTRAS EDICIONES: VENTANA DE 25 H 32 MIN FRENTE A 46
-H 17 MIN DE ARGOS 163; SEIS HECHOS DEL DÍA DE APERTURA SIN HORA FIJADA (UN AMARILLO Y CINCO
-VERDES) Y UNO CON EL DÍA SOLO POR RESUMEN, LOS SIETE CON CLÁUSULA DE RETIRO. CÁLCULO PROPIO.
+H 17 MIN DE ARGOS 163; OCHO HECHOS DEL DÍA DE APERTURA SIN HORA FIJADA (DOS AMARILLOS Y SEIS
+VERDES) Y UNO MÁS CON EL DÍA SOLO POR RESUMEN, LOS NUEVE CON CLÁUSULA DE RETIRO; DOS VERDES EN
+POSIBLE DUPLICIDAD. CÁLCULO PROPIO.
 
 ── CONCLUSIONES DE INTELIGENCIA CRIMINAL
 
-1. AUTORIDADES MUNICIPALES COMO NODO DE EXTORSIÓN Y SECUESTRO (ARG-164-007): alcaldes, regidores
-y dos comisarios de policía detenidos en el sur y oriente mexiquense; el comunicado añade
-protección a grupos criminales y estructuras con fachada sindical. Línea: solicitar a la FGJEM
-el cruce de los comisarios detenidos con las carpetas de extorsión y secuestro de sus
-municipios, y vigilar el relevo de mando en esas corporaciones.
-2. EXTORSIÓN AL TRANSPORTE EN EL NORTE DEL VALLE DE MÉXICO (ARG-164-008): célula con un año
-cobrando a transportistas en centros comerciales y bases de Ecatepec, con inmuebles en tres
-municipios vecinos. Línea: solicitar a la FGR las bases y rutas afectadas para medir si la cuota
-se desplaza tras la captura.
-3. HOMICIDIO EN DOMICILIO Y VÍA PÚBLICA EN SINALOA (ARG-164-001 a -003): tres víctimas en una
-tarde, dos de ellas en Mazatlán en un lapso de dos horas. Línea: solicitar a la FGE Sinaloa el
-cotejo balístico de los homicidios de Mazatlán entre sí y con los de la semana.
-4. CONFLICTO AGRARIO COMO MÓVIL DE HOMICIDIO (ARG-164-004): autoridad comunal asesinada en la
-disputa por un paraje de valor religioso, días antes de la peregrinación del 8-dic a Juquila.
-Línea: vigilar Juquila durante la peregrinación y solicitar a la FGEO la línea de investigación
-sobre las amenazas denunciadas.
-5. LA MOTOCICLETA COMO PLATAFORMA DE ATAQUE Y DE ROBO (ARG-164-005 y -009): disparos desde
-motocicleta contra una vivienda en Cancún y una célula de robo con violencia en motocicleta con
-reincidentes en Oaxaca. Línea: solicitar a la FGEO el cotejo de las dos armas aseguradas con los
-robos denunciados en la zona centro.
+1. AUTORIDADES MUNICIPALES COMO NODO DE EXTORSIÓN Y SECUESTRO (ARG-164-007): la captura alcanza
+a mandos de policía municipal, no solo a cargos electos. Línea: solicitar a la FGJEM el cruce de
+los comisarios detenidos con las carpetas de extorsión y secuestro de sus municipios, y vigilar
+el relevo de mando en esas corporaciones.
+2. EXTORSIÓN AL TRANSPORTE EN EL NORTE DEL VALLE DE MÉXICO (ARG-164-008): cobro sostenido en
+bases y centros comerciales, con logística en municipios vecinos. Línea: solicitar a la FGR las
+bases y rutas afectadas para medir si la cuota se desplaza tras la captura.
+3. HOMICIDIO EN DOMICILIO Y VÍA PÚBLICA EN SINALOA (ARG-164-001 a -003): ataques contra víctimas
+en su domicilio o a su llegada, concentrados en una tarde. Línea: vigilar el eje
+Culiacán–Mazatlán y las colonias Constitución, Olímpica y Shimizu en los días siguientes.
+4. CONFLICTO AGRARIO COMO MÓVIL DE HOMICIDIO (ARG-164-004): autoridad comunal asesinada tras
+amenazas denunciadas por la disputa de un paraje. Línea: vigilar Juquila durante su fiesta
+patronal y cotejar toda nueva agresión contra autoridades agrarias de la Costa.
+5. SUPLANTACIÓN DE POLICÍA MUNICIPAL Y MOTOCICLETA COMO PLATAFORMA DE ATAQUE (ARG-164-012, -005
+y -009): uniformes de una corporación sin registro en el sistema nacional y ataques y robos
+desde motocicleta. Línea: solicitar a la FGE Michoacán y al Ayuntamiento de Acuitzio el padrón
+de su policía frente al Registro Nacional, y a la FGEO el cotejo de las dos armas aseguradas con
+los robos de la zona centro.
 
 ## INDICADORES OFICIALES
 
