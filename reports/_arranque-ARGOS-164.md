@@ -12,7 +12,7 @@ El mensaje para pegar está en `reports/_ordenes-ARGOS-164.txt`. Continuidad: `C
 | Ventana | abre **2026-12-03 06:28 CDMX** y cierra a la hora real de arranque |
 | Serie | 17 h 51 (162) · **46 h 17 (163)** |
 | Ciclo | **A** (Noroeste + Centro), tras la prioridad sobre el ciclo |
-| Archivo | `argos-<fecha>.html` · `WINDOW_DAYS` = fechas de calendario de la ventana (plantilla de 163: **3**) |
+| Archivo | `argos-2026-12-04.html` · `WINDOW_DAYS` = **2** (3 y 4-dic; la plantilla de 163 trae **3**) |
 
 ## BLOQUE 2 — ORDEN DE TRABAJO
 (1) Bloque 0 y control · (2) **lectura de listados oficiales con `curl` por el coordinador, con CUERPO de los comunicados de SSP estatales que hablen de operativo, despliegue, hechos o agresión** (gob.mx/sspc, Semar, Defensa, GN; Guerrero, Oaxaca y SSP Zacatecas por API de WordPress; Yucatán, CDMX, Coahuila) · (3) ola · (4) desarrollo de cada rojo y Sinaloa por día en Luz Noticias y Los Noticieristas · (5) borrador · (6) controles R1 en paralelo, R2 en serie · (7) repetición de la triple consulta antes de R2.
