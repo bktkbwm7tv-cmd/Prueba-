@@ -1,4 +1,4 @@
-# ARGOS 164 — Encargo común a los seis equipos (coordinador, 4-dic-2026 08:25 CDMX)
+# ARGOS 164 — Encargo común a los seis equipos (coordinador, 4-dic-2026 08:04 CDMX)
 
 Lee primero `tools/plantilla-equipos-164.md` (reglas de procedencia, formato del informe, grep de cotejo de «Novedades de 164»). Lo que sigue la COMPLEMENTA y PREVALECE donde la contradiga.
 
