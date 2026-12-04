@@ -10,14 +10,14 @@
 | Archivos | `argos-2026-12-04.html`, `-movil.html`, `.txt`, `-equipos.md`, `-encargo-comun.md`, `-lecturas.md` (fragmentos literales de portal), generador `tools/datos-argos-164.py` |
 | Base | Bloque 0: fusiones *fast-forward*; última edición `argos-2026-12-03`; 390 archivos en `reports/` |
 | Ciclo | **A** (Noroeste + Centro encabezan el triaje judicial), tras la prioridad sobre el ciclo (sentencias `NO REVISADA` de 163: Son, Dgo, Tlax, Hgo, Camp; armamento `NO REVISADA`: BC, Chih, Dgo, Jal, Col, Nay, Ags, Gto, Chis, QRoo) |
-| Consulta | __CONSULTA_FUENTES__ |
+| Consulta | 4-dic-2026, última búsqueda 08:34 CDMX (hora de cierre de procedencia-cifras R2; el agente no tuvo `date`: se toma la hora real del coordinador al recibir su informe, posterior a su última búsqueda) |
 
 ## 2. Resultado del corte
 
-- **11 hechos propios** · **0 🔴** · 6 🟡 · 5 🟢 · 6 entidades (Sin, Oax, QRoo, Ver, Edomex, Chis) · densidad 0,43 hechos/h · 0,00 rojos/h (cálculo propio).
-- Reparto: jue 3: 11 · vie 4: 0 (los verdes sin día publicado, por publicación).
-- 6 muertos por agresión · 1 herido (Cancún; 2 según Noticaribe) · 0 cuerpos · 26 detenidos en fichas verdes (Enjambre 12 de 13; 4 de ellos —Chenalhó 3 y Mazatlán 1— solo por medios) (cálculo propio).
-- Marcas: 6 de apertura sin hora fijada (-004 Juquila y los cinco verdes); 7 con cláusula de retiro (las 6 y -006 Tuxpan, día solo por resumen); 0 de frontera de cierre.
+- **13 hechos propios** · **0 🔴** · 7 🟡 · 6 🟢 · 7 entidades (Sin, Oax, QRoo, Ver, Edomex, Chis, Mich) · densidad 0,51 hechos/h · 0,00 rojos/h (cálculo propio).
+- Reparto: jue 3: 13 · vie 4: 0 (los verdes sin día publicado, por publicación).
+- 6 muertos por agresión · 1 herido (Cancún; 2 según Noticaribe) · 0 cuerpos · 27 detenidos en fichas verdes (Enjambre 12 de 13 · El Golden 5 · Oaxaca 5 · Tiripetío 5, solo por medios); fuera: -010 (3) y -011 (1), en POSIBLE DUPLICIDAD, y -013 (2), ficha amarilla solo de medios (cálculo propio).
+- Marcas: 8 de apertura sin hora fijada (-004 Juquila, -013 Apatzingán y los seis verdes); 9 con cláusula de retiro (las 8 y -006 Tuxpan); día solo por resumen: -006 y -013; 0 de frontera de cierre.
 - **Recuperaciones**: ninguna. Candidato rojo de la ventana de 163 sin hora fijada por titular ni comunicado: Cochoapa El Grande (ver §7).
 - **Armamento**: 5 renglones integrados con cifra leída en portal (3 `EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE`, del agregado federal del 2-dic; 2 de la ventana): 6 cortas · 14 largas · 4 sin categoría · 1,389 cartuchos · 97 cargadores · 13 detenidos (cálculo propio). Tres cifras de medios en la tabla «no se suma».
 - **Sentencias**: 2 integradas, ambas con comunicado leído en el portal: Oaxaca, 30 años por homicidio calificado (boletín 3,038) · CDMX, 37 años 6 meses por feminicidio agravado (CS2026-426).
@@ -30,7 +30,7 @@
 ## 4. Boletín federal (triple consulta)
 
 - Listado `gob.mx/sspc/archivo/prensa` **leído con `curl`** al abrir y **releído a las 08:20 del 4-dic**: último agregado «acciones relevantes del 02 de diciembre de 2026» (3-dic 10:43), leído íntegro → 3 renglones EAP de armamento y 4 acciones sin armamento; Bucerías, Juchitán (Oax.) y Mazatlán ya estaban en 163. **El agregado de las acciones del 3-dic no figura** a la hora de la relectura.
-- Repetición antes de R2: __TRIPLE__
+- Repetición antes de R2 (2 búsquedas del coordinador, reservadas): «acciones relevantes del 3 de diciembre» por día, por rango y por título sin dominio → **sin resultado**. Listado SSPC releído a las 08:25: sigue terminando en el comunicado del 3-dic 11:17 → el agregado del 3-dic queda `SIN RESULTADO INDEXADO EN VENTANA`; si se publica, es `EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE` para 165.
 - Comunicados sueltos leídos: Operación Enjambre (SSPC 3-dic 07:17) → -007 · Ecatepec «El Golden» (SSPC 3-dic 11:17; Semar 11:09) → -008, ARM-005 · Semar: balance de Colima (3-dic 05:58) y Operación Salvavidas (4-dic 06:03): no son hechos · Defensa: Jala (3-dic 20:56; hecho del 2-dic, ya en el agregado) · GN: sin comunicado operativo en la ventana.
 - El comunicado de Marina 214/2026 (Mazatlán, -011) **no figura** en el listado de `gob.mx/semar`: lo citan medios; no se lee.
 
@@ -62,9 +62,11 @@ Sin respuesta o denegado: `fiscaliamorelos.gob.mx` (403: sentencias 11716 y 1171
 
 ## 7. Decisiones de clasificación
 
-- **Ningún rojo fichable.** Candidatos rojos examinados: Juquila (propuesto 🔴 por Sureste) → **🟡**: la víctima es autoridad agraria comunal, no servidor público; mismo criterio que ARG-134-006 (Patamban). · Cancún Valle Verde → 🟡 (1 muerto y 1 o 2 heridos; mismo criterio que ARG-163-007): sube a 🔴 si se confirma víctima menor con otras víctimas. · **Cochoapa El Grande** (matrimonio asesinado e hija sustraída): «miércoles 2, 21:33» solo por resumen (Quadratín y Milenio sin fecha) → ventana de 163; sin titular ni comunicado que fije la hora → **no se recupera**; queda en vistos y en pendientes.
+- **Ningún rojo fichable.** Candidatos rojos examinados: Juquila (propuesto 🔴 por Sureste) → **🟡**: la víctima es autoridad agraria comunal, no servidor público; mismo criterio que ARG-134-006 (Patamban). · Cancún Valle Verde → 🟡 (1 muerta y 1 o 2 heridos; mismo criterio que ARG-163-007). Saldo contradicho: Noticaribe (titular, ruta 2026/12/03) mujer muerta y dos heridos; Grupo Animal y Quinta Fuerza (titulares sin fecha, vistos en R1) adolescente muerta y una mujer herida. Se integra la cifra menor de heridos (1). R2 no reencontró los titulares de la segunda versión: se mantienen con la cita de R1. · **Cochoapa El Grande** (matrimonio asesinado e hija sustraída): «miércoles 2, 21:33» solo por resumen (Quadratín y Milenio sin fecha) → ventana de 163; sin titular ni comunicado que fije la hora → **no se recupera**; queda en vistos y en pendientes.
 - **Operación Enjambre** (-007): comunicado del 3-dic 07:17 sin día; detenciones «entre la tarde del miércoles y la madrugada del jueves» (Quadratín, resumen). Se integra por la regla de frontera (la edición que lo ve primero), con apertura y cláusula de retiro. La alcaldesa de Valle de Bravo, detenida el 2-dic por la noche (El Financiero 2026/12/02, titular), es de la ventana de 163: **fuera del total** (12 de 13).
-- **Tiripetío/Acuitzio** (5 detenidos) y **Ciudad del Carmen** (homicidio en gasolinera): miércoles 2 por resumen → ventana de 163; verde y amarillo no se recuperan → vistos.
+- **Tiripetío/Acuitzio** (5 detenidos) → **ficha ARG-164-012 🟢** (decisión revisada tras R1): el «miércoles 2» solo lo da el resumen, y el resumen mismo dice que unos medios fechan la detención el 2 y otros el 3; la FGE la confirmó en conferencia el 3 (RED Michoacán 2026/12/03, titular). Sin titular ni comunicado que fije el 2, se aplica la regla de frontera (la edición que lo ve primero) con apertura y cláusula de retiro, como Enjambre. No se marca EAP porque el día anterior no está acreditado. Discrepancias declaradas: «doble homicidio» (RED) frente a «homicidio»; «en Acuitzio» (La Voz) frente a Tiripetío; armas contradichas, no arbitradas.
+- **Ciudad del Carmen** (homicidio en gasolinera): miércoles 2 por resumen → ventana de 163; amarillo no se recupera → visto.
+- **Apatzingán** (agresión a balazos contra fuerzas de seguridad, 2 detenidos) → **ficha ARG-164-013 🟡**. Surgió en las búsquedas de la triple consulta. Titulares: contramuro («Ataque a balazos contra fuerzas de seguridad deja dos detenidos en Apatzingán»), A Tiempo («Tiroteo contra fuerzas de seguridad…»), La Voz de Michoacán («Tras repeler ataque, fuerzas del orden detienen a 2 personas con armas de fuego en Apatzingán»); ninguna ruta con fecha; día 3-dic solo por resumen. Color: los agresores iniciaron (titulares), pero **no se publica si el personal estaba en patrullaje o en un operativo** → 🟡 con `PATRULLAJE U OPERATIVO NO DETERMINADO`; sube a 🔴 si se acredita patrullaje, traslado o puesto de control. Confianza ★★★☆☆ (tres medios sin institucional, escala); el editor R2 propuso ★★☆☆☆, no adoptado porque esa casilla es de fuente única (aserción del generador); el campo débil (día por resumen) queda en reserva y estatus «Pendiente de corroboración». Armas (2 fusiles 7.62×39, 418 cartuchos, 14 cargadores) solo por resumen → tabla «no se suma». «Explosivo» (Péndulo Informativo) retirado en R2: no verificado y con riesgo de ser el hecho de mayo de 2025 (Grupo Marmor 2025/05/03). RED Michoacán 2026/12/03 (1 detenido con armamento en Apatzingán): relación no determinada. SSP Michoacán leída con `curl` el 4-dic: último comunicado del 1-dic → `SIN ACTUALIZACIÓN CONSTATADA`.
 - **Tlacotepec, Pue.**: «madrugada» por resumen, fuente única → hora no fijada, probable ventana de 163 → visto.
 - **Mazatlán** -002 y -003: dos fichas (dos lugares, dos víctimas) aunque vengan de una sola nota.
 - **Chenalhó** -010: hecho nuevo (3 capturas), desarrollo de 163-012; no se suma a los 5 de 163. Fuerza Pakal (2 detenidos): solape no determinado, no se integra.
@@ -72,11 +74,17 @@ Sin respuesta o denegado: `fiscaliamorelos.gob.mx` (403: sentencias 11716 y 1171
 
 ## 8. Controles editoriales
 
-__CONTROLES__
+**Ronda 1 (en paralelo).**
+- editor-duplicidad R1: CORREGIR. Aplicado: -011 y -010 en POSIBLE DUPLICIDAD y fuera del conteo de detenidos (H1, H2); Jala a «acciones sin armamento» (H3); Nayarit 48 = 31/7/8/2 (H4); IDs (H5); Región 100 retirada (H6); deslinde 162-005 (H7); conclusiones reescritas para no repetir las acciones de portada (R1–R4); anotaciones de cobertura. **No adoptado**: el código -FE- en el cartelón, porque la orden del destinatario lo prohíbe; vive aquí y en el índice.
+- procedencia-cifras R1 (24 búsquedas): CORREGIR. Aplicado: colonia de Mazatlán contradicha; Chenalhó 3 por resumen; día de Tiripetío; conclusión de Juquila sin «peregrinación»; Morelos por titular oficial; menores.
+
+**Ronda 2 (en serie).**
+- editor-duplicidad R2: CORREGIR (menores; sin duplicidad ni descuadre). Aplicado: reserva y marcas de -013; Valoración línea 5 con los dos días por resumen; nota de detenidos con -013 fuera; fila de -012 en «no se suma» con sus 5 detenidos contados; Valoración depurada (sin repetir conclusiones; Cochoapa solo en vistos); Conclusión 5 limitada a -012; nota de portal no disponible para Dgo y Mor. Documentados aquí -012 y -013 (H1, H2). **No adoptado**: ★★☆☆☆ para -013 (ver §7). H10 (paridad): `gen-movil.py` valida paridad 13/13.
+- procedencia-cifras R2 (6 búsquedas): CORREGIR (menores; ningún hecho se retira). Aplicado: -013 sin «explosivo», R=3, deslinde con RED Michoacán y con el hecho de 2025; -012 sin «miércoles 2» como dato, «sin alta en el SNSP» pasado a resumen (la Voz solo titula «4 usaban uniformes de policía»), RED Michoacán con fecha y «doble homicidio»; Conclusión 5 «según medios»; -010 «3 detenidos» por titular (El Universal, Diario de Yucatán 2026/12/03), El Universal añadido, «AGREDIDO EL 1-DIC» retirado del título; -002 Luz Noticias añadida a fuentes con fecha. Cancún: se mantiene la contradicción (ver §7).
 
 ## 9. Presupuesto de búsqueda
 
-__PRESUPUESTO__
+Control 2 · coordinador 16 de 18 (7 iniciales; Juquila, Acuitzio, Mazatlán, Tuxpan, Carmen; 2 de triple consulta; 2 de Apatzingán) · ola 150 (6 × 25) · procedencia-cifras R1 24 + R2 6 = 30. **Total: 198 de 200** (2 del coordinador sin usar).
 
 ## 10. Hallazgos de método (no van al cartelón)
 
@@ -92,6 +100,8 @@ __PRESUPUESTO__
 - -004 Juquila: sin ficha previa (grep en 161–163 e índice).
 - -005 Valle Verde: sin ficha previa; ≠ repartidor de la Región 100 (1-dic).
 - -006 Tuxpan, Ver. ≠ ataque en el hospital de Tuxpan (12-nov) ≠ Tuxpan, Nay. (narcomanta de 163).
+- -012 Tiripetío: sin ficha previa (grep 161–163); posible relación con ARG-92-001 no cotejada.
+- -013 Apatzingán: sin ficha previa en 161–163; ARG-135-003/-004, ARG-137-016, ARG-142-007: otros hechos.
 - -007 Enjambre ≠ ARG-118-003, ARG-125-014, ARG-158-018 (otras entidades y detenidos).
 - -008 «El Golden»: sin ficha previa.
 - -009 Plaza Oaxaca: sin ficha previa.

@@ -62,7 +62,7 @@ reparto, cálculo propio · ninguna recuperación
   Michoacán · Apatzingán · JUE 3-DIC, SOLO POR RESUMEN; APERTURA | Agresión a autoridad · Agresión a fuerzas de seguridad; 2 detenidos | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-164-013
   Oaxaca · Santa Catarina Juquila (barrio La Asunción) · JUE 3-DIC, POR RUTA; APERTURA | Homicidio · 1 muerto: secretario de Bienes Comunales | 🟡 Amarillo | SIN BOLETÍN | Infobae · MVS · La Silla Rota · Aristegui · Excélsior | ★★★☆☆ | ARG-164-004
   Sinaloa · Mazatlán · PUBL. JUE 3-DIC; APERTURA | Detención · 1 detenido por el ataque a agentes de la FGE | 🟢 Verde | SIN BOLETÍN | — | ★★★☆☆ | ARG-164-011
-  Chiapas · Chenalhó y Pantelhó · PUBL. JUE 3-DIC; APERTURA | Detención · 3 detenidos de «Los Sirines» | 🟢 Verde | SIN BOLETÍN | Infobae · La Razón · Diario de Yucatán | ★★★☆☆ | ARG-164-010
+  Chiapas · Chenalhó y Pantelhó · PUBL. JUE 3-DIC; APERTURA | Detención · 3 detenidos de «Los Sirines» | 🟢 Verde | SIN BOLETÍN | Infobae · El Universal · La Razón · Diario de Yucatán | ★★★☆☆ | ARG-164-010
   Estado de México · Coacalco, Tultitlán y Nextlalpan (célula de Ecatepec) · PUBL. JUE 3-DIC 11:17; APERTURA | Detención · 5 detenidos, «El Golden»; 2 armas de fuego | 🟢 Verde | SSPC · Semar (comunicado leído) | Infobae · Radio Fórmula · La Jornada | ★★★★☆ | ARG-164-008
   Michoacán · Morelia (tenencia de Tiripetío); policía de Acuitzio · PUBL. JUE 3-DIC; APERTURA | Detención · 5 detenidos con uniforme de policía municipal | 🟢 Verde | SIN BOLETÍN | La Razón · TV Azteca | ★★★☆☆ | ARG-164-012
   Oaxaca · Oaxaca de Juárez (inmediaciones de Plaza Oaxaca) · PUBL. JUE 3-DIC 08:39; APERTURA | Detención · 5 detenidos; 2 armas de fuego y 3 cargadores | 🟢 Verde | FGE Oaxaca (boletín leído) | — | ★★★★☆ | ARG-164-009
@@ -97,8 +97,9 @@ NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
   · Entidades: 7 — con hechos propios
 
 Detenidos: suma de las fichas verdes (Enjambre, 12 de los 13 del comunicado: la alcaldesa de
-Valle de Bravo fue detenida el 2-dic; sin ARG-164-010 ni -011, en posible duplicidad) · armas:
-total de la página de armamento · heridos: Cancún, cifra menor de dos titulares contradichos
+Valle de Bravo fue detenida el 2-dic; sin ARG-164-010 ni -011, en posible duplicidad, ni los 2
+de ARG-164-013, ficha amarilla solo de medios) · armas: total de la página de armamento ·
+heridos: Cancún, cifra menor de dos titulares contradichos
 Vistos, fuera de totales: Cochoapa El Grande, Gro., matrimonio asesinado e hija sustraída,
 miércoles 2, ~21:30 o ~21:33 (SOLO POR RESUMEN; Quadratín y Milenio, sin fecha en la ruta):
 ventana de 163; sin titular ni comunicado que fije la hora, no se recupera · Ciudad del Carmen,
@@ -150,7 +151,7 @@ ARMAS: Arma de fuego; calibre no publicado
 
 ARG-164-001 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-03) · Los Noticieristas (2026/12/3) · Parcialmente corroborado · reserva:
-hora y edad por resumen · consulta LTA__ · detalle en el archivo de fuentes
+hora y edad por resumen · consulta 08:34 · detalle en el archivo de fuentes
 
 ### SINALOA · MAZATLÁN — ASESINAN A UN HOMBRE EN SU DOMICILIO EN LA COLONIA CONSTITUCIÓN U OLÍMPICA [AMARILLO]
 
@@ -168,7 +169,7 @@ ARMAS: Arma de fuego; calibre no publicado
 
 ARG-164-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-03) · Los Noticieristas (2026/12/3) · Parcialmente corroborado · reserva:
-colonia contradicha · consulta LTA__ · detalle en el archivo de fuentes
+colonia contradicha · consulta 08:34 · detalle en el archivo de fuentes
 
 ### SINALOA · MAZATLÁN — BALEAN A UN HOMBRE AFUERA DE UNA PANADERÍA EN LA COLONIA SHIMIZU; MUERE EN EL HOSPITAL [AMARILLO]
 
@@ -184,7 +185,7 @@ ARMAS: Arma de fuego; calibre no publicado
 ── TRAZABILIDAD
 
 ARG-164-003 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha:
-Línea Directa (2026-12-03) · Pendiente de corroboración · reserva: fuente única · consulta LTA__
+Línea Directa (2026-12-03) · Pendiente de corroboración · reserva: fuente única · consulta 08:34
 · detalle en el archivo de fuentes
 
 ### OAXACA · JUQUILA — ASESINAN A BALAZOS AL SECRETARIO DE BIENES COMUNALES EN SU CAMIONETA [AMARILLO]
@@ -206,7 +207,7 @@ AUTORIDAD: Fiscalía de Oaxaca: carpeta por homicidio calificado (resumen)
 ARG-164-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 5 nac. · 2 reg. · 0 abiertas · con fecha:
 Infobae (2026/12/03) · MVS (2026/12/3) · Parcialmente corroborado · reserva: hora no fijada · ⚠
 apertura sin hora; cláusula de retiro: si es anterior a las 06:28 del 3, pasa a ARGOS 163 ·
-consulta LTA__ · detalle en el archivo de fuentes
+consulta 08:34 · detalle en el archivo de fuentes
 
 ### QUINTANA ROO · CANCÚN — ATAQUE A BALAZOS CONTRA UNA VIVIENDA EN VALLE VERDE: UNA MUERTA Y AL MENOS UNA HERIDA [AMARILLO]
 
@@ -223,7 +224,7 @@ ARMAS: Arma de fuego; calibre no publicado
 ── TRAZABILIDAD
 
 ARG-164-005 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
-Noticaribe (2026/12/03) · Parcialmente corroborado · reserva: saldo contradicho · consulta LTA__
+Noticaribe (2026/12/03) · Parcialmente corroborado · reserva: saldo contradicho · consulta 08:34
 · detalle en el archivo de fuentes
 
 ### VERACRUZ · TUXPAN — ASESINAN A UN HOMBRE A BALAZOS EN LA VÍA PÚBLICA, CERCA DEL RASTRO MUNICIPAL [AMARILLO]
@@ -241,7 +242,7 @@ ARMAS: Arma de fuego; calibre no publicado
 
 ARG-164-006 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha:
 Imagen del Golfo (20261204) · Pendiente de corroboración · reserva: fuente única · ⚠ cláusula de
-retiro: día solo por resumen · consulta LTA__ · detalle en el archivo de fuentes
+retiro: día solo por resumen · consulta 08:34 · detalle en el archivo de fuentes
 
 ### MICHOACÁN · APATZINGÁN — AGREDEN A BALAZOS A FUERZAS DE SEGURIDAD; DOS DETENIDOS CON ARMAS DE FUEGO [AMARILLO]
 
@@ -254,15 +255,15 @@ VÍCTIMAS: Personal de Guardia Civil, Ejército, GN y Policía Municipal (resume
 AGRESORES: 2 detenidos con armas de fuego (titulares); demás agresores, sin dato
 MODUS: Ataque a balazos contra fuerzas de seguridad, repelido (titulares); si fue patrullaje u
 operativo, no publicado
-ARMAS: 2 fusiles 7.62×39, 418 cartuchos, 14 cargadores (resumen) · «explosivo» (titular de
-Péndulo Informativo), sin tipo · cifras de medios, no integradas
+ARMAS: 2 fusiles 7.62×39, 418 cartuchos, 14 cargadores (resumen) · cifras de medios, no
+integradas
 
 ── TRAZABILIDAD
 
-ARG-164-013 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
-ninguna · Parcialmente corroborado · reserva: contexto no publicado · ⚠ apertura sin hora;
-cláusula de retiro: si es anterior a las 06:28 del 3, pasa a ARGOS 163 · consulta LTA__ ·
-detalle en el archivo de fuentes
+ARG-164-013 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
+ninguna · Pendiente de corroboración · reserva: día por resumen; contexto indeterminado · ⚠
+apertura sin hora; cláusula de retiro: si es anterior a las 06:28 del 3, pasa a ARGOS 163 ·
+consulta 08:34 · detalle en el archivo de fuentes
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-04 · Hora: 08:00 (CDMX) · Corte: Matutino · ARGOS N.° 164 · USO INSTITUCIONAL
@@ -290,7 +291,7 @@ AUTORIDAD: SSPC · FGJEM
 ARG-164-007 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 3 nac. · 1 reg. · 0 abiertas · con fecha:
 gob.mx/sspc (3-dic 07:17) · La Jornada (2026/12/03) · Confirmado · reserva: día de las
 detenciones no publicado · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:28
-del 3, pasa a ARGOS 163 · consulta LTA__ · detalle en el archivo de fuentes
+del 3, pasa a ARGOS 163 · consulta 08:34 · detalle en el archivo de fuentes
 
 ### ESTADO DE MÉXICO · ECATEPEC — CINCO CATEOS CONTRA UNA CÉLULA QUE EXTORSIONABA A TRANSPORTISTAS: CINCO DETENIDOS, ENTRE ELLOS «EL GOLDEN» [VERDE]
 
@@ -312,7 +313,7 @@ AUTORIDAD: Marina · SSPC · CNI · FGR (AIC, FEMDO)
 ARG-164-008 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 3 nac. · 0 reg. · 0 abiertas · con fecha:
 gob.mx/sspc (3-dic 11:17) · Infobae (2026/12/03) · Confirmado · reserva: día no publicado · ⚠
 apertura sin hora; cláusula de retiro: si es anterior a las 06:28 del 3, pasa a ARGOS 163 ·
-consulta LTA__ · detalle en el archivo de fuentes
+consulta 08:34 · detalle en el archivo de fuentes
 
 ### OAXACA · OAXACA DE JUÁREZ — CAE UNA CÉLULA DE ROBO CON VIOLENCIA EN MOTOCICLETA: CINCO DETENIDOS CON DOS ARMAS [VERDE]
 
@@ -331,7 +332,7 @@ AUTORIDAD: FGE Oaxaca (AEI)
 
 ARG-164-009 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
 portal.fgeo.gob.mx (3-dic 08:39) · Confirmado · reserva: día no publicado · ⚠ apertura sin hora;
-cláusula de retiro: si es anterior a las 06:28 del 3, pasa a ARGOS 163 · consulta LTA__ ·
+cláusula de retiro: si es anterior a las 06:28 del 3, pasa a ARGOS 163 · consulta 08:34 ·
 detalle en el archivo de fuentes
 
 ### MICHOACÁN · TIRIPETÍO — DETIENEN A CINCO CON UNIFORME DE LA POLICÍA DE ACUITZIO, LIGADOS AL HOMICIDIO DE UN JEFE DE TENENCIA [VERDE]
@@ -339,10 +340,10 @@ detalle en el archivo de fuentes
 ── HECHO
 
 LUGAR: Tenencia de Tiripetío, Morelia; portaban uniforme de la policía de Acuitzio (titulares)
-CUÁNDO: Anunciado jue 3-dic · miércoles 2 (resumen); día no fijado
+CUÁNDO: Anunciado jue 3-dic · día de la detención no fijado (2 o 3-dic según medios, resumen)
 VÍCTIMAS: Jefe de tenencia de Santiago Undameo asesinado (resumen; homicidio anterior)
-AGRESORES: 5 detenidos (titular), entre ellos una mujer (resumen); 4 con uniforme sin alta en el
-SNSP (titular de La Voz)
+AGRESORES: 5 detenidos (titular), entre ellos una mujer (resumen); 4 con uniforme de policía
+(titular de La Voz); sin alta en el SNSP (resumen)
 MODUS: Uso de uniformes y funciones de policía municipal sin registro; investigados por
 homicidio, usurpación de funciones y delitos contra la salud (resumen)
 ARMAS: Armas largas y cortas; cifra contradicha entre medios
@@ -350,18 +351,18 @@ AUTORIDAD: FGE Michoacán (vicefiscal citado por medios)
 
 ── TRAZABILIDAD
 
-ARG-164-012 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 4 reg. · 0 abiertas · con fecha:
-Línea Directa (2026-12-03) · Grupo Marmor (2026/12/03) · Parcialmente corroborado · reserva: día
+ARG-164-012 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 5 reg. · 0 abiertas · con fecha: RED
+Michoacán (2026/12/03) · Línea Directa (2026-12-03) · Parcialmente corroborado · reserva: día
 por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:28 del 3, pasa a
-ARGOS 163 · consulta LTA__ · detalle en el archivo de fuentes
+ARGOS 163 · consulta 08:34 · detalle en el archivo de fuentes
 
-### CHIAPAS · CHENALHÓ Y PANTELHÓ — TRES DETENIDOS DE «LOS SIRINES»; SUMAN OCHO EN EL OPERATIVO AGREDIDO EL 1-DIC [VERDE]
+### CHIAPAS · CHENALHÓ Y PANTELHÓ — TRES DETENIDOS DE «LOS SIRINES»; SUMAN OCHO EN EL OPERATIVO [VERDE]
 
 ── HECHO
 
 LUGAR: Chenalhó y Pantelhó, Altos de Chiapas
 CUÁNDO: Informado jue 3-dic · día de las capturas no publicado
-AGRESORES: 3 detenidos, presuntos integrantes de «Los Sirines» (resumen); el operativo «suma
+AGRESORES: 3 detenidos, presuntos integrantes de «Los Sirines» (titular); el operativo «suma
 ocho detenidos» (titular)
 MODUS: Órdenes por secuestro agravado (2021) y homicidio calificado; un detenido con arma de
 fuego, a la FGR (resumen)
@@ -370,10 +371,10 @@ AUTORIDAD: FGE Chiapas (fiscal citado por medios)
 
 ── TRAZABILIDAD
 
-ARG-164-010 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 3 nac. · 1 reg. · 0 abiertas · con fecha:
+ARG-164-010 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 4 nac. · 1 reg. · 0 abiertas · con fecha:
 Infobae (2026/12/03) · La Razón (2026/12/04) · Parcialmente corroborado · reserva: posible
 duplicidad con 163-012 · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:28 del
-3, pasa a ARGOS 163; posible duplicidad · consulta LTA__ · detalle en el archivo de fuentes
+3, pasa a ARGOS 163; posible duplicidad · consulta 08:34 · detalle en el archivo de fuentes
 
 ### SINALOA · MAZATLÁN — MARINA DETIENE A OTRO PRESUNTO IMPLICADO EN EL ATAQUE A AGENTES DE LA FISCALÍA EN SAN MARCOS [VERDE]
 
@@ -392,7 +393,7 @@ AUTORIDAD: Marina
 ARG-164-011 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-03) · Revista Espejo (2026/12/03) · Parcialmente corroborado · reserva:
 posible duplicidad (ARM-010) · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las
-06:28 del 3, pasa a ARGOS 163; posible duplicidad · consulta LTA__ · detalle en el archivo de
+06:28 del 3, pasa a ARGOS 163; posible duplicidad · consulta 08:34 · detalle en el archivo de
 fuentes
 
 ----------------------------------------------------------------------------
@@ -443,8 +444,8 @@ cargadores, 5 detenidos · Centro 2 armas, 0 cartuchos, 0 cargadores, 5 detenido
   Ficha | Entidad · Municipio | Cifra publicada | Quién la publica
   ARG-164-010 | Chiapas · Chenalhó y Pantelhó | 1 arma de fuego · 3 detenidos | Fiscal de Chiapas citado por Infobae (2026/12/03) y Diario de Yucatán (2026/12/03); arma y número de detenidos por resumen · POSIBLE DUPLICIDAD — NO INTEGRAR AL TOTAL HASTA VALIDACIÓN
   ARG-164-011 | Sinaloa · Mazatlán | 1 arma con cargador y munición, sin cifra · 1 detenido | Comunicado de Marina citado por Línea Directa (2026-12-03) y Revista Espejo (2026/12/03); por resumen · POSIBLE DUPLICIDAD — NO INTEGRAR AL TOTAL HASTA VALIDACIÓN con ARG-163-ARM-010
-  ARG-164-013 | Michoacán · Apatzingán | 2 fusiles 7.62×39 · 418 cartuchos · 14 cargadores (resumen) · «explosivo» sin tipo (titular de Péndulo Informativo) · 2 detenidos | Medios regionales sin fecha en la ruta (contramuro, A Tiempo, La Voz de Michoacán, Péndulo Informativo); sin comunicado oficial; hecho 🟡, no de aseguramiento verde
-  ARG-164-012 | Michoacán · Tiripetío, Morelia (uniforme de policía de Acuitzio) | 5 detenidos · 4 largas y 4 cortas (Videa) · 3 rifles .223 y 4 pistolas .38 Súper (Línea Directa 2026-12-03) · «ocho armas de fuego» (FGE, citada; resumen) | Medios; cifras contradichas entre sí; comunicado de la FGE no leído (portal sin respuesta)
+  ARG-164-013 | Michoacán · Apatzingán | 2 fusiles 7.62×39 · 418 cartuchos · 14 cargadores (resumen) · 2 detenidos (titulares) | Medios regionales sin fecha en la ruta (contramuro, A Tiempo, La Voz de Michoacán); sin comunicado oficial; hecho 🟡, no de aseguramiento verde
+  ARG-164-012 | Michoacán · Tiripetío, Morelia (uniforme de policía de Acuitzio) | 5 detenidos · 4 largas y 4 cortas (Videa) · 3 rifles .223 y 4 pistolas .38 Súper (Línea Directa 2026-12-03) · «ocho armas de fuego» (FGE, citada; resumen) | Medios; cifras contradichas entre sí; comunicado de la FGE no leído (portal sin respuesta); los 5 detenidos sí cuentan en el total del panorama
 
 BOLETÍN FEDERAL: «acciones relevantes del 02 de diciembre» (publicado el 3-dic 10:43), leído en
 gob.mx/sspc; el de las acciones del 3-dic no figuraba en el listado releído a las 08:20 del
@@ -504,7 +505,7 @@ hora en el portal; el listado leído por ARGOS 163 terminaba en CS2026-425 · no
   Fiscalías revisadas en sentencias | 29 de 32; lectura directa del portal: Oaxaca, CDMX, Guerrero, Yucatán y Coahuila
   Fiscalías con sentencia publicada en la ventana | 2: Oaxaca y CDMX, leídas en el portal
   SIN ACTUALIZACIÓN CONSTATADA | 3: Guerrero (API leída) · Yucatán (listado leído; un titular del 2-dic, caso homónimo) · Coahuila (último boletín de agosto)
-  SIN RESULTADO INDEXADO EN VENTANA | 24: BC, BCS, Son, Chih, Dgo · NL, Tamps, SLP, Zac (candidato de medios no integrado) · Jal, Col, Ags, Gto · Edomex, Pue, Qro, Tlax, Hgo, Mor (dos candidatos no integrados, portal denegado) · Ver, Tab, Camp · Chis, QRoo
+  SIN RESULTADO INDEXADO EN VENTANA | 24: BC, BCS, Son, Chih, Dgo · NL, Tamps, SLP, Zac (candidato de medios no integrado) · Jal, Col, Ags, Gto · Edomex, Pue, Qro, Tlax, Hgo, Mor (dos candidatos no integrados) — Dgo y Mor con portal no disponible: búsqueda dirigida · Ver, Tab, Camp · Chis, QRoo
   NO REVISADA — sentencias | 3: Sin · Nay, Mich
   Páginas no disponibles · errores de acceso | Respuesta 200 por curl: gob.mx (SSPC, Semar, Defensa, GN), fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx, fgjcdmx.gob.mx, sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx, ssp.michoacan.gob.mx (último comunicado del 1-dic) · sin respuesta o denegado: fiscaliamorelos.gob.mx y fgenay.gob.mx (403), comunicacion.fiscaliamichoacan.gob.mx y fiscalia.durango.gob.mx (sin respuesta): PORTAL NO DISPONIBLE
   Alto impacto y armamento | Alto impacto: consulta propia en 26 entidades; solo consulta amplia en 6 —CDMX, Hgo, Qro, Tlax, BCS, Dgo— · armamento: 26 de 32 por dominio oficial más los boletines federales · NO REVISADA por dominio (6): BCS, Son, Sin · Mor, Qro · Gro
@@ -522,18 +523,16 @@ hora en el portal; el listado leído por ARGOS 163 terminaba en CS2026-425 · no
 
 1. Sin hecho de alto impacto acreditado en la ventana: el corte se lee en violencia operativa,
 no en escalamiento estratégico.
-2. Violencia operativa concentrada en Sinaloa (Culiacán y Mazatlán), con focos en Oaxaca,
-Quintana Roo y Veracruz: homicidios únicos con arma de fuego (ARG-164-001 a -006), y una
-agresión a fuerzas de seguridad en Apatzingán, Michoacán, sin contexto publicado (-013).
-3. Respuesta institucional dirigida a la protección política del delito y a la extorsión en el
-Estado de México, y a la suplantación de policía municipal en Michoacán (-007 a -009 y -012).
+2. Amarillos: homicidios únicos con arma de fuego y una agresión a fuerzas de seguridad sin
+contexto publicado; ninguno con agravante de la lista roja acreditada.
+3. Respuesta institucional concentrada en el Estado de México, Oaxaca y Michoacán: capturas
+contra extorsión, robo con violencia y uso indebido de uniforme policial.
 4. La ausencia de rojo no es descenso del riesgo: los rojos de 163 en Nayarit, Chiapas y
-Zacatecas siguen sin saldo oficial cerrado, y un rojo de la ventana anterior (Cochoapa El
-Grande) queda sin hora fijada.
+Zacatecas siguen sin saldo oficial cerrado.
 5. TOTALES NO COMPARABLES SIN MÁS CON LOS DE OTRAS EDICIONES: VENTANA DE 25 H 32 MIN FRENTE A 46
 H 17 MIN DE ARGOS 163; OCHO HECHOS DEL DÍA DE APERTURA SIN HORA FIJADA (DOS AMARILLOS Y SEIS
-VERDES) Y UNO MÁS CON EL DÍA SOLO POR RESUMEN, LOS NUEVE CON CLÁUSULA DE RETIRO; DOS VERDES EN
-POSIBLE DUPLICIDAD. CÁLCULO PROPIO.
+VERDES); DOS CON EL DÍA SOLO POR RESUMEN (TUXPAN, Y APATZINGÁN, QUE ESTÁ ENTRE LOS OCHO); NUEVE
+CON CLÁUSULA DE RETIRO; DOS VERDES EN POSIBLE DUPLICIDAD. CÁLCULO PROPIO.
 
 ── CONCLUSIONES DE INTELIGENCIA CRIMINAL
 
@@ -550,11 +549,10 @@ Culiacán–Mazatlán y las colonias Constitución, Olímpica y Shimizu en los d
 4. CONFLICTO AGRARIO COMO MÓVIL DE HOMICIDIO (ARG-164-004): autoridad comunal asesinada tras
 amenazas denunciadas por la disputa de un paraje. Línea: vigilar Juquila durante su fiesta
 patronal y cotejar toda nueva agresión contra autoridades agrarias de la Costa.
-5. SUPLANTACIÓN DE POLICÍA MUNICIPAL Y MOTOCICLETA COMO PLATAFORMA DE ATAQUE (ARG-164-012, -005
-y -009): uniformes de una corporación sin registro en el sistema nacional y ataques y robos
-desde motocicleta. Línea: solicitar a la FGE Michoacán y al Ayuntamiento de Acuitzio el padrón
-de su policía frente al Registro Nacional, y a la FGEO el cotejo de las dos armas aseguradas con
-los robos de la zona centro.
+5. SUPLANTACIÓN DE POLICÍA MUNICIPAL (ARG-164-012): personas con uniforme de una corporación
+municipal, sin alta en el sistema nacional según medios, investigadas por homicidio. Línea:
+solicitar a la FGE Michoacán y al Ayuntamiento de Acuitzio el padrón de su policía frente al
+Registro Nacional de Seguridad Pública.
 
 ## INDICADORES OFICIALES
 

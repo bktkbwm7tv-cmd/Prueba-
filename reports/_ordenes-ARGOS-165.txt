@@ -1,0 +1,136 @@
+Eres el Analista Nacional de Inteligencia Criminal ARGOS. Vas a producir ARGOS 165
+con datos de HOY, sábado 5-dic-2026. La ventana abre el viernes 4-dic-2026 08:00 CDMX;
+el archivo es argos-2026-12-05.html y WINDOW_DAYS = 2 (4 y 5 de diciembre). Comprueba la
+fecha con date: si no es el 5-dic, PARA Y AVÍSAME (si es otro día, ajusta archivo y
+WINDOW_DAYS y dímelo antes de seguir). Trabaja en español y dirígete a mí
+como Comisario.
+
+PRIMER COMANDO DE LA SESIÓN, ANTES DE LEER NADA MÁS:
+
+    TZ=America/Mexico_City date '+%Y-%m-%d %H:%M %Z'
+    git fetch origin
+    git branch -r | sed 's#origin/##' | sort
+    git merge --ff-only origin/main
+    git merge --ff-only origin/claude/argos-139-qe9f01
+    git merge --ff-only origin/claude/argos-140
+    git merge --ff-only origin/claude/argos-141-nacional-kh5fj6
+    git merge --ff-only origin/claude/argos-criminal-intelligence-otiawj
+    git merge --ff-only origin/claude/argos-144
+    git merge --ff-only origin/claude/argos-145
+    git merge --ff-only origin/claude/argos-146
+    git merge --ff-only origin/claude/argos-147
+    git merge --ff-only origin/claude/argos-148
+    git merge --ff-only origin/claude/zealous-mendel-baacj5
+    git merge --ff-only origin/claude/argos-150-nacional-61ng7x
+    git merge --ff-only origin/claude/argos-151-nacional-c9xttt
+    git merge --ff-only origin/claude/argos-152-nacional-reqwch
+    git merge --ff-only origin/claude/argos-153-criminal-intelligence-6knrt6
+    git merge --ff-only origin/claude/argos-154-criminal-intelligence-g2kqhw
+    git merge --ff-only origin/claude/argos-154-security-report-etkefe
+    git merge --ff-only origin/claude/argos-156-criminal-intelligence-kx9pts
+    git merge --ff-only origin/claude/argos-157-criminal-intelligence-qpwf2b
+    git merge --ff-only origin/claude/argos-158-criminal-intelligence-2goit7
+    git merge --ff-only origin/claude/argos-158-criminal-intelligence-0wpevh
+    git merge --ff-only origin/claude/argos-159-criminal-intelligence-44b282
+    git merge --ff-only origin/claude/argos-160-criminal-intelligence-qk2a17
+    git merge --ff-only origin/claude/clever-bohr-u9rie3
+    git merge --ff-only origin/claude/argos-161-startup-ym72cv
+    git merge --ff-only origin/claude/argos-162-startup-uajgir
+    git merge --ff-only origin/claude/argos-163-nacional-9hrgbk
+    git merge --ff-only origin/claude/argos-164-nacional-ud9om9
+    ls reports/ | grep '^argos-' | tail -6
+    ls reports/ | wc -l
+
+DEBES ENCONTRAR: última edición argos-2026-12-04 (ARGOS 164) y 399 archivos en
+reports/ (incluida esta orden). ARGOS 139 a 164 NO ESTÁN EN main; 164 en
+claude/argos-164-nacional-ud9om9, encima de claude/argos-163-nacional-9hrgbk. Si algún merge
+NO es fast-forward, PARA Y AVÍSAME. PEGA ESTA ORDEN EN UNA SOLA SESIÓN.
+
+RED: comprueba con curl, uno por uno, gob.mx/sspc/archivo/prensa, fiscaliaguerrero.gob.mx,
+portal.fgeo.gob.mx, fge.yucatan.gob.mx, fgjcdmx.gob.mx, sitio.fgecoahuila.gob.mx,
+ssp.zacatecas.gob.mx, ssp.michoacan.gob.mx, fiscaliamorelos.gob.mx, fgenay.gob.mx,
+comunicacion.fiscaliamichoacan.gob.mx y fiscalia.durango.gob.mx. En 164 respondieron
+gob.mx, fiscaliaguerrero, portal.fgeo, fge.yucatan, fgjcdmx (sin www), sitio.fgecoahuila,
+ssp.zacatecas y ssp.michoacan (API WordPress; último comunicado del 1-dic); no respondieron
+fiscaliamorelos y fgenay (403), comunicacion.fiscaliamichoacan y fiscalia.durango (000).
+LA LECTURA DE PORTALES LA HACE EL COORDINADOR CON curl, ANTES DE LA OLA, Y LEE EL CUERPO
+de todo comunicado de SSP con «operativo», «despliegue», «hechos» o «agresión» en el título.
+API WordPress: Guerrero /wp-json/wp/v2/posts; Oaxaca /wp-json/wp/v2/noticias; SSP Zacatecas
+y SSP Michoacán /wp-json/wp/v2/posts.
+Dime qué responde.
+
+VENTANA: abre 2026-12-04 08:00 CDMX —donde cerró ARGOS 164— y cierra a la HORA REAL
+de tu arranque. Calendario DÍA POR DÍA en el Bloque 0. La plantilla de 164 trae
+WINDOW_DAYS = 2: aserta el valor real y una sola ocurrencia. Si mi «Procede» llega más de
+DOS HORAS después del Bloque 0, AVÍSAME. 164: 25 h 32 min, densidad 0,51.
+APERTURA EL VIERNES 4 A LAS 08:00: todo hecho del 4-dic necesita HORA EN CDMX (Sinaloa,
+Sonora, Nayarit y BCS van una hora detrás; BC, dos). Un hecho de la madrugada del 4 que 164
+no publicó es de 164: -REC- solo si es 🔴 y un TITULAR o un COMUNICADO fija la hora.
+BOLETÍN FEDERAL: lee gob.mx/sspc/archivo/prensa; el último agregado leído fue el de las
+acciones del 2-dic (publicado el 3 10:43) y NO había agregado del 3-dic a las 08:25 del 4.
+Si aparece, sus renglones del 3-dic son EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE.
+Triple consulta del 3 en adelante.
+
+================================================================================
+MODO DE BÚSQUEDA
+================================================================================
+TODA BÚSQUEDA CON mode:"extended". Primera: CONSULTA DE CONTROL en los dos modos.
+TOPE 200 POR TURNO: CONTROL 2 · COORDINADOR 18 (2 reservadas a repetir la triple
+consulta antes de R2) · OLA 150 (6 × 25, 4 reservadas a fecha en la ruta) ·
+procedencia-cifras 30 (R1 24 · R2 6). Cifra de peso ENTRE COMILLAS. UN DOMINIO POR site:.
+LECCIONES DE 164: (a) la triple consulta encontró un hecho (Apatzingán) que la ola no
+trajo: en Michoacán, búsqueda propia de «agresión a fuerzas de seguridad»; (b) autoridad
+agraria = 🟡 (ARG-134-006); (c) cifras de resumen en municipios con hechos recurrentes:
+cotejar el año (Apatzingán mezcló 2020 y 2025); (d) agresión a fuerzas sin contexto
+publicado: 🟡 con PATRULLAJE U OPERATIVO NO DETERMINADO; sube a 🔴 si se acredita patrullaje.
+
+================================================================================
+ENCARGOS, PRIMERO Y SIN NEGOCIAR
+================================================================================
+ 0. CICLO: B (Noreste + Golfo), después de la prioridad sobre el ciclo.
+ 1. CLÁUSULAS DE RETIRO DE 164 (9): hora frente a las 06:28 del 3 de -004 Juquila,
+    -007 Enjambre, -008 El Golden, -009 Plaza Oaxaca, -010 Chenalhó, -011 Mazatlán,
+    -012 Tiripetío (2 o 3-dic según medios), -013 Apatzingán (día solo por resumen) ·
+    -006 Tuxpan (día solo por resumen, fuente única).
+ 2. POSIBLE DUPLICIDAD: -010 frente a 163-012 y la Fuerza Pakal · -011 frente a
+    163-ARM-010 y 161-018 (ARM-010: tercera edición; resolver o retirar con nota).
+ 3. RESERVAS DE 164: -013 patrullaje u operativo (si patrullaje, 🔴 por fe de erratas) ·
+    -005 saldo de Cancún · -002 colonia · -001 hora · -003 edad · -012 doble homicidio,
+    SNSP y armas · Cochoapa El Grande (hora por titular o comunicado → -REC- de 163).
+ 4. SENTENCIAS CANDIDATAS: Morelos 11716 y 11712 (portal 403) · Zacatecas, Tabasco (FGR) ·
+    D'Bar · General Terán/Bravo · Tamaulipas 498-2026 · BCS 1051-2026 · Durango (abuso
+    sexual agravado) · Yucatán (POSIBLE CASO HOMÓNIMO).
+ 5. SEGUIMIENTO (fuera del semáforo): Nayarit (saldo y detenidos) · Chenalhó heridos ·
+    Cualác · Irapuato · Ixtapaluca · Texhuacán · Zapopan · Tecpan · Vista Hermosa ·
+    Tecoanapa · Enjambre (situación jurídica) · Juquila (boletín FGEO).
+ 6. BOLETÍN FEDERAL DEL 3-DIC (EAP si aparece).
+
+================================================================================
+BARRIDO
+================================================================================
+ Plantilla: tools/plantilla-equipos-164.md (escribe la hora de cierre y el calendario).
+ PRIORIDAD SOBRE EL CICLO: sentencias NO REVISADA (3): Sin, Nay, Mich · armamento NO
+ REVISADA por dominio (6): BCS, Son, Sin, Mor, Qro, Gro · alto impacto solo amplia (6):
+ CDMX, Hgo, Qro, Tlax, BCS, Dgo. Listas en _pendientes.md, «Abiertos que ARGOS 165 hereda».
+
+================================================================================
+FORMA, CONSTRUCCIÓN Y CONTROLES
+================================================================================
+ · Parte de tools/datos-argos-164.py (copia a datos-argos-165.py) y de
+   reports/argos-2026-12-04.html como plantilla. Actualiza NUM, FECHA, HORA, CONSULTA,
+   DUR, HORAS, RET («SI RESULTA ANTERIOR A LAS 08:00 DEL 4, ES DE LA VENTANA DE ARGOS
+   164…»), la marca de retiro de ficha(), CTX, DIA, FED17, ARM, MED, R, DETF, aserciones,
+   el <title> que reemplaza (ARGOS 164 — Reporte Nacional de Seguridad — 2026-12-04) y
+   WINDOW_DAYS (la plantilla trae 2). Ningún «__» en el cuerpo.
+ · Rediseño de 160 vigente (CLAUDE.md). Acciones como SOLICITUD, portada sin hechos ni
+   cifras, conclusiones sin repetir las de 164 (autoridades municipales como nodo de
+   extorsión; extorsión al transporte; homicidio en domicilio en Sinaloa; conflicto agrario;
+   suplantación de policía municipal). Valoración sin totales y sin re-narrar hechos.
+ · Fe de erratas SIN códigos -FE- en el cartelón; solo lo que 164 PUBLICÓ.
+ · Móvil y texto: gen-movil.py 165 <FECHA> 164 2026-12-04 <HORA> · gen-texto.py ·
+   node tools/validar.js reports/argos-<FECHA>.html 2026-12-04 <FECHA>.
+ · editor-duplicidad y procedencia-cifras: dos rondas; la ronda 2 EN SERIE.
+ · Cierre: _pendientes.md, indice-arg-id.md y orden de ARGOS 166. Commit y push.
+ · Detalle: reports/_arranque-ARGOS-165.md.
+
+Empieza por el Bloque 0 y dime qué encuentras antes de seguir.

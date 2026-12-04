@@ -3399,3 +3399,34 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
 4. **Reinicio del contenedor a mitad de R1**: relanzar controles desde el borrador en el repositorio; no depender del estado en `/tmp`.
 5. **`tools/gen-texto.py` corregido en 163**: desde el rediseño de 160 el `.txt` solo imprimía el campo LUGAR de cada ficha. Las versiones de texto de ARGOS 160 a 162 siguen con ese defecto (el cartelón HTML está completo); regenerarlas si se necesitan para auditoría.
 6. **Presupuesto**: control 2 · coordinador 18 de 18 · ola 150 · procedencia R1 20 de 24 · R2 6 de 6 = 196 de 200.
+
+## Cerrados recientemente (ARGOS 164)
+
+- **Villanueva / El Chique (ARG-163-021, -022, -REC-001)**: el comunicado de la SSP de Zacatecas del 3-dic, 13:43, se leyó. Da 5 personas con lesiones menores en los dos hechos, 0 muertos, 11 inmuebles afectados (4 con daños de consideración), El Chique en el municipio de **Tabasco** y un detenido de 23 años enviado a la FGR. Se publicó una fe de erratas de 163 (ARG-164-FE-001, solo en el índice). Siguen abiertos el reparto de heridos por punto y la hora del segundo estallido.
+- **Boletín federal del 2-dic**: se leyó íntegro (publicado el 3-dic a las 10:43). Dejó 3 renglones EAP de armamento y 4 acciones sin armamento.
+- **Ahuacatlán, «El Chino»**: fue capturado el 1-dic a las 15:15 (Registro Nacional, por resumen), dentro de 163. Sin cambio.
+- **Cochoapa El Grande**: se examinó. Solo el resumen fija la hora (21:30 o 21:33 del 2), así que no se recupera. Pasa a pendientes de 165.
+- **Juan José Ríos, Mocorito y Navolato**: `SIN RESULTADO INDEXADO EN VENTANA`. Por fin están revisados, tras la cuarta edición en que se arrastraban.
+
+## Abiertos que ARGOS 165 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 164 (9)** | Hora frente a las **06:28 del 3-dic** de: `-004` Juquila («mañana» por resumen); `-007` Enjambre (día de cada detención; «entre la tarde del miércoles y la madrugada del jueves» por resumen); `-008` El Golden (día de los cateos); `-009` Oaxaca Plaza Oaxaca (día de la detención); `-010` Chenalhó; `-011` Mazatlán; `-012` Tiripetío (2 o 3-dic según medios); `-013` Apatzingán (día solo por resumen y sin ruta fechada). `-006` Tuxpan: día solo por resumen, fuente única. Si alguno resulta anterior a las 06:28 del 3, se retira por fe de erratas. |
+| **Posible duplicidad** | `-010` (3 «Sirines») frente a ARG-163-012 (3 funcionarios) y a la Fuerza Pakal (2) · `-011` (Mazatlán, Marina) frente a ARG-163-ARM-010 y ARG-161-018. Ninguna de las dos entra en totales hasta su validación. |
+| **Reservas de 164** | `-001`: hora (~15:30 o ~15:50) · `-002`: colonia (Constitución, 1 titular; Olímpica, 3 o más titulares) · `-003`: fuente única, edad 44 o 42 · `-005` Cancún: saldo (mujer o adolescente; 1 o 2 heridos); comunicado de la FGE QRoo · `-012`: «doble homicidio» o homicidio; registro en el SNSP solo por resumen; armas contradichas; relación con ARG-92-001 · `-013`: **patrullaje u operativo** (si fue patrullaje, sube a 🔴 en su ventana por fe de erratas); armas solo por resumen; relación con RED Michoacán 2026/12/03 (1 detenido). |
+| **Boletín federal del 3-dic** | No estaba publicado a las 08:25 del 4. Si aparece, sus renglones son `EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE`. Aplicar la triple consulta. |
+| **Cochoapa El Grande, Gro.** | Matrimonio asesinado e hija sustraída, 2-dic ~21:30 por resumen. Si un titular o un comunicado fija la hora en la ventana de 163, procede un `-REC-`. |
+| **Sentencias candidatas** | Morelos 11716 (55 años en titular oficial; 40 + 15 por resumen; `PENA COMPUESTA`; portal 403) y 11712 (16 años 8 meses; fecha no fijada) · Zacatecas, Tabasco (FGR: 2 condenados por explosivo y cartuchos; sin ruta fechada) · D'Bar, Tabasco (pena compuesta) · General Terán/Bravo (FGR) · Tamaulipas 498-2026 · BCS 1051-2026 · Durango, abuso sexual agravado del 2-dic (resumen) · Yucatán 10 años (`POSIBLE CASO HOMÓNIMO`). |
+| **Seguimientos** | Nayarit (163-001/-011): saldo oficial, detenidos 3, 4 o 7 · Chenalhó: estado de los 2 policías heridos y vinculación de los 5 · Cualác e Irapuato: día, hora y edades · Ixtapaluca: ¿policía de franco? · Texhuacán: vinculación (proceso 696/2026) · Zapopan: segundo implicado vinculado · Tecpan (162-003), Vista Hermosa (162-008), Tecoanapa (sin ruta con día) · Enjambre: situación jurídica de los 13 · Juquila: boletín de la FGEO con hora. |
+| **Arrastrada** | ARG-163-ARM-010 (Mazatlán): sigue en `POSIBLE DUPLICIDAD`. Tercera edición: resolverla o retirarla del registro con nota. |
+| **Cobertura con prioridad sobre el ciclo en 165** | **Sentencias `NO REVISADA` (3)**: Sin, Nay, Mich. **Armamento `NO REVISADA` por dominio (6)**: BCS, Son, Sin, Mor, Qro, Gro. **Alto impacto solo con consulta amplia (6)**: CDMX, Hgo, Qro, Tlax, BCS, Dgo. **Portales no disponibles**: fiscaliamorelos y fgenay (403), comunicacion.fiscaliamichoacan y fiscalia.durango (sin respuesta). Después, **ciclo B** (Noreste + Golfo). |
+
+## Deuda de método (ARGOS 164)
+
+1. **La triple consulta encuentra hechos, no solo boletines**: Apatzingán (`-013`) apareció en las búsquedas de la triple consulta, no en la ola de Occidente. Michoacán necesita una búsqueda propia de «agresión a fuerzas de seguridad» en cada corte.
+2. **Autoridad agraria = 🟡** (precedente ARG-134-006, Patamban): un equipo volvió a proponer 🔴. Conviene fijarlo por escrito en CLAUDE.md, si el destinatario lo autoriza.
+3. **Escala ★★☆☆☆ y campo peor sostenido**: el generador reserva ★★☆☆☆ para la fuente única, mientras el editor la pidió para un hecho con varias fuentes pero con el día solo por resumen. Hay que decidir si el campo débil baja estrellas o solo estatus.
+4. **Medios regionales sin fecha en la ruta y hechos repetidos de otros años**: el resumen de Apatzingán mezcló cifras de 2020 y 2025. Toda cifra de resumen de un municipio con hechos recurrentes se coteja por año.
+5. **Comunicados regionales de Marina** (214/2026) no figuran en `gob.mx/semar`.
+6. **Presupuesto**: control 2 · coordinador 16 de 18 · ola 150 · procedencia R1 24 + R2 6 = 198 de 200.
