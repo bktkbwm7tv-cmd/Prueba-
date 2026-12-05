@@ -8,13 +8,13 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 162 (corte 2026-12-01; ventana 30-nov 14:20 → 1-dic 08:11, 17 h 51 min).
+**Última actualización**: ARGOS 165 (corte 2026-12-05; ventana 4-dic 08:00 → 5-dic 13:22, 29 h 22 min).
 
 ---
 
 ## Arranque de la edición siguiente
 
-**`reports/_arranque-ARGOS-139.md`** (y su orden lista para pegar, `reports/_ordenes-ARGOS-139.txt`) contiene la orden de arranque para una sesión nueva: verificación
+**`reports/_arranque-ARGOS-166.md`** (y su orden lista para pegar, `reports/_ordenes-ARGOS-166.txt`) contiene la orden de arranque para una sesión nueva: verificación
 de base antes de numerar, ventana, deuda heredada, trampas ya verificadas y comandos de construcción.
 **Escribirlo es el último paso obligatorio de cada corte**, junto con la actualización de este archivo:
 sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le pasó a ARGOS 106.
@@ -3430,3 +3430,37 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
 4. **Medios regionales sin fecha en la ruta y hechos repetidos de otros años**: el resumen de Apatzingán mezcló cifras de 2020 y 2025. Toda cifra de resumen de un municipio con hechos recurrentes se coteja por año.
 5. **Comunicados regionales de Marina** (214/2026) no figuran en `gob.mx/semar`.
 6. **Presupuesto**: control 2 · coordinador 16 de 18 · ola 150 · procedencia R1 24 + R2 6 = 198 de 200.
+
+## Cerrados recientemente (ARGOS 165)
+
+- **Boletín federal del 3-dic**: leído íntegro (publicado el 4-dic 10:59). Dejó 5 renglones EAP de armamento (ARG-165-ARM-002 a -006).
+- **ARG-163-ARM-010**: excluida definitivamente. Es la detención del 30-nov/1-dic, ya contada en ARG-161-018; nunca integró un total publicado. ARG-164-011 es otra captura (3-dic) y se levanta su posible duplicidad (fe de erratas en el índice).
+- **ARG-164-013 Apatzingán**: el boletín federal del 3-dic da 423 cartuchos (medios: 418). Se integra una vez como ARG-165-ARM-002. Sin acreditación de patrullaje: sigue 🟡.
+- **ARG-164-005 Valle Verde**: 1 herida, sobreviviente (PorEsto, titular).
+- **ARG-164-003 Shimizu**: 42 años por titular; deja de ser fuente única.
+- **ARG-164-006 Tuxpan, Ver.**: tres emisores con ruta del 4-dic; deja de ser fuente única.
+- **Chenalhó «Sirines» (164-010)**: captura ≤3-dic por ruta; tres distintos de los cinco del 2-dic. No es duplicidad.
+- **Lección (a) de 164**: Michoacán tuvo búsqueda propia de agresión a fuerzas → `SIN RESULTADO INDEXADO EN VENTANA`.
+
+## Abiertos que ARGOS 166 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 165 (12)** | Hora frente a las **08:00 del 4-dic** de los hechos con apertura: `-001` Tlaltenango (comunicado SSP sin día ni hora; «tarde del viernes» por resumen), `-002` bar de Mazatlán (~16:00 por resumen), `-004` Carmen (**~05:30 solo por resumen**: si un titular o comunicado lo fija antes de las 08:00, es REC de 164 y salen 1 rojo y 2 muertos de 165), `-005` a `-009` (Culiacán y Mazatlán), `-012` CDMX («la mañana de este viernes 4»), `-013` Quemadito; y RETP de `-014`/`-015` (día de la acción de la Marina). |
+| **Frontera de cierre (3)** | `-003` El Rosario, `-010` Mesillas, `-011` Fertimex: hora del sábado 5 frente a las 13:22. |
+| **Reservas de 165** | `-001`: número de vehículos incendiados; cifras de Defensa (4 largas, 1 corta…) frente a SSP (5 fusiles…); identidad del abatido · `-002`: edad (45 a 50 / 50 a 55), nombre del bar · `-006`: **colonia Libertad o Juan Carrasco**; edad 48 solo por resumen; atribución de la nota de Los Noticieristas · `-007`: fuente única · `-009`: edades de los heridos · `-004`: comunicado de la SPSC/FGE Campeche. |
+| **Cláusulas de retiro de 164 que siguen** | Juquila, Tuxpan, Barrancos (hora no fijada); `-002` Constitución u Olímpica. |
+| **Cochoapa El Grande, Gro.** | Sigue solo por resumen (2-dic ~21:30). Si un titular o comunicado fija la hora en la ventana de 163, procede `-REC-`. |
+| **Sentencias candidatas** | Durango, Gómez Palacio, 8 años 9 meses (`POSIBLE CASO HOMÓNIMO`; portal con fallo TLS) · Tabasco, Zac. (FGR; posible confusión con un caso de agosto) · Morelos 11716 y 11712 (portal sin respuesta) · D'Bar (pena compuesta, sin boletín) · Yucatán Kanasín: pena pendiente («en breve se conocerá su sentencia»; causa 04/2025) — si se publica con pena, se integra. |
+| **Vistos con posible rojo** | Acapulco, col. Vicente Guerrero, y Huitzuco (restos humanos, sin fecha en la ruta) · Puebla–Veracruz, transportista privado de la libertad · El Parotal (drones, 29-nov). |
+| **Seguimientos** | Nayarit (163-001/-011): detenidos 3, 4 o 7 · Enjambre: situación jurídica de los 28 · Chenalhó: vinculación de los 5 · Texhuacán: vinculación · Irapuato: línea de crimen organizado · Juchitán, Gro.: proceso de Eduardo «N». |
+| **Boletín federal del 4-dic** | No estaba publicado a las 13:51 del 5. Si aparece, sus renglones son `EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE`. Triple consulta. |
+| **Cobertura con prioridad sobre el ciclo en 166** | **Sentencias `NO REVISADA` (7)**: BC, Son, Chih, **Nay (segunda edición)**, Tlax, Hgo, Camp (fgecam). **Armamento `NO REVISADA` por dominio**: BC, Son, Chih, Sin, Dgo, NL, Nay, Edomex, Pue, Tlax, Hgo, Gro (ssp). **Portales no disponibles**: fiscaliamorelos, fgenay, fiscaliasinaloa (403/000), comunicacion.fiscaliamichoacan, fiscalia.durango (TLS), veracruz.gob.mx, spsc.campeche. Después, **ciclo C** (Occidente + Sureste). |
+
+## Deuda de método (ARGOS 165)
+
+1. **Aprehensión estatal sin día → cotejar con los agregados federales de los tres días previos** antes de abrir ficha verde (Juchitán: la FGE la publicó el 4 y el federal la tenía el 2).
+2. **Mazatlán: buscar siempre Línea Directa, Luz Noticias y Los Noticieristas**; un solo medio no fija colonias, y dos con ruta pueden contradecirse (-006).
+3. **El color lo puede fijar el comunicado aunque no dé día** (Tlaltenango): separar la fuente del color de la fuente del día.
+4. **El borrador debe generarse con `ARGOS_CONSULTA`** desde la primera vuelta, o el control lo marcará; y el móvil con la hora de corte, no con la de elaboración.
+5. **Presupuesto**: control 2 · coordinador 13 de 18 · ola 150 · procedencia R1 24 + R2 6 = 195 de 200.

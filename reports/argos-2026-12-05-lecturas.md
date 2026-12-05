@@ -42,3 +42,7 @@
 ## Otros
 - sitio.fgecoahuila.gob.mx: último 31-ago. · ssp.michoacan.gob.mx (API): último 1-dic (segunda lectura sin respuesta JSON). · Semar/Defensa/GN: sin comunicado operativo en la ventana fuera de los citados (Defensa: último 3-dic, Nayarit).
 - Sin respuesta: fiscaliamorelos.gob.mx (000), fgenay.gob.mx (403), comunicacion.fiscaliamichoacan.gob.mx (000, reset), fiscalia.durango.gob.mx (TLS).
+
+## gob.mx/sspc — «acciones relevantes del 02 de diciembre de 2026» (leído para cotejar Juchitán, Gro.)
+- «En Juchitán, elementos del Ejército Mexicano, Guardia Nacional (GN), Fiscalía y Policía Estatal cumplimentaron una orden de aprehensión contra un hombre por el delito de homicidio calificado.» → coincide en municipio, corporaciones, orden, delito y una persona con el comunicado de la FGE Guerrero del 4-dic 17:13 (Eduardo «N»): la captura es del 2-dic, ventana anterior; se retira la ficha y queda en «Vistos».
+- Portales no disponibles al cotejo: veracruz.gob.mx (000), spsc.campeche.gob.mx (000), fiscaliasinaloa.mx (403).
