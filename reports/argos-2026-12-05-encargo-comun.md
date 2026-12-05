@@ -1,4 +1,4 @@
-# ARGOS 165 — Encargo común a los seis equipos (coordinador, 5-dic-2026 13:50 CDMX)
+# ARGOS 165 — Encargo común a los seis equipos (coordinador, 5-dic-2026 13:3x CDMX)
 
 Lee primero `tools/plantilla-equipos-165.md` (reglas de procedencia, formato del informe, «Novedades de 165» al final). Lo que sigue la COMPLEMENTA y PREVALECE donde la contradiga.
 
