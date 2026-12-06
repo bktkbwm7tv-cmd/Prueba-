@@ -10,7 +10,7 @@
 | Archivos | `argos-2026-12-06.html`, `-movil.html`, `.txt`, `-equipos.md`, `-encargo-comun.md`, `-lecturas.md`, generador `tools/datos-argos-166.py`, plantilla `tools/plantilla-equipos-166.md` |
 | Base | Bloque 0 sin incidencias; «Procede» 2 min después del Bloque 0; última edición `argos-2026-12-05` |
 | Ciclo | **C** (Occidente + Sureste encabezan el triaje judicial), tras la prioridad sobre el ciclo (sentencias `NO REVISADA` de 165: BC, Son, Chih, Nay, Tlax, Hgo, Camp) |
-| Consulta | 6-dic-2026, **09:49 CDMX** en la primera vuelta (`ARGOS_CONSULTA`); se actualiza al cierre de procedencia-cifras R2. Pie del cartelón: 09:32, hora de corte; móvil generado con la hora de corte 09:32 |
+| Consulta | 6-dic-2026, 09:49 CDMX en la primera vuelta; **10:07 CDMX** en la versión final, tras procedencia-cifras R2 (`ARGOS_CONSULTA`). Pie del cartelón: 09:32, hora de corte; móvil generado con la hora de corte 09:32 |
 
 ## 2. Resultado del corte
 
@@ -90,16 +90,19 @@ Denegado por el proxy: `fgjtam.gob.mx`, `fgr.org.mx` (403, `connect_rejected`) �
 - editor-duplicidad R1: CORREGIR. Sin duplicidad contra 163-165. Aplicado: fusión de Villa Galaxia y Constitución (renumeración 015→014 … 018→017); renglón del bar retirado de la fe de erratas; portada reescrita con acciones transversales y Valoración con la metodología (sin repetir las Conclusiones); seguimiento reducido a Texhuacán; sentencias heredadas compactadas como `HEREDADO — NO REVERIFICADO`; densidad retirada del encabezado del panorama; detención de Villa Bonita fuera de vistos; Conclusión 1 con deslinde de Mesillas. No aplicado: -REC- de Concepción Carrizal y Acatzingo (§7).
 - procedencia-cifras R1 (24 búsquedas): CORREGIR. Aplicado: -001/-016 Marina y SSPC cuentan como 1 institucional (mismo comunicado); «Los Chapitos» atribuido solo a los detenidos; -003 edad del niño fuera del título (~2 o ~5, resumen); -004 «3 o 2 heridos» en título, panorama, tarjeta y total (5 o 6); -005 segunda fuente (Periodismo Negro 2026/12/05), deja de ser fuente única; -008 edad 23 (titular de mes sin día) o ~30 (resumen); -009 hora ~00:20 por resumen; -010/-012 sin El Universal (balance) como nacional; -013 con Luz Noticias; -014 hora «mañana» por resumen; -015 con Los Noticieristas 2026/12/6 y huso declarado; -017 «municipio de Juchitán»; FGEO 3045 sin «de 2025»; Iztacalco con desglose fragmentado (46 + 5); BC «25-nov solo por resumen»; cobertura: consulta propia 12 (BC y Son en consulta conjunta) y portales 403 añadidos; Conclusión 5 «cuatro puntos el mismo sábado», declarada cálculo propio.
 
-**Ronda 2 (en serie).** Pendiente.
+**Ronda 2 (en serie).**
+- editor-duplicidad R2: CORREGIR. Aplicado: Valoración reescrita sin explicar colores ni repetir arma o modus de las Conclusiones; seguimiento de Texhuacán retirado del cartelón (pasa a pendientes); Iztacalco remitido a la tabla de medios, no repetido en vistos; visto de Tuxpan retirado; acción de Guerrero de la portada fundida en la acción transversal a fiscalías; deslinde de Mesillas retirado de la Conclusión 1 (vive en la trazabilidad de -001); tarjeta de armas con el lanzagranadas aparte.
+- procedencia-cifras R2 (6 búsquedas): CORREGIR, solo redacción. Aplicado: Conclusión 1 «agresión con armas de fuego (lanzagranadas asegurado)» —el comunicado dice «agredidos con disparos de arma de fuego»; el lanzagranadas solo consta como asegurado—; Valoración 2 «la mitad de la violencia operativa (5 de 10 amarillos; cálculo propio)»; recuento nacional de -001 de 8 a 5 y de -002 de 5 a 4, ajustado a los emisores nombrados. Verificado sin cambio: Periodismo Negro 2026/12/05 (Mexicali) y Luz Noticias 2026-12-05/318118 (Constitución) citables; -004 confirmado además por Ríodoce 2026/12/05 («…un menor muerto y tres heridos…»), que refuerza el 3 sin resolver el 2 de Los Noticieristas; totales recalculados (13 muertos, 6 heridos). Concordia: ningún titular ni comunicado fija día ni hora; se mantienen apertura y cláusula. Madrugada del 6: sin rojo omitido; Culiacán, col. CNOP (homicidio único, sin ruta ni hora vista) pasa como candidato a 167; Querétaro «Los Cantaritos» es de nov-2024, descartado.
+- Reserva no resuelta: -013, la víctima de Constitución figura como «Faustino "N"» solo en resumen; no se comprobó que sea la de Villa Galaxia. Se mantiene la colonia contradicha.
 
 ## 9. Presupuesto de búsqueda
 
-Control 2 · coordinador 9 de 18 (3 de control inicial; 4 de desarrollo: Mexicali, Tehuantepec, madrugada del 6, Cuauhtémoc; 2 de triple consulta antes de R2) · ola 150 (6 × 25) · procedencia-cifras R1 24 + R2 6.
+Control 2 · coordinador 9 de 18 (3 de control inicial; 4 de desarrollo: Mexicali, Tehuantepec, madrugada del 6, Cuauhtémoc; 2 de triple consulta antes de R2) · ola 150 (6 × 25) · procedencia-cifras R1 24 + R2 6 = 191 de 200.
 
 ## 10. Hallazgos de método (no van al cartelón)
 
 - **El comunicado federal puede ser la segunda publicación de un hecho ya difundido en redes**: Concordia salió en medios el 5-dic (Harfuch en redes, por resumen) y el comunicado el 6 a las 09:13. La hora del comunicado no fecha el hecho; buscar siempre la primera difusión en medios con ruta.
-- **Cuando la ventana abre a mediodía, casi todo el primer día queda en apertura**: 15 de 18 hechos sin hora por titular. Los medios de Sinaloa no publican hora en el titular; las horas útiles están solo en el resumen.
+- **Cuando la ventana abre a mediodía, casi todo el primer día queda en apertura**: 14 de 17 hechos con marca de apertura (tras la fusión de -013). Los medios de Sinaloa no publican hora en el titular; las horas útiles están solo en el resumen.
 - **Orden de publicación ≠ hora**: los números correlativos de Los Noticieristas y Línea Directa sugieren orden, no hora; no se usan para fijar frontera (El Rosario, Mesillas, Cosoleacaque).
 - **Los medios regionales no responden a `curl`**: la lectura de cuerpo de nota sigue dependiendo del resumen.
 

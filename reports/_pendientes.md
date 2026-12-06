@@ -3464,3 +3464,38 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
 3. **El color lo puede fijar el comunicado aunque no dé día** (Tlaltenango): separar la fuente del color de la fuente del día.
 4. **El borrador debe generarse con `ARGOS_CONSULTA`** desde la primera vuelta, o el control lo marcará; y el móvil con la hora de corte, no con la de elaboración.
 5. **Presupuesto**: control 2 · coordinador 13 de 18 · ola 150 · procedencia R1 24 + R2 6 = 195 de 200.
+
+## Cerrados recientemente (ARGOS 166)
+
+- **ARG-165-011 Fertimex**: hallazgo «la mañana de este sábado 5» por encabezado (municipiosur 2026/12/05) → frontera resuelta a favor de 165; marca levantada (ARG-166-FE-001).
+- **ARG-165-007 Canaco**: deja de ser fuente única (Noroeste, Reporte18, Viva la Noticia; sin fecha en la ruta); herido no corroborado (ARG-166-FE-002).
+- **ARG-165-002 bar de Mazatlán**: nombre «El Famoso» por titular (Sinaloa Hoy, sin fecha en la ruta). La edad sigue contradicha. Solo en el archivo de fuentes.
+- **Boletines federales del 4 y 5-dic**: no existen en el listado ni indexados a las 09:49 y ~09:55 del 6 (triple consulta repetida antes de R2). Sin renglones EAP.
+- **Juchitán / Ometepec, Gro.**: segundo implicado (Gregorio «N») aprehendido → ARG-166-017 (RETP); cotejado contra los agregados federales del 2 y 3-dic.
+- **Cobertura de sentencias**: BC, Chih, Nay, Tlax, Hgo y Camp pasan a revisadas (SRIV).
+- **Texhuacán**: imputación y prisión preventiva, proceso 696/2026. Sale del seguimiento del cartelón.
+
+## Abiertos que ARGOS 167 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 166 (15)** | Hora frente a las **13:22 del 5-dic** de todos los hechos con apertura. **-001 La Escondida**: día y hora de la agresión (rutas del 5; comunicado Marina–SSPC del 6 09:13). Si es anterior, es -REC- de 165 y salen de 166 un rojo y el renglón ARM-001. -003 Tehuantepec, -005 Mexicali y -014 Cosoleacaque («mañana» solo por resumen) y -009 Cuauhtémoc (~00:20 solo por resumen) son los que probablemente caen antes de la apertura. **RETP de -017** (día de la aprehensión de Gregorio «N»). |
+| **Frontera de cierre (1)** | -015 Cañadas: ~23:00 hora de Sinaloa ≈ 00:00 CDMX del 6, solo por resumen (frente a 09:32 del 6 no hay riesgo; frente a la medianoche, sí para el día). |
+| **Reservas de 166** | -001 cartuchos («más de 2 mil 300») y cargadores exactos; identidad de los abatidos · -002 cargo vigente (dirigente o exdirigente de la CATEM) · -004 heridos: tres (Línea Directa, Ríodoce) o dos (Los Noticieristas) · -008 edad 23 (titular de mes) o ~30 (resumen) · -013 colonia Villa Galaxia o Constitución; «Faustino "N"» solo por resumen · -005 fuente institucional · -014 fuente única con fecha. |
+| **Cláusulas de 165 que siguen (12)** | Ninguna hora publicada antes de las 08:00 del 4 (§3 del archivo de fuentes de 166). -014/-015 Bacatá y Bayosa: RETP no buscada. -006 colonia Libertad o Juan Carrasco sigue contradicha entre titulares. |
+| **Cláusulas de 164 que siguen** | Barrancos y -002 Constitución u Olímpica: `NO REVISADAS` en 166. Juquila y Tuxpan sin hora. Cochoapa El Grande (solo por resumen). |
+| **Vistos de 166** | Concepción Carrizal (agente municipal, noche del viernes 4 por resumen) y Acatzingo: -REC- de 165 **solo** con hora por titular o comunicado · Iztacalco (día del ataque; 4 detenidos y armas en la tabla de medios) · Viesca (fosas, sin fecha) · Culiacán, col. CNOP (homicidio único, madrugada del 6; ruta y hora no vistas) — candidato de 167 si la hora es posterior a las 09:32. |
+| **Sentencias candidatas** | Durango, Gómez Palacio (`POSIBLE CASO HOMÓNIMO`: al menos cinco casos con la misma pena) · Tabasco, Zac. (FGR, sin comunicado) · Morelos 11716 y 11712 (sin cuerpo leído) · D'Bar (pena compuesta, sin boletín FGET) · Yucatán Kanasín (sin pena; causa 04/2025). |
+| **Seguimientos** | Concordia: vinculación de Jean Eduardo «N» y el segundo detenido (-016) · Ometepec: proceso de Gregorio «N» (-017) · Nayarit (detenidos 3, 4 o 7) · Enjambre: 28 sin vinculación (Infobae 2026/12/06) · Chenalhó · Irapuato. |
+| **Boletines federales del 4, 5 y 6-dic** | Si aparecen, sus renglones anteriores a las 09:32 del 6 son `EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE`. Triple consulta. |
+| **Cobertura con prioridad sobre el ciclo en 167** | **Sentencias `NO REVISADA` (4)**: **Son (tercera edición)**, Sin, BCS, Qro. **Armamento `NO REVISADA` por dominio (13)**: BC, BCS, Son, Chih, Sin, Dgo, Gto, CDMX, Edomex, Mor, Qro, Tab, Gro. **Portales**: fgjtam y fgr.org.mx (403 del proxy); fiscaliamorelos, comunicacion.fiscaliamichoacan, veracruz.gob.mx y spsc.campeche (000); fiscalia.durango (TLS); fgenay y fiscaliasinaloa (403). |
+
+## Deuda de método (ARGOS 166)
+
+1. **El comunicado federal puede ser la segunda publicación** (La Escondida: medios el 5, Marina el 6 09:13). El comunicado fija color y cifras; el día lo fijan las rutas de los medios; la hora sigue sin fuente.
+2. **Apertura a mediodía = día de apertura sin hora**: 14 de 17 hechos con marca de apertura. Buscar la hora desde la primera ola, no en R2.
+3. **Orden de publicación ≠ hora** (correlativos de Los Noticieristas y Línea Directa): no fija frontera.
+4. **Los medios no se leen con `curl` (000)**: la cifra de medios se toma del titular o queda «solo por resumen».
+5. **Umbral de víctimas múltiples sin escribir en CLAUDE.md**: la práctica es 1 muerto + 1 herido = 🟡; 1 muerto + 3 heridos = 🔴 (-004). Falta fijarlo como regla.
+6. **Recuento de fuentes nacionales**: debe coincidir con los emisores nombrados en la ficha o en el archivo de fuentes (R2 bajó -001 de 8 a 5 y -002 de 5 a 4).
+7. **Presupuesto**: control 2 · coordinador 9 de 18 · ola 150 · procedencia R1 24 + R2 6 = 191 de 200.
