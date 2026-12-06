@@ -407,7 +407,7 @@ port = f'''<section class="page">
   <div class="alerta contexto">
     <div class="flag">LO QUE DEBE HACER EL MANDO</div>
     <p>
-      <b>1. SOLICITE A LAS FISCALÍAS DE SINALOA, OAXACA, BAJA CALIFORNIA, CHIHUAHUA, MICHOACÁN Y VERACRUZ LA HORA DE LOS HECHOS DEL SÁBADO QUE LLEVAN CLÁUSULA DE RETIRO, PARA FIJAR A QUÉ CORTE PERTENECEN</b>.
+      <b>1. SOLICITE A LAS FISCALÍAS DE SINALOA, OAXACA, BAJA CALIFORNIA, CHIHUAHUA, MICHOACÁN, VERACRUZ Y GUERRERO LA HORA O EL DÍA DE LOS HECHOS DEL SÁBADO QUE LLEVAN CLÁUSULA DE RETIRO, PARA FIJAR A QUÉ CORTE PERTENECEN</b>.
       <br><b>2. SOLICITE A LA MARINA Y A LA SSPC EL DÍA Y LA HORA DE LA AGRESIÓN DE LA ESCONDIDA Y LA CIFRA EXACTA DE CARTUCHOS Y CARGADORES ASEGURADOS</b> (ARG-166-001 y ARG-166-ARM-001).
       <br><b>3. COTEJE CON LAS VINCULACIONES A PROCESO DE LOS PRÓXIMOS DÍAS LA SITUACIÓN JURÍDICA DE LOS DETENIDOS DE CONCORDIA Y DEL CASO OMETEPEC</b> (ARG-166-016 y -017).
       <br><b>4. SOLICITE AL GABINETE DE SEGURIDAD LOS AGREGADOS DE ACCIONES RELEVANTES DEL 4 Y DEL 5-DIC, AÚN NO PUBLICADOS, PARA CERRAR EL CONTEO DE ARMAMENTO Y DETENIDOS</b>.
@@ -437,7 +437,7 @@ ptiles = "\n".join([
  ptile("muertos", "Muertos por agresión", MU, "sin los 8 agresores abatidos; cálculo propio"),
  ptile("heridos", "Heridos", HE, "5 o 6: Valles del Ejido, 3 o 2 · Uruapan · Cuauhtémoc · Culiacán; cálculo propio"),
  ptile("cuerpos", "Cuerpos hallados", CU, "restos óseos de Mexicali sin número de víctimas"),
- ptile("armas", "Armas aseguradas", ARMAS, "cifra de autoridad; Concordia"),
+ ptile("armas", "Armas aseguradas", ARMAS, "5 largas, Concordia; además 1 lanzagranadas (especial)"),
  ptile("detenidos", "Detenidos", NDETF, "Sinaloa · Guerrero; cálculo propio"),
  ptile("sentencia", "Sentencias", NSEN, f"{NPERS} persona · Yucatán"),
  ptile("recup", "Recuperaciones", len(R), "ninguna"),
@@ -462,9 +462,8 @@ panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
   </div>
   <p class="muted-note" style="margin:6px 0 0 0;">
     <b>Detenidos</b>: suma de las fichas verdes; los 2 de armamento son los mismos de Concordia (ARG-166-016) · <b>muertos</b>: sin los 8 agresores abatidos en Concordia · <b>armas</b>: total de la página de armamento
-    <br><b>Vistos, fuera de totales</b>: <b>Concepción Carrizal, Juxtlahuaca, Oax.</b>, agente municipal asesinado (gpsnoticias 2026/12/04; «Confirma Fiscalía de Oaxaca el asesinato de agente municipal…», Primera Línea 2026/12/05, titular); noche del viernes 4 ({RES}): ventana de 165, sin hora por titular ni comunicado; 🔴 · <b>Acatzingo, Pue.</b>, trailero baleado y privado de la libertad en la autopista (Síntesis 2026/12/04); mañana del viernes 4 ({RES}): ventana de 165, sin hora por titular · <b>Iztacalco, CDMX</b>, 4 detenidos tras un ataque armado a viviendas (La Silla Rota 2026/12/5, titular); día del ataque no publicado y detención del sábado solo por resumen: sin ficha hasta fijar si el ataque cae en la ventana · <b>Viesca, Coah.</b>, fosas con restos en el ejido Salitrillo (N+ y Vanguardia, sin fecha en la ruta) · <b>Culiacán, Lomas del Bulevar</b>, cuerpo envuelto en plástico (N+, sin fecha en la ruta) · <b>Orizaba o Córdoba, Ver.</b>, joven hallado con vida en una cueva por un colectivo (Debate 20261205; Infobae 2026/12/05), sin hora ni autoridad · <b>Tuxpan, Ver.</b>, segundo muerto de la noche del jueves 3 (Noticias Veracruz 2026/12/04): ventana de 164.
+    <br><b>Vistos, fuera de totales</b>: <b>Concepción Carrizal, Juxtlahuaca, Oax.</b>, agente municipal asesinado (gpsnoticias 2026/12/04; «Confirma Fiscalía de Oaxaca el asesinato de agente municipal…», Primera Línea 2026/12/05, titular); noche del viernes 4 ({RES}): ventana de 165, sin hora por titular ni comunicado; 🔴 · <b>Acatzingo, Pue.</b>, trailero baleado y privado de la libertad en la autopista (Síntesis 2026/12/04); mañana del viernes 4 ({RES}): ventana de 165, sin hora por titular · <b>Iztacalco, CDMX</b>: ver tabla de medios de armamento; día del ataque no publicado: sin ficha · <b>Viesca, Coah.</b>, fosas con restos en el ejido Salitrillo (N+ y Vanguardia, sin fecha en la ruta) · <b>Culiacán, Lomas del Bulevar</b>, cuerpo envuelto en plástico (N+, sin fecha en la ruta) · <b>Orizaba o Córdoba, Ver.</b>, joven hallado con vida en una cueva por un colectivo (Debate 20261205; Infobae 2026/12/05), sin hora ni autoridad.
     <br><code>FE DE ERRATAS — ARGOS 165</code>: <b>Fertimex (ARG-165-011)</b>: «…el cuerpo fue descubierto hasta la mañana de este sábado 5 de diciembre», por encabezado (municipiosur 2026/12/05): la frontera de ventana se resuelve a favor de 165 y se levanta la marca; total sin cambio · <b>Invasión Canaco (-007)</b>: deja de ser fuente única: Noroeste, «Asesinan a joven en la colonia Invasión Canaco, en Mazatlán» (sin fecha en la ruta); Los Noticieristas 2026/12/4 titula «…un hombre sin vida y un herido» y los demás no dan herido: herido no corroborado, total de 165 sin cambio · cláusulas de retiro de 165: ninguna hora publicada antes de las 08:00 del 4; siguen vigentes.
-    <br><b>Seguimiento, fuera del semáforo</b>: <b>Texhuacán (ARG-161-014)</b>: imputación y prisión preventiva en el proceso 696/2026; vinculación no publicada.
   </p>
 '''
 
@@ -593,17 +592,17 @@ cierre = f'''  <div class="alerta contexto">
     <div class="flag">VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL</div>
     <p>
       <b>1.</b> <b>Alto impacto en cuatro entidades del Noroeste, Golfo y Sureste</b>; Occidente, Noreste y Centro sin rojos en la ventana.
-      <br><b>2.</b> <b>Concordia es rojo por quién inició</b>: el comunicado acredita la agresión del grupo contra personal en labores de búsqueda; los ocho abatidos no mueven el color.
-      <br><b>3.</b> <b>La violencia operativa es de iniciativa criminal</b>: ningún amarillo deriva de un operativo del Estado; se concentra en Sinaloa y Chihuahua.
+      <br><b>2.</b> <b>Sinaloa concentra el riesgo del corte</b>: el único ataque contra autoridades, el ataque con víctimas múltiples de Mazatlán y la mayor parte de la violencia operativa.
+      <br><b>3.</b> <b>Golfo y Sureste suman dos homicidios múltiples el mismo sábado</b>; Chihuahua reaparece con homicidios en la capital y en Cuauhtémoc, sin rojo.
       <br><b>4.</b> <b>Respuesta institucional limitada a capturas</b>: una ligada al rojo de Concordia y otra por un homicidio de septiembre; sin laboratorios ni aseguramientos federales adicionales en la ventana.
-      <br><b>5.</b> <code>TOTALES NO COMPARABLES: VENTANA DE 20 H 10 MIN FRENTE A 29 H 22 MIN DE 165; LA MAYORÍA DE LOS HECHOS DEL SÁBADO SIN HORA FIJADA, CON CLÁUSULA DE RETIRO. CÁLCULO PROPIO.</code>
+      <br><b>5.</b> <code>TOTALES NO COMPARABLES: VENTANA DE 20 H 10 MIN FRENTE A 29 H 22 MIN DE 165; LA MAYORÍA DE LOS HECHOS DEL SÁBADO SIN HORA FIJADA, CON CLÁUSULA DE RETIRO; CUATRO CON HORA ANTERIOR A LA APERTURA SOLO POR RESUMEN. CÁLCULO PROPIO.</code>
     </p>
   </div>
 
   <div class="alerta contexto" style="margin-top:8px;">
     <div class="flag">CONCLUSIONES DE INTELIGENCIA CRIMINAL</div>
     <p>
-      <b>1. BRIGADAS DE BÚSQUEDA COMO BLANCO</b> (ARG-166-001): agresión con lanzagranadas contra personal en labores de búsqueda en una zona de campamentos, en seguimiento de la acción del 28-nov contra una célula de «Los Chapitos»; distinto de Mesillas (ARG-165-010). Es consistente con defensa de territorio, no confirmada. Línea: <b>solicitar el peritaje balístico de las cinco largas y vigilar la escolta de brigadas en el sur de Sinaloa</b>.
+      <b>1. BRIGADAS DE BÚSQUEDA COMO BLANCO</b> (ARG-166-001): agresión con lanzagranadas contra personal en labores de búsqueda en una zona de campamentos, en seguimiento de la acción del 28-nov contra una célula de «Los Chapitos». Es consistente con defensa de territorio, no confirmada. Línea: <b>solicitar el peritaje balístico de las cinco largas y vigilar la escolta de brigadas en el sur de Sinaloa</b>.
       <br><b>2. ADOLESCENTES COMO VÍCTIMAS EN LA VÍA PÚBLICA</b> (ARG-166-004 y -009): adolescentes de 16 años asesinados en Mazatlán y en Cuauhtémoc, Chih., el sábado (madrugada en Cuauhtémoc, solo por resumen); casquillos .223 y 9 mm en Cuauhtémoc (resumen). Línea: <b>solicitar a ambas fiscalías el perfil de víctimas y el cotejo balístico</b>.
       <br><b>3. LIDERAZGO SINDICAL ATACADO EN EL SUR DE VERACRUZ</b> (ARG-166-002): dirigente o exdirigente de la CATEM y su chofer, en su domicilio. Línea: <b>solicitar a la FGE Veracruz si investiga disputa sindical o cobro a obras, y vigilar a dirigencias del corredor Coatzacoalcos–Minatitlán</b>.
       <br><b>4. TRANSPORTE PÚBLICO COMO BLANCO EN EL ISTMO</b> (ARG-166-003 y -007): mototaxi con pasajeros y autobús de Transportes Istmeños baleados el mismo sábado; cobro de piso a transportistas es hipótesis, no confirmada. Línea: <b>solicitar a la FGEO si hay denuncias de extorsión al transporte y vigilar la Transístmica</b>.

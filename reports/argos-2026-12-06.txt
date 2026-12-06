@@ -28,9 +28,9 @@ Pase el cursor sobre un estado.
 
 ── LO QUE DEBE HACER EL MANDO
 
-1. SOLICITE A LAS FISCALÍAS DE SINALOA, OAXACA, BAJA CALIFORNIA, CHIHUAHUA, MICHOACÁN Y VERACRUZ
-LA HORA DE LOS HECHOS DEL SÁBADO QUE LLEVAN CLÁUSULA DE RETIRO, PARA FIJAR A QUÉ CORTE
-PERTENECEN.
+1. SOLICITE A LAS FISCALÍAS DE SINALOA, OAXACA, BAJA CALIFORNIA, CHIHUAHUA, MICHOACÁN, VERACRUZ
+Y GUERRERO LA HORA O EL DÍA DE LOS HECHOS DEL SÁBADO QUE LLEVAN CLÁUSULA DE RETIRO, PARA FIJAR A
+QUÉ CORTE PERTENECEN.
 2. SOLICITE A LA MARINA Y A LA SSPC EL DÍA Y LA HORA DE LA AGRESIÓN DE LA ESCONDIDA Y LA CIFRA
 EXACTA DE CARTUCHOS Y CARGADORES ASEGURADOS (ARG-166-001 y ARG-166-ARM-001).
 3. COTEJE CON LAS VINCULACIONES A PROCESO DE LOS PRÓXIMOS DÍAS LA SITUACIÓN JURÍDICA DE LOS
@@ -88,7 +88,7 @@ NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
 
   · Cuerpos hallados: 0 — restos óseos de Mexicali sin número de víctimas
 
-  · Armas aseguradas: 5 — cifra de autoridad; Concordia
+  · Armas aseguradas: 5 — 5 largas, Concordia; además 1 lanzagranadas (especial)
 
   · Detenidos: 3 — Sinaloa · Guerrero; cálculo propio
 
@@ -106,14 +106,11 @@ Vistos, fuera de totales: Concepción Carrizal, Juxtlahuaca, Oax., agente munici
 Primera Línea 2026/12/05, titular); noche del viernes 4 (SOLO POR RESUMEN): ventana de 165, sin
 hora por titular ni comunicado; 🔴 · Acatzingo, Pue., trailero baleado y privado de la libertad
 en la autopista (Síntesis 2026/12/04); mañana del viernes 4 (SOLO POR RESUMEN): ventana de 165,
-sin hora por titular · Iztacalco, CDMX, 4 detenidos tras un ataque armado a viviendas (La Silla
-Rota 2026/12/5, titular); día del ataque no publicado y detención del sábado solo por resumen:
-sin ficha hasta fijar si el ataque cae en la ventana · Viesca, Coah., fosas con restos en el
-ejido Salitrillo (N+ y Vanguardia, sin fecha en la ruta) · Culiacán, Lomas del Bulevar, cuerpo
-envuelto en plástico (N+, sin fecha en la ruta) · Orizaba o Córdoba, Ver., joven hallado con
-vida en una cueva por un colectivo (Debate 20261205; Infobae 2026/12/05), sin hora ni autoridad
-· Tuxpan, Ver., segundo muerto de la noche del jueves 3 (Noticias Veracruz 2026/12/04): ventana
-de 164.
+sin hora por titular · Iztacalco, CDMX: ver tabla de medios de armamento; día del ataque no
+publicado: sin ficha · Viesca, Coah., fosas con restos en el ejido Salitrillo (N+ y Vanguardia,
+sin fecha en la ruta) · Culiacán, Lomas del Bulevar, cuerpo envuelto en plástico (N+, sin fecha
+en la ruta) · Orizaba o Córdoba, Ver., joven hallado con vida en una cueva por un colectivo
+(Debate 20261205; Infobae 2026/12/05), sin hora ni autoridad.
 FE DE ERRATAS — ARGOS 165: Fertimex (ARG-165-011): «…el cuerpo fue descubierto hasta la mañana
 de este sábado 5 de diciembre», por encabezado (municipiosur 2026/12/05): la frontera de ventana
 se resuelve a favor de 165 y se levanta la marca; total sin cambio · Invasión Canaco (-007):
@@ -121,8 +118,6 @@ deja de ser fuente única: Noroeste, «Asesinan a joven en la colonia Invasión 
 Mazatlán» (sin fecha en la ruta); Los Noticieristas 2026/12/4 titula «…un hombre sin vida y un
 herido» y los demás no dan herido: herido no corroborado, total de 165 sin cambio · cláusulas de
 retiro de 165: ninguna hora publicada antes de las 08:00 del 4; siguen vigentes.
-Seguimiento, fuera del semáforo: Texhuacán (ARG-161-014): imputación y prisión preventiva en el
-proceso 696/2026; vinculación no publicada.
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-06 · Hora: 09:32 (CDMX) · Corte: Matutino · ARGOS N.° 166 · USO INSTITUCIONAL
@@ -152,7 +147,7 @@ AUTORIDAD: Marina · SSPC
 ARG-166-001 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 8 nac. · 4 reg. · 0 abiertas · con fecha:
 gob.mx/semar (6-dic 09:13) · Los Noticieristas (2026/12/5) · Confirmado · reserva: día y hora no
 publicados · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:22 del 5, pasa a
-ARGOS 165 · consulta 10:01 · detalle en el archivo de fuentes
+ARGOS 165 · consulta 10:04 · detalle en el archivo de fuentes
 
 ### VERACRUZ · COATZACOALCOS — ASESINAN EN SU DOMICILIO A UN DIRIGENTE O EXDIRIGENTE REGIONAL DE LA CATEM Y A SU CHOFER [ROJO]
 
@@ -172,7 +167,7 @@ AUTORIDAD: FGE Veracruz (resumen)
 
 ARG-166-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 5 nac. · 4 reg. · 0 abiertas · con fecha: La
 Jornada (2026/12/05) · Latinus (2026/12/5) · Parcialmente corroborado · reserva: cargo vigente
-contradicho · consulta 10:01 · detalle en el archivo de fuentes
+contradicho · consulta 10:04 · detalle en el archivo de fuentes
 
 ### OAXACA · TEHUANTEPEC — ATACAN A BALAZOS UN MOTOTAXI: MUEREN UNA PASAJERA Y EL CONDUCTOR; UN NIÑO SOBREVIVE [ROJO]
 
@@ -192,7 +187,7 @@ AUTORIDAD: FGE Oaxaca · DIF municipal (resumen)
 ARG-166-003 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 4 reg. · 0 abiertas · con fecha:
 Primera Línea (2026/12/05) · Parcialmente corroborado · reserva: hora por resumen · ⚠ apertura
 sin hora; cláusula de retiro: si es anterior a las 13:22 del 5, pasa a ARGOS 165 · consulta
-10:01 · detalle en el archivo de fuentes
+10:04 · detalle en el archivo de fuentes
 
 ### SINALOA · MAZATLÁN — ATAQUE A BALAZOS EN VALLES DEL EJIDO: UN ADOLESCENTE DE 16 AÑOS MUERTO Y TRES O DOS HERIDOS [ROJO]
 
@@ -212,7 +207,7 @@ AUTORIDAD: FGE Sinaloa (resumen)
 ARG-166-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 6 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-05) · Luz Noticias (2026-12-05) · Parcialmente corroborado · reserva:
 heridos 3 o 2 · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:22 del 5, pasa
-a ARGOS 165 · consulta 10:01 · detalle en el archivo de fuentes
+a ARGOS 165 · consulta 10:04 · detalle en el archivo de fuentes
 
 ### BAJA CALIFORNIA · MEXICALI — LOCALIZAN RESTOS ÓSEOS EN LA MIGUEL ALEMÁN, PUNTO DE HALLAZGOS PREVIOS [ROJO]
 
@@ -229,7 +224,7 @@ AUTORIDAD: Célula de Búsqueda e Investigación de Desaparición Forzada de BC 
 ARG-166-005 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha: El
 Imparcial (2026/12/05) · Periodismo Negro (2026/12/05) · Parcialmente corroborado · reserva:
 hora y víctimas no publicadas · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las
-13:22 del 5, pasa a ARGOS 165 · consulta 10:01 · detalle en el archivo de fuentes
+13:22 del 5, pasa a ARGOS 165 · consulta 10:04 · detalle en el archivo de fuentes
 
 ### MICHOACÁN · URUAPAN — ATAQUE ARMADO EN LAS INMEDIACIONES DEL CERESO: UN MUERTO Y UN HERIDO [AMARILLO]
 
@@ -247,7 +242,7 @@ ARMAS: Arma de fuego; calibre no publicado
 ARG-166-006 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha: Red
 Michoacán (2026/12/05) · Changoonga (2026/12/05) · Parcialmente corroborado · reserva: colonia
 por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:22 del 5, pasa a
-ARGOS 165 · consulta 10:01 · detalle en el archivo de fuentes
+ARGOS 165 · consulta 10:04 · detalle en el archivo de fuentes
 
 ### OAXACA · ISTMO — DISPARAN DESDE UN VEHÍCULO CONTRA UN AUTOBÚS DE PASAJEROS EN LA TRANSÍSTMICA; SIN HERIDOS [AMARILLO]
 
@@ -266,7 +261,7 @@ ARMAS: Arma de fuego; calibre no publicado
 ARG-166-007 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
 Oaxaca Capital (2026/12/05) · Primera Línea (2026/12/05) · Parcialmente corroborado · reserva:
 hora por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:22 del 5,
-pasa a ARGOS 165 · consulta 10:01 · detalle en el archivo de fuentes
+pasa a ARGOS 165 · consulta 10:04 · detalle en el archivo de fuentes
 
 ### CHIHUAHUA · CHIHUAHUA — EJECUTAN A UN CONDUCTOR EN LA AVENIDA DESARROLLO; SU AUTO CHOCA Y VUELCA OTRO VEHÍCULO [AMARILLO]
 
@@ -284,7 +279,7 @@ ARMAS: Arma de fuego; calibre no publicado
 ARG-166-008 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha: El
 Diario de Chihuahua (2026/dec/05) · En Blanco y Negro (2026/12/05) · Parcialmente corroborado ·
 reserva: edad contradicha · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:22
-del 5, pasa a ARGOS 165 · consulta 10:01 · detalle en el archivo de fuentes
+del 5, pasa a ARGOS 165 · consulta 10:04 · detalle en el archivo de fuentes
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-06 · Hora: 09:32 (CDMX) · Corte: Matutino · ARGOS N.° 166 · USO INSTITUCIONAL
@@ -311,7 +306,7 @@ AUTORIDAD: FGE Zona Occidente (resumen)
 ARG-166-009 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha: El
 Diario de Chihuahua (2026/dec/05) · Parcialmente corroborado · reserva: calibres por resumen · ⚠
 apertura sin hora; cláusula de retiro: si es anterior a las 13:22 del 5, pasa a ARGOS 165 ·
-consulta 10:01 · detalle en el archivo de fuentes
+consulta 10:04 · detalle en el archivo de fuentes
 
 ### SINALOA · CULIACÁN — ASESINAN A UN INTENDENTE DE SECUNDARIA EN LA COCHERA DE UNA VIVIENDA DE VILLA BONITA [AMARILLO]
 
@@ -330,7 +325,7 @@ AUTORIDAD: Ejército, según medios
 ARG-166-010 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha: Los
 Noticieristas (2026/12/5) · Línea Directa (2026-12-05) · Parcialmente corroborado · reserva:
 frontera de apertura · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:22 del
-5, pasa a ARGOS 165 · consulta 10:01 · detalle en el archivo de fuentes
+5, pasa a ARGOS 165 · consulta 10:04 · detalle en el archivo de fuentes
 
 ### SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UN HOMBRE EN SU DOMICILIO DE LA COLONIA MONTUOSA [AMARILLO]
 
@@ -348,7 +343,7 @@ ARMAS: Arma de fuego; calibre no publicado
 ARG-166-011 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-05) · Los Noticieristas (2026/12/5) · Parcialmente corroborado · reserva:
 hora por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:22 del 5,
-pasa a ARGOS 165 · consulta 10:01 · detalle en el archivo de fuentes
+pasa a ARGOS 165 · consulta 10:04 · detalle en el archivo de fuentes
 
 ### SINALOA · MAZATLÁN — ASESINAN A UNA MUJER DENTRO DE UN NEGOCIO DE AGUA PURIFICADA EN SANTA FE [AMARILLO]
 
@@ -366,7 +361,7 @@ ARMAS: Arma de fuego; calibre no publicado
 ARG-166-012 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-05) · Los Noticieristas (2026/12/5) · Parcialmente corroborado · reserva:
 hora por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:22 del 5,
-pasa a ARGOS 165 · consulta 10:01 · detalle en el archivo de fuentes
+pasa a ARGOS 165 · consulta 10:04 · detalle en el archivo de fuentes
 
 ### SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UN HOMBRE EN EL FRACCIONAMIENTO VILLA GALAXIA O EN LA COLONIA CONSTITUCIÓN [AMARILLO]
 
@@ -385,7 +380,7 @@ ARMAS: Arma de fuego; calibre no publicado
 ARG-166-013 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-05) · Los Noticieristas (2026/12/5) · Parcialmente corroborado · reserva:
 colonia contradicha · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:22 del 5,
-pasa a ARGOS 165 · consulta 10:01 · detalle en el archivo de fuentes
+pasa a ARGOS 165 · consulta 10:04 · detalle en el archivo de fuentes
 
 ### VERACRUZ · COSOLEACAQUE — HALLAN A UN HOMBRE EJECUTADO A UN COSTADO DE LA AUTOPISTA NUEVO TEAPA–COSOLEACAQUE [AMARILLO]
 
@@ -403,7 +398,7 @@ ARMAS: No publicadas
 ARG-166-014 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha:
 Diario del Istmo (20261205) · Pendiente de corroboración · reserva: fuente única · ⚠ apertura
 sin hora; cláusula de retiro: si es anterior a las 13:22 del 5, pasa a ARGOS 165 · consulta
-10:01 · detalle en el archivo de fuentes
+10:04 · detalle en el archivo de fuentes
 
 ### SINALOA · CULIACÁN — HIEREN A BALAZOS A UN CONDUCTOR EN EL FRACCIONAMIENTO CAÑADAS [AMARILLO]
 
@@ -420,7 +415,7 @@ ARMAS: Arma de fuego; calibre no publicado
 
 ARG-166-015 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-06) · Los Noticieristas (2026/12/6) · Parcialmente corroborado · reserva:
-hora por resumen · ⚠ frontera de ventana · consulta 10:01 · detalle en el archivo de fuentes
+hora por resumen · ⚠ frontera de ventana · consulta 10:04 · detalle en el archivo de fuentes
 
 ### SINALOA · CONCORDIA — MARINA Y SSPC DETIENEN A DOS PRESUNTOS INTEGRANTES DE «LOS CHAPITOS» TRAS LA AGRESIÓN DE LA ESCONDIDA [VERDE]
 
@@ -439,7 +434,7 @@ AUTORIDAD: Marina · SSPC
 ARG-166-016 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 3 nac. · 2 reg. · 0 abiertas · con fecha:
 gob.mx/semar (6-dic 09:13) · La Razón (2026/12/05) · Confirmado · reserva: día no publicado · ⚠
 apertura sin hora; cláusula de retiro: si es anterior a las 13:22 del 5, pasa a ARGOS 165 ·
-consulta 10:01 · detalle en el archivo de fuentes
+consulta 10:04 · detalle en el archivo de fuentes
 
 ### GUERRERO · OMETEPEC — APREHENDEN AL SEGUNDO IMPLICADO EN EL HOMICIDIO DE DOS MUJERES, UNA DE ELLAS DOCENTE, EN ZACUALPAN [VERDE]
 
@@ -457,7 +452,7 @@ AUTORIDAD: FGE Guerrero · Defensa · GN
 
 ARG-166-017 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
 fiscaliaguerrero.gob.mx (5-dic 15:22) · Confirmado · reserva: día no publicado · ⚠ cláusula de
-retiro: día de la acción no publicado · consulta 10:01 · detalle en el archivo de fuentes
+retiro: día de la acción no publicado · consulta 10:04 · detalle en el archivo de fuentes
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-06 · Hora: 09:32 (CDMX) · Corte: Matutino · ARGOS N.° 166 · USO INSTITUCIONAL
@@ -569,22 +564,23 @@ como en el comunicado.
 
 1. Alto impacto en cuatro entidades del Noroeste, Golfo y Sureste; Occidente, Noreste y Centro
 sin rojos en la ventana.
-2. Concordia es rojo por quién inició: el comunicado acredita la agresión del grupo contra
-personal en labores de búsqueda; los ocho abatidos no mueven el color.
-3. La violencia operativa es de iniciativa criminal: ningún amarillo deriva de un operativo del
-Estado; se concentra en Sinaloa y Chihuahua.
+2. Sinaloa concentra el riesgo del corte: el único ataque contra autoridades, el ataque con
+víctimas múltiples de Mazatlán y la mayor parte de la violencia operativa.
+3. Golfo y Sureste suman dos homicidios múltiples el mismo sábado; Chihuahua reaparece con
+homicidios en la capital y en Cuauhtémoc, sin rojo.
 4. Respuesta institucional limitada a capturas: una ligada al rojo de Concordia y otra por un
 homicidio de septiembre; sin laboratorios ni aseguramientos federales adicionales en la ventana.
 5. TOTALES NO COMPARABLES: VENTANA DE 20 H 10 MIN FRENTE A 29 H 22 MIN DE 165; LA MAYORÍA DE LOS
-HECHOS DEL SÁBADO SIN HORA FIJADA, CON CLÁUSULA DE RETIRO. CÁLCULO PROPIO.
+HECHOS DEL SÁBADO SIN HORA FIJADA, CON CLÁUSULA DE RETIRO; CUATRO CON HORA ANTERIOR A LA
+APERTURA SOLO POR RESUMEN. CÁLCULO PROPIO.
 
 ── CONCLUSIONES DE INTELIGENCIA CRIMINAL
 
 1. BRIGADAS DE BÚSQUEDA COMO BLANCO (ARG-166-001): agresión con lanzagranadas contra personal en
 labores de búsqueda en una zona de campamentos, en seguimiento de la acción del 28-nov contra
-una célula de «Los Chapitos»; distinto de Mesillas (ARG-165-010). Es consistente con defensa de
-territorio, no confirmada. Línea: solicitar el peritaje balístico de las cinco largas y vigilar
-la escolta de brigadas en el sur de Sinaloa.
+una célula de «Los Chapitos». Es consistente con defensa de territorio, no confirmada. Línea:
+solicitar el peritaje balístico de las cinco largas y vigilar la escolta de brigadas en el sur
+de Sinaloa.
 2. ADOLESCENTES COMO VÍCTIMAS EN LA VÍA PÚBLICA (ARG-166-004 y -009): adolescentes de 16 años
 asesinados en Mazatlán y en Cuauhtémoc, Chih., el sábado (madrugada en Cuauhtémoc, solo por
 resumen); casquillos .223 y 9 mm en Cuauhtémoc (resumen). Línea: solicitar a ambas fiscalías el
