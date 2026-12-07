@@ -33,7 +33,7 @@
 
 ## 4. Boletín federal (triple consulta)
 
-- Listado `gob.mx/sspc/archivo/prensa` leído con `curl` (~03:15 del 7-dic): último agregado «acciones relevantes del 03 de diciembre» (4-dic 10:59). **No hay agregado del 4, 5 ni 6-dic.** Entradas en la ventana: 6-dic 12:30 Mazatlán · 6-dic 16:24 Valle de Bravo (republicaciones de Semar). 6-dic 09:34 Concordia: republicación de 166, antes de la apertura de 167 por dos minutos de diferencia de criterio — ya en 166.
+- Listado `gob.mx/sspc/archivo/prensa` leído con `curl` (~03:15 del 7-dic): último agregado «acciones relevantes del 03 de diciembre» (4-dic 10:59). **No hay agregado del 4, 5 ni 6-dic.** Entradas en la ventana: 6-dic 12:30 Mazatlán · 6-dic 16:24 Valle de Bravo (republicaciones de Semar). 6-dic 09:34 Concordia: dentro de la ventana, pero es la republicación del comunicado Semar de 09:13, ya publicado en 166 (-001, -016, ARM-001): no se ficha de nuevo.
 - Triple consulta (día suelto, rango y título sin dominio) en la búsqueda de control → `SIN RESULTADO INDEXADO EN VENTANA`. Repetición antes de R2: §8.
 - `gob.mx/semar`: 6-dic 12:13 Mazatlán → -008, ARM-001 · 6-dic 16:20 Valle de Bravo → -009, ARM-002 · 6-dic 09:13 Concordia (166).
 - Defensa: último 3-dic 20:56 (adiestramiento). GN: último 2-dic 11:17. Sin comunicado operativo en la ventana.
