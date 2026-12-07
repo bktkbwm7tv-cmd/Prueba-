@@ -1,0 +1,435 @@
+ARGOS 167 — REPORTE NACIONAL DE SEGURIDAD
+REPORTE DIARIO DE INTELIGENCIA CRIMINAL
+«INVESTIGACIONES, BÚSQUEDA Y VERDAD»
+
+Corte informativo: 2026-12-07 · 03:10 (CDMX)
+Ventana: 6-dic 09:32 → 7-dic 03:10 CDMX (17 h 38 min)
+Versión 3.0 · Corte matutino · USO INSTITUCIONAL
+
+============================================================================
+
+[ RADAR CENTRAL — EN VIVO ]
+
+  · 🔴 Alto impacto · 2
+  · 🟡 Violencia operativa · 5
+  · 🟢 Acciones institucionales · 2
+
+[ MAPA NACIONAL — FOCOS DEL CORTE — GIS POR ENTIDAD ]
+
+Pase el cursor sobre un estado.
+
+## SEMÁFORO ARGOS
+
+  · 🔴 ROJO — ALTO IMPACTO — 2 eventos
+
+  · 🟡 AMARILLO — VIOLENCIA OPERATIVA — 5 eventos
+
+  · 🟢 VERDE — ACCIONES INSTITUCIONALES — 2 eventos
+
+── LO QUE DEBE HACER EL MANDO
+
+1. SOLICITE A LA FISCALÍA DE ZACATECAS EL NÚMERO, LA IDENTIDAD Y EL DÍA DE LOS RESTOS HALLADOS
+EN LAS CAMIONETAS DE TUXTUAC, VILLANUEVA (ARG-167-001).
+2. SOLICITE A LA FISCALÍA DE TAMAULIPAS EL DÍA Y LA HORA DEL DOBLE HOMICIDIO DE LA COLONIA
+ESFUERZO NACIONAL, EN REYNOSA (ARG-167-002).
+3. SOLICITE A LA DEFENSA EL PARTE DE LA PERSECUCIÓN DE LA COLONIA REVOLUCIÓN, EN CULIACÁN: QUIÉN
+INICIÓ LA AGRESIÓN Y EL ESTADO DEL MILITAR HERIDO (ARG-167-003).
+4. SOLICITE A LA MARINA Y A LA SSPC EL DÍA DE LAS DETENCIONES DE MAZATLÁN Y VALLE DE BRAVO Y EL
+TIPO Y CALIBRE DE LAS ARMAS ASEGURADAS, PARA SU COTEJO BALÍSTICO (ARG-167-008 y -009).
+5. SOLICITE A LA FGR EL COMUNICADO DE LA SENTENCIA DE NAVOLATO Y AL GABINETE DE SEGURIDAD LOS
+AGREGADOS DE ACCIONES RELEVANTES DEL 4, 5 Y 6-DIC, AÚN NO PUBLICADOS.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-07 · Hora: 03:10 (CDMX) · Corte: Matutino · ARGOS N.° 167 · USO INSTITUCIONAL
+
+============================================================================
+
+## PANORAMA DEL CORTE — ÍNDICE EJECUTIVO POR ENTIDAD
+
+Ventana 6-dic 09:32 → 7-dic 03:10 CDMX (17 h 38 min) · dom 6 (desde 09:32; 14 h 28) · lun 7
+(hasta 03:10; 3 h 10) · por fecha asignada (verdes sin día publicado, por publicación): dom 6 9
+· lun 7 0; reparto, cálculo propio · ninguna recuperación
+
+  Entidad · Municipio | Hecho | Nivel de riesgo | Fuente institucional | Fuente nacional | Confianza | ARG-ID
+  Zacatecas · Villanueva (comunidad Tuxtuac) · PUBL. DOM 6-DIC, POR RUTA | Hallazgo de cuerpos · Restos de 3 personas en camionetas baleadas y quemadas | 🔴 Rojo | SIN BOLETÍN | Proceso · UnoTV | ★★★☆☆ | ARG-167-001
+  Tamaulipas · Reynosa (col. Esfuerzo Nacional) · DOM 6-DIC, SOLO POR RESUMEN | Homicidio · 2 muertos: pareja en su domicilio | 🔴 Rojo | SIN BOLETÍN | Excélsior · N+ | ★★★☆☆ | ARG-167-002
+  Sinaloa · Culiacán (col. Revolución) · DOM 6-DIC, POR RUTA | Agresión armada · 1 militar y 1 civil heridos en persecución | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-167-003
+  Sinaloa · Mazatlán (col. Azteca, vías del ferrocarril) · DOM 6-DIC, POR RUTA | Homicidio · 1 muerto sobre las vías del tren | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-167-004
+  Sinaloa · Mazatlán (col. Salvador Allende) · DOM 6-DIC, POR RUTA | Homicidio · 1 muerto en una vivienda | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-167-005
+  Sinaloa · Mazatlán (col. Lázaro Cárdenas) · DOM 6-DIC, POR RUTA | Agresión armada · 1 herido de bala | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-167-006
+  Guanajuato · Celaya (col. Las Flores, av. Lázaro Cárdenas) · DOM 6-DIC, POR RUTA | Homicidio · 1 muerto en la vía pública | 🟡 Amarillo | SIN BOLETÍN | N+ | ★★★☆☆ | ARG-167-007
+  Sinaloa · Mazatlán (col. Francisco I. Madero) · PUBL. DOM 6-DIC 12:13 | Detención · 1 detenido, «El General», con un arma de fuego | 🟢 Verde | Marina · SSPC (comunicado leído) | El Financiero | ★★★★☆ | ARG-167-008
+  Estado de México · Valle de Bravo (col. Barrio de Guadalupe, carretera Valle de Bravo–Toluca) · PUBL. DOM 6-DIC 16:20 | Detención · 1 detenido con un arma de fuego y 7 cartuchos | 🟢 Verde | Marina · SSPC (comunicado leído) | La Razón · Infobae | ★★★★☆ | ARG-167-009
+
+## TOTALES DEL CORTE — CÁLCULO PROPIO DE ARGOS
+
+NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
+
+  · Hechos propios: 9 — 5 entidades · 0,51 por hora
+
+  · 🔴 Alto impacto: 2 — Zacatecas · Tamaulipas
+
+  · 🟡 Violencia operativa: 5 — Sinaloa (4) · Guanajuato
+
+  · 🟢 Acción institucional: 2 — capturas federales en Mazatlán y Valle de Bravo
+
+  · Muertos por agresión: 5 — Reynosa 2 · Mazatlán 2 · Celaya 1; cálculo propio
+
+  · Heridos: 3 — Culiacán 2, uno militar · Mazatlán 1; cálculo propio
+
+  · Cuerpos hallados: 3 — restos de 3 personas en Villanueva, por titular
+
+  · Armas aseguradas: 2 — 1 en Mazatlán · 1 en Valle de Bravo; sin tipo publicado
+
+  · Detenidos: 2 — Sinaloa · Estado de México; cálculo propio
+
+  · Sentencias: 0 — ninguna con comunicado leído
+
+  · Recuperaciones: 0 — ninguna
+
+  · Entidades: 5 — con hechos propios
+
+Detenidos: suma de las fichas verdes; los 2 de armamento son los mismos (ARG-167-008 y -009) ·
+cuerpos: restos de Villanueva, número por titular · armas: total de la página de armamento
+Vistos, fuera de totales: Huauchinango, Pue., vendedora de tamales asesinada a balazos (N+, sin
+fecha en la ruta; domingo 6 SOLO POR RESUMEN) · Tehuacán, Pue., herido junto al Palacio
+Municipal (sin fecha en la ruta) · Concordia, Sin., Mesillas, hombre hallado sin vida, ~07:30
+local del 6 (SOLO POR RESUMEN): ventana de 166 · Irapuato, El Carrizalito (~01:30 del 6, SOLO
+POR RESUMEN) y Ecatepec, La Vieja Habana (~01:30 del 6, SOLO POR RESUMEN): ventana de 166 ·
+Tehuantepec, Oax., hombre y mujer sin vida en el río (sin fecha en la ruta; «6 de diciembre»
+SOLO POR RESUMEN) · Cancún, Región 96, disparos contra vivienda (sin fecha en la ruta) · Viesca,
+Coah.: hallazgo continuo desde octubre, sin día en la ventana.
+FE DE ERRATAS — ARGOS 166: Cosoleacaque (ARG-166-014): deja de ser fuente única: N+, «Hombre es
+Asesinado a Disparos Cerca de Autopista del Sur de Veracruz» (sin fecha en la ruta); total sin
+cambio · Coatzacoalcos (-002): otra versión de la víctima: «uno era su secretario general» de
+una asociación de transportistas (Animal Político, titular); el cargo sigue contradicho; total
+sin cambio · Cañadas (-015): ~23:00 del sábado hora local, ~00:00 CDMX del 6 (SOLO POR RESUMEN);
+sigue en 166 · cláusulas de retiro de 166: ninguna hora publicada por titular ni comunicado;
+siguen vigentes.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-07 · Hora: 03:10 (CDMX) · Corte: Matutino · ARGOS N.° 167 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (I) — ALTO IMPACTO: RESTOS DE TRES PERSONAS EN CAMIONETAS INCENDIADAS EN VILLANUEVA Y DOBLE HOMICIDIO EN REYNOSA; MILITAR HERIDO EN CULIACÁN Y HOMICIDIO EN MAZATLÁN
+
+### ZACATECAS · VILLANUEVA — BALEAN Y CALCINAN DOS CAMIONETAS EN TUXTUAC: RESTOS DE TRES PERSONAS EN UNA DE ELLAS [ROJO]
+
+── HECHO
+
+LUGAR: Comunidad Tuxtuac, Villanueva (titular); tercera camioneta en la carretera Villanueva–El
+Plateado (resumen)
+CUÁNDO: Publicado dom 6-dic (ruta) · sábado 5 (resumen)
+VÍCTIMAS: Restos de tres personas calcinados en una camioneta (titular); sin identificar
+AGRESORES: No identificados · 0 detenidos
+MODUS: Camionetas baleadas e incendiadas con personas dentro (titular)
+ARMAS: Arma de fuego (titular: «balean»); calibre no publicado
+AUTORIDAD: GN · Ejército (resumen)
+
+── TRAZABILIDAD
+
+ARG-167-001 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 1 reg. · 0 abiertas · con fecha:
+Proceso (2026/12/6) · NTR Zacatecas (2026/12, ruta de mes) · Parcialmente corroborado · reserva:
+día por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 09:32 del 6,
+pasa a ARGOS 166 · consulta 03:22 · detalle en el archivo de fuentes
+
+### TAMAULIPAS · REYNOSA — ASESINAN A UNA PAREJA EN EL PATIO DE SU CASA EN LA COLONIA ESFUERZO NACIONAL [ROJO]
+
+── HECHO
+
+LUGAR: Patio de su domicilio, col. Esfuerzo Nacional, Reynosa (titulares); calles Yucatán y
+Revolución (resumen)
+CUÁNDO: Dom 6-dic · tarde (resumen)
+VÍCTIMAS: 2 muertos: un hombre y una mujer, pareja (titulares); ~30 años (resumen)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque a balazos dentro del domicilio (titular: «acribillan»)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: FGJ Tamaulipas (resumen)
+
+── TRAZABILIDAD
+
+ARG-167-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 3 reg. · 0 abiertas · con fecha:
+voxpopulinoticias (2026/12, ruta de mes) · Parcialmente corroborado · reserva: día por resumen ·
+⚠ cláusula de retiro: día solo por resumen · consulta 03:22 · detalle en el archivo de fuentes
+
+### SINALOA · CULIACÁN — PERSECUCIÓN Y ENFRENTAMIENTO EN LA COLONIA REVOLUCIÓN: UN MILITAR Y UN CIVIL HERIDOS [AMARILLO]
+
+── HECHO
+
+LUGAR: Col. Revolución, Culiacán (titulares)
+CUÁNDO: Dom 6-dic · ~20:30–21:00 local (resumen)
+VÍCTIMAS: 1 militar y 1 civil heridos (titulares)
+AGRESORES: No identificados · 0 detenidos publicados
+MODUS: Persecución con enfrentamiento (titular); quién inició, no publicado
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: Ejército (titular)
+
+── TRAZABILIDAD
+
+ARG-167-003 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha: Luz
+Noticias (2026-12-06) · Los Noticieristas (2026/12/6) · Parcialmente corroborado · reserva:
+quién inició no determinado · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las
+09:32 del 6, pasa a ARGOS 166 · consulta 03:22 · detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UN HOMBRE AL CRUZAR LAS VÍAS DEL TREN EN LA COLONIA AZTECA [AMARILLO]
+
+── HECHO
+
+LUGAR: Vías del ferrocarril, col. Azteca, Mazatlán (titulares)
+CUÁNDO: Dom 6-dic · ~17:30 local (resumen)
+VÍCTIMAS: 1 hombre muerto, «Javier» (titular)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque a balazos al cruzar las vías (titulares)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-167-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
+Línea Directa (2026-12-06) · Luz Noticias (2026-12-06) · Parcialmente corroborado · reserva:
+hora por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 09:32 del 6,
+pasa a ARGOS 166 · consulta 03:22 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-07 · Hora: 03:10 (CDMX) · Corte: Matutino · ARGOS N.° 167 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (II) — VIOLENCIA OPERATIVA EN MAZATLÁN Y CELAYA; CAPTURAS FEDERALES EN MAZATLÁN Y VALLE DE BRAVO
+
+### SINALOA · MAZATLÁN — ASESINAN A UN HOMBRE EN UNA VIVIENDA DE LA COLONIA SALVADOR ALLENDE [AMARILLO]
+
+── HECHO
+
+LUGAR: Vivienda en la col. Salvador Allende, Mazatlán (titular; vivienda por resumen)
+CUÁNDO: Dom 6-dic · ~20:15 local (resumen)
+VÍCTIMAS: 1 hombre muerto (titular)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque a balazos (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-167-005 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha: Los
+Noticieristas (2026/12/6) · Pendiente de corroboración · reserva: fuente única · ⚠ apertura sin
+hora; cláusula de retiro: si es anterior a las 09:32 del 6, pasa a ARGOS 166 · consulta 03:22 ·
+detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — HIEREN DE BALA A UN HOMBRE EN LA COLONIA LÁZARO CÁRDENAS [AMARILLO]
+
+── HECHO
+
+LUGAR: Col. Lázaro Cárdenas, Mazatlán (titular)
+CUÁNDO: Dom 6-dic · ~19:30 local (resumen)
+VÍCTIMAS: 1 herido de bala (titular); grave (resumen)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque a balazos (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-167-006 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha: Los
+Noticieristas (2026/12/6) · Pendiente de corroboración · reserva: fuente única · ⚠ apertura sin
+hora; cláusula de retiro: si es anterior a las 09:32 del 6, pasa a ARGOS 166 · consulta 03:22 ·
+detalle en el archivo de fuentes
+
+### GUANAJUATO · CELAYA — ASESINAN A CORTA DISTANCIA A UN HOMBRE QUE CAMINABA CERCA DE UN HOTEL [AMARILLO]
+
+── HECHO
+
+LUGAR: Av. Lázaro Cárdenas, col. Las Flores, Celaya, cerca de un hotel (titular y resumen)
+CUÁNDO: Dom 6-dic · ~17:30 (resumen)
+VÍCTIMAS: 1 hombre muerto, peatón (titular)
+AGRESORES: «Sicarios», por titular · 0 detenidos
+MODUS: Disparos a corta distancia contra un peatón (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-167-007 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 1 reg. · 0 abiertas · con fecha: AM
+(2026/12/06) · Parcialmente corroborado · reserva: hora por resumen · ⚠ apertura sin hora;
+cláusula de retiro: si es anterior a las 09:32 del 6, pasa a ARGOS 166 · consulta 03:22 ·
+detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — MARINA Y SSPC DETIENEN A «EL GENERAL», SEÑALADO COMO OPERADOR LOGÍSTICO DE UNA ESTRUCTURA DELICTIVA [VERDE]
+
+── HECHO
+
+LUGAR: Col. Francisco I. Madero, Mazatlán (comunicado)
+CUÁNDO: Comunicado dom 6-dic · 12:13 · día de la detención no publicado
+AGRESORES: 1 detenido, José Alberto «N», «El General»; tercer nivel, intermediación logística
+(comunicado)
+MODUS: Detención por trabajos de inteligencia contra generadores de violencia (comunicado)
+ARMAS: 1 arma de fuego; tipo no publicado (comunicado)
+AUTORIDAD: Marina · SSPC
+
+── TRAZABILIDAD
+
+ARG-167-008 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 1 nac. · 4 reg. · 0 abiertas · con fecha:
+gob.mx/semar (6-dic 12:13) · Línea Directa (2026-12-06) · Confirmado · reserva: día no publicado
+· ⚠ cláusula de retiro: día de la acción no publicado · consulta 03:22 · detalle en el archivo
+de fuentes
+
+### ESTADO DE MÉXICO · VALLE DE BRAVO — MARINA, SSPC Y FGR DETIENEN A UN HOMBRE ARMADO EN LA CARRETERA A TOLUCA [VERDE]
+
+── HECHO
+
+LUGAR: Carretera Valle de Bravo–Toluca, col. Barrio de Guadalupe (comunicado)
+CUÁNDO: Comunicado dom 6-dic · 16:20 · día de la detención no publicado
+AGRESORES: 1 detenido, hombre de 39 años, en un vehículo deportivo sin placas (comunicado)
+MODUS: Alto en recorrido de vigilancia; portaba un objeto con características de arma de fuego
+(comunicado)
+ARMAS: 1 arma de fuego, 1 cargador, 7 cartuchos; tipo no publicado (comunicado)
+AUTORIDAD: Marina · SSPC (SPF, UNO) · FGR
+
+── TRAZABILIDAD
+
+ARG-167-009 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 2 nac. · 1 reg. · 0 abiertas · con fecha:
+gob.mx/semar (6-dic 16:20) · La Razón (2026/12/06) · Confirmado · reserva: día no publicado · ⚠
+cláusula de retiro: día de la acción no publicado · consulta 03:22 · detalle en el archivo de
+fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-07 · Hora: 03:10 (CDMX) · Corte: Matutino · ARGOS N.° 167 · USO INSTITUCIONAL
+
+============================================================================
+
+## CONTEO NACIONAL DE ARMAMENTO Y ARTEFACTOS EXPLOSIVOS ASEGURADOS
+
+Total nacional del corte: en la página de panorama · dos aseguramientos con cifra de autoridad
+en la ventana, ambos sin enfrentamiento.
+
+  · Armas cortas: 0 — ninguna con tipo publicado
+
+  · Armas largas: 0 — ninguna con tipo publicado
+
+  · Sin categoría: 2 — «un arma de fuego»: Mazatlán 1 · Valle de Bravo 1
+
+  · Cartuchos: 7 — Valle de Bravo
+
+  · Cargadores: 1 — Valle de Bravo
+
+  · Granadas: 0 — ninguna con cifra de autoridad
+
+  · AEI: 0 — ninguno con cifra de autoridad
+
+  · Explosivos: 0 — ninguno con cifra de autoridad
+
+  · Armamento especial: 0 — ninguno con cifra de autoridad
+
+  · Detenidos: 2 — en eventos con aseguramiento de armas
+
+  ARG-ID | Entidad | Municipio | Fecha del hecho | Cortas | Largas | Sin categoría | Especial | Cartuchos | Cargadores | Granadas | AEI | Explosivos | Detenidos | Corporación | Confianza
+  ARG-167-ARM-001 · ARG-167-008 | Sinaloa | Mazatlán (col. Francisco I. Madero) | publicado dom 6-dic 12:13; día de la detención no publicado · RETIRO SI ES ANTERIOR A LAS 09:32 DEL 6 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | Marina y SSPC | Medio · comunicado del 6-dic 12:13 (leído); «un arma de fuego», sin tipo: sin categoría; además 18 dosis de aparente cocaína, 11 de aparente metanfetamina y 1 motocicleta
+  ARG-167-ARM-002 · ARG-167-009 | Estado de México | Valle de Bravo (col. Barrio de Guadalupe) | publicado dom 6-dic 16:20; día de la detención no publicado · RETIRO SI ES ANTERIOR A LAS 09:32 DEL 6 | 0 | 0 | 1 | 0 | 7 | 1 | 0 | 0 | 0 | 1 | Marina, SSPC (SPF, UNO) y FGR | Medio · comunicado del 6-dic 16:20 (leído); «un arma de fuego», sin tipo: sin categoría; «un cargador abastecido con siete cartuchos»; además ~42 g de aparente metanfetamina, 3 equipos de comunicación y 1 vehículo
+
+Fuente: comunicados Marina–SSPC del 6-dic 12:13 y 16:20, leídos en el portal · Lectura regional
+(cálculo propio): Noroeste 1 arma, 0 cartuchos, 0 cargadores, 1 detenido · Centro 1 arma, 7
+cartuchos, 1 cargador, 1 detenido.
+
+## REPORTADO POR MEDIOS — NO SE SUMA AL TOTAL
+
+  Ficha | Entidad · Municipio | Cifra publicada | Quién la publica
+  — | Sinaloa · Culiacán (Quilá y El Salado) | detenciones y aseguramientos sin cifra (CANTIDAD NO DETERMINADA) | Línea Directa 2026-12-06, titular sobre un operativo federal; sin comunicado leído: visto, sin ficha
+
+BOLETÍN FEDERAL: el último agregado del Gabinete de Seguridad sigue siendo el de las «acciones
+relevantes del 03 de diciembre» (publicado el 4-dic 10:59); los de las acciones del 4, 5 y 6-dic
+no figuran en el listado de gob.mx/sspc releído el 7-dic, ni por día, ni por agregado, ni por
+título sin dominio (SIN RESULTADO INDEXADO EN VENTANA) · Marina: Mazatlán (6-dic 12:13) y Valle
+de Bravo (6-dic 16:20) · Defensa: último 3-dic · Guardia Nacional: último 2-dic; sin comunicado
+operativo en la ventana.
+Leídas en la ventana, sin armas: FGE Oaxaca 3047 (detención por equiparado a la violación, sin
+armas); FGE Guerrero, 6-dic 12:29 (detención por violencia familiar); SSP Zacatecas, siete
+entradas del 6-dic sin contenido operativo.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-07 · Hora: 03:10 (CDMX) · Corte: Matutino · ARGOS N.° 167 · USO INSTITUCIONAL
+
+============================================================================
+
+## RASTREO NACIONAL DE SENTENCIAS Y RESULTADOS JUDICIALES
+
+  · Sentencias condenatorias: 0 — ninguna con comunicado leído
+
+  · Personas sentenciadas: 0 — —
+
+  · Pena acumulada: 0 — —
+
+  · Reparación del daño: n/d — —
+
+  · Fiscalías con resultado: 0 — —
+
+SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE: ninguna sentencia con comunicado leído en la
+ventana.
+
+## REPORTADAS POR MEDIOS O SIN COMUNICADO LEÍDO — NO SE INTEGRAN
+
+  Entidad · Municipio | Caso | Pena publicada | Autoridad | Por qué NO se integra | Confianza
+  Sinaloa · Navolato (El Álamo) | Acopio de armas: pareja detenida con armamento en junio de 2025 (SOLO POR RESUMEN) · «FGR sentencia a dos personas detenidas con armamento en Navolato» (Línea Directa 2026-12-06, titular); Argonmexico 2026/12/06; Noroeste, sin fecha en la ruta | 9 años 9 meses 10 días (SOLO POR RESUMEN) | FGR, citada | PENDIENTE DE CONFIRMACIÓN OFICIAL — NO INTEGRAR AL CONTEO NACIONAL · fgr.org.mx con fallo TLS: comunicado no leído · fecha del fallo no publicada | Bajo
+  HEREDADO — NO REVERIFICADO, sin novedad: Durango, Gómez Palacio (POSIBLE CASO HOMÓNIMO — NO INTEGRAR HASTA VALIDACIÓN) · Zacatecas, Tabasco (FGR; sin comunicado; no es el caso de agosto en Villa García) · Morelos 11716 y 11712 (titulares oficiales con pena; cuerpo no leído, tercera edición) · Tabasco, D'Bar (PENA COMPUESTA — REQUIERE REVISIÓN JURÍDICA; sin boletín de la FGET) · Yucatán, Kanasín (fallo sin pena) · Baja California, boletín 14993 (sin fecha).
+
+## INDICADOR DE COBERTURA
+
+  Renglón | Resultado
+  FGR revisada | Sí, por búsqueda dirigida y por los comunicados conjuntos leídos en gob.mx; fgr.org.mx con fallo TLS
+  Fiscalías revisadas en sentencias | 26 de 32; lectura directa del portal: Yucatán, CDMX, Oaxaca, Guerrero y Coahuila
+  Fiscalías con sentencia publicada en la ventana | 0
+  SIN ACTUALIZACIÓN CONSTATADA | 5: CDMX · Oaxaca · Guerrero · Yucatán · Coahuila (último boletín de agosto)
+  SIN RESULTADO INDEXADO EN VENTANA | 21: BC, BCS, Sin, Dgo · Zac, Tamps · Jal, Col, Nay, Ags, Mich, Gto · Mor, Pue, Tlax, Hgo, Qro · Ver, Tab · QRoo, Camp
+  NO REVISADA — sentencias | 6: Son (solo una convocatoria indexada; tercera edición) · Chih · SLP, NL · Edomex · Chis
+  Páginas no disponibles · errores de acceso | Respuesta 200 por curl: gob.mx (SSPC, Semar, Defensa, GN), fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx, fgjcdmx.gob.mx, sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx, ssp.michoacan.gob.mx · denegado por el proxy (403): fgenay.gob.mx, fiscaliasinaloa.mx · fallo TLS: fiscalia.durango.gob.mx, fgr.org.mx, veracruz.gob.mx, spsc.campeche.gob.mx · conexión reiniciada: comunicacion.fiscaliamichoacan.gob.mx · sin respuesta: fiscaliamorelos.gob.mx, fgjtam.gob.mx: PORTAL NO DISPONIBLE
+  Alto impacto y armamento | Alto impacto: consulta propia en 25 entidades; solo consulta amplia en 7 (Dgo, BCS, Nay, Tlax, Camp, Yuc, QRoo) · armamento: lectura directa de Semar, SSPC, SSP Zacatecas, SSP Michoacán, FGEO, FGE Guerrero y FGJCDMX; 21 de 32 por dominio oficial · NO REVISADA por dominio (11): Son, BCS, Sin, Dgo · NL · Jal, Ags · Pue, Tlax, Hgo · Camp
+  Boletín federal | ver página de armamento
+  Techo de confianza del producto | ★★★★☆: documento oficial leído en 2 fichas (9 en total) y 2 renglones de armamento, sin fotografía ni documento íntegro verificado, y con el día de la acción sin publicar, en todas
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-07 · Hora: 03:10 (CDMX) · Corte: Matutino · ARGOS N.° 167 · USO INSTITUCIONAL
+
+============================================================================
+
+## VALORACIÓN ARGOS, CONCLUSIONES E INDICADORES
+
+── VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL
+
+1. Alto impacto solo en el Noreste, en Zacatecas y Tamaulipas; Noroeste, Occidente, Centro,
+Golfo y Sureste sin rojos en la ventana.
+2. Sinaloa concentra la violencia operativa (4 de 5 amarillos; cálculo propio): Culiacán y tres
+colonias de Mazatlán.
+3. Los dos rojos dependen de fuentes periodísticas, sin comunicado de fiscalía y con el día del
+hecho solo por resumen: ambos llevan cláusula de retiro.
+4. Respuesta institucional limitada a dos capturas federales, en Mazatlán y Valle de Bravo, sin
+día publicado; sin laboratorios ni agregado federal en la ventana.
+5. TOTALES NO COMPARABLES: VENTANA DE 17 H 38 MIN, DOMINGO Y MADRUGADA DEL LUNES, FRENTE A 20 H
+10 MIN DE 166; NINGÚN HECHO PROPIO DEL LUNES 7. CÁLCULO PROPIO.
+
+── CONCLUSIONES DE INTELIGENCIA CRIMINAL
+
+1. VEHÍCULOS INCENDIADOS CON VÍCTIMAS EN EL SUR DE ZACATECAS (ARG-167-001): dos camionetas
+baleadas y quemadas en Tuxtuac y una tercera hacia El Plateado (SOLO POR RESUMEN), en el mismo
+municipio que el auto bomba del 1-dic (ARG-163-REC-001). Es consistente con disputa por el
+corredor Villanueva–El Plateado; no confirmado. Línea: solicitar la identificación genética de
+los restos y vigilar el corredor hacia el sur de Zacatecas.
+2. MILITAR HERIDO EN PERSECUCIÓN URBANA EN CULIACÁN (ARG-167-003): persecución que termina en
+enfrentamiento en zona habitada, con un civil herido. Línea: solicitar a la Defensa el parte del
+enfrentamiento y si el civil herido es agresor o ajeno al hecho.
+3. MAZATLÁN: ARMA ASEGURADA A UN OPERADOR LOGÍSTICO SEÑALADO COMO GENERADOR DE VIOLENCIA
+(ARG-167-004 a -006 y -008): «El General», señalado como generador de violencia, detenido con un
+arma de fuego (día no publicado; comunicado del domingo), el mismo domingo de tres ataques en
+las colonias Azteca, Salvador Allende y Lázaro Cárdenas. Línea: solicitar a la FGE Sinaloa el
+cotejo balístico del arma asegurada contra los casquillos de esos tres puntos.
+4. VALLE DE BRAVO: DESPLIEGUE FEDERAL SOSTENIDO (ARG-167-009): captura con arma y metanfetamina
+en la carretera a Toluca durante acciones para reforzar la seguridad del municipio, con SPF y
+UNO. Línea: vigilar si el despliegue produce capturas de mandos locales y solicitar a la FGR la
+situación jurídica del detenido.
+5. EJECUCIÓN A CORTA DISTANCIA CONTRA UN PEATÓN EN CELAYA (ARG-167-007): ataque contra un hombre
+que caminaba cerca de un hotel, firma de sicariato según el titular. Línea: solicitar a la FGE
+Guanajuato el calibre y el cotejo en IBIS contra los homicidios recientes de Celaya.
+
+## INDICADORES OFICIALES
+
+gabinetedeseguridad.gob.mx — cifras preliminares de homicidio no extraídas en esta edición ·
+SESNSP e INEGI: NO REVISADOS en esta edición.
+Toda cifra de este cartelón sin emisor nombrado es cálculo propio de ARGOS.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-07 · Hora: 03:10 (CDMX) · Corte: Matutino · ARGOS N.° 167 · USO INSTITUCIONAL
