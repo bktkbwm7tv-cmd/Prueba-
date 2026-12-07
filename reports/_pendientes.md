@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 165 (corte 2026-12-05; ventana 4-dic 08:00 → 5-dic 13:22, 29 h 22 min).
+**Última actualización**: ARGOS 167 (corte 2026-12-07; ventana 6-dic 09:32 → 7-dic 03:10, 17 h 38 min).
 
 ---
 
@@ -56,6 +56,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 **ARGOS 161 publicado el 30-nov** (ventana 28-nov 16:57 → 30-nov 14:20, 45 h 23 min; rama `claude/argos-161-startup-ym72cv`, encima de `claude/clever-bohr-u9rie3`).
 
 **ARGOS 162 publicado el 1-dic** (ventana 30-nov 14:20 → 1-dic 08:11, 17 h 51 min; «Procede» a las 08:11; rama `claude/argos-162-startup-uajgir`, encima de `claude/argos-161-startup-ym72cv`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-163.md`** (y `_ordenes-ARGOS-163.txt`).
+
+**ARGOS 167 publicado el 7-dic** (ventana 6-dic 09:32 → 7-dic 03:10, 17 h 38 min; «Procede» a las 03:12; rama `claude/argos-167-nacional-bdh2if`, encima de `claude/argos-166-nacional-f1ru1h`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-168.md`** (y `_ordenes-ARGOS-168.txt`).
 
 **ARGOS 148 publicado el 6-nov** (ventana 5-nov 09:42 → 6-nov 07:30, 21 h 48 min; rama `claude/argos-148`, encima de 147). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-149.md`** (y `_ordenes-ARGOS-149.txt`).
 
@@ -3499,3 +3501,38 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
 5. **Umbral de víctimas múltiples sin escribir en CLAUDE.md**: la práctica es 1 muerto + 1 herido = 🟡; 1 muerto + 3 heridos = 🔴 (-004). Falta fijarlo como regla.
 6. **Recuento de fuentes nacionales**: debe coincidir con los emisores nombrados en la ficha o en el archivo de fuentes (R2 bajó -001 de 8 a 5 y -002 de 5 a 4).
 7. **Presupuesto**: control 2 · coordinador 9 de 18 · ola 150 · procedencia R1 24 + R2 6 = 191 de 200.
+
+## Cerrados recientemente (ARGOS 167)
+
+- **ARG-166-014 Cosoleacaque**: deja de ser fuente única (N+, sin fecha en la ruta) (ARG-167-FE-001).
+- **ARG-166-002 Coatzacoalcos**: tercera versión del cargo (secretario general de una asociación de transportistas, Animal Político) (ARG-167-FE-002); el cargo sigue contradicho.
+- **ARG-166-015 Cañadas**: ~23:00 del sábado hora local (resumen) → sigue en 166; frontera cerrada.
+- **Culiacán, col. CNOP** (candidato heredado): sin hecho del 6 con ruta (notas del 29-nov y de noviembre). Cerrado.
+- **Taller de Tehuantepec, 3 muertos**: 19-sep-2026 (La Jornada 2026/09/21; Meganoticias 771320). Señuelo, cerrado.
+- **El Imparcial 2026/12/05 «Civiles armados atacan a policías en Zacatecas…»**: ataque del 4-dic en Tlaltenango (ARG-165-001), no Tuxtuac.
+- **Morelos 11716 y 11712**: cuarta edición sin cuerpo leído → retirados del cartelón; `CANTIDAD NO DETERMINADA — NO SE INTEGRA AL TOTAL NUMÉRICO` hasta leer el cuerpo.
+- **Cobertura de sentencias**: Sin, BCS y Qro pasan a revisadas (SRIV).
+
+## Abiertos que ARGOS 168 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 167 (9)** | **-001 Villanueva, Tuxtuac**: «sábado por la tarde» según la Mesa Estatal (cinco resúmenes, ninguna ruta ni titular con día). Si un titular o comunicado lo fija el sábado 5 → -REC- de 166 y sale de 167 (hechos 9→8, rojos 2→1, cuerpos 3→0, entidades 5→4) por fe de erratas. **-002 Reynosa**: ninguna ruta con día; «hallazgo por un familiar ~17:00 del domingo» solo por resumen; hora del homicidio no publicada. -003 a -007: horas solo por resumen. **RETP** de -008 («4-dic» o «domingo 6», contradicho) y -009 (día no publicado). |
+| **Reservas de 167** | -001 víctimas 3 (titular, fuentes de seguridad) o 5 (El Porvenir, resumen); vehículos 2 o 3; comunicado de la FGJEZ o de la Mesa; arma larga y equipo táctico (tabla de medios) · -003 quién inició; persecución o ataque a domicilio (Sinaloahoy) · -004 hora 17:30 o «noche» · -006 fuente única · ARM-001/-002 tipo y calibre. |
+| **Cláusulas de 166 que siguen (15)** | La Escondida (-001: día 5 por rutas, hora no publicada; si es anterior a 13:22 del 5, -REC- de 165) · -003, -005, -006, -009, -014 horas solo por resumen · RETP -017. |
+| **Cláusulas de 165 y 164** | Sin cambio (ver «Abiertos que ARGOS 167 hereda»). Tuxpan (164): posible segunda víctima en la glorieta Boca del Monte, no fichada. |
+| **Vistos de 167** | Huauchinango (vendedora de tamales; día solo por resumen) · Tehuacán (herido; sin fecha) · río Tehuantepec, hombre y mujer («6 de diciembre» por resumen; posible 🔴) · Cancún Región 96 · Mesillas, Concordia (posible duplicidad con ARG-165-010) · Quilá y El Salado (operativo federal sin comunicado) · Sinaloahoy «Salvador Allende… dos hombres muertos» (sin fecha; no atado a -005). |
+| **Sentencias candidatas** | **Navolato (FGR)**: 9 años 9 meses 10 días solo por resumen; ¿por persona?; comunicado no leído (fgr.org.mx TLS; gob.mx/fgr sin entradas desde 2023) · Gómez Palacio (`POSIBLE CASO HOMÓNIMO`) · Tabasco, Zac. (FGR) · D'Bar (pena compuesta) · Kanasín (sin pena) · BC 14993 (sin fecha) · Morelos 11716/11712 (solo con cuerpo leído). |
+| **Seguimientos** | Concordia (-166-016) · Ometepec (-166-017) · «El General» y Valle de Bravo: vinculación · Enjambre · Nayarit · Chenalhó · Irapuato. |
+| **Boletines federales del 4, 5, 6 y 7-dic** | Inexistentes a las 03:36 del 7. Si aparecen, renglones anteriores a las 03:10 del 7: `EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE`. Triple consulta. |
+| **Cobertura con prioridad sobre el ciclo en 168** | **Sentencias `NO REVISADA` (6)**: Son (cuarta edición), Chih, SLP, NL, Edomex, Chis. **Armamento `NO REVISADA` (12)**: Son, BCS, Sin, Dgo, NL, Jal, Ags, Pue, Tlax, Hgo, Camp, QRoo; Nay parcial. **Alto impacto solo amplia (7)**: Dgo, BCS, Nay, Tlax, Camp, Yuc, QRoo. **Portales**: fgenay, fiscaliasinaloa (403); fiscalia.durango, fgr.org.mx, veracruz.gob.mx, spsc.campeche (TLS); comunicacion.fiscaliamichoacan (reset); fiscaliamorelos, fgjtam (sin respuesta). |
+
+## Deuda de método (ARGOS 167)
+
+1. **Rojo publicado el día de apertura que el resumen sitúa en la ventana anterior** (Tuxtuac): la regla de -REC- exige hora por titular o comunicado; sin ella, el hecho se queda en la edición que lo ve con cláusula. Buscar el titular con día desde la primera ola.
+2. **Rojo sin ninguna ruta con día** (Reynosa): integrado con `DÍA SOLO POR RESUMEN` y cláusula (marca `RETD`). Falta fijarlo como regla escrita en CLAUDE.md.
+3. **Armamento con día no publicado**: la regla del rediseño 160 manda integrar con `EVENTO ANTERIOR` (condicional), no con cláusula de retiro; las fichas verdes conservan `RETP`. Las dos marcas conviven; documentarlo.
+4. **Regional = medio del estado del hecho** (El Diario de Chihuahua no es regional del Edomex). Recuento de nacionales = emisores nombrados.
+5. **Los medios no se leen ni con curl ni con WebFetch** (ENOTFOUND): toda cifra de medios queda en titular o resumen.
+6. **Conclusiones en patrón + línea**: repetir datos de la ficha en la Conclusión cuenta como tercera aparición.
+7. **Presupuesto**: control 2 · coordinador 12 de 18 · ola 150 · procedencia R1 24 + R2 6 = 194 de 200.
