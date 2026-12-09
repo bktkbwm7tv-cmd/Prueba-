@@ -10,8 +10,8 @@ Versión 3.0 · Corte matutino · USO INSTITUCIONAL
 
 [ RADAR CENTRAL — EN VIVO ]
 
-  · 🔴 Alto impacto · 4
-  · 🟡 Violencia operativa · 13
+  · 🔴 Alto impacto · 5
+  · 🟡 Violencia operativa · 15
   · 🟢 Acciones institucionales · 1
 
 [ MAPA NACIONAL — FOCOS DEL CORTE — GIS POR ENTIDAD ]
@@ -20,9 +20,9 @@ Pase el cursor sobre un estado.
 
 ## SEMÁFORO ARGOS
 
-  · 🔴 ROJO — ALTO IMPACTO — 4 eventos
+  · 🔴 ROJO — ALTO IMPACTO — 5 eventos
 
-  · 🟡 AMARILLO — VIOLENCIA OPERATIVA — 13 eventos
+  · 🟡 AMARILLO — VIOLENCIA OPERATIVA — 15 eventos
 
   · 🟢 VERDE — ACCIONES INSTITUCIONALES — 1 evento
 
@@ -30,14 +30,14 @@ Pase el cursor sobre un estado.
 
 1. SOLICITE A LA FISCALÍA DE GUERRERO LA HORA DE LOS DOS HALLAZGOS, LA IDENTIFICACIÓN DE LAS
 VÍCTIMAS Y EL COTEJO BALÍSTICO DE LOS CASQUILLOS (ARG-168-001).
-2. SOLICITE A LA FISCALÍA DE SINALOA EL PARTE DEL ATAQUE EN LA JURISDICCIÓN SANITARIA Y EL
-COTEJO DE LOS MENSAJES DEJADOS CON LOS CUERPOS EN CULIACÁN (ARG-168-002, -011, -016).
+2. SOLICITE A LA FISCALÍA DE SINALOA EL PARTE DE LOS DOS HOMICIDIOS DE ESCUINAPA Y EL TEXTO DEL
+MENSAJE DE LAS GLORIAS (ARG-168-002, -020, -016).
 3. SOLICITE A LAS FISCALÍAS DEL ESTADO DE MÉXICO E HIDALGO EL DÍA DEL HALLAZGO, LA CAUSA DE
 MUERTE Y LA CARPETA DE LA DESAPARICIÓN (ARG-168-003).
 4. SOLICITE A LA DEFENSA LA CANTIDAD Y EL TIPO DE ARMAS ASEGURADAS EN TOTOLAPAN Y LA IDENTIDAD
 DEL SEXTO DETENIDO (ARG-168-005 y -018).
-5. SOLICITE A LA FISCALÍA DE ZACATECAS EL DÍA DEL HALLAZGO DE TUXTUAC Y A LA FGR EL COMUNICADO
-DE LA SENTENCIA DE NAVOLATO (ARG-167-001).
+5. SOLICITE A LA DEFENSA Y A LA FISCALÍA DE SINALOA EL PERITAJE DEL ARTEFACTO DETONADO Y DEL
+OBJETO SIN ESTALLAR DE JABALÍES (ARG-168-019).
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-09 · Hora: 06:29 (CDMX) · Corte: Matutino · ARGOS N.° 168 · USO INSTITUCIONAL
@@ -47,42 +47,45 @@ DE LA SENTENCIA DE NAVOLATO (ARG-167-001).
 ## PANORAMA DEL CORTE — ÍNDICE EJECUTIVO POR ENTIDAD
 
 Ventana 7-dic 03:10 → 9-dic 06:29 CDMX (51 h 19 min) · lun 7 (desde 03:10; 20 h 50) · mar 8 (24
-h) · mié 9 (hasta 06:29; 6 h 29) · por fecha asignada: lun 7 8 · mar 8 10 · mié 9 0; reparto,
+h) · mié 9 (hasta 06:29; 6 h 29) · por fecha asignada: lun 7 10 · mar 8 11 · mié 9 0; reparto,
 cálculo propio · ninguna recuperación
 
   Entidad · Municipio | Hecho | Nivel de riesgo | Fuente institucional | Fuente nacional | Confianza | ARG-ID
   Baja California · Ensenada (Valle Dorado, arroyo El Gallo) · MAR 8-DIC, POR RUTA | Hallazgo de cuerpos · 1 cuerpo enterrado, en jornada de búsqueda | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-004
-  Guerrero · Copalillo (San Francisco Oztutla, camino a San Miguel Oztutla) · LUN 7-DIC, POR TITULAR | Hallazgo de cuerpos · 8 muertos, maniatados, en dos puntos | 🔴 Rojo | SIN BOLETÍN | Infobae · La Silla Rota · El Universal | ★★★☆☆ | ARG-168-001
+  Sinaloa · Mazatlán (Infonavit Jabalíes, av. Insurgentes) · MAR 8-DIC, POR RUTA | Ataque con explosivos · 1 artefacto detonado contra una vivienda; 1 objeto presunto sin estallar | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-019
+  Guerrero · Copalillo (San Francisco Oztutla, camino a San Miguel Oztutla) · LUN 7-DIC, POR TITULAR | Hallazgo de cuerpos · 8 muertos, maniatados, en dos puntos | 🔴 Rojo | SIN BOLETÍN | Infobae · Diario de Yucatán · La Silla Rota · El Universal | ★★★☆☆ | ARG-168-001
   Sinaloa · Escuinapa (centro, Sexta Jurisdicción Sanitaria) · LUN 7-DIC, POR RUTA | Homicidio · 1 muerto, trabajador de Salud, en su oficina | 🔴 Rojo | SIN BOLETÍN | El Universal | ★★★☆☆ | ARG-168-002
   Estado de México · Axapusco–Nopaltepec (jagüey de Acozac) · LUN 7 / MAR 8, SOLO POR RESUMEN | Hallazgo de cuerpos · 3 cuerpos de jóvenes desaparecidos | 🔴 Rojo | SIN BOLETÍN | El Universal | ★★★☆☆ | ARG-168-003
   Guerrero · San Miguel Totolapan · MAR 8-DIC, COMUNICADO | Agresión a autoridad · 1 agresor abatido; personal federal sin bajas | 🟡 Amarillo | Defensa (comunicado leído) | Latinus · El Universal · López-Dóriga | ★★★★☆ | ARG-168-005
-  Sinaloa · Mazatlán (sector no publicado) · MAR 8-DIC, POR TITULAR | Homicidio · 1 muerta, mujer de 21 años | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-012
+  Sinaloa · Mazatlán (col. Ampliación Urías, solo por resumen) · MAR 8-DIC, POR TITULAR | Homicidio · 1 muerta, mujer de 21 años | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-012
   Sinaloa · Mazatlán (col. Centro, solo por resumen) · MAR 8-DIC, POR TITULAR | Homicidio · 1 muerto en otro sector | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-013
-  Sinaloa · Mazatlán (El Castillo) · MAR 8-DIC, POR RUTA | Homicidio · 1 muerto afuera de una taquería | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-014
+  Sinaloa · Mazatlán (El Castillo) · MAR 8-DIC, POR RUTA | Homicidio · 1 muerto afuera de un puesto de comida | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-014
   Michoacán · Zinapécuaro (carretera Zinapécuaro–Acámbaro) · PUBL. MAR 8-DIC, POR RUTA | Agresión armada · 4 vehículos baleados; cierre parcial | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-006
-  Sinaloa · Culiacán (carretera a Imala, acceso a Los Ángeles) · MAR 8-DIC, POR RUTA | Homicidio · 1 muerto, atado de manos | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-015
+  Sinaloa · Culiacán (carretera a Imala, acceso a Los Ángeles) · MAR 8-DIC, POR RUTA | Homicidio · 1 muerto en la carretera a Imala | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-015
   Sinaloa · Culiacán (fracc. Las Glorias) · MAR 8-DIC, POR RUTA | Homicidio · 1 muerto con un mensaje | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-016
-  Estado de México · Ecatepec (Sierra de Guadalupe, Xalostoc) · MAR 8-DIC, POR TITULAR | Hallazgo de cuerpos · 1 cuerpo calcinado | 🟡 Amarillo | SIN BOLETÍN | N+ | ★★☆☆☆ | ARG-168-010
+  Estado de México · Ecatepec (Sierra de Guadalupe, límite con Tlalnepantla) · MAR 8-DIC, POR TITULAR | Hallazgo de cuerpos · 1 cuerpo calcinado | 🟡 Amarillo | SIN BOLETÍN | N+ · El Gráfico | ★★★☆☆ | ARG-168-010
   Sinaloa · Culiacán (Perisur) · LUN 7-DIC, POR RUTA | Homicidio · 1 muerto con huellas de violencia | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-011
-  Morelos · Cuautla (bulevar Cuautla–Anenecuilco) · LUN 7-DIC, POR TITULAR | Homicidio · 1 muerto, chofer de transporte público | 🟡 Amarillo | SIN BOLETÍN | N+ | ★★★☆☆ | ARG-168-009
+  Morelos · Cuautla (carretera Cuautla–Anenecuilco, solo por resumen) · LUN 7-DIC, POR TITULAR | Homicidio · 1 muerto, conductor de transporte público | 🟡 Amarillo | SIN BOLETÍN | N+ | ★★★☆☆ | ARG-168-009
   Guanajuato · Dolores Hidalgo (florería) · PUBL. LUN 7-DIC, POR RUTA | Homicidio · 1 muerto en una florería | 🟡 Amarillo | SIN BOLETÍN | La Silla Rota | ★★☆☆☆ | ARG-168-007
   Veracruz · Jáltipan (col. San Miguel, obra en construcción) · LUN 7-DIC, SOLO POR RESUMEN | Homicidio · 1 muerto, joven, en una obra | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-008
   Baja California · Tijuana (Infonavit Presidentes) · LUN 7-DIC, POR RUTA | Homicidio · 1 muerto afuera de su casa | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-168-017
+  Sinaloa · Escuinapa (col. Centro, calle Antonio Rosales) · LUN 7-DIC, POR RUTA | Homicidio · 1 muerto, chofer de autobuses, al llegar a su casa | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-020
+  Sinaloa · Mazatlán (col. Independencia) · LUN 7-DIC, POR RUTA | Homicidio · 1 muerto en la vía pública | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-168-021
   Guerrero · Arcelia y San Miguel Totolapan · MAR 8-DIC, COMUNICADO | Detención · 6 detenidos de La Nueva Familia Michoacana | 🟢 Verde | Defensa (comunicado leído) | Latinus · El Universal · López-Dóriga | ★★★★☆ | ARG-168-018
 
 ## TOTALES DEL CORTE — CÁLCULO PROPIO DE ARGOS
 
 NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
 
-  · Hechos propios: 18 — 8 entidades · 0,35 por hora
+  · Hechos propios: 21 — 8 entidades · 0,41 por hora
 
-  · 🔴 Alto impacto: 4 — Guerrero · Sinaloa · Estado de México · Baja California
+  · 🔴 Alto impacto: 5 — Guerrero · Sinaloa (2) · Estado de México · Baja California
 
-  · 🟡 Violencia operativa: 13 — Sinaloa (6) · Guerrero · Michoacán · Guanajuato · Veracruz · Morelos · Edomex · BC
+  · 🟡 Violencia operativa: 15 — Sinaloa (8) · Guerrero · Michoacán · Guanajuato · Veracruz · Morelos · Edomex · BC
 
   · 🟢 Acción institucional: 1 — captura federal en Tierra Caliente
 
-  · Muertos por agresión: 19 — Copalillo 8 · Sinaloa 7 · otros 4; sin agresores abatidos; cálculo propio
+  · Muertos por agresión: 21 — Copalillo 8 · Sinaloa 9 · otros 4; sin agresores abatidos; cálculo propio
 
   · Heridos: 0 — ninguno publicado fuera de agresores
 
@@ -99,14 +102,15 @@ NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
   · Entidades: 8 — con hechos propios
 
 Detenidos: los 6 de ARG-168-018; los 16 de los agregados federales están en armamento, sin ficha
-· armas: total de la página de armamento
-Vistos, fuera de totales: Mazatlán, col. Independencia, 1 muerto, y col. Colosio Sí, 2 jóvenes
-heridos (sin fecha en la ruta) · Chilpancingo, col. del PRI, 3 heridos en una tortillería (sin
-fecha en la ruta) · Tijuana, dos asesinados, uno atropellado (Zeta, ruta de mes) · Los Cabos,
-Santa Anita, cuerpo con lesiones (sin fecha en la ruta) · San Pablo del Monte, Tlax., cuerpo en
-el límite con Puebla (Debate 20261208; día del hallazgo no fijado; fuente única) ·
-Coatzacoalcos, tres narcomantas (Diario del Istmo 20261207; día de colocación no fijado) ·
-Ensenada, «otro cuerpo» en el arroyo El Gallo (El Vigía 2026/12/9; sin cuerpo leído).
+· muertos: víctimas que los titulares dan por asesinadas; cuerpos: hallados sin causa de muerte
+informada · armas: total de la página de armamento
+Vistos, fuera de totales: Mazatlán, col. Colosio Sí, 2 jóvenes heridos (sin fecha en la ruta) ·
+Chilpancingo, col. del PRI, 3 heridos en una tortillería (sin fecha en la ruta) · Tijuana, dos
+asesinados, uno atropellado (Zeta, ruta de mes) · Los Cabos, Santa Anita, cuerpo con lesiones
+(sin fecha en la ruta) · San Pablo del Monte, Tlax., cuerpo en el límite con Puebla (Debate
+20261208; día del hallazgo no fijado; fuente única) · Coatzacoalcos, tres narcomantas (Diario
+del Istmo 20261207; día de colocación no fijado) · Ensenada, «otro cuerpo» en el arroyo El Gallo
+(El Vigía 2026/12/9) POSIBLE DUPLICIDAD — NO INTEGRAR AL TOTAL HASTA VALIDACIÓN con ARG-168-004.
 FE DE ERRATAS — ARGOS 167: sin correcciones · siguen abiertas las cláusulas de retiro de
 ARG-167-001 (Tuxtuac: «sábado por la tarde» solo por resumen) y -002 (Reynosa: Debate 20261207,
 publicación; día del hecho solo por resumen).
@@ -127,19 +131,20 @@ Miguel Oztutla, cerca de la col. 3 de Mayo (resumen)
 CUÁNDO: Lun 7-dic (titular) · primer punto de madrugada, segundo ~mediodía (resumen)
 VÍCTIMAS: 8 hombres muertos (titulares), 4 en cada punto; maniatados y con disparos (titular);
 los cuatro del primer punto, familiares (resumen); sin identificar
-AGRESORES: No identificados · 0 detenidos; disputa entre grupos de la región, no confirmada
-(resumen)
+AGRESORES: No identificados · 0 detenidos
 MODUS: Víctimas maniatadas y ejecutadas a balazos, abandonadas en dos puntos del mismo camino
 (titulares)
-ARMAS: Casquillos de 5.56 y 7.62×39, ~196–198 en total (peritaje citado por medios, resumen)
+ARMAS: 227 casquillos (titular de IRZA); en el segundo punto 196 o 198, de 5.56 y 7.62×39, y ~30
+en el primero (resumen, contradicho)
 AUTORIDAD: FGE Guerrero; cuerpos al Semefo de Chilpancingo (resumen)
 
 ── TRAZABILIDAD
 
-ARG-168-001 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 3 nac. · 3 reg. · 0 abiertas · con fecha: La
-Silla Rota (2026/12/7) · Infobae (2026/12/08) · Parcialmente corroborado · reserva: hora del
-primer hallazgo · ⚠ apertura sin hora; cláusula de retiro: si el primer hallazgo es anterior a
-las 03:10 del 7, 4 muertos pasan a ARGOS 167 · consulta 06:54 · detalle en el archivo de fuentes
+ARG-168-001 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 4 nac. · 3 reg. · 0 abiertas · con fecha:
+Diario de Yucatán (2026/12/07) · Infobae (2026/12/08) · Parcialmente corroborado · reserva: hora
+del primer hallazgo · ⚠ apertura sin hora; cláusula de retiro: si el primer hallazgo es anterior
+a las 03:10 del 7, 4 muertos pasan a ARGOS 167 · consulta 07:08 · detalle en el archivo de
+fuentes
 
 ### SINALOA · ESCUINAPA — ASESINAN A UN TRABAJADOR DE SALUD DENTRO DE LA SEXTA JURISDICCIÓN SANITARIA [ROJO]
 
@@ -160,7 +165,7 @@ AUTORIDAD: Policía Estatal · Ejército · FGE Sinaloa (resumen)
 
 ARG-168-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 5 reg. · 0 abiertas · con fecha: Luz
 Noticias (2026-12-07) · Los Noticieristas (2026/12/7) · Parcialmente corroborado · reserva: hora
-por resumen · ⚠ apertura sin hora; cláusula de retiro: día solo por resumen · consulta 06:54 ·
+por resumen · ⚠ apertura sin hora; cláusula de retiro: día solo por resumen · consulta 07:08 ·
 detalle en el archivo de fuentes
 
 ### ESTADO DE MÉXICO · AXAPUSCO — HALLAN SIN VIDA A TRES JÓVENES DE ZEMPOALA, HIDALGO, DESAPARECIDOS DESDE EL 5-DIC [ROJO]
@@ -178,7 +183,7 @@ AUTORIDAD: Fiscalías del Estado de México e Hidalgo (resumen)
 ── TRAZABILIDAD
 
 ARG-168-003 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 3 reg. · 0 abiertas · con fecha:
-ninguna · Parcialmente corroborado · reserva: día por resumen · consulta 06:54 · detalle en el
+ninguna · Parcialmente corroborado · reserva: día por resumen · consulta 07:08 · detalle en el
 archivo de fuentes
 
 ### BAJA CALIFORNIA · ENSENADA — COLECTIVO Y AUTORIDADES HALLAN UN CUERPO ENTERRADO EN EL ARROYO EL GALLO, VALLE DORADO [ROJO]
@@ -197,7 +202,26 @@ AUTORIDAD: Comisión Local de Búsqueda · célula municipal · FESC · FGE BC (
 
 ARG-168-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha: El
 Imparcial (2026/12/08) · Parcialmente corroborado · reserva: causa de muerte no publicada ·
-consulta 06:54 · detalle en el archivo de fuentes
+consulta 07:08 · detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — DETONAN UN ARTEFACTO EXPLOSIVO CASERO CONTRA UNA VIVIENDA EN EL INFONAVIT JABALÍES [ROJO]
+
+── HECHO
+
+LUGAR: Vivienda sobre la av. Insurgentes, Infonavit Jabalíes, Mazatlán (resumen)
+CUÁNDO: Mar 8-dic (ruta) · tarde (resumen)
+VÍCTIMAS: Sin lesionados (resumen); daños en la fachada (resumen)
+AGRESORES: Personas armadas colocaron el artefacto (resumen) · 0 detenidos
+MODUS: Artefacto explosivo casero detonado contra una vivienda (titulares)
+ARMAS: 1 artefacto explosivo casero detonado (titulares) · 1 objeto «aparentemente sin estallar»
+(titular de Línea Directa); sin peritaje publicado
+AUTORIDAD: Policía · se notificó al Ejército para retirar el objeto (resumen)
+
+── TRAZABILIDAD
+
+ARG-168-019 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
+Línea Directa (2026-12-08) · Los Noticieristas (2026/12/8) · Parcialmente corroborado · reserva:
+sin peritaje publicado · consulta 07:08 · detalle en el archivo de fuentes
 
 ### GUERRERO · SAN MIGUEL TOTOLAPAN — AGREDEN A BALAZOS A GN Y EJÉRCITO DURANTE UN OPERATIVO CONTRA LA NUEVA FAMILIA MICHOACANA [AMARILLO]
 
@@ -208,15 +232,14 @@ CUÁNDO: Mar 8-dic (comunicado) · madrugada, 3–4 h (resumen)
 VÍCTIMAS: Personal federal sin bajas publicadas · 1 agresor muerto, 1 lesionado (comunicado)
 AGRESORES: Integrantes de La Nueva Familia Michoacana (comunicado)
 MODUS: Disparos contra personal federal durante un operativo, repelidos (comunicado);
-«emboscada» según medios
-ARMAS: Armas de fuego aseguradas, CANTIDAD NO DETERMINADA
+«emboscada» según Azteca Guerrero (titular)
 AUTORIDAD: GN (Lobos) · Ejército (Murciélagos) · SSPC · FGE Guerrero
 
 ── TRAZABILIDAD
 
 ARG-168-005 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 4 nac. · 2 reg. · 0 abiertas · con fecha:
 gob.mx/defensa (8-dic 21:49) · Latinus (2026/12/8) · Confirmado · reserva: hora por resumen ·
-consulta 06:54 · detalle en el archivo de fuentes
+consulta 07:08 · detalle en el archivo de fuentes
 
 ### MICHOACÁN · ZINAPÉCUARO — TIROTEO EN LA CARRETERA ZINAPÉCUARO–ACÁMBARO DEJA CUATRO VEHÍCULOS BALEADOS [AMARILLO]
 
@@ -234,7 +257,7 @@ ARMAS: Arma de fuego; calibre no publicado
 
 ARG-168-006 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha: RED
 Michoacán (2026/12/08) · Correo (2026/dec/08) · Parcialmente corroborado · reserva: víctimas no
-publicadas · consulta 06:54 · detalle en el archivo de fuentes
+publicadas · consulta 07:08 · detalle en el archivo de fuentes
 
 ### GUANAJUATO · DOLORES HIDALGO — ASESINAN A UNA PERSONA EN UN ATAQUE ARMADO EN UNA FLORERÍA [AMARILLO]
 
@@ -251,7 +274,7 @@ ARMAS: Arma de fuego; calibre no publicado
 
 ARG-168-007 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 1 nac. · 0 reg. · 0 abiertas · con fecha: La
 Silla Rota (2026/12/7) · Pendiente de corroboración · reserva: fuente única · ⚠ apertura sin
-hora; cláusula de retiro: si es anterior a las 03:10 del 7, pasa a ARGOS 167 · consulta 06:54 ·
+hora; cláusula de retiro: si es anterior a las 03:10 del 7, pasa a ARGOS 167 · consulta 07:08 ·
 detalle en el archivo de fuentes
 
 ### VERACRUZ · JÁLTIPAN — ASESINAN A BALAZOS A UN JOVEN EN UNA OBRA EN CONSTRUCCIÓN [AMARILLO]
@@ -269,16 +292,16 @@ ARMAS: Arma de fuego; calibre no publicado
 
 ARG-168-008 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
 Diario del Istmo (20261208) · municipiosur (2026/12/08) · Parcialmente corroborado · reserva:
-día por resumen · ⚠ cláusula de retiro: día solo por resumen · consulta 06:54 · detalle en el
+día por resumen · ⚠ cláusula de retiro: día solo por resumen · consulta 07:08 · detalle en el
 archivo de fuentes
 
-### MORELOS · CUAUTLA — ASESINAN A UN CHOFER DE LA RUTA 6 EN EL BULEVAR CUAUTLA–ANENECUILCO [AMARILLO]
+### MORELOS · CUAUTLA — ASESINAN A UN CONDUCTOR DE TRANSPORTE PÚBLICO EN LA CARRETERA CUAUTLA–ANENECUILCO [AMARILLO]
 
 ── HECHO
 
-LUGAR: Bulevar Cuautla–Anenecuilco, Cuautla (titular)
-CUÁNDO: Lun 7-dic (titular); hora no fijada
-VÍCTIMAS: 1 chofer de la Ruta 6 del transporte público (titular)
+LUGAR: Carretera Cuautla–Anenecuilco (resumen)
+CUÁNDO: Lun 7-dic (titular); página fechada el 8 (resumen)
+VÍCTIMAS: 1 conductor de transporte público (titular); ruta 6 (resumen)
 AGRESORES: No identificados · 0 detenidos
 MODUS: Ataque a un conductor de transporte público (titular)
 ARMAS: Arma de fuego; calibre no publicado
@@ -286,9 +309,25 @@ ARMAS: Arma de fuego; calibre no publicado
 ── TRAZABILIDAD
 
 ARG-168-009 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 3 reg. · 0 abiertas · con fecha: N+
-(titular, 7-dic) · Parcialmente corroborado · reserva: día por titular de N+ · ⚠ apertura sin
-hora; cláusula de retiro: si es anterior a las 03:10 del 7, pasa a ARGOS 167 · consulta 06:54 ·
-detalle en el archivo de fuentes
+(titular, 7-dic) · Parcialmente corroborado · reserva: día contradicho, ambos en ventana · ⚠
+apertura sin hora; cláusula de retiro: si es anterior a las 03:10 del 7, pasa a ARGOS 167 ·
+consulta 07:08 · detalle en el archivo de fuentes
+
+### ESTADO DE MÉXICO · ECATEPEC — HALLAN EL CUERPO CALCINADO DE UN HOMBRE EN LA SIERRA DE GUADALUPE, EN EL LÍMITE CON TLALNEPANTLA [AMARILLO]
+
+── HECHO
+
+LUGAR: Sierra de Guadalupe, límite Ecatepec–Tlalnepantla (titulares)
+CUÁNDO: Mar 8-dic (titular)
+VÍCTIMAS: 1 hombre calcinado (titular); sin identificar
+AGRESORES: No identificados
+MODUS: Cuerpo quemado y abandonado en zona serrana (titulares)
+
+── TRAZABILIDAD
+
+ARG-168-010 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 1 reg. · 0 abiertas · con fecha: El
+Gráfico (2026/12/08) · N+ (titular, 8-dic) · Parcialmente corroborado · reserva: causa de muerte
+no publicada · consulta 07:08 · detalle en el archivo de fuentes
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-09 · Hora: 06:29 (CDMX) · Corte: Matutino · ARGOS N.° 168 · USO INSTITUCIONAL
@@ -296,22 +335,6 @@ detalle en el archivo de fuentes
 ============================================================================
 
 ## CRIMEN ORGANIZADO (II) — VIOLENCIA OPERATIVA Y ACCIONES INSTITUCIONALES
-
-### ESTADO DE MÉXICO · ECATEPEC — HALLAN EL CUERPO CALCINADO DE UN HOMBRE EN LA SIERRA DE GUADALUPE [AMARILLO]
-
-── HECHO
-
-LUGAR: Sierra de Guadalupe, Ecatepec (titular)
-CUÁNDO: Mar 8-dic (titular)
-VÍCTIMAS: 1 hombre calcinado (titular); sin identificar
-AGRESORES: No identificados
-MODUS: Cuerpo quemado y abandonado en zona serrana (titular)
-
-── TRAZABILIDAD
-
-ARG-168-010 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 1 nac. · 0 reg. · 0 abiertas · con fecha: N+
-(titular, 8-dic) · Pendiente de corroboración · reserva: fuente única · consulta 06:54 · detalle
-en el archivo de fuentes
 
 ### SINALOA · CULIACÁN — LOCALIZAN A UN HOMBRE ASESINADO A BALAZOS Y CON HUELLAS DE VIOLENCIA CERCA DE PERISUR [AMARILLO]
 
@@ -321,21 +344,21 @@ LUGAR: Cerca del puente de Perisur, sur de Culiacán (titular)
 CUÁNDO: Lun 7-dic (ruta) · aviso ~23:00 local (resumen)
 VÍCTIMAS: 1 hombre muerto, con huellas de violencia (titular); sin identificar
 AGRESORES: No identificados · 0 detenidos
-MODUS: Ejecución con tortura y abandono del cuerpo; cartulina con mensaje (resumen)
+MODUS: Ejecución con huellas de violencia y abandono del cuerpo (titular)
 ARMAS: Arma de fuego (titular: «a balazos»); calibre no publicado
 
 ── TRAZABILIDAD
 
 ARG-168-011 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha: Luz
-Noticias (2026-12-07) · Los Noticieristas (2026/12/7) · Parcialmente corroborado · reserva:
-mensaje por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 03:10 del 7,
-pasa a ARGOS 167 · consulta 06:54 · detalle en el archivo de fuentes
+Noticias (2026-12-07) · Los Noticieristas (2026/12/7) · Parcialmente corroborado · reserva: hora
+por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 03:10 del 7, pasa a
+ARGOS 167 · consulta 07:08 · detalle en el archivo de fuentes
 
 ### SINALOA · MAZATLÁN — EJECUTAN A BALAZOS A UNA MUJER DE 21 AÑOS DURANTE LA MADRUGADA [AMARILLO]
 
 ── HECHO
 
-LUGAR: Mazatlán; sector no publicado (titular: «distintas zonas»)
+LUGAR: Mazatlán; col. Ampliación Urías (resumen)
 CUÁNDO: Madrugada del mar 8-dic (titular)
 VÍCTIMAS: 1 mujer muerta, «Gloria», 21 años (titular)
 AGRESORES: No identificados · 0 detenidos
@@ -346,7 +369,7 @@ ARMAS: Arma de fuego; calibre no publicado
 
 ARG-168-012 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-08) · Los Noticieristas (2026/12/8) · Parcialmente corroborado · reserva:
-lugar no publicado · consulta 06:54 · detalle en el archivo de fuentes
+colonia por resumen · consulta 07:08 · detalle en el archivo de fuentes
 
 ### SINALOA · MAZATLÁN — EJECUTAN A BALAZOS A UN HOMBRE EN OTRO SECTOR DEL PUERTO, LA MISMA MADRUGADA [AMARILLO]
 
@@ -363,34 +386,36 @@ ARMAS: Arma de fuego; calibre no publicado
 
 ARG-168-013 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-08) · Los Noticieristas (2026/12/8) · Parcialmente corroborado · reserva:
-colonia por resumen · consulta 06:54 · detalle en el archivo de fuentes
+colonia por resumen · consulta 07:08 · detalle en el archivo de fuentes
 
-### SINALOA · MAZATLÁN — EJECUTAN A UN HOMBRE AFUERA DE UNA TAQUERÍA EN EL CASTILLO [AMARILLO]
+### SINALOA · MAZATLÁN — EJECUTAN A UN HOMBRE AFUERA DE UN PUESTO DE COMIDA EN EL CASTILLO [AMARILLO]
 
 ── HECHO
 
-LUGAR: Afuera de una taquería, acceso al poblado El Castillo, Mazatlán (titular)
+LUGAR: Afuera de una taquería o birriería, ejido El Castillo, Mazatlán (titulares
+contradictorios)
 CUÁNDO: Mar 8-dic (ruta) · ~16:15 local (resumen)
-VÍCTIMAS: 1 hombre muerto, 54 años (resumen)
+VÍCTIMAS: 1 hombre muerto, «Pedro», dueño de una birriería (titular de Línea Directa); 54 años
+(resumen)
 AGRESORES: No identificados · 0 detenidos
 MODUS: Un disparo en la cabeza en un puesto de comida (titular)
 ARMAS: Arma de fuego; calibre no publicado
 
 ── TRAZABILIDAD
 
-ARG-168-014 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha: Los
-Noticieristas (2026/12/8) · Parcialmente corroborado · reserva: hora por resumen · consulta
-06:54 · detalle en el archivo de fuentes
+ARG-168-014 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha: Los
+Noticieristas (2026/12/8) · Línea Directa (2026-12-08) · Parcialmente corroborado · reserva:
+hora por resumen · consulta 07:08 · detalle en el archivo de fuentes
 
-### SINALOA · CULIACÁN — LOCALIZAN A UN HOMBRE ATADO DE MANOS Y ASESINADO EN LA CARRETERA A IMALA [AMARILLO]
+### SINALOA · CULIACÁN — LOCALIZAN A UN HOMBRE ASESINADO A BALAZOS EN LA CARRETERA A IMALA [AMARILLO]
 
 ── HECHO
 
 LUGAR: Carretera a Imala, acceso al fracc. Los Ángeles, nororiente de Culiacán (titulares)
 CUÁNDO: Mar 8-dic (ruta) · ~04:40 local (resumen)
-VÍCTIMAS: 1 hombre muerto, atado de manos (titular)
+VÍCTIMAS: 1 hombre muerto (titulares)
 AGRESORES: No identificados · 0 detenidos
-MODUS: Víctima maniatada y ejecutada a balazos, abandonada en la carretera (titulares)
+MODUS: Ejecución a balazos en la vía pública (titulares)
 ARMAS: Arma de fuego (titular: «a balazos»); calibre no publicado
 AUTORIDAD: Ejército lo localizó (resumen)
 
@@ -398,7 +423,7 @@ AUTORIDAD: Ejército lo localizó (resumen)
 
 ARG-168-015 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-08) · Los Noticieristas (2026/12/8) · Parcialmente corroborado · reserva:
-hora por resumen · consulta 06:54 · detalle en el archivo de fuentes
+hora por resumen · ⚠ posible duplicidad · consulta 07:08 · detalle en el archivo de fuentes
 
 ### SINALOA · CULIACÁN — LOCALIZAN A UN HOMBRE ASESINADO A BALAZOS Y CON UN MENSAJE EN LAS GLORIAS [AMARILLO]
 
@@ -406,7 +431,7 @@ hora por resumen · consulta 06:54 · detalle en el archivo de fuentes
 
 LUGAR: Fracc. Las Glorias, nororiente de Culiacán (titular)
 CUÁNDO: Mar 8-dic (ruta) · ~19:30 (resumen)
-VÍCTIMAS: 1 hombre muerto, ~25 años, manos atadas (resumen)
+VÍCTIMAS: 1 hombre muerto (titular); ~25 años (resumen)
 AGRESORES: No identificados · 0 detenidos
 MODUS: Ejecución con mensaje junto al cuerpo (titular)
 ARMAS: Arma de fuego (titular: «a balazos»); calibre no publicado
@@ -415,7 +440,7 @@ ARMAS: Arma de fuego (titular: «a balazos»); calibre no publicado
 
 ARG-168-016 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
 Ríodoce (2026/12/08) · Línea Directa (2026-12-08) · Parcialmente corroborado · reserva: edad por
-resumen · consulta 06:54 · detalle en el archivo de fuentes
+resumen · consulta 07:08 · detalle en el archivo de fuentes
 
 ### BAJA CALIFORNIA · TIJUANA — ATACAN A BALAZOS A UN HOMBRE AFUERA DE SU DOMICILIO EN INFONAVIT PRESIDENTES [AMARILLO]
 
@@ -432,8 +457,44 @@ ARMAS: Arma de fuego; calibre no publicado
 
 ARG-168-017 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha: El
 Imparcial (2026/12/07) · Pendiente de corroboración · reserva: fuente única · ⚠ apertura sin
-hora; cláusula de retiro: si es anterior a las 03:10 del 7, pasa a ARGOS 167 · consulta 06:54 ·
+hora; cláusula de retiro: si es anterior a las 03:10 del 7, pasa a ARGOS 167 · consulta 07:08 ·
 detalle en el archivo de fuentes
+
+### SINALOA · ESCUINAPA — EJECUTAN A UN CHOFER DE AUTOBUSES CUANDO LLEGABA A SU DOMICILIO EN EL CENTRO [AMARILLO]
+
+── HECHO
+
+LUGAR: Calle Antonio Rosales, col. Centro, Escuinapa (resumen)
+CUÁNDO: Lun 7-dic (ruta) · ~09:30 o tarde (resumen, contradicho)
+VÍCTIMAS: 1 chofer de autobuses de pasajeros (titulares); 39 o 36 años (resumen, contradicho)
+AGRESORES: Hombres armados (titular); dos en motocicleta (resumen) · 0 detenidos
+MODUS: Ataque al llegar a su domicilio (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-168-020 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha: Luz
+Noticias (2026-12-07) · Línea Directa (2026-12-07) · Parcialmente corroborado · reserva: hora
+contradicha · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 03:10 del 7, pasa a
+ARGOS 167 · consulta 07:08 · detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — EJECUTAN A BALAZOS A UN HOMBRE EN LA COLONIA INDEPENDENCIA [AMARILLO]
+
+── HECHO
+
+LUGAR: Av. De las Rosas, col. Independencia, Mazatlán (resumen)
+CUÁNDO: Noche del lun 7-dic (ruta y resumen)
+VÍCTIMAS: 1 hombre muerto (titulares); 32 años (resumen)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque a balazos a un peatón (resumen)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-168-021 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha: Los
+Noticieristas (2026/12/7) · Línea Directa (2026-12-07) · Parcialmente corroborado · reserva:
+edad por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 03:10 del 7,
+pasa a ARGOS 167 · consulta 07:08 · detalle en el archivo de fuentes
 
 ### GUERRERO · ARCELIA Y TOTOLAPAN — GN Y EJÉRCITO DETIENEN A SEIS DE LA NUEVA FAMILIA MICHOACANA, ENTRE ELLOS UN JEFE DE PLAZA [VERDE]
 
@@ -452,7 +513,7 @@ AUTORIDAD: GN (Lobos) · Ejército (Murciélagos) · SSPC · FGE Guerrero
 
 ARG-168-018 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 4 nac. · 1 reg. · 0 abiertas · con fecha:
 gob.mx/defensa (8-dic 21:49) · Latinus (2026/12/8) · Confirmado · reserva: seis anunciados,
-cinco nombrados · consulta 06:54 · detalle en el archivo de fuentes
+cinco nombrados · consulta 07:08 · detalle en el archivo de fuentes
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-09 · Hora: 06:29 (CDMX) · Corte: Matutino · ARGOS N.° 168 · USO INSTITUCIONAL
@@ -511,7 +572,6 @@ Occidente 1 arma, 196 cartuchos, 2 cargadores, 1 detenido.
   Ficha | Entidad · Municipio | Cifra publicada | Quién la publica
   ARG-168-ARM-003 | Nuevo León · Monterrey (Villa Mitras) | 4 granadas · 4,422 cartuchos · 73 cargadores · 0 o 4 detenidos (SOLO POR RESUMEN) | Excélsior, Milenio y Telediario, sin fecha en la ruta; Diario de Yucatán 2026/12/08 y MVS 2026/12/8; difieren del agregado federal, que es el que se integra
   ARG-168-ARM-011 | Sinaloa · Mazatlán | 8 armas largas · 16 cargadores · 1,123 cartuchos · 2 detenidos | Meganoticias, sin fecha en la ruta: suma de los renglones -011 y -012 más otros cartuchos; no se suma
-  ARG-168-018 | Guerrero · Arcelia y San Miguel Totolapan | armas de fuego, cargadores y cartuchos (CANTIDAD NO DETERMINADA) | Defensa, comunicado leído, sin cantidades: evento cualitativo
 
 BOLETÍN FEDERAL: agregado de las acciones del 4, 5 y 6-dic, publicado el 7-dic 09:20, dentro de
 la ventana: sus renglones son EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE · agregado de las
@@ -520,6 +580,10 @@ cierre; consulta por día, por agregado y por título sin dominio (SIN RESULTADO
 VENTANA) · Marina: aeronaves de Arroyo Hondo (7-dic 18:08) · Defensa: La Nueva Familia
 Michoacana (8-dic 21:49), sin cantidades · Guardia Nacional: último 3-dic, sin comunicado
 operativo en la ventana.
+Cualitativo, sin cantidad: Arcelia y Totolapan (ARG-168-018; Defensa, comunicado leído): armas
+de fuego, cargadores y cartuchos CANTIDAD NO DETERMINADA · Mazatlán, Infonavit Jabalíes
+(ARG-168-019): 1 artefacto explosivo casero detonado y 1 objeto presunto sin estallar, por
+titulares de medios, sin cifra de autoridad: no se suman.
 Ya contados en ediciones anteriores, no se suman: Concordia, La Escondida (ARG-166-ARM-001) ·
 Tlaltenango, Tocatic (ARG-165-ARM-001) · Acayucan, Marte (ARG-164-ARM-002) · Sin armas: Ciudad
 Acuña 16 kg y Hermosillo 200 l de metanfetamina; 11 áreas de concentración de químicos en
@@ -538,13 +602,13 @@ Culiacán y Santa Ana.
 
   · Pena acumulada: 514 años — cálculo propio; sin penas concurrentes
 
-  · Reparación del daño: $2,000.00 — solo «El Toluco»; 2 más sin monto
+  · Reparación del daño: $2,000.00 — solo «El Toluco»; 3 más ordenadas sin monto
 
   · Fiscalías con resultado: 1 — Guerrero
 
   ARG-ID | Fiscalía | Entidad | Delito | Sentenciados | Pena | Multa | Reparación del daño | Tipo de sentencia | Firmeza | Fuente oficial | Confianza
   ARG-168-SEN-001 | FGE Guerrero | Guerrero (Tepecoacuilco) | Violación equiparada, víctima menor | 1 | 8 años | — | ordenada, sin monto | Condenatoria | No informada | Fuente oficial leída | Medio
-  ARG-168-SEN-002 | FGE Guerrero | Guerrero (Chilpancingo) | Secuestro agravado (hecho del 31-mar-2016) | 3 | 70 años cada uno | sin monto | sin monto | Condenatoria | No informada | Fuente oficial leída | Medio
+  ARG-168-SEN-002 | FGE Guerrero | Guerrero (Chilpancingo) | Secuestro agravado (hecho del 31-mar-2016) | 3 | 70 años cada uno | sin monto | ordenada, sin monto | Condenatoria | No informada | Fuente oficial leída | Medio
   ARG-168-SEN-003 | FGE Guerrero | Guerrero (Chilpancingo) | Secuestro agravado (hecho del 10-mar-2013) | 7 | 35 años cada uno | sin monto | — | Condenatoria | No informada | Fuente oficial leída | Medio
   ARG-168-SEN-004 | FGE Guerrero | Guerrero (Florencio Villarreal, Llano Grande) | Homicidio calificado | 2 | 15 años cada uno | — | ordenada, sin monto | Condenatoria | No informada | Fuente oficial leída | Medio
   ARG-168-SEN-005 | FGE Guerrero | Guerrero (Chilpancingo) | Lesiones (hecho del 4-dic-2021) | 1 | 3 años | sin monto | — | Condenatoria | No informada | Fuente oficial leída | Medio
@@ -570,12 +634,13 @@ solo con monto en «El Toluco»: $47,066.24.
   Fiscalías revisadas en sentencias | 21 de 32; lectura directa del portal: Guerrero, Oaxaca, Yucatán, CDMX y Coahuila
   Fiscalías con sentencia publicada en la ventana | 1: Guerrero
   SIN ACTUALIZACIÓN CONSTATADA en ventana | 4: Oaxaca · Yucatán · CDMX · Coahuila
-  SIN RESULTADO INDEXADO EN VENTANA | 16: Chih, Dgo · Zac, Tamps, SLP · Jal, Ags, Gto, Mich, Nay, Col · Edomex · Ver, Tab · Chis, QRoo
+  SIN RESULTADO INDEXADO EN VENTANA | 16: Chih, Dgo · Zac, Tamps, SLP · Jal, Ags, Gto, Mich, Nay, Col · Edomex · Ver, Tab · Chis, QRoo — Col y Tamps: portal no disponible, revisadas solo por buscador
   NO REVISADA — sentencias | 10: BC, BCS, Sin, Son (sin páginas indexadas; quinta edición) · NL · Pue, Tlax, Hgo, Qro · Camp
-  Páginas no disponibles · errores de acceso | Respuesta 200 por curl: gob.mx (SSPC, Semar, Defensa, GN), fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx, fgjcdmx.gob.mx, sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx, ssp.michoacan.gob.mx · denegado por el proxy (403): fgenay.gob.mx, fiscaliasinaloa.mx, veracruz.gob.mx · fallo TLS: fiscalia.durango.gob.mx, fgr.org.mx, spsc.campeche.gob.mx · conexión fallida: comunicacion.fiscaliamichoacan.gob.mx, fgecolima.mx · sin respuesta: fiscaliamorelos.gob.mx (Morelos, 1 fiscalía), fgjtam.gob.mx: PORTAL NO DISPONIBLE
+  PORTAL NO DISPONIBLE — sentencias | 1: Morelos (fiscaliamorelos.gob.mx sin respuesta)
+  Páginas no disponibles · errores de acceso | Respuesta 200 por curl: gob.mx (SSPC, Semar, Defensa, GN), fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx, fgjcdmx.gob.mx, sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx, ssp.michoacan.gob.mx · denegado por el proxy (403): fgenay.gob.mx, fiscaliasinaloa.mx, veracruz.gob.mx · fallo TLS: fiscalia.durango.gob.mx, fgr.org.mx, spsc.campeche.gob.mx · conexión fallida: comunicacion.fiscaliamichoacan.gob.mx, fgecolima.mx · sin respuesta: fiscaliamorelos.gob.mx, fgjtam.gob.mx: PORTAL NO DISPONIBLE
   Alto impacto y armamento | Alto impacto: barrido por día (lun 7, mar 8, madrugada del 9) de los seis equipos; NL solo con consulta amplia · armamento: lectura directa de los agregados federales, Semar, Defensa, SSP Zacatecas, SSP Michoacán, FGEO, FGE Guerrero, FGJCDMX, FGE Yucatán y FGE Coahuila; 20 de 32 por dominio oficial o búsqueda dirigida · NO REVISADA por dominio (12): BC, BCS, Son, Chih, Sin, Dgo · NL · Edomex, Mor, Qro · Tab, Chis
   Boletín federal | ver página de armamento
-  Techo de confianza del producto | ★★★★☆: documento oficial leído en 2 fichas (18 en total), 13 renglones de armamento y 7 sentencias; ningún rojo con comunicado de fiscalía
+  Techo de confianza del producto | ★★★★☆: documento oficial leído en 2 fichas (21 en total), 13 renglones de armamento y 7 sentencias; ningún rojo con comunicado de fiscalía
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-09 · Hora: 06:29 (CDMX) · Corte: Matutino · ARGOS N.° 168 · USO INSTITUCIONAL
@@ -586,34 +651,32 @@ solo con monto en «El Toluco»: $47,066.24.
 
 ── VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL
 
-1. Alto impacto en cuatro regiones distintas: Norte de Guerrero, sur de Sinaloa, oriente del
-Estado de México y Ensenada; ningún rojo en el Noreste, Occidente ni Golfo.
-2. Homicidio múltiple en Guerrero, el hecho de mayor gravedad de la ventana, en una zona rural
-sin presencia institucional publicada.
-3. Sinaloa concentra la violencia operativa en Culiacán y Mazatlán, sin confrontación publicada
-con autoridades.
+1. Alto impacto en cuatro entidades: norte de Guerrero, sur de Sinaloa, oriente del Estado de
+México y Ensenada; ningún rojo en Noreste, Occidente ni Golfo.
+2. Mayor gravedad: el homicidio múltiple de Copalillo.
+3. Sinaloa concentra la violencia operativa y suma un ataque con explosivo casero en Mazatlán,
+sin confrontación publicada con autoridades.
 4. Ningún rojo cuenta con comunicado de fiscalía; la respuesta institucional verificada es
-federal y judicial: captura de un mando de plaza y siete condenas en Guerrero.
+federal y judicial: captura de un mando de plaza y condenas en Guerrero.
 5. TOTALES NO COMPARABLES: VENTANA DE 51 H 19 MIN, TRES FECHAS DE CALENDARIO, FRENTE A 17 H 38
 MIN DE 167. CÁLCULO PROPIO.
 
 ── CONCLUSIONES DE INTELIGENCIA CRIMINAL
 
-1. EJECUCIÓN MASIVA CON FUSILES DE ASALTO EN EL NORTE DE GUERRERO: víctimas maniatadas en dos
-puntos del mismo camino, con casquillos de 5.56 y 7.62×39 (SOLO POR RESUMEN) (ARG-168-001).
-Línea: solicitar el cotejo en IBIS y vigilar desplazamiento en Oztutla y comunidades vecinas.
-2. EN CULIACÁN, CUERPOS MANIATADOS O CON MENSAJE EN TRES PUNTOS EN DOS DÍAS (ARG-168-011, -015,
--016). Línea: solicitar a la FGE Sinaloa el texto y la firma de los mensajes para atribuir la
-autoría.
-3. ATAQUE A UN SERVIDOR DE SALUD DENTRO DE UNA OFICINA PÚBLICA EN ESCUINAPA, en horario escolar
-y frente a una primaria (ARG-168-002). Línea: vigilar amenazas contra personal de salud y de
-campo en el sur de Sinaloa.
-4. GOLPE A LA ESTRUCTURA DE LA NUEVA FAMILIA MICHOACANA EN TOTOLAPAN, CON RESISTENCIA ARMADA
-(ARG-168-005 y -018). Línea: vigilar represalias y relevo de la plaza en Arcelia y Totolapan y
-solicitar la situación jurídica de los detenidos.
-5. CONDENAS POR SECUESTROS DE 2013 Y 2016 EN CHILPANCINGO, DIEZ Y TRECE AÑOS DESPUÉS DEL HECHO
-(ARG-168-SEN-002 y -003). Línea: solicitar a la FGE Guerrero si los sentenciados pertenecen a
-una misma célula y cruzarlos con secuestros abiertos.
+1. EJECUCIÓN EN GRUPO CON FUSILES DE ASALTO EN ZONA RURAL DEL NORTE DE GUERRERO (ARG-168-001).
+Línea: solicitar el cotejo balístico en IBIS y vigilar desplazamiento en las comunidades
+vecinas.
+2. ARTEFACTOS EXPLOSIVOS CASEROS CONTRA VIVIENDAS EN MAZATLÁN, PATRÓN REPETIDO EN EL MISMO
+FRACCIONAMIENTO (ARG-168-019). Línea: solicitar el peritaje de composición y vigilar el
+Infonavit Jabalíes.
+3. EL SUR DE SINALOA ATACA A TRABAJADORES DE SERVICIOS EN SU LUGAR DE TRABAJO O AL LLEGAR A CASA
+(ARG-168-002, -020). Línea: vigilar amenazas contra personal de salud y de transporte en
+Escuinapa.
+4. LOS MENSAJES JUNTO A LOS CUERPOS EN CULIACÁN PODRÍAN PERMITIR ATRIBUIR AUTORÍA; CONTENIDO NO
+PUBLICADO, REQUIERE VALIDACIÓN (ARG-168-016). Línea: solicitar el texto y cruzarlo con mensajes
+de semanas previas.
+5. RESISTENCIA ARMADA A UNA CAPTURA FEDERAL EN TIERRA CALIENTE: RIESGO DE RELEVO VIOLENTO
+(ARG-168-005, -018). Línea: vigilar represalias en Arcelia y Totolapan las próximas 72 horas.
 
 ## INDICADORES OFICIALES
 

@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 167 (corte 2026-12-07; ventana 6-dic 09:32 → 7-dic 03:10, 17 h 38 min).
+**Última actualización**: ARGOS 168 (corte 2026-12-09; ventana 7-dic 03:10 → 9-dic 06:29, 51 h 19 min).
 
 ---
 
@@ -58,6 +58,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 **ARGOS 162 publicado el 1-dic** (ventana 30-nov 14:20 → 1-dic 08:11, 17 h 51 min; «Procede» a las 08:11; rama `claude/argos-162-startup-uajgir`, encima de `claude/argos-161-startup-ym72cv`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-163.md`** (y `_ordenes-ARGOS-163.txt`).
 
 ⚠️ **9-dic: la orden de 168 del 7-dic no se ejecutó** (no hay edición del 8). **Orden rehecha el 9-dic**: ventana larga **7-dic 03:10 → miércoles 9-dic**, archivo `argos-2026-12-09.html`, `WINDOW_DAYS = 3`, recall nacional por día.
+
+**ARGOS 168 publicado el 9-dic** (ventana larga 7-dic 03:10 → 9-dic 06:29, 51 h 19 min; «Procede» a las 06:36; rama `claude/argos-168-nacional-jbpalc`, encima de `claude/argos-167-nacional-bdh2if`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-169.md`** (y `_ordenes-ARGOS-169.txt`).
 
 **ARGOS 167 publicado el 7-dic** (ventana 6-dic 09:32 → 7-dic 03:10, 17 h 38 min; «Procede» a las 03:12; rama `claude/argos-167-nacional-bdh2if`, encima de `claude/argos-166-nacional-f1ru1h`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-168.md`** (y `_ordenes-ARGOS-168.txt`).
 
@@ -3538,3 +3540,37 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
 5. **Los medios no se leen ni con curl ni con WebFetch** (ENOTFOUND): toda cifra de medios queda en titular o resumen.
 6. **Conclusiones en patrón + línea**: repetir datos de la ficha en la Conclusión cuenta como tercera aparición.
 7. **Presupuesto**: control 2 · coordinador 12 de 18 · ola 150 · procedencia R1 24 + R2 6 = 194 de 200.
+
+## Cerrados recientemente (ARGOS 168)
+
+- **Agregados federales del 4-6 y del 7-dic**: leídos íntegros. El del 4-6 entra como `EVENTO ANTERIOR` (ARM-001 a -007); el del 7 es del corte (ARM-008 a -013). Duplicados no sumados: La Escondida, Tocatic y Acayucan.
+- **Reserva de ARG-167-001, víctimas**: 3 por titular (UnoTV, NTR, El Circo); la cifra de 5 queda solo en El Porvenir, por resumen.
+- **Gómez Palacio**: nada en la ventana (el último de la FGED es del 20-ago). Sale de candidatas.
+- **Tuxpan (164)**: el cuerpo del trébol de Boca del Monte es otro hallazgo, de la noche del 3 (Noticias Veracruz 2026/12/04). Cerrado.
+- **Huauchinango y Tehuacán**: día 6 → ventana de 167, vistos sin ficha. Cerrados.
+- **Zinapécuaro, «niño muerto»**: es el hecho del 26-nov cerca de Ucareo; no es el de ARG-168-006.
+
+## Abiertos que ARGOS 169 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 168 (9)** | **-001 Copalillo**: cláusula parcial. Si el primer hallazgo resulta anterior a las 03:10 del 7, sus 4 muertos salen del total (son de 167). **-002 Escuinapa (RETD)** y **-008 Jáltipan (RETD, DSR)**: día solo por resumen. **-007 Dolores Hidalgo**, **-009 Cuautla**, **-011 Perisur**, **-017 Tijuana**, **-020 Escuinapa (chofer)** y **-021 Mazatlán (Independencia)**: publicados el día de apertura, sin hora. **-003 Axapusco**: DSR, sin retiro (las dos versiones caen en la ventana). |
+| **Reservas de 168** | **-001**: casquillos, 227 por titular de IRZA o 196/198 + ~30 por resumen. Sin comunicado de la FGE Guerrero. **-005/-018 Totolapan**: el comunicado anuncia 6 detenidos y nombra 5; armas sin cantidad. **-009 Cuautla**: el día que da el titular contradice la fecha de la página. **-015 Imala**: Los Noticieristas «Atado de manos… Los Ángeles» (`POSIBLE DUPLICIDAD`). **-016 Las Glorias**: texto del mensaje. **-019 Jabalíes**: peritaje; ¿el segundo objeto era un artefacto? **-020 Escuinapa (chofer)**: edad 39 o 36. **-012 Mazatlán**: colonia solo por resumen. |
+| **Cláusulas de 167 que siguen** | **-001 Tuxtuac**: tercera edición en que el día solo consta por resumen. **Si 169 no lo fija con titular o comunicado, retirar por fe de erratas con `DÍA SOLO POR RESUMEN EN TRES EDICIONES`.** **-002 Reynosa**: Debate 20261207 fija solo la publicación. -003 a -007: horas. RETP -008 y -009. |
+| **Cláusulas de 166, 165 y 164** | Sin cambio: La Escondida (hora), -003, -005, -006, -009, -014; RETP -017. |
+| **Discrepancias anteriores a 167** | **ARG-165-ARM-001 Tocatic**: según el federal, 4 largas (no 5) y 1,104 cartuchos (no «n/d»). Decidir la fe de erratas a 165. **ARG-166-ARM-001 La Escondida**: el agregado da «más de 2,361 cartuchos» y 121 cargadores; cotejar con lo integrado. |
+| **Sentencias candidatas** | **Navolato (FGR)**: primera ruta del 6, comunicado no leído (TLS). **Nuevo: Colima, Francisco «N»**: «07 DIC» solo por resumen; portal sin respuesta. Tabasco, Zac. (FGR) · D'Bar (sin boletín de la FGET) · Kanasín (sin pena) · BC 14993 · Morelos 11716/11712 (solo con el cuerpo leído). |
+| **Vistos de 168** | Ensenada: «otro cuerpo» en el arroyo El Gallo (El Vigía 2026/12/9; posible duplicidad con -004) · Mazatlán, col. Colosio Sí: 2 heridos (sin fecha) · Villa Mitras (tabla de medios) · Línea Directa 2026-12-08, «dos conductores… México 15» (¿= ARM-012?) · río Tehuantepec · Cancún, Región 96 · Mesillas · Quilá y El Salado. |
+| **Seguimientos** | Totolapan/Arcelia: vinculación y situación jurídica de los 6 detenidos, y represalias · Infonavit Jabalíes (tercer ataque con explosivo desde septiembre) · Concordia · Ometepec · «El General» y Valle de Bravo · Enjambre · Nayarit · Chenalhó. |
+| **Boletín federal del 8-dic** | **No publicado** al cierre (listado leído a las 07:05 del 9). Es del corte de 168 → en 169, sus renglones anteriores a las 06:29 del 9 entran como `EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE`. Triple consulta. |
+| **Cobertura con prioridad sobre el ciclo en 169** | **Sentencias `NO REVISADA` (10)**: BC, BCS, Sin, Son (quinta edición sin páginas indexadas), NL, Pue, Tlax, Hgo, Qro, Camp. Morelos: `PORTAL NO DISPONIBLE`. **Armamento `NO REVISADA` (12)**: BC, BCS, Son, Chih, Sin, Dgo, NL, Edomex, Mor, Qro, Tab, Chis. **Portales**: fgenay, fiscaliasinaloa y veracruz.gob.mx (403); fiscalia.durango, fgr.org.mx y spsc.campeche (TLS); comunicacion.fiscaliamichoacan y fgecolima (conexión); fiscaliamorelos y fgjtam (sin respuesta). |
+
+## Deuda de método (ARGOS 168)
+
+1. **El resumen sostiene cifras que el titular matiza.** En Jabalíes, «2 artefactos» venía de un titular que decía «aparentemente sin estallar». Un objeto presunto no cuenta como artefacto.
+2. **Dos titulares del mismo medio y del mismo sector** (Los Noticieristas, Los Ángeles, Culiacán) no se reparten entre fichas por intuición. Si no hay hora fijada, se marca `POSIBLE DUPLICIDAD`.
+3. **La «fuente única» se declara después de agotar las rutas fechadas de Sinaloa** (Línea Directa, Luz, Los Noticieristas, Ríodoce). En -021 apareció una segunda ruta en R2.
+4. **Una edad o un dato atribuido a un titular que nadie ha visto** (Azteca Sinaloa, «19 años») se retira, no se arrastra.
+5. **El agregado federal llega al día siguiente** (el del 7, a las 09:24 del 8). Una ventana que cierra de madrugada nunca ve el agregado del día anterior: lo hereda la siguiente edición como `EVENTO ANTERIOR`.
+6. **Presupuesto**: control 2 · coordinador ~14 de 18 · ola 150 · procedencia R1 24 + R2 7 (una sobre el tope).
+
