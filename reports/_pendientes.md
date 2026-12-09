@@ -57,6 +57,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 
 **ARGOS 162 publicado el 1-dic** (ventana 30-nov 14:20 → 1-dic 08:11, 17 h 51 min; «Procede» a las 08:11; rama `claude/argos-162-startup-uajgir`, encima de `claude/argos-161-startup-ym72cv`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-163.md`** (y `_ordenes-ARGOS-163.txt`).
 
+⚠️ **9-dic: la orden de 168 del 7-dic no se ejecutó** (no hay edición del 8). **Orden rehecha el 9-dic**: ventana larga **7-dic 03:10 → miércoles 9-dic**, archivo `argos-2026-12-09.html`, `WINDOW_DAYS = 3`, recall nacional por día.
+
 **ARGOS 167 publicado el 7-dic** (ventana 6-dic 09:32 → 7-dic 03:10, 17 h 38 min; «Procede» a las 03:12; rama `claude/argos-167-nacional-bdh2if`, encima de `claude/argos-166-nacional-f1ru1h`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-168.md`** (y `_ordenes-ARGOS-168.txt`).
 
 **ARGOS 148 publicado el 6-nov** (ventana 5-nov 09:42 → 6-nov 07:30, 21 h 48 min; rama `claude/argos-148`, encima de 147). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-149.md`** (y `_ordenes-ARGOS-149.txt`).

@@ -10,17 +10,17 @@ El mensaje para pegar está en `reports/_ordenes-ARGOS-168.txt`. Para la continu
 - Última edición: `argos-2026-12-07` (ARGOS 167). Debe haber **426 archivos** en `reports/`.
 - ARGOS 167 está en `claude/argos-167-nacional-bdh2if`, encima de `claude/argos-166-nacional-f1ru1h`. Todas las fusiones deben ser *fast-forward*.
 - Comprueba la red portal por portal con `curl` (ver §5 del archivo de fuentes de 167).
-- **Si arrancas el mismo lunes 7-dic, el nombre del archivo choca con el de 167: para y avisa.**
+- ⚠️ **Orden rehecha el 9-dic**: la del 7-dic no se ejecutó (no hay edición del 8). **Si aparece `argos-2026-12-08`, para y avisa.**
 
 ## BLOQUE 1 — IDENTIDAD
 
 | Campo | Valor |
 |---|---|
 | Número | ARGOS 168 |
-| Ventana | Abre el **2026-12-07 a las 03:10 CDMX** y cierra a la hora real de arranque |
+| Ventana | **Larga**: abre el **2026-12-07 a las 03:10 CDMX** y cierra a la hora real de arranque del 9-dic (~51 h o más); recall nacional por día (lun 7 · mar 8 · mié 9) |
 | Serie | 20 h 10 (166) · **17 h 38 (167)** |
 | Ciclo | **B** (Noreste + Golfo), después de la prioridad sobre el ciclo |
-| Archivo | `argos-2026-12-08.html` · `WINDOW_DAYS` = **2** (7 y 8-dic; la plantilla de 167 ya trae **2**) |
+| Archivo | `argos-2026-12-09.html` · `WINDOW_DAYS` = **3** (7, 8 y 9-dic; la plantilla de 167 trae **2**: cámbialo y aserta 3) |
 
 ## BLOQUE 2 — ORDEN DE TRABAJO
 
