@@ -57,8 +57,8 @@ sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx, ssp.michoacan.gob.mx, fiscaliamo
 fgenay.gob.mx, comunicacion.fiscaliamichoacan.gob.mx, fiscalia.durango.gob.mx,
 fiscaliasinaloa.mx, fgjtam.gob.mx, fgr.org.mx, veracruz.gob.mx, spsc.campeche.gob.mx y fgecolima.mx.
 En 168 respondieron gob.mx (sspc y semar), fiscaliaguerrero, portal.fgeo, fge.yucatan,
-fgjcdmx (sin www), sitio.fgecoahuila, ssp.zacatecas y ssp.michoacan; 403 del proxy: fgenay
-, fiscaliasinaloa y veracruz.gob.mx; fallo TLS: fiscalia.durango, fgr.org.mx y
+fgjcdmx (sin www), sitio.fgecoahuila, ssp.zacatecas y ssp.michoacan; 403 del proxy: fgenay,
+fiscaliasinaloa y veracruz.gob.mx; fallo TLS: fiscalia.durango, fgr.org.mx y
 spsc.campeche; conexión fallida: comunicacion.fiscaliamichoacan y fgecolima; sin respuesta:
 fiscaliamorelos y fgjtam. gob.mx/fgr no publica desde 2023. Los medios NO se leen
 (ni curl ni WebFetch: ENOTFOUND): solo buscador. No se rodea ningún bloqueo.
