@@ -130,7 +130,7 @@ Ver `argos-2026-12-10-lecturas.md`. En resumen:
 
 ## 10. Deslindes de duplicidad por ficha
 
-Ver el campo `desl` de cada ficha en `tools/datos-argos-169.py`; en el cartelón solo queda la marca. Grep de cotejo de los equipos sobre las ediciones 05 a 09, el índice y los archivos de fuentes y equipos de 168: sin coincidencias para Piggy, Campo El Diez, Buenos Aires de Culiacán, Pradera Dorada, Jesús Osuna, Villalta, Amantla, El Terrero, Lachigalla, Tlaxiaco ni Mirador. «Santa Teresa» = ARG-154-005, otro hecho. «Francisco Villa» = ARG-162-005, otro municipio. «Cuajinicuilapa» = ARG-138-REC-001, otro hecho.
+Ver el campo `desl` de cada ficha en `tools/datos-argos-169.py`; en el cartelón solo queda la marca. Grep de cotejo de los equipos sobre las ediciones 05 a 09, el índice y los archivos de fuentes y equipos de 168: sin coincidencias para Piggy, Campo El Diez, Buenos Aires de Culiacán, Pradera Dorada, Jesús Osuna, Villalta, Amantla, El Terrero, Lachigalla, Tlaxiaco ni Mirador; «Lachigalla» solo en ARG-152-004 (agente municipal, 15-nov), otro hecho que la ficha -012 cita como línea de la FGEO. «Santa Teresa» = ARG-154-005, otro hecho. «Francisco Villa» = ARG-162-005, otro municipio. «Cuajinicuilapa» = ARG-138-REC-001, otro hecho.
 
 ## 11. Fuentes por ficha
 

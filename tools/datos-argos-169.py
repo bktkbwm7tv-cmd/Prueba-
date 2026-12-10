@@ -109,7 +109,7 @@ E = [
     "SINALOA · MAZATLÁN — DOS ATAQUES A BALAZOS EN COLONIAS DISTINTAS DEJAN UNA MUJER Y UN HOMBRE HERIDOS",
     "Mazatlán · <code>PRADERA DORADA DOS · SAN ANTONIO</code> " + PR + " · miércoles 9-DIC, por ruta (Línea Directa 2026-12-09: «… quedan heridos en ataques a balazos en diferentes colonias de Mazatlán») · tarde " + PR + " · " + AP + " · " + RET + " · <b>2 heridos</b>, uno en cada ataque, por titular (🟡 incidentes armados focalizados) · " + FU + " · " + NOD,
     "<b>2 heridos</b> en dos ataques", ["Línea Directa (2026-12-09)"], R=1, he=2, hk=11, conf="★★☆☆☆",
-    campo="fuente única; colonias solo por resumen", desl="FUENTE ÚNICA con fecha. Los dos ataques van en una ficha porque la única fuente los publica juntos."),
+    campo="fuente única; colonias solo por resumen", desl="FUENTE ÚNICA con fecha. Los dos ataques van en una ficha porque la única fuente los publica juntos. No es ARG-169-011: otro medio, otras colonias (resumen), tarde frente a noche, y aquí una mujer y un hombre."),
  ev(10, "amarillo", "MX-SIN", "Noroeste", "Sinaloa", "Mazatlán (Infonavit Jabalíes, av. Santa Rosa)", "2026-12-10",
     "publicado el jueves 10, por ruta; «noche del miércoles» (solo por resumen)", "PUBL. JUE 10-DIC, POR RUTA", "publicado el jueves 10-dic, por ruta; hora no fijada",
     "SINALOA · MAZATLÁN — BALEAN UNA VIVIENDA DURANTE LA NOCHE EN EL INFONAVIT JABALÍES",
@@ -123,7 +123,7 @@ E = [
     "Mazatlán · <code>COL. JESÚS OSUNA</code> " + PR + " · publicado el jueves 10-DIC, por ruta (Los Noticieristas 2026/12/10: «Balean a mujer de 21 años al norte de Mazatlán») · noche del miércoles 9 " + PR + " · " + FR + " · <b>1 mujer herida</b>, 21 años, por titular (🟡 incidente armado focalizado) · " + FU + " · " + NOD,
     "<b>1 herida</b>, mujer de 21 años", ["Los Noticieristas (2026/12/10)"], R=1, he=1, hk=8, conf="★★☆☆☆",
     campo="fuente única; día solo por resumen",
-    desl="FUENTE ÚNICA con fecha. No es ARG-168-012 (mujer de 21 años asesinada en la madrugada del 8): otra víctima, herida, en otro sector."),
+    desl="FUENTE ÚNICA con fecha. No es ARG-168-012 (mujer de 21 años asesinada en la madrugada del 8): otra víctima, herida, en otro sector. Tampoco ARG-169-009 (Línea Directa, Pradera Dorada Dos y San Antonio, tarde): otro medio, otra colonia y otra franja, ambas solo por resumen."),
  # ======================= VERDES
  ev(12, "verde", "MX-OAX", "Sureste", "Oaxaca", "San Andrés Niño, San Juan Lachigalla (Sierra Sur)", "2026-12-09",
     "«este 9 de diciembre» (comunicado); hora no publicada", "MIÉ 9-DIC, COMUNICADO",
@@ -187,7 +187,7 @@ ARM = [
  A(2, "MX-MIC", "Occidente", "Michoacán", "Apatzingán (El Mirador, campamento)", [0, 10, 0, 0, 1260, 52, 0, 9, 0, 10], "GN, Ejército, Fiscalía y Policía Estatal",
    "agregado y comunicado de la Defensa leídos: se cuenta una vez; 9 AEI y equipo táctico solo en el comunicado; 9 chalecos; sin enfrentamiento publicado", fuentes=[BF8, DEFA], conf="Alto"),
  A(3, "MX-GRO", "Sureste", "Guerrero", "Arcelia y San Miguel Totolapan", [6, 9, 0, 0, 430, 8, 0, 0, 0, 0], "GN, Ejército, SSPC y FGE Guerrero",
-   "agregado leído; es el aseguramiento de ARG-168-018, que ARGOS 168 publicó sin cantidad; sus 6 detenidos y 1 menor ya figuran en 168: 0 en el renglón"),
+   "agregado leído; es el aseguramiento de ARG-168-018, que ARGOS 168 publicó sin cantidad; sus 6 detenidos ya figuran en 168 (0 en el renglón); el agregado añade 1 menor de edad, dato nuevo que no se cuenta"),
  A(4, "MX-CMX", "Centro", "Ciudad de México y Estado de México", "Iztacalco, Venustiano Carranza y Nezahualcóyotl (4 cateos)", [0, 0, 0, 0, 21, 1, 0, 0, 0, 3], "Marina, SSPC y FGR",
    "agregado y comunicado de Marina leídos: se cuenta una vez; sin armas; 42 dosis de metanfetamina", fuentes=[BF8, SEMA]),
  A(5, "MX-OAX", "Sureste", "Oaxaca", "Tlaxiaco", [1, 0, 0, 0, 0, 1, 0, 0, 0, 1], "FGEO",
@@ -424,7 +424,7 @@ ptiles = "\n".join([
  ptile("heridos", "Heridos", HE, "Mazatlán 3 · Culiacán 1 (menor) · Azcapotzalco 1; sin agresores"),
  ptile("cuerpos", "Cuerpos hallados", CU, "Benito Juárez 4 · Zapopan 2; sin causa informada"),
  ptile("armas", "Armas aseguradas", ARMAS, f"cifra de autoridad; {EAPN} de hechos anteriores publicados en la ventana"),
- ptile("detenidos", "Detenidos", NDETF, f"fichas verdes; {DARM_OTROS} más en armamento; cálculo propio"),
+ ptile("detenidos", "Detenidos", NDETF, f"fichas verdes (5 por titulares de medios); {DARM_OTROS} más en armamento; cálculo propio"),
  ptile("sentencia", "Sentencias", NSEN, "ninguna con comunicado leído"),
  ptile("recup", "Recuperaciones", len(R), "ninguna"),
  ptile("entidades", "Entidades", len(ENT), "con hechos propios"),
@@ -559,7 +559,7 @@ sent = f'''  <div class="conteo">
     <tbody>
       <tr><td><b>FGR revisada</b></td><td><b>Sí</b>, por búsqueda dirigida; <code>fgr.org.mx</code> con fallo TLS y <code>gob.mx/fgr</code> sin comunicados recientes: <code>PORTAL NO DISPONIBLE</code></td></tr>
       <tr><td><b>Fiscalías revisadas en sentencias</b></td><td><b>24 de 32</b>; lectura directa del portal: Guerrero, Oaxaca, Yucatán, CDMX y Coahuila</td></tr>
-      <tr><td><b>Fiscalías con sentencia publicada en la ventana</b></td><td><b>0</b> con comunicado leído · 2 citadas sin portal legible: Tamaulipas y Colima</td></tr>
+      <tr><td><b>Fiscalías con sentencia publicada en la ventana</b></td><td><b>0</b> con comunicado leído · 4 casos citados sin comunicado leído: Tamaulipas, Colima, Jalisco (solo por resumen) y FGR en Tabasco, Zac. (Zacatecas, sin dominio revisado)</td></tr>
       <tr><td><code>SIN ACTUALIZACIÓN CONSTATADA</code> en ventana</td><td><b>5</b>: Guerrero · Oaxaca · Yucatán · CDMX · Coahuila</td></tr>
       <tr><td><code>SIN RESULTADO INDEXADO EN VENTANA</code></td><td><b>19</b>: BC, BCS, Son · NL, Tamps · Jal, Col, Nay, Mich, Gto, Ags · Pue, Qro, Tlax, Hgo · Ver, Tab · Chis, QRoo — Col y Tamps: portal no disponible, revisadas solo por buscador</td></tr>
       <tr><td><code>NO REVISADA</code> — sentencias</td><td><b>7</b>: Sin, Chih, Dgo · SLP, Zac · Edomex · Camp</td></tr>
@@ -577,8 +577,8 @@ cierre = f'''  <div class="alerta contexto">
     <p>
       <b>1.</b> <b>Alto impacto en tres entidades</b>: Culiacán, la costa de Guerrero y la zona metropolitana de Guadalajara; ningún rojo en Noreste, Centro ni Golfo.
       <br><b>2.</b> <b>Guerrero es la única entidad con más de un rojo</b>, en dos regiones costeras distintas el mismo día de publicación.
-      <br><b>3.</b> <b>Sinaloa concentra la violencia operativa, sobre todo en Mazatlán</b>, con víctimas heridas y sin muertes en la mayoría de los ataques.
-      <br><b>4.</b> <b>Ningún rojo cuenta con comunicado de fiscalía</b>; la respuesta verificada es una captura estatal con apoyo federal en Oaxaca y aseguramientos federales de días previos.
+      <br><b>3.</b> <b>Mazatlán reúne la mayor parte de la violencia operativa del corte</b>: la mayoría de los ataques dejó heridos, no muertos.
+      <br><b>4.</b> <b>Los cuatro rojos descansan en medios</b>; la respuesta institucional leída en portal es una captura estatal con apoyo federal en Oaxaca y aseguramientos federales de días previos.
       <br><b>5.</b> <code>TOTALES NO COMPARABLES: VENTANA DE 23 H 53 MIN, DOS FECHAS DE CALENDARIO, FRENTE A 51 H 19 MIN DE 168. CÁLCULO PROPIO.</code>
     </p>
   </div>
@@ -587,8 +587,8 @@ cierre = f'''  <div class="alerta contexto">
     <div class="flag">CONCLUSIONES DE INTELIGENCIA CRIMINAL</div>
     <p>
       <b>1. AGRESIÓN ARMADA A UN RECORRIDO MILITAR DENTRO DE ZONA HABITADA DE CULIACÁN, CON UN MENOR ENTRE LOS HERIDOS</b> (ARG-169-001). Línea: <b>solicitar el cotejo de las armas aseguradas y vigilar el sector del campo El Diez</b>.
-      <br><b>2. VÍCTIMAS ATACADAS O QUEMADAS DENTRO DE VEHÍCULOS EN LA COSTA CHICA Y LA COSTA GRANDE DE GUERRERO</b> (ARG-169-002, -003). Línea: <b>solicitar el cotejo balístico entre ambos hechos y vigilar la carretera costera</b>.
-      <br><b>3. DEPÓSITO DE CUERPOS EMBOLSADOS EN EL BORDE URBANO DE ZAPOPAN, JUNTO AL BOSQUE LA PRIMAVERA, COLONIA CON FOSAS PREVIAS</b> (ARG-169-004). Línea: <b>solicitar a la Comisión de Búsqueda de Jalisco la prospección del punto</b>.
+      <br><b>2. VÍCTIMAS ATACADAS O QUEMADAS DENTRO DE VEHÍCULOS EN LA COSTA CHICA Y LA COSTA GRANDE DE GUERRERO</b> (ARG-169-002, -003); sin vínculo publicado entre ambos, requiere validación. Línea: <b>solicitar la identificación de las víctimas y vigilar los tramos de la carretera costera</b>.
+      <br><b>3. DEPÓSITO DE CUERPOS EMBOLSADOS EN EL BORDE URBANO DE ZAPOPAN, JUNTO AL BOSQUE LA PRIMAVERA, COLONIA CON FOSAS HALLADAS EN 2023 (INFORMADOR 20231130)</b> (ARG-169-004). Línea: <b>solicitar a la Comisión de Búsqueda de Jalisco la prospección del punto</b>.
       <br><b>4. CÉLULA LOCAL DE COBRO DE PISO EN LA SIERRA SUR DE OAXACA QUE MARCABA VIVIENDAS DE SUS VÍCTIMAS</b> (ARG-169-012). Línea: <b>solicitar la vinculación a proceso y el registro de víctimas de extorsión de la zona</b>.
       <br><b>5. ARTEFACTOS EXPLOSIVOS IMPROVISADOS ALMACENADOS EN UN CAMPAMENTO CRIMINAL DE TIERRA CALIENTE DE MICHOACÁN</b> (ARG-169-ARM-002). Línea: <b>vigilar el uso de AEI contra patrullajes en Apatzingán</b>.
     </p>
