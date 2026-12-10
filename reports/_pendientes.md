@@ -59,6 +59,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 
 ⚠️ **9-dic: la orden de 168 del 7-dic no se ejecutó** (no hay edición del 8). **Orden rehecha el 9-dic**: ventana larga **7-dic 03:10 → miércoles 9-dic**, archivo `argos-2026-12-09.html`, `WINDOW_DAYS = 3`, recall nacional por día.
 
+**ARGOS 169 publicado el 10-dic** (ventana 9-dic 06:29 → 10-dic 06:22, 23 h 53 min; «Procede» a las 06:55; rama `claude/sleepy-shannon-mtah3d`, encima de `claude/argos-168-nacional-jbpalc`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-170.md`** (y `_ordenes-ARGOS-170.txt`).
+
 **ARGOS 168 publicado el 9-dic** (ventana larga 7-dic 03:10 → 9-dic 06:29, 51 h 19 min; «Procede» a las 06:36; rama `claude/argos-168-nacional-jbpalc`, encima de `claude/argos-167-nacional-bdh2if`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-169.md`** (y `_ordenes-ARGOS-169.txt`).
 
 **ARGOS 167 publicado el 7-dic** (ventana 6-dic 09:32 → 7-dic 03:10, 17 h 38 min; «Procede» a las 03:12; rama `claude/argos-167-nacional-bdh2if`, encima de `claude/argos-166-nacional-f1ru1h`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-168.md`** (y `_ordenes-ARGOS-168.txt`).
@@ -3574,3 +3576,40 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
 5. **El agregado federal llega al día siguiente** (el del 7, a las 09:24 del 8). Una ventana que cierra de madrugada nunca ve el agregado del día anterior: lo hereda la siguiente edición como `EVENTO ANTERIOR`.
 6. **Presupuesto**: control 2 · coordinador ~14 de 18 · ola 150 · procedencia R1 24 + R2 7 (una sobre el tope).
 
+
+## Cerrados recientemente (ARGOS 169)
+
+- **ARG-167-001 Tuxtuac**: retirado por fe de erratas (`DÍA SOLO POR RESUMEN EN TRES EDICIONES`). Los totales de 167 quedan en 8 hechos, 1 rojo, 0 cuerpos y 4 entidades.
+- **ARG-165-ARM-001 Tocatic**: la SSP Zacatecas, leída en su portal, sostiene la cifra integrada. Sin fe de erratas; la discrepancia con el federal (4 largas, 1,104) queda en el archivo de fuentes.
+- **ARG-168-008 Jáltipan**: «la noche del lunes» por titular → cláusula cerrada.
+- **ARG-168-002 Escuinapa**: el día queda fijado por tres rutas del 7; sigue sin hora.
+- **ARG-168-007 Dolores Hidalgo**: Correo 2026/dec/07 fija el día; deja de ser fuente única.
+- **ARG-168-010 Ecatepec**: deja de ser fuente única.
+- **ARG-168-016**: edad de la víctima, 21 años por titular → fe de erratas.
+- **Navolato (FGR)**: la pena se retira de la tabla (tres ediciones solo por resumen).
+- **Agregado federal del 8-dic**: leído; sus renglones entran como EAP (ARM-002 a -004). Las cantidades de ARG-168-018 quedan integradas como ARM-003.
+- **«Dos conductores… México 15»** = ARG-168-ARM-012. **Ensenada, «otro cuerpo»**: no hallado. **Río Tehuantepec**: ventana de 167. **Colosio Sí**: ventana de 168, visto. **Chenalhó**: 1-dic, fuera.
+- **Gómez Palacio**: sigue fuera de candidatas.
+
+## Abiertos que ARGOS 170 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 169 (11)** | Publicados el día de apertura sin hora: **-001 Piggy Back** · **-002 Cuajinicuilapa** (hora ~06:00 solo por resumen: si un titular o comunicado la fija antes de las 06:29 del 9, retirar por fe de erratas y abrir -REC- en 168) · **-003 Benito Juárez** (día del hallazgo) · **-004 Zapopan** («esta mañana», ~8 h de evolución) · **-005 y -012 Los Santos** · **-006 Acayucan** · **-007 Azcapotzalco** · **-008 Francisco Villa** · **-009 Pradera Dorada** · **-013 Santa Teresa**. **FRONTERA**: -010 y -011 (Mazatlán, ruta del 10). |
+| **Reservas de 169** | **-001**: 4 o 5 heridos; menor, niña o niño; 2 detenidos por un solo titular; armas sin cantidad. ¿Ficha verde si se confirma la detención? · **-003**: localidad (San Jerónimo / Llano Real / Paso Real) · **-004**: identidad, causa; prospección del punto · **-007**: 1 o «al menos 2» heridos · **-008**: colonia contradicha · **-012**: cargadores y cartuchos sin cantidad; vinculación; vínculo con ARG-152-004 · **-013**: «cinco pistolas» (El Universal, ruta sin fecha) o sin cantidad. |
+| **Cláusulas de 168 que siguen** | **-001 Copalillo** (parcial; cinco horas distintas por resumen para el primer hallazgo; casquillos 227 / 196-198 + ~30) · -002 (hora) · -007 · -009 · -011 · **-017 Tijuana (no consultada en 169)** · -020 (edad 39/36) · -021. Reservas: -015 `POSIBLE DUPLICIDAD` · -016 texto del mensaje · -019 peritaje · -012 colonia. |
+| **Cláusulas de 167, 166, 165 y 164** | 167: -002 Reynosa (día solo por resumen), -003 a -007 horas, RETP -008 y -009. 166, 165, 164: sin cambio. |
+| **Discrepancia** | **ARG-166-ARM-001 La Escondida**: «más de 2,361 cartuchos» y 121 cargadores en el agregado; **no consultada en 169**. |
+| **Sentencias candidatas** | **Tamaulipas FGJE-508-2026** (3 × 18 años, extorsión; titular de La Verdad) · **Colima 4983** (nota del 7-dic; riesgo de homónimo) · **Tabasco, Zac.** · **Jalisco**, robo de vehículo en Zapopan (sin URL) · D'Bar · Kanasín · BC 14993 · Morelos 11716/11712 · Navolato (sin pena citable). Solo con el cuerpo leído. |
+| **Vistos de 169** | Soteapan (dirigente de Antorcha Campesina; ventana de 168 por resumen) · Neza, Ampliación Las Águilas (4 lesionados, 2 niños) · Puebla, Bosques de San Sebastián (2 muertos) · Acapulco, taller (3 muertos, solo titular) · El Universal «…dañan otra con un explosivo artesanal» (¿= -168-019?) · Tijuana «El Chocorrol» (¿captura el 19-oct?) · Tarímbaro, El Trébol · Culiacán, mujer detenida por extorsión · Culiacán, col. Buenos Aires (ventana de 168) · Mesillas, Quilá, Rosario. |
+| **Seguimientos** | Totolapan/Arcelia (vinculación; fuga de líderes; menor detenido) · Los Santos (vinculación) · Brisas de la Primavera · Infonavit Jabalíes · Concordia · Ometepec · «El General» y Valle de Bravo · Enjambre (138 servidores detenidos según SSPC). |
+| **Boletín federal del 9-dic** | **No publicado** al cierre (listado leído a las 07:08 del 10). En 170 sus renglones son EAP; cotejar con lo que 169 ya publicó del 9 (Los Santos, Santa Teresa). Triple consulta. |
+| **Cobertura con prioridad sobre el ciclo en 170** | **Sentencias `NO REVISADA` (7)**: Sin, Chih, Dgo, SLP, Zac, Edomex, Camp. Morelos `PORTAL NO DISPONIBLE`. **Armamento `NO REVISADA` (9)**: BC, BCS, Son, Sin, Dgo, Pue, Tlax, Hgo, Mor. Alto impacto con consulta solo amplia: BCS, Son, Chih, Dgo. |
+
+## Deuda de método (ARGOS 169)
+
+1. **Los rojos llegan por «Ajenos»**: Cuajinicuilapa (Occidente) y Zapopan (Golfo) no los trajo su equipo regional. El coordinador debe leer los ajenos de los seis informes y verificar cada rojo antes de cerrar la ola.
+2. **Cifra de otro hecho en el mismo lugar**: «1 arma larga, 1 motocicleta, 1 detenido» del Piggy Back venía de un titular de julio sobre El Diez. Es el patrón Huajicori. Ninguna cifra de resumen entra sin un fragmento del mismo día.
+3. **Localidad atribuida al titular equivocado** (-003): se escribe qué fuente da cada versión.
+4. **Marcas demasiado conservadoras**: el día de -007 estaba en una ruta (Heraldo) que la ola no trajo. Antes de poner DSR hay que buscar la ruta.
+5. **Presupuesto**: control 2 · coordinador 6 de 18 · ola 150 · procedencia R1 20 de 24 · R2 ≤ 6.

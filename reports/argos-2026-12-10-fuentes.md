@@ -31,7 +31,9 @@
 
 ### A ARGOS 168
 
-- **Una corrección**: ARG-168-016, edad de la víctima **21 años** por titular (Línea Directa 2026-12-09 1750071, «Saúl Armando, de 21 años, es el hombre asesinado a balazos en Las Glorias»; nombre no copiado al cartelón), frente a «~25 años (resumen)» publicado. Va en el cartelón como fe de erratas.
+- **Dos correcciones** (más el retiro de ARG-167-001, que suma tres fe de erratas en el cartelón):
+  - ARG-168-016, edad de la víctima **21 años** por titular (Línea Directa 2026-12-09 1750071, «Saúl Armando, de 21 años, es el hombre asesinado a balazos en Las Glorias»; nombre no copiado al cartelón), frente a «~25 años (resumen)» publicado. Va en el cartelón como fe de erratas.
+  - Navolato (FGR): se retira la pena «9 años 9 meses 10 días», publicada solo por resumen en las tablas de sentencias no integradas de ARGOS 167 y 168. No tuvo efecto en totales.
 - Estado de las cláusulas de 168:
   - **-002 Escuinapa (Salud)**: el día queda fijado por tres rutas del 7 (Línea Directa 1749190, Luz Noticias 318280, Los Noticieristas 165554). Pasa de RETD a «hora no fijada»: mañana del 7 por resumen. La cláusula sigue en la forma de apertura.
   - **-008 Jáltipan**: «la noche del lunes» por titular (Headtopics). Es la noche del 7, posterior a las 03:10: **cláusula cerrada**. Edad 20 (Diario del Istmo) o 18 (El Piñero, La Nigua, e-Veracruz, Municipio Sur).
@@ -103,12 +105,13 @@ Ver `argos-2026-12-10-lecturas.md`. En resumen:
 
 ## 7. Decisiones de clasificación
 
-- **-001 Piggy Back 🔴**: la SSPE, citada por titular («Agresión a militares desató enfrentamiento»), dice que el Ejército estaba en recorrido preventivo y fue agredido. Por la regla de quién inicia es ataque contra autoridades. Además hay un civil herido, un menor. Heridos totales 4 (Línea Directa) o 5 (Luz Noticias, Cafenegro), sin arbitrar; en el conteo solo entra el menor (he=1), que dos titulares sostienen. La detención en flagrancia (1 o 2) no abre ficha verde mientras no se fije la cifra: es una excepción declarada a «un delito y su detención son dos eventos», sin efecto sobre el rojo.
+- **-001 Piggy Back 🔴**: titular de Los Noticieristas que cita a la SSPE: «Agresión a militares desató enfrentamiento». «Recorrido preventivo» solo consta por resumen. Por la regla de quién inicia es ataque contra autoridades. Heridos: 4 (Línea Directa) o 5 (Luz Noticias, Cafenegro) por titular, menos 2 agresores → al menos 2 civiles, uno de ellos un menor de 6 años (HE 2, cálculo propio). 2 detenidos por titular de Línea Directa, trazados en «Reportado por medios». No se abre ficha verde: no hay comunicado que fije a los detenidos (excepción declarada, sin efecto sobre el rojo). Corregido tras procedencia-cifras R1 (§7 bis).
 - **-002 Cuajinicuilapa 🔴**: homicidio múltiple. La víctima era exdirector, no autoridad en funciones; el color no depende de eso. **Hora ~06:00 solo por resumen**: si se confirma, es de la ventana de 168 y se retira. No es -REC- porque ningún titular ni comunicado fija la hora.
 - **-003 Benito Juárez 🔴**: 4 cuerpos calcinados en un vehículo baleado; el titular del Heraldo («exmando… y otros cinco hombres») une -002 y -003 (1 + 4). Localidad contradicha.
 - **-004 Zapopan 🔴**: dos cuerpos con huellas de violencia, embolsados → hallazgo múltiple con signos de violencia. «Esta mañana» y ~8 h de evolución solo por resumen: posible madrugada del 9; cláusula de apertura.
 - **-005 / -012 Los Santos**: la autoridad inicia (cateos) y un implicado dispara → 🟡, más 🟢 por la detención. Son dos fichas. Sin agentes lesionados, solo por resumen. El vínculo con ARG-152-004 lo afirma la FGEO como línea de investigación, no ARGOS.
 - **-009**: dos ataques en una ficha, porque la única fuente con fecha los publica juntos y no hay datos que los separen.
+- **-009 / -011**: deslinde mutuo. Otra fecha de publicación (9 contra 10 en la ruta), otra colonia (Pradera Dorada y San Antonio contra Jesús Osuna) y otras víctimas. La mujer herida de -011 (21 años) no es la de -009.
 - **-010 / -011**: misma fuente (Los Noticieristas 165893/165894), misma ruta del 10, sectores distintos (Jabalíes, Jesús Osuna) y hechos distintos (vivienda sin lesionados / mujer herida). La lección (b) de 168 pide mismo medio y mismo sector: no se cumple; se registran como fichas separadas. Ruta del día de cierre sin hora → `FRONTERA DE VENTANA`. Por resumen ocurrieron la noche del 9, dentro de la ventana en cualquier caso.
 - **-013 Santa Teresa 🟢**: 5 detenidos por titular de medio; armas sin cantidad → «Reportado por medios». Los detenidos entran en el conteo de detenidos de fichas verdes (cálculo propio, declarado), no en armamento.
 - **Rojos vistos sin ficha**: Soteapan (dirigente de Antorcha Campesina; «noche del martes» por resumen → ventana de 168, sin hora por titular: no -REC-); Nezahualcóyotl (4 lesionados) y Puebla (2 muertos), sin fecha en la ruta; Acapulco, taller con 3 muertos (solo un titular dentro de un resumen); El Universal «…dañan otra con un explosivo artesanal» (sin fecha; posible -168-019).
@@ -164,7 +167,7 @@ Ver el campo `desl` de cada ficha en `tools/datos-argos-169.py`; en el cartelón
 - **-006**: Diario del Istmo 20261209-0064 · Golpe Político 2026/12/09.
 - **-007**: Infobae 2026/12/10 · Excélsior · TV Azteca · Diario de México.
 - **-008**: Línea Directa 2026-12-09 1750231 · Quadratín Sinaloa · El Universal.
-- **-009**: Línea Directa 2026-12-09 1750266.
+- **-009**: Línea Directa 2026-12-09 1750266 · Noroeste (sin fecha en la ruta).
 - **-010**: Los Noticieristas 2026/12/10 165894.
 - **-011**: Los Noticieristas 2026/12/10 165893.
 - **-013**: Luz Noticias 2026-12-09 318705 · Los Noticieristas 2026/12/9 165883 · Noroeste JP27933497 · Meganoticias 796777.
