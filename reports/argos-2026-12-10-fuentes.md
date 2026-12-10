@@ -15,11 +15,11 @@
 
 - **Hechos**: 13 (🔴 4 · 🟡 7 · 🟢 2); 6 entidades (Sin, Gro, Jal, Oax, Ver, CDMX).
 - **Densidad**: 0,54 hechos/h y 0,17 rojos/h (cálculo propio).
-- **Víctimas**: muertos por agresión 4, heridos 5 (sin agresores), cuerpos hallados 6.
+- **Víctimas**: muertos por agresión 4, heridos 6 (sin agresores), cuerpos hallados 6.
 - **Armamento integrado**: 5 renglones; 34 armas (12 cortas, 22 largas), 1,711 cartuchos, 62 cargadores, 9 AEI y 20 detenidos. 26 de esas armas son EAP.
-- **Fe de erratas en el cartelón**: retiro de ARG-167-001 y edad de ARG-168-016.
+- **Fe de erratas en el cartelón**: retiro de ARG-167-001, edad en ARG-168-016 y pena de Navolato retirada de la tabla de sentencias no integradas.
 - **Sentencias**: 0 integradas. 4 casos en «no se integran» más 5 heredados.
-- **Marcas**: 10 de apertura (todas con cláusula de retiro), 1 con día solo por resumen y cláusula (-007), 2 de frontera de ventana (-010, -011); ninguna recuperación.
+- **Marcas**: 11 de apertura, todas con cláusula de retiro; 2 de frontera de ventana (-010 y -011); ninguna recuperación.
 
 ## 3. Fe de erratas
 
@@ -113,6 +113,28 @@ Ver `argos-2026-12-10-lecturas.md`. En resumen:
 - **-013 Santa Teresa 🟢**: 5 detenidos por titular de medio; armas sin cantidad → «Reportado por medios». Los detenidos entran en el conteo de detenidos de fichas verdes (cálculo propio, declarado), no en armamento.
 - **Rojos vistos sin ficha**: Soteapan (dirigente de Antorcha Campesina; «noche del martes» por resumen → ventana de 168, sin hora por titular: no -REC-); Nezahualcóyotl (4 lesionados) y Puebla (2 muertos), sin fecha en la ruta; Acapulco, taller con 3 muertos (solo un titular dentro de un resumen); El Universal «…dañan otra con un explosivo artesanal» (sin fecha; posible -168-019).
 - **Tijuana, «El Chocorrol»**: la orden de aprehensión cumplida y el cuerpo enterrado son citados por medios con rutas del 9 y del 10, pero varias fuentes dan la captura el 19-oct (resumen) → visto.
+
+## 7 bis. Correcciones de los controles R1
+
+- **procedencia-cifras R1** (20 de 24 búsquedas):
+  - -001: se retiran «1 arma larga y 1 motocicleta» y «1 detenido». Son de otro hecho: Los Noticieristas, julio de 2026, El Diez, Marina; es el patrón Huajicori. Queda «2 detenidos» (titular de Línea Directa) y armas y vehículo sin cantidad. «Recorrido preventivo» sale del encabezado y queda como dato de resumen. Heridos civiles: al menos 2, cálculo propio (4 o 5 heridos por titular, menos 2 agresores) → HE 6.
+  - -003: localidad atribuida bien: San Jerónimo (titulares de Azteca Guerrero y SurAcapulco), Llano Real (titular de Meganoticias), Paso Real (resumen del Heraldo); el titular de Bajo Palabra no la nombra.
+  - -007: el día pasa a fijado por ruta (Heraldo 2026/12/9: «…deja a un joven de 20 años herido»; N+ «hoy miércoles 9»). La marca cambia de RETD a apertura con cláusula. «Al menos 2 lesionados» solo consta en la ruta de Diario de México. El post de la SSC en X no se integra: solo se conoce por resumen.
+  - -008: colonia contradicha (Francisco Villa / fracc. Reforma / Jardines del Toreo).
+  - -009: Noroeste coincide sin fecha en la ruta → deja de ser fuente única (★★★☆☆); colonias y sexos de las víctimas, solo por resumen.
+  - -013: armas contradichas, «cinco pistolas» (El Universal, ruta sin fecha) o sin cantidad; se declara en «Reportado por medios».
+  - Sentencias: Tamaulipas, «18 años» por titular de La Verdad (ruta 2026/12). Colima: nota del 7-dic, anterior a la ventana, y riesgo de caso homónimo. **Navolato: la pena se retira** (tres ediciones solo por resumen; `CANTIDAD NO DETERMINADA — NO SE INTEGRA AL TOTAL NUMÉRICO`) con fe de erratas en el cartelón.
+  - Tarjetas de cartuchos y cargadores: «mínimo publicado».
+  - Indicador: el `PORTAL NO DISPONIBLE` de sentencias se aclara.
+  - Tocatic, Tlaxiaco (1 detenido) e indicadores: transcritos ahora en el archivo de lecturas.
+- **editor-duplicidad R1**: sin duplicados reales. Correcciones:
+  - fe de erratas de -168-016;
+  - deslinde entre -009 y -011;
+  - indicador de sentencias con los cuatro casos citados;
+  - nota de ARM-003 (el menor es dato nuevo y no se cuenta);
+  - rótulo de detenidos (5 por medios);
+  - C2 en modo hipótesis y C3 con fuente;
+  - Valoración 3 y 4 reescritas para no calcar la de 168.
 
 ## 8. Presupuesto de búsqueda
 
