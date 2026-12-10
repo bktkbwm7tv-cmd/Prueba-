@@ -7,7 +7,7 @@ El mensaje para pegar está en `reports/_ordenes-ARGOS-170.txt`. Para la continu
 
 ## BLOQUE 0
 
-- Última edición: `argos-2026-12-10` (ARGOS 169). Debe haber **__NFILES__ archivos** en `reports/`.
+- Última edición: `argos-2026-12-10` (ARGOS 169). Debe haber **442 archivos** en `reports/`.
 - ARGOS 169 está en `claude/sleepy-shannon-mtah3d`, encima de `claude/argos-168-nacional-jbpalc`. Todas las fusiones deben ser *fast-forward*.
 - 169 cubrió del miércoles 9 a las 06:29 al jueves 10 a las 06:22 (23 h 53 min).
 - Comprueba la red portal por portal con `curl` (ver §5 del archivo de fuentes de 169).

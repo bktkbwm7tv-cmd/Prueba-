@@ -1,0 +1,541 @@
+ARGOS 169 — REPORTE NACIONAL DE SEGURIDAD
+REPORTE DIARIO DE INTELIGENCIA CRIMINAL
+«INVESTIGACIONES, BÚSQUEDA Y VERDAD»
+
+Corte informativo: 2026-12-10 · 06:22 (CDMX)
+Ventana: 9-dic 06:29 → 10-dic 06:22 CDMX (23 h 53 min)
+Versión 3.0 · Corte matutino · USO INSTITUCIONAL
+
+============================================================================
+
+[ RADAR CENTRAL — EN VIVO ]
+
+  · 🔴 Alto impacto · 4
+  · 🟡 Violencia operativa · 7
+  · 🟢 Acciones institucionales · 2
+
+[ MAPA NACIONAL — FOCOS DEL CORTE — GIS POR ENTIDAD ]
+
+Pase el cursor sobre un estado.
+
+## SEMÁFORO ARGOS
+
+  · 🔴 ROJO — ALTO IMPACTO — 4 eventos
+
+  · 🟡 AMARILLO — VIOLENCIA OPERATIVA — 7 eventos
+
+  · 🟢 VERDE — ACCIONES INSTITUCIONALES — 2 eventos
+
+── LO QUE DEBE HACER EL MANDO
+
+1. SOLICITE A LA DEFENSA Y A LA FISCALÍA DE SINALOA EL PARTE DE LA AGRESIÓN DEL PIGGY BACK:
+HERIDOS CIVILES, ESTADO DEL MENOR, IDENTIDAD DE LOS DETENIDOS Y ARMAS ASEGURADAS (ARG-169-001).
+2. SOLICITE A LA FISCALÍA DE GUERRERO LA HORA DEL ATAQUE DE EL TERRERO Y LA LOCALIDAD E
+IDENTIDAD DE LAS VÍCTIMAS CALCINADAS DE BENITO JUÁREZ (ARG-169-002, -003).
+3. SOLICITE A LA FISCALÍA DE JALISCO Y AL IJCF LA IDENTIFICACIÓN Y LA CAUSA DE MUERTE DE LAS
+VÍCTIMAS DE BRISAS DE LA PRIMAVERA, Y COTÉJELAS CON EL REGISTRO DE PERSONAS DESAPARECIDAS
+(ARG-169-004).
+4. SOLICITE A LA FISCALÍA DE OAXACA EL COTEJO BALÍSTICO DE LAS ARMAS DE «LOS SANTOS» CON EL
+HOMICIDIO DEL AGENTE MUNICIPAL DE SAN JUAN LACHIGALLA (ARG-169-012; ARG-152-004).
+5. SOLICITE A LA DEFENSA EL PERITAJE DE LOS ARTEFACTOS EXPLOSIVOS DEL CAMPAMENTO DE EL MIRADOR,
+EN APATZINGÁN: COMPOSICIÓN, INICIACIÓN Y ORIGEN (ARG-169-ARM-002).
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-10 · Hora: 06:22 (CDMX) · Corte: Matutino · ARGOS N.° 169 · USO INSTITUCIONAL
+
+============================================================================
+
+## PANORAMA DEL CORTE — ÍNDICE EJECUTIVO POR ENTIDAD
+
+Ventana 9-dic 06:29 → 10-dic 06:22 CDMX (23 h 53 min) · mié 9 (desde 06:29; 17 h 31) · jue 10
+(hasta 06:22; 6 h 22) · por fecha asignada: mié 9 11 · jue 10 2; reparto, cálculo propio ·
+ninguna recuperación
+
+  Entidad · Municipio | Hecho | Nivel de riesgo | Fuente institucional | Fuente nacional | Confianza | ARG-ID
+  Sinaloa · Culiacán (campo El Diez, inmediaciones del Piggy Back) · MIÉ 9-DIC, POR RUTA | Agresión a autoridad · Militares agredidos; menor de 6 años herido | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-169-001
+  Guerrero · Cuajinicuilapa (El Terrero) · PUBL. MIÉ 9-DIC, POR RUTA | Homicidio · 2 muertos, entre ellos un exmando policial | 🔴 Rojo | SIN BOLETÍN | Heraldo de México | ★★★☆☆ | ARG-169-002
+  Guerrero · Benito Juárez (Costa Grande; San Jerónimo, Llano Real o Paso Real) · PUBL. MIÉ 9-DIC, POR RUTA | Hallazgo de cuerpos · 4 cuerpos calcinados en un vehículo baleado | 🔴 Rojo | SIN BOLETÍN | Heraldo de México | ★★★☆☆ | ARG-169-003
+  Jalisco · Zapopan (col. Brisas de la Primavera) · MIÉ 9-DIC, POR RUTA | Hallazgo de cuerpos · 2 cuerpos embolsados con huellas de violencia | 🔴 Rojo | SIN BOLETÍN | Milenio · N+ | ★★★☆☆ | ARG-169-004
+  Sinaloa · Mazatlán (Infonavit Jabalíes, av. Santa Rosa) · PUBL. JUE 10-DIC, POR RUTA | Agresión armada · Vivienda baleada; sin lesionados | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-169-010
+  Sinaloa · Mazatlán (jurisdicción de la col. Jesús Osuna) · PUBL. JUE 10-DIC, POR RUTA | Agresión armada · 1 herida, mujer de 21 años | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-169-011
+  Oaxaca · San Andrés Niño, San Juan Lachigalla (Sierra Sur) · MIÉ 9-DIC, COMUNICADO | Agresión a autoridad · Fuego contra agentes en un cateo; sin lesionados | 🟡 Amarillo | FGEO (boletín leído) | SDP Noticias | ★★★★☆ | ARG-169-005
+  Veracruz · Acayucan (col. Villalta) · MIÉ 9-DIC, POR RUTA | Homicidio · 1 muerto, repartidor en motocicleta | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-169-006
+  Ciudad de México · Azcapotzalco (San Miguel Amantla) · MIÉ 9-DIC, POR RUTA | Agresión armada · 1 herido en una balacera frente a una primaria | 🟡 Amarillo | SIN BOLETÍN | Heraldo de México · Infobae · N+ · Excélsior | ★★★☆☆ | ARG-169-007
+  Sinaloa · Mazatlán (col. Francisco Villa; colonia contradicha) · MIÉ 9-DIC, POR RUTA | Homicidio · 1 muerta, mujer, en una bodega abandonada | 🟡 Amarillo | SIN BOLETÍN | El Universal | ★★★☆☆ | ARG-169-008
+  Sinaloa · Mazatlán (Pradera Dorada Dos y col. San Antonio) · MIÉ 9-DIC, POR RUTA | Agresión armada · 2 heridos en dos ataques | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-169-009
+  Oaxaca · San Andrés Niño, San Juan Lachigalla (Sierra Sur) · MIÉ 9-DIC, COMUNICADO | Detención · 6 detenidos; 8 armas aseguradas | 🟢 Verde | FGEO (boletín leído) | SDP Noticias | ★★★★☆ | ARG-169-012
+  Sinaloa · Mazatlán (col. Santa Teresa) · MIÉ 9-DIC, POR RUTA | Detención · 5 detenidos, 2 de ellos menores | 🟢 Verde | SIN BOLETÍN | — | ★★★☆☆ | ARG-169-013
+
+## TOTALES DEL CORTE — CÁLCULO PROPIO DE ARGOS
+
+NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
+
+  · Hechos propios: 13 — 6 entidades · 0,54 por hora
+
+  · 🔴 Alto impacto: 4 — Guerrero (2) · Sinaloa · Jalisco
+
+  · 🟡 Violencia operativa: 7 — Sinaloa (4) · Oaxaca · Veracruz · CDMX
+
+  · 🟢 Acción institucional: 2 — capturas en Oaxaca y Mazatlán
+
+  · Muertos por agresión: 4 — Cuajinicuilapa 2 · Acayucan 1 · Mazatlán 1; cálculo propio
+
+  · Heridos: 6 — Mazatlán 3 · Culiacán 2, uno menor · Azcapotzalco 1; sin agresores
+
+  · Cuerpos hallados: 6 — Benito Juárez 4 · Zapopan 2; sin causa informada
+
+  · Armas aseguradas: 34 — cifra de autoridad; 26 de hechos anteriores publicados en la ventana
+
+  · Detenidos: 11 — fichas verdes (5 por titulares de medios); 14 más en armamento; cálculo propio
+
+  · Sentencias: 0 — ninguna con comunicado leído
+
+  · Recuperaciones: 0 — ninguna
+
+  · Entidades: 6 — con hechos propios
+
+Detenidos: 6 de ARG-169-012 y 5 de ARG-169-013; los 14 de Apatzingán, Iztacalco–Neza y Tlaxiaco
+están en armamento, sin ficha · muertos: víctimas que los titulares dan por asesinadas; cuerpos:
+hallados sin causa de muerte informada · armas: total de la página de armamento
+Vistos, fuera de totales: Soteapan, Ver., dirigente regional de Antorcha Campesina asesinado
+(Latinus 2026/12/9; «noche del martes» solo por resumen: ventana de 168, sin hora fijada) ·
+Nezahualcóyotl, Ampliación Las Águilas, 4 lesionados, 2 de ellos niños (sin fecha en la ruta) ·
+Puebla, Bosques de San Sebastián, 2 jóvenes muertos en un departamento (sin fecha en la ruta) ·
+Acapulco, 3 muertos en un taller (solo titular, sin nota) · Mazatlán, col. Colosio Sí, 2 heridos
+y 3 detenidos, y Culiacán, col. Buenos Aires, un hombre sin vida con golpes (rutas del martes 8:
+ventana de 168) · Culiacán, mujer detenida por extorsión (solo titular) · Tijuana, captura de
+«El Chocorrol» por desaparición de personas, con cuerpo enterrado en un inmueble (FGE BC citada;
+fecha de la captura contradicha) · Tarímbaro, El Trébol, comerciante herido y 2 detenidos (sin
+fecha en la ruta) · Ensenada, «otro cuerpo» en el arroyo El Gallo (El Vigía 2026/12/9): no
+hallado; POSIBLE DUPLICIDAD — NO INTEGRAR AL TOTAL HASTA VALIDACIÓN con ARG-168-004.
+FE DE ERRATAS — ARGOS 167: se retira ARG-167-001 (Villanueva, Zac., Tuxtuac; restos de 3
+personas en camionetas calcinadas): DÍA SOLO POR RESUMEN EN TRES EDICIONES · totales de 167
+corregidos: hechos 9 → 8, rojos 2 → 1, cuerpos 3 → 0, entidades 5 → 4. FE DE ERRATAS — ARGOS
+168: ARG-168-016 (Culiacán, Las Glorias): la víctima tenía 21 años, por titular (Línea Directa
+2026-12-09), no ~25 como se publicó por resumen · Navolato (FGR, tabla de sentencias no
+integradas de ARGOS 167 y 168): se retira la pena «9 años 9 meses 10 días», solo por resumen en
+tres ediciones.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-10 · Hora: 06:22 (CDMX) · Corte: Matutino · ARGOS N.° 169 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (I) — ALTO IMPACTO Y VIOLENCIA OPERATIVA
+
+### SINALOA · CULIACÁN — AGREDEN A BALAZOS A MILITARES; UN MENOR DE SEIS AÑOS ENTRE LOS HERIDOS [ROJO]
+
+── HECHO
+
+LUGAR: Campo El Diez, inmediaciones del Piggy Back, calles Hidalgo y Costilla y Roberto Laviaga,
+Culiacán (resumen)
+CUÁNDO: Mié 9-dic (ruta) · noche (resumen); Luz Noticias publica el 10
+VÍCTIMAS: Militares sin bajas publicadas · al menos 2 civiles heridos: 4 (Línea Directa) o 5
+(Luz Noticias) heridos por titular, menos 2 agresores (cálculo propio) · entre ellos un menor de
+seis años (titulares; niña o niño, contradicho) · 2 agresores heridos (titular)
+AGRESORES: Civiles armados en una camioneta blanca (resumen) · 2 detenidos (titular de Línea
+Directa)
+MODUS: Disparos contra militares en zona habitada, repelidos (titular: «Agresión a militares
+desató enfrentamiento»); en recorrido preventivo (resumen)
+ARMAS: Armas y un vehículo asegurados (resumen); CANTIDAD NO DETERMINADA
+AUTORIDAD: Ejército · SSPE Sinaloa (citada por titular)
+
+── TRAZABILIDAD
+
+ARG-169-001 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 5 reg. · 0 abiertas · con fecha: Los
+Noticieristas (2026/12/9) · Línea Directa (2026-12-09) · Parcialmente corroborado · reserva:
+heridos y detenidos sin arbitrar · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las
+06:29 del 9, pasa a ARGOS 168 · consulta 07:20 · detalle en el archivo de fuentes
+
+### GUERRERO · CUAJINICUILAPA — ASESINAN A UN EXDIRECTOR DE SEGURIDAD PÚBLICA Y A OTRO HOMBRE DENTRO DE UNA CAMIONETA [ROJO]
+
+── HECHO
+
+LUGAR: El Terrero, Cuajinicuilapa, Costa Chica; dentro de una camioneta (resumen)
+CUÁNDO: Publicado mié 9-dic (ruta) · ~06:00 (resumen): si se confirma, pasa a ARGOS 168
+VÍCTIMAS: 2 hombres muertos: un exdirector de Seguridad Pública de Cuajinicuilapa y su
+acompañante (titulares)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque a balazos contra un exmando policial y su acompañante en un vehículo (titulares y
+resumen)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-169-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 4 reg. · 0 abiertas · con fecha:
+Heraldo de México (2026/12/9) · Parcialmente corroborado · reserva: hora ~06:00 por resumen · ⚠
+apertura sin hora; cláusula de retiro: si es anterior a las 06:29 del 9, pasa a ARGOS 168 ·
+consulta 07:20 · detalle en el archivo de fuentes
+
+### GUERRERO · BENITO JUÁREZ — HALLAN CUATRO CUERPOS CALCINADOS DENTRO DE UN VEHÍCULO BALEADO EN LA COSTA GRANDE [ROJO]
+
+── HECHO
+
+LUGAR: Benito Juárez, Costa Grande; San Jerónimo (titulares de Azteca Guerrero y SurAcapulco),
+Llano Real (titular de Meganoticias) o Paso Real (resumen del Heraldo)
+CUÁNDO: Publicado mié 9-dic (ruta) · ~12:30 (resumen); día del hallazgo no fijado
+VÍCTIMAS: 4 hombres calcinados dentro de un vehículo (titulares); sin identificar
+AGRESORES: No identificados · 0 detenidos
+MODUS: Víctimas quemadas dentro de un vehículo con impactos de bala (titular de Bajo Palabra)
+ARMAS: Arma de fuego (vehículo baleado, titular); calibre no publicado
+AUTORIDAD: FGE Guerrero (resumen)
+
+── TRAZABILIDAD
+
+ARG-169-003 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 3 reg. · 0 abiertas · con fecha:
+Heraldo de México (2026/12/9) · Parcialmente corroborado · reserva: localidad contradicha · ⚠
+apertura sin hora; cláusula de retiro: si es anterior a las 06:29 del 9, pasa a ARGOS 168 ·
+consulta 07:20 · detalle en el archivo de fuentes
+
+### JALISCO · ZAPOPAN — HALLAN DOS CUERPOS EMBOLSADOS Y CON HUELLAS DE VIOLENCIA EN BRISAS DE LA PRIMAVERA [ROJO]
+
+── HECHO
+
+LUGAR: Col. Brisas de la Primavera, Zapopan, en el borde del bosque La Primavera (titulares)
+CUÁNDO: Mié 9-dic (ruta) · mañana; ~8 h de muerte según peritos (resumen)
+VÍCTIMAS: 2 hombres, embolsados y con huellas de violencia (titular); 40 a 45 años (resumen);
+sin identificar
+AGRESORES: No identificados · 0 detenidos
+MODUS: Cuerpos envueltos en plástico y abandonados en el borde urbano (titulares)
+AUTORIDAD: Comisaría de Zapopan · FGE Jalisco · IJCF (resumen)
+
+── TRAZABILIDAD
+
+ARG-169-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 1 reg. · 0 abiertas · con fecha:
+Informador (20261209) · Parcialmente corroborado · reserva: hora por resumen · ⚠ apertura sin
+hora; cláusula de retiro: si es anterior a las 06:29 del 9, pasa a ARGOS 168 · consulta 07:20 ·
+detalle en el archivo de fuentes
+
+### OAXACA · SAN JUAN LACHIGALLA — UN IMPLICADO ABRE FUEGO CONTRA LOS AGENTES DURANTE LOS CATEOS CONTRA «LOS SANTOS» [AMARILLO]
+
+── HECHO
+
+LUGAR: San Andrés Niño, San Juan Lachigalla, distrito de Ejutla, Sierra Sur (comunicado)
+CUÁNDO: Mié 9-dic, «este 9 de diciembre» (comunicado) · hora no publicada
+VÍCTIMAS: Sin agentes lesionados (resumen)
+AGRESORES: Uno de los implicados «abrió fuego contra los elementos aprehensores» (comunicado)
+MODUS: Disparos contra los agentes durante un cateo (comunicado)
+ARMAS: Ver ARG-169-012
+AUTORIDAD: FGEO · Defensa · Marina · GN · Policía Estatal
+
+── TRAZABILIDAD
+
+ARG-169-005 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 1 nac. · 2 reg. · 0 abiertas · con fecha:
+portal.fgeo.gob.mx 3,057 (9-dic 12:11) · Rioaxaca (2026/12/09) · Confirmado · reserva: hora no
+publicada · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:29 del 9, pasa a
+ARGOS 168 · consulta 07:20 · detalle en el archivo de fuentes
+
+### VERACRUZ · ACAYUCAN — ASESINAN A UN MOTOREPARTIDOR EN LA COLONIA VILLALTA [AMARILLO]
+
+── HECHO
+
+LUGAR: Col. Villalta, Acayucan (titular)
+CUÁNDO: Mié 9-dic (ruta) · tarde (resumen)
+VÍCTIMAS: 1 motorepartidor muerto (titular); 37 años (resumen)
+AGRESORES: «Sicarios» (titular); dos en motocicleta (resumen) · 0 detenidos
+MODUS: Ataque a balazos contra un repartidor en la vía pública (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-169-006 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
+Diario del Istmo (20261209) · Golpe Político (2026/12/09) · Parcialmente corroborado · reserva:
+hora por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:29 del 9,
+pasa a ARGOS 168 · consulta 07:20 · detalle en el archivo de fuentes
+
+### CIUDAD DE MÉXICO · AZCAPOTZALCO — BALACERA FRENTE A UNA ESCUELA PRIMARIA EN SAN MIGUEL AMANTLA [AMARILLO]
+
+── HECHO
+
+LUGAR: San Miguel Amantla, frente a una escuela primaria, Azcapotzalco (titulares)
+CUÁNDO: Mié 9-dic (ruta) · poco antes de las 17:00 (resumen)
+VÍCTIMAS: 1 joven herido, 20 años (titular); «al menos 2 lesionados» (ruta de Diario de México)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Disparos en la vía pública frente a una escuela (titulares)
+ARMAS: Arma de fuego; 7 casquillos (resumen); calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-169-007 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 5 nac. · 1 reg. · 0 abiertas · con fecha:
+Heraldo de México (2026/12/9) · Infobae (2026/12/10) · Parcialmente corroborado · reserva: hora
+por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:29 del 9, pasa a
+ARGOS 168 · consulta 07:20 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-10 · Hora: 06:22 (CDMX) · Corte: Matutino · ARGOS N.° 169 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (II) — VIOLENCIA OPERATIVA Y ACCIONES INSTITUCIONALES
+
+### SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UNA MUJER EN UNA BODEGA ABANDONADA DE LA COLONIA FRANCISCO VILLA [AMARILLO]
+
+── HECHO
+
+LUGAR: Bodega abandonada, Rafael Buelna y La Marina, col. Francisco Villa, Mazatlán (resumen)
+CUÁNDO: Mié 9-dic (ruta) · tarde (resumen)
+VÍCTIMAS: 1 mujer muerta, «María» (titular); 42 años, en situación de calle (resumen)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque a balazos en un inmueble abandonado (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-169-008 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 2 reg. · 0 abiertas · con fecha:
+Línea Directa (2026-12-09) · Parcialmente corroborado · reserva: colonia contradicha · ⚠
+apertura sin hora; cláusula de retiro: si es anterior a las 06:29 del 9, pasa a ARGOS 168 ·
+consulta 07:20 · detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — DOS ATAQUES A BALAZOS EN COLONIAS DISTINTAS DEJAN UNA MUJER Y UN HOMBRE HERIDOS [AMARILLO]
+
+── HECHO
+
+LUGAR: Fracc. Pradera Dorada Dos y col. San Antonio, Mazatlán (resumen)
+CUÁNDO: Mié 9-dic (ruta) · tarde (resumen)
+VÍCTIMAS: 2 heridos (titular); una mujer y un hombre, uno en cada ataque (resumen)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Dos ataques a balazos en colonias distintas (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-169-009 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
+Línea Directa (2026-12-09) · Parcialmente corroborado · reserva: colonias por resumen · ⚠
+apertura sin hora; cláusula de retiro: si es anterior a las 06:29 del 9, pasa a ARGOS 168 ·
+consulta 07:20 · detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — BALEAN UNA VIVIENDA DURANTE LA NOCHE EN EL INFONAVIT JABALÍES [AMARILLO]
+
+── HECHO
+
+LUGAR: Av. Santa Rosa, Infonavit Jabalíes, Mazatlán (resumen)
+CUÁNDO: Publicado jue 10-dic (ruta) · noche del mié 9 (resumen)
+VÍCTIMAS: Sin lesionados (resumen)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Disparos contra una vivienda de noche (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-169-010 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha: Los
+Noticieristas (2026/12/10) · Pendiente de corroboración · reserva: fuente única · ⚠ frontera de
+ventana · consulta 07:20 · detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — BALEAN A UNA MUJER DE 21 AÑOS AL NORTE DEL PUERTO [AMARILLO]
+
+── HECHO
+
+LUGAR: Jurisdicción de la col. Jesús Osuna, norte de Mazatlán (resumen)
+CUÁNDO: Publicado jue 10-dic (ruta) · noche del mié 9 (resumen)
+VÍCTIMAS: 1 mujer herida, 21 años (titular)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque a balazos (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-169-011 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha: Los
+Noticieristas (2026/12/10) · Pendiente de corroboración · reserva: fuente única · ⚠ frontera de
+ventana · consulta 07:20 · detalle en el archivo de fuentes
+
+### OAXACA · SAN JUAN LACHIGALLA — FGEO Y FUERZAS FEDERALES DETIENEN A SEIS PRESUNTOS INTEGRANTES DE «LOS SANTOS» Y ASEGURAN OCHO ARMAS [VERDE]
+
+── HECHO
+
+LUGAR: San Andrés Niño, San Juan Lachigalla, distrito de Ejutla, Sierra Sur (comunicado)
+CUÁNDO: Mié 9-dic, «este 9 de diciembre» (comunicado de las 12:11) · hora no publicada
+AGRESORES: 6 hombres detenidos de «Los Santos», entre ellos F. G. S. C., «Compa Maro»
+(comunicado); cobro de piso (comunicado); marcaban casas con calcomanías de la Santa Muerte
+(titular de NVI Noticias)
+MODUS: Cinco cateos simultáneos (comunicado)
+ARMAS: 3 armas largas (2 AR-15, 1 AK-47) y 5 cortas (dos de 9 mm, .380, .38 Súper y .22);
+cargadores y cartuchos CANTIDAD NO DETERMINADA (comunicado)
+AUTORIDAD: FGEO · Defensa · Marina · GN · Policía Estatal; la FGEO investiga su participación en
+el homicidio del agente municipal (ARG-152-004)
+
+── TRAZABILIDAD
+
+ARG-169-012 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 1 nac. · 3 reg. · 0 abiertas · con fecha:
+portal.fgeo.gob.mx 3,057 (9-dic 12:11) · Rioaxaca (2026/12/09) · Confirmado · reserva: hora no
+publicada · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:29 del 9, pasa a
+ARGOS 168 · consulta 07:20 · detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — DETIENEN A CINCO PERSONAS CON ARMA DE FUEGO EN SANTA TERESA; DOS SON MENORES DE EDAD [VERDE]
+
+── HECHO
+
+LUGAR: Col. Santa Teresa, Mazatlán (titulares)
+CUÁNDO: Mié 9-dic (ruta) · hora no fijada
+AGRESORES: 5 detenidos: 2 menores de edad (titular), 2 hombres y 1 mujer adultos (resumen)
+MODUS: Detención tras aviso al C4 (resumen)
+ARMAS: Arma de fuego (titular); CANTIDAD NO DETERMINADA
+AUTORIDAD: Policía de Investigación Zona Sur · Policía Municipal de Mazatlán (resumen)
+
+── TRAZABILIDAD
+
+ARG-169-013 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha: Luz
+Noticias (2026-12-09) · Los Noticieristas (2026/12/9) · Parcialmente corroborado · reserva:
+armas sin cantidad · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:29 del 9,
+pasa a ARGOS 168 · consulta 07:20 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-10 · Hora: 06:22 (CDMX) · Corte: Matutino · ARGOS N.° 169 · USO INSTITUCIONAL
+
+============================================================================
+
+## CONTEO NACIONAL DE ARMAMENTO Y ARTEFACTOS EXPLOSIVOS ASEGURADOS
+
+Total nacional del corte: en la página de panorama · cinco renglones con cifra de autoridad;
+cuatro son hechos anteriores publicados en la ventana; uno con disparos contra los agentes (Los
+Santos).
+
+  · Armas cortas: 12 — Arcelia–Totolapan 6 · Los Santos 5 · Tlaxiaco 1
+
+  · Armas largas: 22 — Apatzingán 10 · Arcelia–Totolapan 9 · Los Santos 3
+
+  · Sin categoría: 0 — ninguna
+
+  · Cartuchos: 1,711 — mínimo publicado: Los Santos y Tlaxiaco sin cantidad
+
+  · Cargadores: 62 — Apatzingán 52 · Arcelia–Totolapan 8; mínimo publicado
+
+  · Granadas: 0 — ninguna con cifra de autoridad
+
+  · AEI: 9 — Apatzingán: comunicado de la Defensa
+
+  · Explosivos: 0 — ninguno con cifra de autoridad
+
+  · Armamento especial: 0 — ninguno con cifra de autoridad
+
+  · Detenidos: 20 — en eventos con aseguramiento; los de ARG-168-018 no se repiten
+
+  ARG-ID | Entidad | Municipio | Fecha del hecho | Cortas | Largas | Sin categoría | Especial | Cartuchos | Cargadores | Granadas | AEI | Explosivos | Detenidos | Corporación | Confianza
+  ARG-169-ARM-001 · ARG-169-012 | Oaxaca | San Juan Lachigalla (San Andrés Niño, 5 cateos) | mié 9-dic (comunicado); hora no publicada · APERTURA | 5 | 3 | 0 | 0 | n/d | n/d | 0 | 0 | 0 | 6 | FGEO, Defensa, Marina, GN y PE | Medio · boletín leído; cargadores y cartuchos sin cantidad (n/d); aseguramiento con disparos contra los agentes (ARG-169-005)
+  ARG-169-ARM-002 | Michoacán | Apatzingán (El Mirador, campamento) | mar 8-dic (agregado o comunicado) · EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE | 0 | 10 | 0 | 0 | 1,260 | 52 | 0 | 9 | 0 | 10 | GN, Ejército, Fiscalía y Policía Estatal | Alto · agregado y comunicado de la Defensa leídos: se cuenta una vez; 9 AEI y equipo táctico solo en el comunicado; 9 chalecos; sin enfrentamiento publicado
+  ARG-169-ARM-003 | Guerrero | Arcelia y San Miguel Totolapan | mar 8-dic (agregado o comunicado) · EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE | 6 | 9 | 0 | 0 | 430 | 8 | 0 | 0 | 0 | 0 | GN, Ejército, SSPC y FGE Guerrero | Medio · agregado leído; es el aseguramiento de ARG-168-018, que ARGOS 168 publicó sin cantidad; sus 6 detenidos ya figuran en 168 (0 en el renglón); el agregado añade 1 menor de edad, dato nuevo que no se cuenta
+  ARG-169-ARM-004 | Ciudad de México y Estado de México | Iztacalco, Venustiano Carranza y Nezahualcóyotl (4 cateos) | mar 8-dic (agregado o comunicado) · EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE | 0 | 0 | 0 | 0 | 21 | 1 | 0 | 0 | 0 | 3 | Marina, SSPC y FGR | Medio · agregado y comunicado de Marina leídos: se cuenta una vez; sin armas; 42 dosis de metanfetamina
+  ARG-169-ARM-005 | Oaxaca | Tlaxiaco | mar 8-dic (agregado o comunicado) · EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | FGEO | Medio · boletín leído; «El Alacrán», orden de aprehensión por homicidio; pistola .40 con un cargador; cartuchos sin cantidad (0 en el renglón)
+
+Fuente: agregado del Gabinete de Seguridad publicado el 9-dic 10:28 (acciones del 8),
+comunicados de la Defensa (9-dic 10:22) y de Marina (9-dic 16:52) y boletines FGEO 3,056 y
+3,057, leídos en el portal · Lectura regional (cálculo propio): Sureste 24 armas, 430 cartuchos,
+9 cargadores, 7 detenidos · Occidente 10 armas, 1,260 cartuchos, 52 cargadores, 10 detenidos ·
+Centro 0 armas, 21 cartuchos, 1 cargador, 3 detenidos.
+
+## REPORTADO POR MEDIOS — NO SE SUMA AL TOTAL
+
+  Ficha | Entidad · Municipio | Cifra publicada | Quién la publica
+  ARG-169-001 | Sinaloa · Culiacán (Piggy Back) | armas y vehículo sin cantidad (SOLO POR RESUMEN) · 2 detenidos (titular) | SSPE Sinaloa citada por Los Noticieristas, Línea Directa y Luz Noticias; sin comunicado leído
+  ARG-169-013 | Sinaloa · Mazatlán (Santa Teresa) | 5 detenidos, 2 menores (titulares) · armas: «cinco pistolas» (El Universal, solo en la ruta, sin fecha) o sin cantidad (Meganoticias, resumen), sin arbitrar | Luz Noticias 2026-12-09 y Los Noticieristas 2026/12/9; sin comunicado de autoridad
+
+BOLETÍN FEDERAL: agregado de las acciones del 8-dic, publicado el 9-dic 10:28, dentro de la
+ventana: sus renglones son EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE · agregado del 9-dic: no
+publicado al cierre; listado de gob.mx/sspc leído a las 07:08 y consulta por día, por agregado y
+por título sin dominio (SIN RESULTADO INDEXADO EN VENTANA) · Defensa: Apatzingán (9-dic 10:22) ·
+Marina: Iztacalco–Neza (9-dic 16:52) · Guardia Nacional: último 3-dic, sin comunicado operativo
+en la ventana.
+Ya contados en ediciones anteriores, no se suman: Tlaltenango, Tocatic (ARG-165-ARM-001): el
+agregado federal publica 4 largas y 1,104 cartuchos; se mantiene la cifra de la SSP Zacatecas (5
+fusiles, 51 cargadores, «más de mil cartuchos»), leída en su portal · Mazatlán, carretera México
+15 (ARG-168-ARM-012): Línea Directa 2026-12-08, mismo hecho · Sin armas: Reynosa 50 kg de
+marihuana y Culiacán 5,890 l de químicos (agregado del 8) · AICM, más de 48 kg de metanfetamina
+(SSPC, 9-dic, título).
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-10 · Hora: 06:22 (CDMX) · Corte: Matutino · ARGOS N.° 169 · USO INSTITUCIONAL
+
+============================================================================
+
+## RASTREO NACIONAL DE SENTENCIAS Y RESULTADOS JUDICIALES
+
+  · Sentencias condenatorias: 0 — ninguna con comunicado leído
+
+  · Personas sentenciadas: 0 — —
+
+  · Pena acumulada: 0 años — sin sentencia integrable
+
+  · Reparación del daño: n/d — sin sentencia integrable
+
+  · Fiscalías con resultado: 0 — —
+
+SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE: ninguna fiscalía cuyo portal se leyó publicó
+sentencia en la ventana (Guerrero, Oaxaca, Yucatán, CDMX y Coahuila).
+
+## REPORTADAS POR MEDIOS O SIN COMUNICADO LEÍDO — NO SE INTEGRAN
+
+  Entidad · Municipio | Caso | Pena publicada | Autoridad | Por qué NO se integra | Confianza
+  Tamaulipas · Ciudad Victoria | Extorsión agravada, 3 personas · boletín FGJE-508-2026 (9-dic, SOLO POR RESUMEN) | 18 años cada uno (titular de La Verdad, ruta 2026/12; Milenio) | FGJE Tamaulipas, citada | PENDIENTE DE CONFIRMACIÓN OFICIAL — NO INTEGRAR AL CONTEO NACIONAL · fgjtam.gob.mx denegado por el proxy | No confirmado
+  Colima | Francisco «N», homicidio en grado de tentativa, abreviado · boletín 4983 («07/12/2026», SOLO POR RESUMEN) | 7 años 9 meses 10 días (SOLO POR RESUMEN) | FGE Colima, citada | PENDIENTE DE CONFIRMACIÓN OFICIAL — NO INTEGRAR AL CONTEO NACIONAL · portal sin respuesta · nota del 7-dic, anterior a la ventana · POSIBLE CASO HOMÓNIMO: la misma pena consta en otros casos de Colima | No confirmado
+  Zacatecas · Tabasco | Portación de explosivo y cartuchos, 2 personas (NTR, ruta 2026/12; Imagen Zacatecas, sin fecha) | 11 años 8 meses y 3 años 11 meses (SOLO POR RESUMEN) | FGR, citada | PENDIENTE DE CONFIRMACIÓN OFICIAL — NO INTEGRAR AL CONTEO NACIONAL · fecha no fijada | No confirmado
+  Jalisco · Zapopan | Robo de vehículo (9-dic, SOLO POR RESUMEN; sin URL) | no publicada | FE Jalisco, citada | PENDIENTE DE CONFIRMACIÓN OFICIAL — NO INTEGRAR AL CONTEO NACIONAL | No confirmado
+  HEREDADO — NO REVERIFICADO, sin novedad: Sinaloa, Navolato (FGR; pena CANTIDAD NO DETERMINADA — NO SE INTEGRA AL TOTAL NUMÉRICO; publicada el 6-dic, sin comunicado) · Tabasco, D'Bar (PENA COMPUESTA — REQUIERE REVISIÓN JURÍDICA; sin boletín) · Yucatán, Kanasín (fallo sin pena) · Morelos, boletines 11716 y 11712 (portal denegado; cuerpo no leído) · Durango, Gómez Palacio (POSIBLE CASO HOMÓNIMO — NO INTEGRAR HASTA VALIDACIÓN).
+
+## INDICADOR DE COBERTURA
+
+  Renglón | Resultado
+  FGR revisada | Sí, por búsqueda dirigida; fgr.org.mx con fallo TLS y gob.mx/fgr sin comunicados recientes: PORTAL NO DISPONIBLE
+  Fiscalías revisadas en sentencias | 24 de 32; lectura directa del portal: Guerrero, Oaxaca, Yucatán, CDMX y Coahuila
+  Fiscalías con sentencia publicada en la ventana | 0 con comunicado leído · 4 casos citados sin comunicado leído: Tamaulipas, Colima, Jalisco (solo por resumen) y FGR en Tabasco, Zac. (Zacatecas, sin dominio revisado)
+  SIN ACTUALIZACIÓN CONSTATADA en ventana | 5: Guerrero · Oaxaca · Yucatán · CDMX · Coahuila
+  SIN RESULTADO INDEXADO EN VENTANA | 19: BC, BCS, Son · NL, Tamps · Jal, Col, Nay, Mich, Gto, Ags · Pue, Qro, Tlax, Hgo · Ver, Tab · Chis, QRoo — Col y Tamps: portal no disponible, revisadas solo por buscador · Tamps y Jal: caso citado sin comunicado leído (ver tabla de no integradas)
+  NO REVISADA — sentencias | 7: Sin, Chih, Dgo · SLP, Zac · Edomex · Camp
+  PORTAL NO DISPONIBLE — sentencias | 1: Morelos (www.fiscaliamorelos.gob.mx denegado por el proxy) · las demás fiscalías con portal caído se revisaron por buscador o figuran como NO REVISADA
+  Páginas no disponibles · errores de acceso | Respuesta 200 por curl: gob.mx (SSPC, Semar, Defensa, GN), fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx, fgjcdmx.gob.mx, sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx, ssp.michoacan.gob.mx · denegado por el proxy (403): fgenay.gob.mx, fiscaliasinaloa.mx, veracruz.gob.mx, www.fiscaliamorelos.gob.mx, www.fgjtam.gob.mx · fallo TLS: fiscalia.durango.gob.mx, fgr.org.mx, spsc.campeche.gob.mx, www.veracruz.gob.mx · conexión fallida: comunicacion.fiscaliamichoacan.gob.mx, fgecolima.mx: PORTAL NO DISPONIBLE
+  Alto impacto y armamento | Alto impacto: barrido por día (mié 9 y madrugada del 10) de los seis equipos; Sinaloa por cuatro medios; BCS, Son, Chih y Dgo solo con consulta amplia · armamento: lectura directa del agregado federal, Defensa, Semar, FGEO, FGE Guerrero, FGJCDMX, FGE Yucatán, FGE Coahuila, SSP Zacatecas y SSP Michoacán; 23 de 32 por dominio oficial o búsqueda dirigida · NO REVISADA por dominio (9): BC, BCS, Son, Sin, Dgo · Pue, Tlax, Hgo, Mor
+  Boletín federal | ver página de armamento
+  Techo de confianza del producto | ★★★★☆: documento oficial leído en 2 fichas (13 en total) y en los 5 renglones de armamento; ningún rojo con comunicado de fiscalía
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-10 · Hora: 06:22 (CDMX) · Corte: Matutino · ARGOS N.° 169 · USO INSTITUCIONAL
+
+============================================================================
+
+## VALORACIÓN ARGOS, CONCLUSIONES E INDICADORES
+
+── VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL
+
+1. Alto impacto en tres entidades: Culiacán, la costa de Guerrero y la zona metropolitana de
+Guadalajara; ningún rojo en Noreste, Centro ni Golfo.
+2. El riesgo se sostiene en hechos consumados sin detención publicada: de los cuatro rojos, solo
+el de Culiacán registra capturas (2, por titular, sin segunda fuente).
+3. Mazatlán reúne la mayor parte de la violencia operativa del corte: la mayoría de los ataques
+dejó heridos, no muertos.
+4. Los cuatro rojos descansan en medios; la respuesta institucional leída en portal es una
+captura estatal con apoyo federal en Oaxaca y aseguramientos federales de días previos.
+5. TOTALES NO COMPARABLES: VENTANA DE 23 H 53 MIN, DOS FECHAS DE CALENDARIO, FRENTE A 51 H 19
+MIN DE 168. CÁLCULO PROPIO.
+
+── CONCLUSIONES DE INTELIGENCIA CRIMINAL
+
+1. TRES DE LAS CUATRO PERSONAS ATACADAS A BALAZOS EN MAZATLÁN EN EL CORTE SON MUJERES, EN
+COLONIAS DISTINTAS Y POR LA TARDE O LA NOCHE (RESUMEN) (ARG-169-008, -009, -011); sin vínculo
+publicado entre los ataques, requiere validación. Línea: solicitar a la Fiscalía de Sinaloa si
+las víctimas tenían denuncias o antecedentes comunes y vigilar las colonias Francisco Villa,
+Pradera Dorada Dos, San Antonio y Jesús Osuna.
+2. MENORES DE EDAD EN OPERATIVOS CON ARMAS: DOS ENTRE LOS CINCO DETENIDOS EN SANTA TERESA,
+MAZATLÁN (TITULAR), Y UNO REFERIDO JUNTO A LOS SEIS DETENIDOS DE ARCELIA–TOTOLAPAN (AGREGADO
+FEDERAL) (ARG-169-013, ARG-169-ARM-003); es consistente con reclutamiento de menores, no
+confirmado. Línea: solicitar a las fiscalías de Sinaloa y Guerrero la edad y la situación
+jurídica de los menores.
+3. DISPAROS EN LA VÍA PÚBLICA CON TRÁNSITO CIVIL: FRENTE A UNA PRIMARIA EN AZCAPOTZALCO Y CONTRA
+UN REPARTIDOR EN ACAYUCAN (ARG-169-007, -006). Línea: solicitar a la Fiscalía de la Ciudad de
+México el peritaje de los casquillos y vigilar el entorno escolar de San Miguel Amantla.
+4. CÉLULA DE COBRO DE PISO DE LA SIERRA SUR DE OAXACA: UN IMPLICADO ABRIÓ FUEGO CONTRA LOS
+AGENTES EN EL CATEO Y SE ASEGURARON DOS FUSILES AR-15 Y UN AK-47 (ARG-169-005, -012). Línea:
+prever la posibilidad de resistencia armada en nuevos cateos contra esta célula.
+5. CATEOS DE MARINA, SSPC Y FGR EN IZTACALCO, VENUSTIANO CARRANZA Y NEZAHUALCÓYOTL: TRES
+DETENIDOS POSIBLEMENTE VINCULADOS A OPERACIONES FINANCIERAS IRREGULARES, CON DOMICILIOS A AMBOS
+LADOS DEL LÍMITE CDMX–EDOMEX; VÍNCULO ENTRE LOS DOMICILIOS NO PUBLICADO (ARG-169-ARM-004).
+Línea: solicitar a la FGR el cruce de domicilios y de detenidos con carpetas de las dos
+fiscalías locales.
+
+## INDICADORES OFICIALES
+
+SSPC y SESNSP, comunicado del 9-dic 12:27 (leído): promedio diario de homicidio doloso 42.2 en
+noviembre de 2026 frente a 86.9 en septiembre de 2024 (−51 %); delitos de alto impacto 404
+diarios en noviembre de 2026 frente a 636.6 en octubre de 2024 (−37 %); robo de vehículo con
+violencia 70.7 diarios frente a 149.1 (−53 %) · INEGI: NO REVISADO en esta edición.
+Toda cifra de este cartelón sin emisor nombrado es cálculo propio de ARGOS.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-10 · Hora: 06:22 (CDMX) · Corte: Matutino · ARGOS N.° 169 · USO INSTITUCIONAL

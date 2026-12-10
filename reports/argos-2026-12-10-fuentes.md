@@ -175,4 +175,13 @@ Ver el campo `desl` de cada ficha en `tools/datos-argos-169.py`; en el cartelón
 
 ## 12. Controles editoriales
 
-(se completa al cierre)
+- **editor-duplicidad R1**: CORREGIR ANTES DE PUBLICAR. Hallazgos: fe de erratas de 168-016, deslinde -009/-011, indicador de 4 casos citados, nota del menor en ARM-003, rótulo de detenidos, C2 y C3, Valoración 3 y 4. Todos corregidos.
+- **procedencia-cifras R1** (20 de 24 búsquedas): CORREGIR ANTES DE PUBLICAR. Correcciones en §7 bis.
+- **editor-duplicidad R2**: CORREGIR ANTES DE PUBLICAR. H1: las Conclusiones repetían una por una las cinco solicitudes de la portada; se reescribieron como patrones entre fichas sin los ARG-ID de la portada (salvo -012, que sostiene las armas de C4). H2: nota de Tamps y Jal en la casilla SRIV. H3: Navolato rotulado como 167 y 168. H4: este archivo, §3, §7 y §11. H5: Valoración 2 sustituida por un juicio de riesgo. Todo corregido.
+- **procedencia-cifras R2** (0 de 6 búsquedas; todo verificado en lecturas y datos), en serie tras editor-duplicidad R2: CORREGIR ANTES DE PUBLICAR. Correcciones aplicadas:
+  - C1: vigilancia nombrando las cuatro colonias, porque «norte del puerto» solo vale para -011.
+  - C2: el menor de Arcelia queda «referido junto a» los detenidos, no «entre» ellos, y sale «células armadas».
+  - C4: cita -012 por las armas; «un implicado abrió fuego»; se retira «cateos pendientes», que no tenía respaldo.
+  - C5: «Marina, SSPC y FGR»; «red» pasa a «vínculo entre los domicilios no publicado».
+  - Valoración 2: «de los cuatro rojos».
+- Validación: escritorio con `validar.js`, «validación OK» (7 páginas, 13 fichas, 3 recuadros); móvil con la validación propia de `gen-movil.py` (13 tarjetas / 13), «validación OK». `validar.js` no aplica al móvil, que da los mismos fallos estructurales con el de 168. Hora de consulta: 07:20, la de la última búsqueda.
