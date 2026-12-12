@@ -133,3 +133,6 @@ Ninguna cifra inventada; aritmética de todos los totales correcta. Correcciones
 14. Coahuila fuera de NO REVISADA en armamento (18 de 32 · 14).
 No aplicado: «280 años» se mantiene como suma declarada cálculo propio (el 210 es la pena definitiva que publica la FGEO, no una pena compuesta sin resolver).
 
+
+### editor-duplicidad R2 — CORREGIR (aplicado)
+Sin duplicidad de hechos ni falsos vacíos; coherencia tras el paso de -014 a 🔴 verificada. Aplicado: tarjeta de muertos «8 hechos con 1»; tarjeta de heridos «sin agresores; Valle de la Trinidad 2 o 1»; Cancún SM 219 y Samula retirados de «Vistos» (quedan en armamento «Sin armas»); portada reducida a acciones con ARG-ID, sin re-narrar hechos; detenido de Juárez «ventana de 168 o 169»; motivo de no integrar los 275 cartuchos y 8 cargadores de Lachigalla (discrepancia de detenidos sin arbitrar); Valoración 1 sin conteo del semáforo. `__FED17__` y el índice ARG-ID se resuelven en el build final y en el cierre (previsto). Dos hechos -007 / -014 confirmados como distintos (titular «dos parejas»).

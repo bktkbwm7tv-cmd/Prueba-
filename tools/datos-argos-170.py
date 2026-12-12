@@ -449,11 +449,11 @@ port = f'''<section class="page">
   <div class="alerta contexto">
     <div class="flag">LO QUE DEBE HACER EL MANDO</div>
     <p>
-      <b>1. SOLICITE A LA FISCALÍA DE OAXACA EL PARTE DEL ATAQUE DE MATÍAS ROMERO: IDENTIDAD DE LA MUJER ASESINADA, LUGAR EXACTO Y RELACIÓN CON EL HOMICIDIO DE LA ASPIRANTE DE SEPTIEMBRE</b> (ARG-170-001).
-      <br><b>2. SOLICITE A LA FISCALÍA DE GUANAJUATO LA IDENTIFICACIÓN DE LAS VÍCTIMAS DE LA CARRETERA 45 EN SALAMANCA Y EL ESTADO DEL MENOR HERIDO EN LA ZONA CENTRO DE VALLE DE SANTIAGO</b> (ARG-170-002, -004).
-      <br><b>3. SOLICITE A LAS FISCALÍAS DE MICHOACÁN Y GUERRERO LA IDENTIDAD Y EL ORIGEN DE LA FAMILIA ASESINADA EN BUENAVISTA</b> (ARG-170-003).
-      <br><b>4. SOLICITE A LA FISCALÍA DE CHIHUAHUA LA CAUSA DE MUERTE DE LAS HERMANAS HALLADAS EN CIUDAD JUÁREZ Y LA SITUACIÓN JURÍDICA DEL DETENIDO; VIGILE LA AUDIENCIA ANUNCIADA PARA EL 14-DIC</b> (ARG-170-006).
-      <br><b>5. SOLICITE A LA DEFENSA Y A LA FISCALÍA DE SONORA EL PARTE DEL HOMICIDIO DEL MILITAR DE CAJEME —HORA, ARMA Y MÓVIL— Y A LA FISCALÍA DE SINALOA EL NÚMERO DE DETENIDOS DEL CAMPO EL DIEZ</b> (ARG-170-REC-001, -016; ARG-169-001).
+      <b>1. SOLICITE A LA FISCALÍA DE OAXACA EL PARTE DEL ATAQUE: IDENTIDAD DE LA SEGUNDA VÍCTIMA Y LUGAR EXACTO</b> (ARG-170-001).
+      <br><b>2. SOLICITE A LA FISCALÍA DE GUANAJUATO LA IDENTIFICACIÓN DE LAS VÍCTIMAS Y EL ESTADO DE LOS HERIDOS</b> (ARG-170-002, -004).
+      <br><b>3. SOLICITE A LAS FISCALÍAS DE MICHOACÁN Y GUERRERO LA IDENTIDAD Y EL ORIGEN DE LAS VÍCTIMAS</b> (ARG-170-003).
+      <br><b>4. SOLICITE A LA FISCALÍA DE CHIHUAHUA LA CAUSA DE MUERTE Y LA SITUACIÓN JURÍDICA DEL DETENIDO; VIGILE LA AUDIENCIA ANUNCIADA PARA EL 14-DIC</b> (ARG-170-006).
+      <br><b>5. SOLICITE A LA DEFENSA Y A LA FISCALÍA DE SONORA HORA, ARMA Y MÓVIL DEL HOMICIDIO, Y A LA FISCALÍA DE SINALOA EL NÚMERO DE DETENIDOS</b> (ARG-170-REC-001, -016; ARG-169-001).
     </p>
   </div>
 
@@ -478,8 +478,8 @@ ptiles = "\n".join([
  ptile("homicidio", "🔴 Alto impacto", cnt["rojo"], "Guanajuato (2) · Sinaloa (2) · Oaxaca · Michoacán · Guerrero · Chihuahua · BC · Veracruz"),
  ptile("agresion", "🟡 Violencia operativa", cnt["amarillo"], "Sinaloa (2) · Veracruz · Guanajuato · Nuevo León"),
  ptile("detencion", "🟢 Acción institucional", cnt["verde"], "captura en Cajeme · liberación en Mazatlán"),
- ptile("muertos", "Muertos por agresión", MU, "Buenavista 3 · Matías Romero, Salamanca, Mazatlán y Poza Rica 2 cada uno · 7 hechos con 1; cálculo propio"),
- ptile("heridos", "Heridos", HE, "Mazatlán 2 · Valle de Santiago 2 · Cuajinicuilapa 2 · Valle de la Trinidad 2 · Poza Rica 1"),
+ ptile("muertos", "Muertos por agresión", MU, "Buenavista 3 · Matías Romero, Salamanca, Mazatlán y Poza Rica 2 cada uno · 8 hechos con 1; cálculo propio"),
+ ptile("heridos", "Heridos", HE, "sin agresores · Mazatlán 2 · Valle de Santiago 2 · Cuajinicuilapa 2 · Valle de la Trinidad 2 (1 según una fuente) · Poza Rica 1"),
  ptile("cuerpos", "Cuerpos hallados", CU, "Ciudad Juárez 2; sin causa informada"),
  ptile("armas", "Armas aseguradas", ARMAS, f"cifra de autoridad; {EAPN} de hechos anteriores publicados en la ventana"),
  ptile("detenidos", "Detenidos", NDETF, f"fichas verdes (2 por titulares de medios); {DARM_OTROS} más en armamento; cálculo propio"),
@@ -506,8 +506,8 @@ panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
 {ptiles}
   </div>
   <p class="muted-note" style="margin:6px 0 0 0;">
-    <b>Detenidos</b>: 25 en el corte = 2 de ARG-170-016 + 23 de armamento, de los cuales 1 es el de ARG-170-017 (cálculo propio) · se excluye el detenido de Ciudad Juárez (ARG-170-006), capturado el 8 o el 9-dic (resumen), ventana de 169 · <b>muertos</b>: víctimas que los titulares dan por asesinadas; <b>cuerpos</b>: hallados sin causa de muerte informada · <b>armas</b>: total de la página de armamento
-    <br><b>Vistos, fuera de totales</b>: <b>Chilpancingo</b>, col. Progreso, hombre asesinado en un departamento (Milenio, sin fecha en la ruta; «noche del viernes 11» solo por resumen) · <b>Villahermosa</b>, Las Abejas, automovilista asesinado (día solo por resumen, sin ruta) · <b>Ciudad Juárez</b>, col. Burócratas, hombre asesinado (jueves 10 solo por resumen) · <b>Cajeme</b>, «tres ataques armados… durante la noche del jueves» (Meganoticias, titular; ruta sin fecha): una mujer y un joven heridos y un hombre asesinado en una llantera (resumen) · <b>Malinaltepec, Gro.</b>, padre e hijo me'phaa hallados sin vida el 10 (Bajo Palabra, titular; causa no informada por autoridad) · <b>Ixtapan de la Sal</b>, captura de un presunto responsable de la agresión a policías de Coatepec Harinas (Diario Puntual 2026/12/11; día solo por resumen) · <b>Cancún</b>, SM 219, 13 detenidos, y <b>Campeche</b>, Samula, 3 detenidos (agregado del 10, sin armas) · <b>sierra de Guerrero</b>, ataque con drones contra un sacerdote: 29-nov, anterior a la ventana (Debate 20261205); declaración de embajadas del 11-dic.
+    <b>Detenidos</b>: 25 en el corte = 2 de ARG-170-016 + 23 de armamento, de los cuales 1 es el de ARG-170-017 (cálculo propio) · se excluye el detenido de Ciudad Juárez (ARG-170-006), capturado el 8 o el 9-dic (resumen), ventana de 168 o 169 · <b>muertos</b>: víctimas que los titulares dan por asesinadas; <b>cuerpos</b>: hallados sin causa de muerte informada · <b>armas</b>: total de la página de armamento
+    <br><b>Vistos, fuera de totales</b>: <b>Chilpancingo</b>, col. Progreso, hombre asesinado en un departamento (Milenio, sin fecha en la ruta; «noche del viernes 11» solo por resumen) · <b>Villahermosa</b>, Las Abejas, automovilista asesinado (día solo por resumen, sin ruta) · <b>Ciudad Juárez</b>, col. Burócratas, hombre asesinado (jueves 10 solo por resumen) · <b>Cajeme</b>, «tres ataques armados… durante la noche del jueves» (Meganoticias, titular; ruta sin fecha): una mujer y un joven heridos y un hombre asesinado en una llantera (resumen) · <b>Malinaltepec, Gro.</b>, padre e hijo me'phaa hallados sin vida el 10 (Bajo Palabra, titular; causa no informada por autoridad) · <b>Ixtapan de la Sal</b>, captura de un presunto responsable de la agresión a policías de Coatepec Harinas (Diario Puntual 2026/12/11; día solo por resumen) · <b>sierra de Guerrero</b>, ataque con drones contra un sacerdote: 29-nov, anterior a la ventana (Debate 20261205); declaración de embajadas del 11-dic.
     <br><code>FE DE ERRATAS — ARGOS 169</code>: <b>ARG-169-001</b> (Culiacán, Campo El Diez): la menor herida es <b>una niña de 6 años</b> (titulares de El Universal, Línea Directa 2026-12-10 y Meganoticias), no «niña o niño, contradicho»; las armas, publicadas sin cantidad, son <b>2 largas, 5 cargadores y 111 cartuchos</b> (agregado federal del 9, leído): se integran como ARG-170-ARM-010, evento anterior publicado durante el corte · <b>ARG-169-012</b> (Los Santos): el agregado federal del 9 da <b>8 detenidos, 275 cartuchos y 8 cargadores</b>, frente a 6 detenidos de la FGEO; el renglón de 169 se mantiene con la cifra de la FGEO y la discrepancia queda abierta · <b>Vistos de 169</b>: «Acapulco, 3 muertos en un taller» es un hecho del 16-jul-2026 (Heraldo de México 2026/7/16): se retira.
   </p>
 '''
@@ -590,7 +590,7 @@ arm2 = f'''  <div class="table-wrap"><table class="exec wide">
   </table></div>
   <p class="muted-note" style="margin:6px 0 0 0;">
     <br><b>BOLETÍN FEDERAL</b>: __FED17__.
-    <br><b>Ya contados en ediciones anteriores, no se suman</b>: San Juan Lachigalla (ARG-169-ARM-001): el agregado del 9 publica 8 detenidos, 275 cartuchos y 8 cargadores; se mantiene el renglón de 169 · <b>Sin armas</b>: Tijuana, 475 kg de metanfetamina y 1 detenido (SSPC, 10-dic 09:27, y agregado del 9) · Mexicali, Monterrey Altavista (4 detenidos) y químicos en Culiacán (agregado del 9) · Campeche, Samula (3 detenidos), El Salto, Puebla, Cancún SM 219 (13 detenidos), El Rosario, Guasave (14 vehículos, 4 con blindaje; Defensa, 10-dic 15:31) y Culiacán–Cosalá (agregado del 10).
+    <br><b>Ya contados en ediciones anteriores, no se suman</b>: San Juan Lachigalla (ARG-169-ARM-001): el agregado del 9 publica 8 detenidos, 275 cartuchos y 8 cargadores; se mantiene el renglón de 169 y no se suman: la discrepancia de detenidos (6 de la FGEO frente a 8) está sin arbitrar · <b>Sin armas</b>: Tijuana, 475 kg de metanfetamina y 1 detenido (SSPC, 10-dic 09:27, y agregado del 9) · Mexicali, Monterrey Altavista (4 detenidos) y químicos en Culiacán (agregado del 9) · Campeche, Samula (3 detenidos), El Salto, Puebla, Cancún SM 219 (13 detenidos), El Rosario, Guasave (14 vehículos, 4 con blindaje; Defensa, 10-dic 15:31) y Culiacán–Cosalá (agregado del 10).
   </p>
 '''
 
@@ -641,7 +641,7 @@ sent = f'''  <p class="muted-note" style="margin:0 0 6px 0;"><b>Total nacional d
 cierre = f'''  <div class="alerta contexto">
     <div class="flag">VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL</div>
     <p>
-      <b>1.</b> <b>El nivel lo fijan diez rojos</b>: cinco homicidios múltiples, cuatro ataques con víctimas múltiples entre muertos y heridos, y un hallazgo de personas desaparecidas.
+      <b>1.</b> <b>El nivel lo fija el predominio de homicidios con víctimas múltiples</b>, entre muertos y heridos, más el hallazgo de personas desaparecidas.
       <br><b>2.</b> <b>Ningún rojo de la ventana es un ataque contra autoridades ni un uso de explosivos</b>; la agresión mortal a un militar (Cajeme) es de la ventana anterior.
       <br><b>3.</b> <b>Un solo rojo (Ciudad Juárez) registra detención</b>, anterior a la ventana y por titular; los otros nueve, ninguna.
       <br><b>4.</b> <b>La respuesta institucional leída en portal</b> son aseguramientos federales sin enfrentamiento publicado y sentencias de dos fiscalías del sureste.
