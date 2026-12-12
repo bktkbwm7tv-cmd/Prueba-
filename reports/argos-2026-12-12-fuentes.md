@@ -12,12 +12,12 @@
 
 ## 2. Resultado del corte
 
-- **Hechos**: 17 (🔴 9 · 🟡 6 · 🟢 2); 10 entidades (BC, Chih, Gro, Gto, Mich, NL, Oax, Sin, Son, Ver). 1 recuperación de la ventana de 169 (Cajeme), fuera de los totales.
-- **Densidad**: 0,34 hechos/h y 0,18 rojos/h (cálculo propio).
-- **Víctimas**: muertos por agresión 18, heridos 10 (sin agresores), cuerpos hallados 2.
+- **Hechos**: 17 (🔴 10 · 🟡 5 · 🟢 2; -014 pasó de 🟡 a 🔴 en R1 de cifras); 10 entidades (BC, Chih, Gro, Gto, Mich, NL, Oax, Sin, Son, Ver). 1 recuperación de la ventana de 169 (Cajeme), fuera de los totales.
+- **Densidad**: 0,34 hechos/h y 0,20 rojos/h (cálculo propio).
+- **Víctimas**: muertos por agresión 19, heridos 9 (sin agresores), cuerpos hallados 2.
 - **Armamento integrado**: 12 renglones; 37 armas (7 cortas, 25 largas, 5 sin categoría), 4,091 cartuchos, 294 cargadores y 23 detenidos. 22 de esas armas son EAP (agregado del 9 y comunicados del 10).
 - **Sentencias**: 3 integradas (FGEO 3,060 y 3,063; FGE Yucatán, Kanasín): 4 personas, 280 años acumulados (cálculo propio), reparación 13,622,237.25 pesos (cálculo propio; Yucatán por cuantificar).
-- **Marcas**: 6 de apertura, todas con cláusula de retiro; 1 de frontera de ventana (-009 Poza Rica); 1 cláusula por día de la acción no publicado (-016).
+- **Marcas**: 6 de apertura, todas con cláusula de retiro; 2 de frontera de ventana (-009 Poza Rica; -014, publicación de la muerte el 12-dic); 1 cláusula por día de la acción no publicado (-016).
 
 ## 3. Fe de erratas (en el cartelón, página de panorama)
 
@@ -73,7 +73,7 @@ Detalle en `argos-2026-12-12-lecturas.md`. Resumen:
 ## 8. Presupuesto de búsqueda
 
 - **Control**: 2 (standard + extended).
-- **Coordinador**: 12 de 18 hasta R1 (Poza Rica, Buenavista, Salamanca, Valle de la Trinidad, Cajeme, Valle de Santiago, Cuajinicuilapa, Mazatlán doble homicidio, padre Fili, Matías Romero) + 2 de la triple consulta antes de R2.
+- **Coordinador**: 12 de 18 hasta R1 (Poza Rica, Buenavista, Salamanca, Valle de la Trinidad, Cajeme, Valle de Santiago, Cuajinicuilapa, Mazatlán doble homicidio, padre Fili, Matías Romero) + 2 de la triple consulta + 1 tras R1 de cifras (Poza Rica «dos muertos y tres heridos» de La Nigua: corresponde al hecho de mayo de Plaza Garibaldi) = 15 de 18. Última búsqueda ≈09:03 CDMX; consulta del cartelón 09:04.
 - **Ola**: 150 de 150 (6 × 25), todas extended.
 - **procedencia-cifras**: R1 ≤ 24 · R2 ≤ 6 (ver §12).
 
@@ -95,8 +95,8 @@ Ver el campo `desl` de cada ficha en `tools/datos-argos-170.py`; en el cartelón
 - **-003**: Proyecto Puente 2026/12/11 · Contramuro · Quadratín Michoacán · Quadratín México · CB Televisión · La Redacción · A Tiempo · El Sur (Acapulco) · Blog del Narco (NO OFICIAL, no se usa).
 - **-004**: Correo 2026/dec/11 (173765) · AM 2026/12/12 (1876705) · Punto por Punto.
 - **-005**: El Diario de Chihuahua 2026/dec/11 (865254; nota de Reforma) · Resumen Latinoamericano 2026/12/12 · Bajo Palabra · Reforma ar3331903 · El Norte · Zócalo.
-- **-006**: Heraldo de México 2026/12/11 (2931220) · El Mañana 2026/12/11 · Noticias24 2026/12/11 · Lodehoy 2026/12/11 · Calibre 800 2026/12/11 · La Jornada 2026/12/12.
-- **-007 / -014**: Línea Directa 2026-12-11 __1751056 · Los Noticieristas 2026/12/11 (166123).
+- **-006**: Diario de Yucatán 2026/12/11 · El Financiero 2026/12/11 · Debate 20261211 · Diario Puntual 2026/12/11 · Heraldo de México 2026/12/11 (2931220) y El Mañana 2026/12/11 (no reverificados en R1) · Noticias24 2026/12/11 · Lodehoy 2026/12/11 · Calibre 800 2026/12/11 · La Jornada 2026/12/12.
+- **-007 / -014**: Línea Directa 2026-12-11 __1751056 · Los Noticieristas 2026/12/11 (166123) · -014: Línea Directa 2026-12-12 __1751120 («Pierde la vida … tras agresión armada en la Francisco Villa»).
 - **-008**: El Imparcial 2026/12/11 · El Vigía 2026/12/12 (480375) · ZETA 2026/12 · Blanco y Negro · Jornada BC (dos notas).
 - **-009**: Imagen del Golfo 20261212-0009 · La Nigua · El Piñero.
 - **-010**: Diario del Istmo 20261211-0047 · Imagen de Veracruz 20261211-0068 · Golpe Político 2026/12/11 · Municipio Sur 2026/12/11 · El Diario de Minatitlán 2026/12/11.
@@ -112,4 +112,24 @@ Ver el campo `desl` de cada ficha en `tools/datos-argos-170.py`; en el cartelón
 
 ## 12. Controles editoriales
 
-(se completa tras R1 y R2)
+### editor-duplicidad R1 — CORREGIR (aplicado)
+Sin hechos duplicados. Retirados dos alias; Valoración 3 corregida (Juárez sí lleva detenido); hija y audiencia del 14-dic llevadas a sus fichas; «jornaleros» y «tercer crimen político» fuera de portada y Conclusiones; nota de detenidos (25 = 2 + 23; Juárez excluido); MED de ARG-169-001 reducido a detenidos; nota de cobertura de armamento (Sin/Dgo/Jal/Nay por agregado federal); geografía de la Conclusión 4; deslinde de ARG-138-REC-001 en -005; remisión al total en sentencias.
+
+### procedencia-cifras R1 (24 búsquedas) — CORREGIR (aplicado)
+Ninguna cifra inventada; aritmética de todos los totales correcta. Correcciones:
+1. **-014**: Línea Directa 2026-12-12 publica la muerte del hombre herido → 1 muerto + 1 herida; pasa a 🔴 por víctimas múltiples (criterio aplicado a -004, -005 y -008 de este corte), marca FRONTERA por la publicación de la muerte; MU 18→19, HE 10→9; rojos 9→10. Ficha movida a la página de alto impacto.
+2. **-001**: retirado «Paso Guayabo» (lugar del asesinato de la hija en septiembre); hora ~09:40 (resumen). Nombre de la mujer no confirmado.
+3. **-004**: el menor y su edad solo por resumen; retirada la «contradicción 6/16» (el agregador con 16 no se localizó); rótulo sin «niño».
+4. **-006**: fuentes fechadas sustituidas (Diario de Yucatán, El Financiero); detención 8 o 9-dic (resumen), en ambos casos ventana de 169.
+5. **-008**: lesionados 1 o 2 según titular (ambos sin fecha en ruta); la fecha la fija El Imparcial.
+6. **-009**: «grave» pasa a resumen. «Dos muertos y tres heridos» (La Nigua) = hecho de mayo (verificado por el coordinador).
+7. **-010**: lugar contradicho, taller o vivienda; titular y Conclusión 5 reescritos.
+8. **-012**: «una sola fuente fechada» (Info7 y N+ sin fecha); edad ~50 o 54.
+9. **-015**: autoridad «policías; estatales según la SSP (resumen)».
+10. **REC-001**: edad 22 (Tribuna, Omnia) frente a 23/25; hora 21:00–21:20 local; cruce por resumen.
+11. **SEN-002**: retirado «más de 21 millones» (no está en el fragmento leído); «caja de ahorro» sí está en el título del boletín.
+12. **ARM-007**: reserva por 160 cargadores frente a 70 cartuchos (cifra literal del agregado).
+13. Desglose EAP en armamento: 22 armas, 3,217 cartuchos, 257 cargadores, 16 detenidos.
+14. Coahuila fuera de NO REVISADA en armamento (18 de 32 · 14).
+No aplicado: «280 años» se mantiene como suma declarada cálculo propio (el 210 es la pena definitiva que publica la FGEO, no una pena compuesta sin resolver).
+
