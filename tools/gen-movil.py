@@ -660,11 +660,13 @@ partes[-1] = partes[-1].replace("</section>", NOTA + "\n</section>")
 
 _mt = re.search(r"<span>Corte:\s*([^<]+?)\s*</span>", open(DESK, encoding="utf-8").read())
 CORTE_TURNO = _mt.group(1) if _mt else "No declarado"
+_mc = re.search(r"Última consulta:\s*([\d:]+)", open(DESK, encoding="utf-8").read())
+HORA_TXT = f"Hora de corte: {HORA} · Última consulta: {_mc.group(1)}" if _mc else f"Hora: {HORA}"
 
 FOOTER = f'''
 <footer class="footbar">
   <div>Versión 3.0 · Edición móvil</div>
-  <div>Fecha: {FECHA_TXT} · Hora: {HORA} (CDMX) · Corte: {CORTE_TURNO}</div>
+  <div>Fecha: {FECHA_TXT} · {HORA_TXT} (CDMX) · Corte: {CORTE_TURNO}</div>
   <div>ARGOS N.° {NUM} · <span class="uso">USO INSTITUCIONAL</span></div>
 </footer>
 

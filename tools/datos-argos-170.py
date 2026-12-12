@@ -271,7 +271,7 @@ ENT_ROJO = sorted(set(e["estado"] for e in E if e["color"] == "rojo"))
 RREG = {g: sum(1 for e in E if e["color"] == "rojo" and e["region"] == g) for g in ("Noroeste", "Noreste", "Occidente", "Centro", "Golfo", "Sureste")}
 AREG = {}
 for a in [a for a in ARM if a["integra"]]:
-    g = AREG.setdefault(a["region"], [0, 0, 0, 0])
+    g = AREG.setdefault(a["region"], [0, 0, 0, 0])  # regiones del radar (validador)
     g[0] += sum(a["c"][:3]); g[1] += a["c"][4]; g[2] += a["c"][5]; g[3] += a["c"][9]
 EAPN = sum(sum(a["c"][:3]) for a in ARM if a["integra"] and "EVENTO ANTERIOR" in a["fecha_txt"])
 # ventana (V) y eventos anteriores publicados durante el corte (P) nunca se suman entre sí
@@ -281,7 +281,8 @@ ARMASV = sum(TOTV[:3])
 assert TOTV == [1, 9, 5, 0, 874, 37, 0, 0, 0, 7] and TOTP == [6, 16, 0, 0, 3217, 257, 0, 0, 0, 16] and ARMASV == 15, (TOTV, TOTP)
 AREGV, AREGP = {}, {}
 for a in [a for a in ARM if a["integra"]]:
-    g = (AREGP if "EVENTO ANTERIOR" in a["fecha_txt"] else AREGV).setdefault(a["region"], [0, 0, 0, 0])
+    rg = "Pacífico Sur" if a["estado"] in ("MX-GRO", "MX-OAX", "MX-CHP") else a["region"]  # lectura regional de la Sección 1
+    g = (AREGP if "EVENTO ANTERIOR" in a["fecha_txt"] else AREGV).setdefault(rg, [0, 0, 0, 0])
     g[0] += sum(a["c"][:3]); g[1] += a["c"][4]; g[2] += a["c"][5]; g[3] += a["c"][9]
 DETV = sum(1 for e in E if e["color"] == "verde" and e["F"]["tipo"] in ("detencion", "rescate"))
 assert TOT == [7, 25, 5, 0, 4091, 294, 0, 0, 0, 23] and ARMAS == 37, (TOT, ND)
@@ -374,7 +375,7 @@ def ficha(e, rec=False):
 def footer():
     return f'''  <footer class="footbar">
     <span>Versión 3.0</span>
-    <span>Fecha: {FECHA} · Hora: {HORA} (CDMX)</span>
+    <span>Fecha: {FECHA} · Hora de corte: {HORA} · Última consulta: {CONSULTA[-5:]} (CDMX)</span>
     <span>Corte: Matutino</span>
     <span>ARGOS N.° {NUM}</span>
     <span class="uso">USO INSTITUCIONAL</span>
@@ -515,7 +516,7 @@ panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
   </div>
   <p class="muted-note" style="margin:6px 0 0 0;">
     <b>Detenidos</b>: {DETVENT} en la ventana = {TOTV[9]} de armamento, con cifra de autoridad (uno de ellos es el de ARG-170-017) + 2 de ARG-170-016, solo por titular de medio (cálculo propio) · {TOTP[9]} más en hechos anteriores publicados en la ventana, que no se suman · se excluye el detenido de Ciudad Juárez (ARG-170-006), capturado el 8 o el 9-dic (resumen), ventana de 168 o 169 · <b>muertos</b>: víctimas que los titulares dan por asesinadas; <b>cuerpos</b>: hallados sin causa de muerte informada · <b>armas</b>: {ARMASV} de la ventana y {EAPN} de hechos anteriores, en renglones separados en la página de armamento
-    <br><b>Vistos, fuera de totales</b>: <b>Chilpancingo</b>, col. Progreso, hombre asesinado en un departamento (Milenio, sin fecha en la ruta; «noche del viernes 11» solo por resumen) · <b>Villahermosa</b>, Las Abejas, automovilista asesinado (día solo por resumen, sin ruta) · <b>Ciudad Juárez</b>, col. Burócratas, hombre asesinado (jueves 10 solo por resumen) · <b>Cajeme</b>, «tres ataques armados… durante la noche del jueves» (Meganoticias, titular; ruta sin fecha): una mujer y un joven heridos y un hombre asesinado en una llantera (resumen) · <b>Malinaltepec, Gro.</b>, padre e hijo me'phaa hallados sin vida el 10 (Bajo Palabra, titular; causa no informada por autoridad) · <b>Ixtapan de la Sal</b>, captura de un presunto responsable de la agresión a policías de Coatepec Harinas (Diario Puntual 2026/12/11; día solo por resumen) · <b>sierra de Guerrero</b>, ataque con drones contra un sacerdote: 29-nov, anterior a la ventana (Debate 20261205); declaración de embajadas del 11-dic.
+    <br><b>Vistos, fuera de totales</b>: <b>Chilpancingo</b>, col. Progreso, hombre asesinado en un departamento (Milenio, sin fecha en la ruta; «noche del viernes 11» solo por resumen) · <b>Villahermosa</b>, Las Abejas, automovilista asesinado (día solo por resumen, sin ruta) · <b>Ciudad Juárez</b>, col. Burócratas, hombre asesinado (jueves 10 solo por resumen) · <b>Cajeme</b>, «tres ataques armados… durante la noche del jueves» (Meganoticias, titular; ruta sin fecha): una mujer y un joven heridos y un hombre asesinado en una llantera (resumen) · <b>Malinaltepec, Gro.</b>, padre e hijo me'phaa hallados sin vida el 10 (Bajo Palabra y Sur Acapulco, sin fecha en la ruta; causa no informada por autoridad) · <b>Ixtapan de la Sal</b>, captura de un presunto responsable de la agresión a policías de Coatepec Harinas (Diario Puntual 2026/12/11; día solo por resumen) · <b>sierra de Guerrero</b>, ataque con drones contra un sacerdote: 29-nov, anterior a la ventana (Debate 20261205); declaración de embajadas del 11-dic.
     <br><code>FE DE ERRATAS — ARGOS 169</code>: <b>ARG-169-001</b> (Culiacán, Campo El Diez): la menor herida es <b>una niña de 6 años</b> (titulares de El Universal, Línea Directa 2026-12-10 y Meganoticias), no «niña o niño, contradicho»; las armas, publicadas sin cantidad, se integran como <a href="#ARG-170-ARM-010"><code>ARG-170-ARM-010</code></a>, evento anterior publicado durante el corte · <b>ARG-169-012</b> (Los Santos): el agregado federal del 9 da <b>8 detenidos, 275 cartuchos y 8 cargadores</b>, frente a 6 detenidos de la FGEO; el renglón de 169 se mantiene con la cifra de la FGEO y la discrepancia queda abierta · <b>Vistos de 169</b>: «Acapulco, 3 muertos en un taller» es un hecho del 16-jul-2026 (Heraldo de México 2026/7/16): se retira.
   </p>
 '''
@@ -606,9 +607,8 @@ arm2 = f'''  <div class="table-wrap"><table class="exec wide">
 '''
 
 senrows = "\n".join(f'      <tr id="{x["id"]}"><td><code>{x["id"]}</code></td><td>{x["fis"]}</td><td>{x["ent"]}</td><td>{x["delito"]}</td><td><b>{x["n"]}</b></td><td><b>{x["pena"]}</b></td><td>{x["multa"]}</td><td>{x["rep"]}</td><td>{x["tipo"]}</td><td>{x["firme"]}</td><td>Fuente oficial leída</td><td>Medio</td></tr>' for x in SEN)
-sent = f'''  <p class="muted-note" style="margin:0 0 6px 0;"><b>Total nacional del corte</b>: en la página de panorama · aquí, el desglose por sentencia.</p>
+sent = f'''  <p class="muted-note" style="margin:0 0 6px 0;"><b>Total nacional del corte</b> (sentencias condenatorias, firmeza no informada): en la página de panorama · aquí, el desglose por sentencia.</p>
   <div class="conteo">
-    <div class="tile">{svg("sentencia", 22)}<span class="lbl">Sentencias condenatorias</span><span class="num">{NSEN}</span><span class="sub">comunicados leídos · firmeza no informada</span></div>
     <div class="tile">{svg("detenidos", 22)}<span class="lbl">Personas sentenciadas</span><span class="num">{NPERS}</span><span class="sub">homicidio calificado · fraude genérico · robo de vehículo</span></div>
     <div class="tile">{svg("cuando", 22)}<span class="lbl">Pena acumulada</span><span class="num">{PENA_M // 12} años</span><span class="sub">30 + 30 + 210 + 10; personas distintas; cálculo propio</span></div>
     <div class="tile">{svg("rescate", 22)}<span class="lbl">Reparación del daño</span><span class="num">13,622,237.25</span><span class="sub">pesos: 542,850 + 13,079,387.25; Yucatán, por cuantificar; cálculo propio</span></div>

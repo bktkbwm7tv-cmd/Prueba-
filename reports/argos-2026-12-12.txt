@@ -40,7 +40,7 @@ VIGILE LA AUDIENCIA ANUNCIADA PARA EL 14-DIC (ARG-170-006).
 FISCALÍA DE SINALOA EL NÚMERO DE DETENIDOS (ARG-170-REC-001, -016; ARG-169-001).
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-12 · Hora: 08:36 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-12 · Hora de corte: 08:36 · Última consulta: 09:12 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -110,11 +110,11 @@ Abejas, automovilista asesinado (día solo por resumen, sin ruta) · Ciudad Juá
 Burócratas, hombre asesinado (jueves 10 solo por resumen) · Cajeme, «tres ataques armados…
 durante la noche del jueves» (Meganoticias, titular; ruta sin fecha): una mujer y un joven
 heridos y un hombre asesinado en una llantera (resumen) · Malinaltepec, Gro., padre e hijo
-me'phaa hallados sin vida el 10 (Bajo Palabra, titular; causa no informada por autoridad) ·
-Ixtapan de la Sal, captura de un presunto responsable de la agresión a policías de Coatepec
-Harinas (Diario Puntual 2026/12/11; día solo por resumen) · sierra de Guerrero, ataque con
-drones contra un sacerdote: 29-nov, anterior a la ventana (Debate 20261205); declaración de
-embajadas del 11-dic.
+me'phaa hallados sin vida el 10 (Bajo Palabra y Sur Acapulco, sin fecha en la ruta; causa no
+informada por autoridad) · Ixtapan de la Sal, captura de un presunto responsable de la agresión
+a policías de Coatepec Harinas (Diario Puntual 2026/12/11; día solo por resumen) · sierra de
+Guerrero, ataque con drones contra un sacerdote: 29-nov, anterior a la ventana (Debate
+20261205); declaración de embajadas del 11-dic.
 FE DE ERRATAS — ARGOS 169: ARG-169-001 (Culiacán, Campo El Diez): la menor herida es una niña de
 6 años (titulares de El Universal, Línea Directa 2026-12-10 y Meganoticias), no «niña o niño,
 contradicho»; las armas, publicadas sin cantidad, se integran como ARG-170-ARM-010, evento
@@ -124,7 +124,7 @@ mantiene con la cifra de la FGEO y la discrepancia queda abierta · Vistos de 16
 muertos en un taller» es un hecho del 16-jul-2026 (Heraldo de México 2026/7/16): se retira.
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-12 · Hora: 08:36 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-12 · Hora de corte: 08:36 · Última consulta: 09:12 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -233,7 +233,7 @@ corroborado · reserva: heridos: 2 (titular sin fecha) o 1 · consulta 09:12 · 
 archivo de fuentes
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-12 · Hora: 08:36 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-12 · Hora de corte: 08:36 · Última consulta: 09:12 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -355,7 +355,7 @@ hora por resumen · ⚠ ventana de origen: ARGOS 169; fuera de los totales; día
 consulta 09:12 · detalle en el archivo de fuentes
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-12 · Hora: 08:36 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-12 · Hora de corte: 08:36 · Última consulta: 09:12 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -492,7 +492,7 @@ anterior a las 06:22 del 10, pasa a ARGOS 169 · consulta 09:12 · detalle en el
 fuentes
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-12 · Hora: 08:36 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-12 · Hora de corte: 08:36 · Última consulta: 09:12 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -544,7 +544,7 @@ Noroeste 7 armas, 450 cartuchos, 21 cargadores, 3 detenidos · Occidente 2 armas
 cargadores, 2 detenidos · Centro 5 armas, 328 cartuchos, 13 cargadores, 1 detenido · Golfo 1
 arma, 6 cartuchos, 0 cargadores, 1 detenido · hechos anteriores, aparte: Occidente 13 armas, 260
 cartuchos, 181 cargadores, 9 detenidos · Noroeste 9 armas, 2,948 cartuchos, 76 cargadores, 5
-detenidos · Sureste 0 armas, 9 cartuchos, 0 cargadores, 2 detenidos.
+detenidos · Pacífico Sur 0 armas, 9 cartuchos, 0 cargadores, 2 detenidos.
 
 ## REPORTADO POR MEDIOS — NO SE SUMA AL TOTAL
 
@@ -567,15 +567,14 @@ detenidos), El Salto, Puebla, Cancún SM 219 (13 detenidos), El Rosario, Guasave
 con blindaje; Defensa, 10-dic 15:31) y Culiacán–Cosalá (agregado del 10).
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-12 · Hora: 08:36 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-12 · Hora de corte: 08:36 · Última consulta: 09:12 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
 
 ============================================================================
 
 ## RASTREO NACIONAL DE SENTENCIAS Y RESULTADOS JUDICIALES
 
-Total nacional del corte: en la página de panorama · aquí, el desglose por sentencia.
-
-  · Sentencias condenatorias: 3 — comunicados leídos · firmeza no informada
+Total nacional del corte (sentencias condenatorias, firmeza no informada): en la página de
+panorama · aquí, el desglose por sentencia.
 
   · Personas sentenciadas: 4 — homicidio calificado · fraude genérico · robo de vehículo
 
@@ -618,7 +617,7 @@ el caso de Kanasín que ediciones anteriores consignaron como fallo sin pena (mi
   Techo de confianza del producto | ★★★★☆: documento oficial leído en 1 ficha (17 en total), en los 12 renglones de armamento y en las 3 sentencias; ningún rojo con comunicado de fiscalía
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-12 · Hora: 08:36 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-12 · Hora de corte: 08:36 · Última consulta: 09:12 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -666,4 +665,4 @@ noviembre) se publicó en la ventana de 169.
 Toda cifra de este cartelón sin emisor nombrado es cálculo propio de ARGOS.
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-12 · Hora: 08:36 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-12 · Hora de corte: 08:36 · Última consulta: 09:12 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL

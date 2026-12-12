@@ -49,6 +49,8 @@ out = []
 num = re.search(r'<span class="n">(\d+)</span>', s).group(1)
 fecha = re.search(r"<b>Fecha:</b>\s*([\d-]+)", s).group(1)
 hora = re.search(r"<b>Hora:</b>\s*([\d:]+)", s).group(1)
+_mc = re.search(r"Última consulta:\s*([\d:]+)", s)
+hora_txt = f"Hora de corte: {hora} · Última consulta: {_mc.group(1)}" if _mc else f"Hora: {hora}"
 # El turno del corte se DERIVA del pie del cartelón, nunca se fija:
 # ARGOS 120 publicó un .txt que decía "matutino" sobre un corte vespertino.
 _m = re.search(r"<span>Corte:\s*([^<]+?)\s*</span>", s)
@@ -165,7 +167,7 @@ for pag in re.findall(r'<section class="page">(.*?)</section>', s, re.S):
         out += ls
 
     out += [RAYA,
-            f"  · Versión 3.0 · Fecha: {fecha} · Hora: {hora} (CDMX) · Corte: {corte_turno} · "
+            f"  · Versión 3.0 · Fecha: {fecha} · {hora_txt} (CDMX) · Corte: {corte_turno} · "
             f"ARGOS N.° {num} · USO INSTITUCIONAL",
             ""]
 
