@@ -177,7 +177,7 @@ F = {
  "014": dict(tipo="homicidio", lug="Domicilio de la col. Francisco Villa, Mazatlán (resumen)", cuando="Vie 11-dic (ruta) · hora no fijada · muerte publicada el sáb 12-dic, hora no fijada", vic="<b>1 hombre muerto</b> en el hospital (titular del 12-dic) y <b>1 mujer herida</b>, su esposa, en una pierna (resumen)", agr="Pistoleros que entraron a la fuerza; dos según una nota (resumen) · <b>0 detenidos</b>", modus="<b>Irrupción armada en un domicilio</b> (resumen)", armas="Arma de fuego; calibre no publicado", aut="—", rsv="colonia por resumen"),
  "015": dict(tipo="agresion", lug="Restaurante en El Toreo, Mazatlán (resumen)", cuando="Jue 10-dic (ruta) · hora no fijada", vic="<b>1 mujer herida</b>, retenida como rehén (titular de Meganoticias); grave (resumen)", agr="<b>1 hombre</b>, herido por los policías (titular); grave (resumen)", modus="<b>Toma de rehén y disparos</b>; enfrentamiento con policías (titulares)", armas="Arma de fuego; calibre no publicado", aut="Policías (titular); estatales según la SSP Sinaloa (resumen)", rsv="detención no publicada"),
  "016": dict(tipo="detencion", lug="Ciudad Obregón, Cajeme (titulares)", cuando="Publicado vie 11-dic (ruta) · día de la detención no publicado", vic="—", agr="<b>2 detenidos</b>, probables participantes en el homicidio del militar (titulares; cita de la FGJES por resumen)", modus="<b>Detención con apoyo de videograbaciones del C5i</b> (resumen)", armas="—", aut="FGJES (citada por medios)", rsv="día de la detención no publicado"),
- "017": dict(tipo="rescate", lug="Fracc. Jardines de la Rivera, Mazatlán (agregado)", cuando="Jue 10-dic (agregado de las acciones del 10) · hora no publicada", vic="<b>1 persona privada de la libertad, liberada</b> (agregado); 2 según Azteca Sinaloa y Sinaloa Hoy (titulares)", agr="<b>1 hombre detenido</b> (agregado), en flagrancia (resumen)", modus="<b>Liberación de una víctima y aseguramiento</b> (agregado)", armas="<b>5 armas de fuego</b> sin categoría, <b>15 cargadores</b>, <b>294 cartuchos</b>, 4 chalecos, 1 vehículo y 1 motocicleta (agregado)", aut="Ejército · GN · Fiscalía de Sinaloa · Policía Estatal (agregado)", rsv="liberados: 1 o 2"),
+ "017": dict(tipo="rescate", lug="Fracc. Jardines de la Rivera, Mazatlán (agregado)", cuando="Jue 10-dic (agregado de las acciones del 10) · hora no publicada", vic="<b>1 persona privada de la libertad, liberada</b> (agregado); 2 según Azteca Sinaloa y Sinaloa Hoy (titulares)", agr="<b>1 hombre detenido</b> (agregado), en flagrancia (resumen)", modus="<b>Liberación de una víctima y aseguramiento</b> (agregado)", armas="<b>5 armas de fuego</b> sin categoría (agregado); desglose de munición y equipo en <a href=\"#ARG-170-ARM-004\"><code>ARG-170-ARM-004</code></a>", aut="Ejército · GN · Fiscalía de Sinaloa · Policía Estatal (agregado)", rsv="liberados: 1 o 2"),
  "REC-001": dict(tipo="autoridad", lug="Calle Yocupicio y Pascual Orozco, col. Cajeme, Ciudad Obregón (cruce solo por resumen)", cuando="Mié 9-dic · ~21:00–21:20 hora de Sonora, ~22:00 CDMX (resumen) · ventana de ARGOS 169", vic="<b>1 militar muerto</b>, 22 años (titulares de Tribuna y Omnia; 23 o 25 en otras notas); del 60 Batallón de Infantería, atacado afuera de su domicilio (resumen)", agr="Perseguido y atacado; 13 casquillos (resumen) · <b>2 detenidos</b> en ARG-170-016", modus="<b>Persecución y ejecución en la vía pública</b> (titular de Tribuna: «fue perseguido y ejecutado»)", armas="Arma de fuego; 13 casquillos (resumen); calibre no publicado", aut="Defensa · FGJES", rsv="día y hora por resumen"),
 }
 for x in E:
@@ -228,7 +228,7 @@ ARM = [
  A(3, "MX-PUE", "Centro", "Puebla", "Hueyapan (col. Centro)", [0, 5, 0, 0, 328, 13, 0, 0, 0, 1], "Marina y Policía Estatal",
    "agregado leído; 7 chalecos, 2 vehículos y 101 ponchallantas", fecha="2026-12-10", ftxt=D10, fuentes=[BF10]),
  A(4, "MX-SIN", "Noroeste", "Sinaloa", "Mazatlán (fracc. Jardines de la Rivera)", [0, 0, 5, 0, 294, 15, 0, 0, 0, 1], "Ejército, GN, Fiscalía y Policía Estatal",
-   "agregado leído; «cinco armas de fuego» sin categoría; persona privada de la libertad liberada; 4 chalecos", fecha="2026-12-10", ftxt=D10, ficha="ARG-170-017", fuentes=[BF10]),
+   "agregado leído; «cinco armas de fuego» sin categoría; 4 chalecos, 1 vehículo y 1 motocicleta", fecha="2026-12-10", ftxt=D10, ficha="ARG-170-017", fuentes=[BF10]),
  A(5, "MX-VER", "Golfo", "Veracruz", "Naranjos (localidad Morelos)", [1, 0, 0, 0, 6, 0, 0, 0, 0, 1], "Marina y Policía Estatal",
    "agregado leído", fecha="2026-12-10", ftxt=D10, fuentes=[BF10]),
  # --- agregado de las acciones del 9-dic (publicado el 10-dic 10:50) y comunicados del 10-dic: EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE
@@ -250,7 +250,6 @@ ARM = [
 # REPORTADO POR MEDIOS: cifras publicadas por medios y no leídas en fuente primaria. NUNCA se suman al total.
 MED = [
  ("ARG-169-001", "Sinaloa", "Culiacán (Campo El Diez)", "detenidos: 2 (titular de Línea Directa) o 4 (titular de Meganoticias)", "SSPE Sinaloa citada por medios; el agregado federal no publica detenidos"),
- ("ARG-170-017", "Sinaloa", "Mazatlán (Jardines de la Rivera)", "2 personas liberadas (titulares de Azteca Sinaloa y Sinaloa Hoy, sin fecha en la ruta), frente a 1 del agregado", "medios regionales; se mantiene la cifra del agregado"),
 ]
 
 
@@ -275,6 +274,15 @@ for a in [a for a in ARM if a["integra"]]:
     g = AREG.setdefault(a["region"], [0, 0, 0, 0])
     g[0] += sum(a["c"][:3]); g[1] += a["c"][4]; g[2] += a["c"][5]; g[3] += a["c"][9]
 EAPN = sum(sum(a["c"][:3]) for a in ARM if a["integra"] and "EVENTO ANTERIOR" in a["fecha_txt"])
+# ventana (V) y eventos anteriores publicados durante el corte (P) nunca se suman entre sí
+TOTP = [sum(a["c"][i] for a in ARM if a["integra"] and "EVENTO ANTERIOR" in a["fecha_txt"]) for i in range(10)]
+TOTV = [TOT[i] - TOTP[i] for i in range(10)]
+ARMASV = sum(TOTV[:3])
+assert TOTV == [1, 9, 5, 0, 874, 37, 0, 0, 0, 7] and TOTP == [6, 16, 0, 0, 3217, 257, 0, 0, 0, 16] and ARMASV == 15, (TOTV, TOTP)
+AREGV, AREGP = {}, {}
+for a in [a for a in ARM if a["integra"]]:
+    g = (AREGP if "EVENTO ANTERIOR" in a["fecha_txt"] else AREGV).setdefault(a["region"], [0, 0, 0, 0])
+    g[0] += sum(a["c"][:3]); g[1] += a["c"][4]; g[2] += a["c"][5]; g[3] += a["c"][9]
 DETV = sum(1 for e in E if e["color"] == "verde" and e["F"]["tipo"] in ("detencion", "rescate"))
 assert TOT == [7, 25, 5, 0, 4091, 294, 0, 0, 0, 23] and ARMAS == 37, (TOT, ND)
 assert EAPN == 22, EAPN
@@ -468,8 +476,8 @@ assert DIA == {"2026-12-10": 6, "2026-12-11": 10, "2026-12-12": 1}, DIA
 DETF = {"016": 2, "017": 1}
 NDETF = sum(DETF.values())
 assert NDETF == 3 and all({e["id"]: e for e in E}[f"ARG-170-{k}"]["color"] == "verde" for k in DETF)
-DARM_OTROS = TOT[9] - DETF["017"]  # el detenido de Jardines de la Rivera está en ficha y en armamento: el resto no tiene ficha
-assert DARM_OTROS == 22, DARM_OTROS
+DETVENT = TOTV[9] + DETF["016"]  # el detenido de -017 ya está en el renglón ARM-004: no se suma dos veces
+assert DETVENT == 9, DETVENT
 def ptile(k, lbl, num, sub=""):
     cero = " cero" if num in (0, "0", "n/d") else ""
     return f'    <div class="tile{cero}">{svg(k, 22)}<span class="lbl">{lbl}</span><span class="num">{num}</span><span class="sub">{sub}</span></div>'
@@ -481,8 +489,8 @@ ptiles = "\n".join([
  ptile("muertos", "Muertos por agresión", MU, "Buenavista 3 · Matías Romero, Salamanca, Mazatlán y Poza Rica 2 cada uno · 8 hechos con 1; cálculo propio"),
  ptile("heridos", "Heridos", HE, "sin agresores · Mazatlán 2 · Valle de Santiago 2 · Cuajinicuilapa 2 (1 según Reforma, resumen) · Valle de la Trinidad 2 (1 según una fuente) · Poza Rica 1"),
  ptile("cuerpos", "Cuerpos hallados", CU, "Ciudad Juárez 2; sin causa informada"),
- ptile("armas", "Armas aseguradas", ARMAS, f"cifra de autoridad; {EAPN} de hechos anteriores publicados en la ventana"),
- ptile("detenidos", "Detenidos", NDETF, f"fichas verdes (2 por titular de medio, sin cifra de autoridad); {DARM_OTROS} más en armamento, de autoridad; cálculo propio"),
+ ptile("armas", "Armas aseguradas", ARMASV, f"de la ventana, cifra de autoridad · aparte, sin sumar: {EAPN} de hechos anteriores publicados en la ventana"),
+ ptile("detenidos", "Detenidos", DETVENT, f"{TOTV[9]} de armamento, de autoridad (1 de ARG-170-017) + 2 de ARG-170-016, por titular · aparte, sin sumar: {TOTP[9]} de hechos anteriores; cálculo propio"),
  ptile("sentencia", "Sentencias", NSEN, "Oaxaca 2 · Yucatán 1; comunicados leídos"),
  ptile("recup", "Recuperaciones", len(R), "Cajeme, ventana de 169; fuera de totales"),
  ptile("entidades", "Entidades", len(ENT), "con hechos propios"),
@@ -506,9 +514,9 @@ panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
 {ptiles}
   </div>
   <p class="muted-note" style="margin:6px 0 0 0;">
-    <b>Detenidos</b>: 25 en el corte = 23 de armamento, con cifra de autoridad + 2 de ARG-170-016, solo por titular de medio, de los cuales 1 es el de ARG-170-017 (cálculo propio) · se excluye el detenido de Ciudad Juárez (ARG-170-006), capturado el 8 o el 9-dic (resumen), ventana de 168 o 169 · <b>muertos</b>: víctimas que los titulares dan por asesinadas; <b>cuerpos</b>: hallados sin causa de muerte informada · <b>armas</b>: total de la página de armamento
+    <b>Detenidos</b>: {DETVENT} en la ventana = {TOTV[9]} de armamento, con cifra de autoridad (uno de ellos es el de ARG-170-017) + 2 de ARG-170-016, solo por titular de medio (cálculo propio) · {TOTP[9]} más en hechos anteriores publicados en la ventana, que no se suman · se excluye el detenido de Ciudad Juárez (ARG-170-006), capturado el 8 o el 9-dic (resumen), ventana de 168 o 169 · <b>muertos</b>: víctimas que los titulares dan por asesinadas; <b>cuerpos</b>: hallados sin causa de muerte informada · <b>armas</b>: {ARMASV} de la ventana y {EAPN} de hechos anteriores, en renglones separados en la página de armamento
     <br><b>Vistos, fuera de totales</b>: <b>Chilpancingo</b>, col. Progreso, hombre asesinado en un departamento (Milenio, sin fecha en la ruta; «noche del viernes 11» solo por resumen) · <b>Villahermosa</b>, Las Abejas, automovilista asesinado (día solo por resumen, sin ruta) · <b>Ciudad Juárez</b>, col. Burócratas, hombre asesinado (jueves 10 solo por resumen) · <b>Cajeme</b>, «tres ataques armados… durante la noche del jueves» (Meganoticias, titular; ruta sin fecha): una mujer y un joven heridos y un hombre asesinado en una llantera (resumen) · <b>Malinaltepec, Gro.</b>, padre e hijo me'phaa hallados sin vida el 10 (Bajo Palabra, titular; causa no informada por autoridad) · <b>Ixtapan de la Sal</b>, captura de un presunto responsable de la agresión a policías de Coatepec Harinas (Diario Puntual 2026/12/11; día solo por resumen) · <b>sierra de Guerrero</b>, ataque con drones contra un sacerdote: 29-nov, anterior a la ventana (Debate 20261205); declaración de embajadas del 11-dic.
-    <br><code>FE DE ERRATAS — ARGOS 169</code>: <b>ARG-169-001</b> (Culiacán, Campo El Diez): la menor herida es <b>una niña de 6 años</b> (titulares de El Universal, Línea Directa 2026-12-10 y Meganoticias), no «niña o niño, contradicho»; las armas, publicadas sin cantidad, son <b>2 largas, 5 cargadores y 111 cartuchos</b> (agregado federal del 9, leído): se integran como ARG-170-ARM-010, evento anterior publicado durante el corte · <b>ARG-169-012</b> (Los Santos): el agregado federal del 9 da <b>8 detenidos, 275 cartuchos y 8 cargadores</b>, frente a 6 detenidos de la FGEO; el renglón de 169 se mantiene con la cifra de la FGEO y la discrepancia queda abierta · <b>Vistos de 169</b>: «Acapulco, 3 muertos en un taller» es un hecho del 16-jul-2026 (Heraldo de México 2026/7/16): se retira.
+    <br><code>FE DE ERRATAS — ARGOS 169</code>: <b>ARG-169-001</b> (Culiacán, Campo El Diez): la menor herida es <b>una niña de 6 años</b> (titulares de El Universal, Línea Directa 2026-12-10 y Meganoticias), no «niña o niño, contradicho»; las armas, publicadas sin cantidad, se integran como <a href="#ARG-170-ARM-010"><code>ARG-170-ARM-010</code></a>, evento anterior publicado durante el corte · <b>ARG-169-012</b> (Los Santos): el agregado federal del 9 da <b>8 detenidos, 275 cartuchos y 8 cargadores</b>, frente a 6 detenidos de la FGEO; el renglón de 169 se mantiene con la cifra de la FGEO y la discrepancia queda abierta · <b>Vistos de 169</b>: «Acapulco, 3 muertos en un taller» es un hecho del 16-jul-2026 (Heraldo de México 2026/7/16): se retira.
   </p>
 '''
 
@@ -521,27 +529,29 @@ assert re.findall(r'id="(ARG-170-REC-\d\d\d)"', co2) == [r["id"] for r in R]
 
 ico = re.findall(r'<div class="tile[^"]*"><svg class="ico ico-lg"[^>]*>.*?</svg>', tpl)
 icos = [re.search(r'<svg.*</svg>', x).group(0) for x in ico]
+def tvp(i, f=str): return f"{f(TOTV[i])}"
+def sp(i, f=str): return f"aparte, sin sumar: {f(TOTP[i])} de hechos anteriores"
 def tile(i, lbl, num, sub):
     cero = " cero" if num in (0, "0", "n/d") else ""
     return f'    <div class="tile{cero}">{icos[i]}<span class="lbl">{lbl}</span><span class="num">{num}</span><span class="sub">{sub}</span></div>'
 NI = "<code>SIN RESULTADO INDEXADO EN VENTANA</code>"
 tiles = "\n".join([
- tile(0, "Armas cortas", tv(0), "Cahuageo 4 · Naranjos, Amatlán de Cañas y Culiacán 1 cada uno"),
- tile(1, "Armas largas", tv(1), "Cahuageo 8 · Hueyapan 5 · Salvador Alvarado 4 · otros 8"),
- tile(2, "Sin categoría", tv(2), "Jardines de la Rivera: «cinco armas de fuego»"),
- tile(3, "Cartuchos", tv(4, fmt), "Mesillas 1,369 · Salvador Alvarado 1,288"),
- tile(4, "Cargadores", tv(5), "Amatlán de Cañas 160 (cifra literal, atípica) · Salvador Alvarado 58"),
+ tile(0, "Armas cortas", tvp(0), "Naranjos 1 · " + sp(0)),
+ tile(1, "Armas largas", tvp(1), "Hueyapan 5 · Cuencamé 2 · Tonalá 2 · " + sp(1)),
+ tile(2, "Sin categoría", tvp(2), "Jardines de la Rivera: «cinco armas de fuego» · " + sp(2)),
+ tile(3, "Cartuchos", tvp(4, fmt), "Hueyapan 328 · Jardines de la Rivera 294 · " + sp(4, fmt)),
+ tile(4, "Cargadores", tvp(5), "Jardines de la Rivera 15 · Hueyapan 13 · " + sp(5)),
  tile(5, "Granadas", tv(6), "ninguna con cifra de autoridad"),
  tile(6, "AEI", tv(7), "ninguno con cifra de autoridad"),
  tile(7, "Explosivos", tv(8), "ninguno con cifra de autoridad"),
  tile(8, "Armamento especial", tv(3), "ninguno con cifra de autoridad"),
- tile(9, "Detenidos", tv(9), "en eventos con aseguramiento"),
+ tile(9, "Detenidos", tvp(9), "en eventos con aseguramiento · " + sp(9)),
 ])
 
 assert len(icos) == 10, len(icos)
 
 arm1 = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
-    <b>Total nacional del corte</b>: en la página de panorama · doce renglones con cifra de autoridad; siete son hechos anteriores publicados en la ventana, que aportan {EAPN} armas, {EAPC[0]:,} cartuchos, {EAPC[1]} cargadores y {EAPC[2]} detenidos (cálculo propio); uno es el aseguramiento de la agresión a militares de Culiacán (ARG-169-001).
+    <b>Total nacional del corte</b>: en la página de panorama · doce renglones con cifra de autoridad: cinco de la ventana, que dan las cifras de las tarjetas, y siete hechos anteriores publicados en la ventana, que aportan {EAPN} armas, {EAPC[0]:,} cartuchos, {EAPC[1]} cargadores y {EAPC[2]} detenidos y no se suman a ellas (cálculo propio).
   </p>
   <div class="conteo">
 {tiles}
@@ -566,7 +576,8 @@ def mlink(x): return x if not x.startswith("ARG-") else (f'<a href="#{x}"><code>
 medrows = "\n".join(f'      <tr><td>{mlink(m[0])}</td><td><b>{m[1]}</b><br>{m[2]}</td><td>{m[3]}</td><td><span class="muted-note">{m[4]}</span></td></tr>' for m in MED)
 armrows = "\n".join(armrow(a) for a in ARM)
 def pl(n, s, p): return f"{fmt(n)} {s if n == 1 else p}"
-REG = " · ".join(f"{g} {pl(v[0], 'arma', 'armas')}, {pl(v[1], 'cartucho', 'cartuchos')}, {pl(v[2], 'cargador', 'cargadores')}, {pl(v[3], 'detenido', 'detenidos')}" for g, v in AREG.items())
+def regtxt(D): return " · ".join(f"{g} {pl(v[0], 'arma', 'armas')}, {pl(v[1], 'cartucho', 'cartuchos')}, {pl(v[2], 'cargador', 'cargadores')}, {pl(v[3], 'detenido', 'detenidos')}" for g, v in D.items())
+REG = "<b>ventana</b>: " + regtxt(AREGV) + " · <b>hechos anteriores, aparte</b>: " + regtxt(AREGP)
 
 arm2 = f'''  <div class="table-wrap"><table class="exec wide">
     <thead><tr>
@@ -590,7 +601,7 @@ arm2 = f'''  <div class="table-wrap"><table class="exec wide">
   </table></div>
   <p class="muted-note" style="margin:6px 0 0 0;">
     <br><b>BOLETÍN FEDERAL</b>: __FED17__.
-    <br><b>Ya contados en ediciones anteriores, no se suman</b>: San Juan Lachigalla (ARG-169-ARM-001): el agregado del 9 publica 8 detenidos, 275 cartuchos y 8 cargadores; se mantiene el renglón de 169 y no se suman: la discrepancia de detenidos (6 de la FGEO frente a 8) está sin arbitrar · <b>Sin armas</b>: Tijuana, 475 kg de metanfetamina y 1 detenido (SSPC, 10-dic 09:27, y agregado del 9) · Mexicali, Monterrey Altavista (4 detenidos) y químicos en Culiacán (agregado del 9) · Campeche, Samula (3 detenidos), El Salto, Puebla, Cancún SM 219 (13 detenidos), El Rosario, Guasave (14 vehículos, 4 con blindaje; Defensa, 10-dic 15:31) y Culiacán–Cosalá (agregado del 10).
+    <br><b>Ya contados en ediciones anteriores, no se suman</b>: San Juan Lachigalla (ARG-169-ARM-001; discrepancia en la fe de erratas de la página de panorama) · <b>Sin armas</b>: Tijuana, 475 kg de metanfetamina y 1 detenido (SSPC, 10-dic 09:27, y agregado del 9) · Mexicali, Monterrey Altavista (4 detenidos) y químicos en Culiacán (agregado del 9) · Campeche, Samula (3 detenidos), El Salto, Puebla, Cancún SM 219 (13 detenidos), El Rosario, Guasave (14 vehículos, 4 con blindaje; Defensa, 10-dic 15:31) y Culiacán–Cosalá (agregado del 10).
   </p>
 '''
 

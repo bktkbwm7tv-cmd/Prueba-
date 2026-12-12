@@ -88,9 +88,9 @@ NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
 
   · Cuerpos hallados: 2 — Ciudad Juárez 2; sin causa informada
 
-  · Armas aseguradas: 37 — cifra de autoridad; 22 de hechos anteriores publicados en la ventana
+  · Armas aseguradas: 15 — de la ventana, cifra de autoridad · aparte, sin sumar: 22 de hechos anteriores publicados en la ventana
 
-  · Detenidos: 3 — fichas verdes (2 por titular de medio, sin cifra de autoridad); 22 más en armamento, de autoridad; cálculo propio
+  · Detenidos: 9 — 7 de armamento, de autoridad (1 de ARG-170-017) + 2 de ARG-170-016, por titular · aparte, sin sumar: 16 de hechos anteriores; cálculo propio
 
   · Sentencias: 3 — Oaxaca 2 · Yucatán 1; comunicados leídos
 
@@ -98,11 +98,12 @@ NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
 
   · Entidades: 10 — con hechos propios
 
-Detenidos: 25 en el corte = 23 de armamento, con cifra de autoridad + 2 de ARG-170-016, solo por
-titular de medio, de los cuales 1 es el de ARG-170-017 (cálculo propio) · se excluye el detenido
-de Ciudad Juárez (ARG-170-006), capturado el 8 o el 9-dic (resumen), ventana de 168 o 169 ·
-muertos: víctimas que los titulares dan por asesinadas; cuerpos: hallados sin causa de muerte
-informada · armas: total de la página de armamento
+Detenidos: 9 en la ventana = 7 de armamento, con cifra de autoridad (uno de ellos es el de
+ARG-170-017) + 2 de ARG-170-016, solo por titular de medio (cálculo propio) · 16 más en hechos
+anteriores publicados en la ventana, que no se suman · se excluye el detenido de Ciudad Juárez
+(ARG-170-006), capturado el 8 o el 9-dic (resumen), ventana de 168 o 169 · muertos: víctimas que
+los titulares dan por asesinadas; cuerpos: hallados sin causa de muerte informada · armas: 15 de
+la ventana y 22 de hechos anteriores, en renglones separados en la página de armamento
 Vistos, fuera de totales: Chilpancingo, col. Progreso, hombre asesinado en un departamento
 (Milenio, sin fecha en la ruta; «noche del viernes 11» solo por resumen) · Villahermosa, Las
 Abejas, automovilista asesinado (día solo por resumen, sin ruta) · Ciudad Juárez, col.
@@ -116,12 +117,11 @@ drones contra un sacerdote: 29-nov, anterior a la ventana (Debate 20261205); dec
 embajadas del 11-dic.
 FE DE ERRATAS — ARGOS 169: ARG-169-001 (Culiacán, Campo El Diez): la menor herida es una niña de
 6 años (titulares de El Universal, Línea Directa 2026-12-10 y Meganoticias), no «niña o niño,
-contradicho»; las armas, publicadas sin cantidad, son 2 largas, 5 cargadores y 111 cartuchos
-(agregado federal del 9, leído): se integran como ARG-170-ARM-010, evento anterior publicado
-durante el corte · ARG-169-012 (Los Santos): el agregado federal del 9 da 8 detenidos, 275
-cartuchos y 8 cargadores, frente a 6 detenidos de la FGEO; el renglón de 169 se mantiene con la
-cifra de la FGEO y la discrepancia queda abierta · Vistos de 169: «Acapulco, 3 muertos en un
-taller» es un hecho del 16-jul-2026 (Heraldo de México 2026/7/16): se retira.
+contradicho»; las armas, publicadas sin cantidad, se integran como ARG-170-ARM-010, evento
+anterior publicado durante el corte · ARG-169-012 (Los Santos): el agregado federal del 9 da 8
+detenidos, 275 cartuchos y 8 cargadores, frente a 6 detenidos de la FGEO; el renglón de 169 se
+mantiene con la cifra de la FGEO y la discrepancia queda abierta · Vistos de 169: «Acapulco, 3
+muertos en un taller» es un hecho del 16-jul-2026 (Heraldo de México 2026/7/16): se retira.
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-12 · Hora: 08:36 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
@@ -479,8 +479,8 @@ VÍCTIMAS: 1 persona privada de la libertad, liberada (agregado); 2 según Aztec
 Sinaloa Hoy (titulares)
 AGRESORES: 1 hombre detenido (agregado), en flagrancia (resumen)
 MODUS: Liberación de una víctima y aseguramiento (agregado)
-ARMAS: 5 armas de fuego sin categoría, 15 cargadores, 294 cartuchos, 4 chalecos, 1 vehículo y 1
-motocicleta (agregado)
+ARMAS: 5 armas de fuego sin categoría (agregado); desglose de munición y equipo en
+ARG-170-ARM-004
 AUTORIDAD: Ejército · GN · Fiscalía de Sinaloa · Policía Estatal (agregado)
 
 ── TRAZABILIDAD
@@ -497,20 +497,20 @@ del 10, pasa a ARGOS 169 · consulta 09:12 · detalle en el archivo de fuentes
 
 ## CONTEO NACIONAL DE ARMAMENTO Y ARTEFACTOS EXPLOSIVOS ASEGURADOS
 
-Total nacional del corte: en la página de panorama · doce renglones con cifra de autoridad;
-siete son hechos anteriores publicados en la ventana, que aportan 22 armas, 3,217 cartuchos, 257
-cargadores y 16 detenidos (cálculo propio); uno es el aseguramiento de la agresión a militares
-de Culiacán (ARG-169-001).
+Total nacional del corte: en la página de panorama · doce renglones con cifra de autoridad:
+cinco de la ventana, que dan las cifras de las tarjetas, y siete hechos anteriores publicados en
+la ventana, que aportan 22 armas, 3,217 cartuchos, 257 cargadores y 16 detenidos y no se suman a
+ellas (cálculo propio).
 
-  · Armas cortas: 7 — Cahuageo 4 · Naranjos, Amatlán de Cañas y Culiacán 1 cada uno
+  · Armas cortas: 1 — Naranjos 1 · aparte, sin sumar: 6 de hechos anteriores
 
-  · Armas largas: 25 — Cahuageo 8 · Hueyapan 5 · Salvador Alvarado 4 · otros 8
+  · Armas largas: 9 — Hueyapan 5 · Cuencamé 2 · Tonalá 2 · aparte, sin sumar: 16 de hechos anteriores
 
-  · Sin categoría: 5 — Jardines de la Rivera: «cinco armas de fuego»
+  · Sin categoría: 5 — Jardines de la Rivera: «cinco armas de fuego» · aparte, sin sumar: 0 de hechos anteriores
 
-  · Cartuchos: 4,091 — Mesillas 1,369 · Salvador Alvarado 1,288
+  · Cartuchos: 874 — Hueyapan 328 · Jardines de la Rivera 294 · aparte, sin sumar: 3,217 de hechos anteriores
 
-  · Cargadores: 294 — Amatlán de Cañas 160 (cifra literal, atípica) · Salvador Alvarado 58
+  · Cargadores: 37 — Jardines de la Rivera 15 · Hueyapan 13 · aparte, sin sumar: 257 de hechos anteriores
 
   · Granadas: 0 — ninguna con cifra de autoridad
 
@@ -520,13 +520,13 @@ de Culiacán (ARG-169-001).
 
   · Armamento especial: 0 — ninguno con cifra de autoridad
 
-  · Detenidos: 23 — en eventos con aseguramiento
+  · Detenidos: 7 — en eventos con aseguramiento · aparte, sin sumar: 16 de hechos anteriores
 
   ARG-ID | Entidad | Municipio | Fecha del hecho | Cortas | Largas | Sin categoría | Especial | Cartuchos | Cargadores | Granadas | AEI | Explosivos | Detenidos | Corporación | Confianza
   ARG-170-ARM-001 | Durango | Cuencamé | jue 10-dic (agregado del 10); hora no publicada · APERTURA | 0 | 2 | 0 | 0 | 156 | 6 | 0 | 0 | 0 | 2 | FGR y SSPC | Medio · agregado leído; 2 vehículos; sin comunicado estatal
   ARG-170-ARM-002 | Jalisco | Tonalá (col. Hipódromo) | jue 10-dic (agregado del 10); hora no publicada · APERTURA | 0 | 2 | 0 | 0 | 90 | 3 | 0 | 0 | 0 | 2 | GN y Ejército | Medio · agregado leído; uno de los detenidos, señalado operador logístico y financiero; las notas ubican la captura en La Jauja o Hacienda Real
   ARG-170-ARM-003 | Puebla | Hueyapan (col. Centro) | jue 10-dic (agregado del 10); hora no publicada · APERTURA | 0 | 5 | 0 | 0 | 328 | 13 | 0 | 0 | 0 | 1 | Marina y Policía Estatal | Medio · agregado leído; 7 chalecos, 2 vehículos y 101 ponchallantas
-  ARG-170-ARM-004 · ARG-170-017 | Sinaloa | Mazatlán (fracc. Jardines de la Rivera) | jue 10-dic (agregado del 10); hora no publicada · APERTURA | 0 | 0 | 5 | 0 | 294 | 15 | 0 | 0 | 0 | 1 | Ejército, GN, Fiscalía y Policía Estatal | Medio · agregado leído; «cinco armas de fuego» sin categoría; persona privada de la libertad liberada; 4 chalecos
+  ARG-170-ARM-004 · ARG-170-017 | Sinaloa | Mazatlán (fracc. Jardines de la Rivera) | jue 10-dic (agregado del 10); hora no publicada · APERTURA | 0 | 0 | 5 | 0 | 294 | 15 | 0 | 0 | 0 | 1 | Ejército, GN, Fiscalía y Policía Estatal | Medio · agregado leído; «cinco armas de fuego» sin categoría; 4 chalecos, 1 vehículo y 1 motocicleta
   ARG-170-ARM-005 | Veracruz | Naranjos (localidad Morelos) | jue 10-dic (agregado del 10); hora no publicada · APERTURA | 1 | 0 | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 1 | Marina y Policía Estatal | Medio · agregado leído
   ARG-170-ARM-006 | Guanajuato | Valle de Santiago (comunidad Cahuageo) | mié 9-dic (agregado o comunicado) · EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE | 4 | 8 | 0 | 0 | 190 | 21 | 0 | 0 | 0 | 9 | GN, Ejército y Policía Estatal | Medio · agregado leído; entre los detenidos, un menor de edad y una persona extranjera; 4 chalecos; sin enfrentamiento publicado
   ARG-170-ARM-007 | Nayarit | Amatlán de Cañas | mié 9-dic (agregado o comunicado) · EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE | 1 | 0 | 0 | 0 | 70 | 160 | 0 | 0 | 0 | 0 | Ejército | Medio · agregado leído; 59,600 dosis de metanfetamina, 5 kg de cocaína y 50 kg de marihuana · 160 cargadores frente a 70 cartuchos: cifra literal del agregado, relación atípica, pendiente de cotejo con la Defensa
@@ -538,17 +538,17 @@ de Culiacán (ARG-169-001).
 
 Fuente: agregados del Gabinete de Seguridad de las acciones del 9 (publicado el 10-dic 10:50) y
 del 10 (publicado el 11-dic 09:37), comunicado de la Defensa (10-dic 07:35) y comunicado de la
-FGE Guerrero (10-dic 10:11), leídos en el portal · Lectura regional (cálculo propio): Noroeste
-16 armas, 3,398 cartuchos, 97 cargadores, 8 detenidos · Occidente 15 armas, 350 cartuchos, 184
-cargadores, 11 detenidos · Centro 5 armas, 328 cartuchos, 13 cargadores, 1 detenido · Golfo 1
-arma, 6 cartuchos, 0 cargadores, 1 detenido · Sureste 0 armas, 9 cartuchos, 0 cargadores, 2
-detenidos.
+FGE Guerrero (10-dic 10:11), leídos en el portal · Lectura regional (cálculo propio): ventana:
+Noroeste 7 armas, 450 cartuchos, 21 cargadores, 3 detenidos · Occidente 2 armas, 90 cartuchos, 3
+cargadores, 2 detenidos · Centro 5 armas, 328 cartuchos, 13 cargadores, 1 detenido · Golfo 1
+arma, 6 cartuchos, 0 cargadores, 1 detenido · hechos anteriores, aparte: Occidente 13 armas, 260
+cartuchos, 181 cargadores, 9 detenidos · Noroeste 9 armas, 2,948 cartuchos, 76 cargadores, 5
+detenidos · Sureste 0 armas, 9 cartuchos, 0 cargadores, 2 detenidos.
 
 ## REPORTADO POR MEDIOS — NO SE SUMA AL TOTAL
 
   Ficha | Entidad · Municipio | Cifra publicada | Quién la publica
   ARG-169-001 (ARGOS 169) | Sinaloa · Culiacán (Campo El Diez) | detenidos: 2 (titular de Línea Directa) o 4 (titular de Meganoticias) | SSPE Sinaloa citada por medios; el agregado federal no publica detenidos
-  ARG-170-017 | Sinaloa · Mazatlán (Jardines de la Rivera) | 2 personas liberadas (titulares de Azteca Sinaloa y Sinaloa Hoy, sin fecha en la ruta), frente a 1 del agregado | medios regionales; se mantiene la cifra del agregado
 
 BOLETÍN FEDERAL: agregado de las acciones del 9-dic, publicado el 10-dic 10:50, dentro de la
 ventana: sus renglones son EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE · agregado de las acciones
@@ -558,13 +558,12 @@ título sin dominio (SIN RESULTADO INDEXADO EN VENTANA) · Defensa: detención c
 Culiacán (10-dic 07:35; = renglón del agregado del 9), y Guasave, sin armas (10-dic 15:31) ·
 Marina: republica Tijuana (10-dic 12:31); sin comunicado operativo con armas · Guardia Nacional:
 sin comunicado operativo en la ventana.
-Ya contados en ediciones anteriores, no se suman: San Juan Lachigalla (ARG-169-ARM-001): el
-agregado del 9 publica 8 detenidos, 275 cartuchos y 8 cargadores; se mantiene el renglón de 169
-y no se suman: la discrepancia de detenidos (6 de la FGEO frente a 8) está sin arbitrar · Sin
-armas: Tijuana, 475 kg de metanfetamina y 1 detenido (SSPC, 10-dic 09:27, y agregado del 9) ·
-Mexicali, Monterrey Altavista (4 detenidos) y químicos en Culiacán (agregado del 9) · Campeche,
-Samula (3 detenidos), El Salto, Puebla, Cancún SM 219 (13 detenidos), El Rosario, Guasave (14
-vehículos, 4 con blindaje; Defensa, 10-dic 15:31) y Culiacán–Cosalá (agregado del 10).
+Ya contados en ediciones anteriores, no se suman: San Juan Lachigalla (ARG-169-ARM-001;
+discrepancia en la fe de erratas de la página de panorama) · Sin armas: Tijuana, 475 kg de
+metanfetamina y 1 detenido (SSPC, 10-dic 09:27, y agregado del 9) · Mexicali, Monterrey
+Altavista (4 detenidos) y químicos en Culiacán (agregado del 9) · Campeche, Samula (3
+detenidos), El Salto, Puebla, Cancún SM 219 (13 detenidos), El Rosario, Guasave (14 vehículos, 4
+con blindaje; Defensa, 10-dic 15:31) y Culiacán–Cosalá (agregado del 10).
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-12 · Hora: 08:36 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL

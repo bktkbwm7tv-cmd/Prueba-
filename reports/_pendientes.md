@@ -3614,6 +3614,18 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
 4. **Marcas demasiado conservadoras**: el día de -007 estaba en una ruta (Heraldo) que la ola no trajo. Antes de poner DSR hay que buscar la ruta.
 5. **Presupuesto**: control 2 · coordinador 6 de 18 · ola 150 · procedencia R1 20 de 24 · R2 ≤ 6.
 
+## Revisión posterior de ARGOS 170 — lo que queda abierto para ARGOS 171
+
+Corregido el 12-dic: totales de ventana y de eventos anteriores separados; detenidos 9 + 16 aparte; terceras apariciones de -017, Campo El Diez y San Juan Lachigalla retiradas (detalle en `argos-2026-12-12-fuentes.md`).
+
+- **Confianza de fichas con agregado federal sin medio nacional**: -017 publicó 🟢 Alto ★★★★☆ con 0 nacionales; ★★★★☆ exige medio nacional y su desglose solo está en el agregado (Medio en ARM-004). Aplicar el campo peor sostenido en 171.
+- **Conclusiones que reescriben titulares** (170: 1, 2 y 5): en 171, patrón + ARG-ID + línea; nada de víctimas ni circunstancias ya dichas en la ficha.
+- **Criterio de fuente única**: -013 entró con una sola fuente y Malinaltepec (padre e hijo me'phaa, 10-dic, Bajo Palabra) quedó en «Vistos». Verificar si la ruta de Bajo Palabra lleva fecha: si la lleva, es un 🔴 de la ventana de 170 → `-REC-` en 171.
+- **Regionalización de armamento**: Guerrero figuró en «Sureste»; la Sección 1 usa Pacífico Sur. Ajustar `region` de los renglones de armamento.
+- **Tarjetas de sentencias** repiten el total del panorama: dejar solo desglose o remisión.
+- **Hora del pie**: 08:36 es el cierre de ventana; las consultas fueron a las 09:12. Rotular el pie como «Corte» y la hora de elaboración aparte.
+- **Rotación**: 170 tocaba ciclo A (Noroeste + Centro) y no lo declaró. Las NO REVISADA de 170 —sentencias: BC, BCS, Son, NL, Mich, Nay, Qro, Chis, Camp, QRoo; armamento por dominio: Son, Sin, Dgo, Chih, Col, Jal, Nay, CDMX, Edomex, Hgo, Qro, Tlax, Camp, QRoo— encabezan el triaje de 171 aunque no les toque (ciclo B).
+
 ## Cerrados recientemente (ARGOS 170)
 
 - **Agregado federal del 9-dic**: leído (publicado 10-dic 10:50); sus renglones entran como EAP (ARG-170-ARM-006 a -011).

@@ -142,3 +142,11 @@ Correcciones de R1 verificadas; aritmética sin descuadres. Aplicado: título de
 
 ### Build final
 Consulta 09:12 CDMX (última búsqueda de los controles). `validar.js`: OK (8 páginas, 18 fichas). Móvil: contadores 10/5/2, tarjetas 18/18, validación OK. Texto: 676 líneas. Sin «__» ni nombres o alias de víctimas o detenidos en cartelón, móvil y texto.
+
+### Revisión editorial posterior a la publicación (12-dic) — CORREGIR (aplicado 1-3)
+Revisión de coherencia interna contra `CLAUDE.md`, sin búsquedas nuevas; aritmética del cartelón recalculada sin descuadres.
+1. **Ventana y eventos anteriores mezclados en los totales** (Sección 1: «sin mezclarlo»). Tarjeta de panorama: armas **15** de la ventana; **22** de hechos anteriores aparte, sin sumar. Tarjetas de armamento: número = ventana (1 corta, 9 largas, 5 sin categoría, 874 cartuchos, 37 cargadores, 7 detenidos), anteriores en el subtítulo. Lectura regional partida en ventana / anteriores. El renglón por evento no cambia.
+2. **Detenidos: tarjeta 3 frente a nota 25**. Ahora **9 en la ventana** = 7 de armamento (uno es el de -017) + 2 de -016 por titular; 16 de hechos anteriores aparte. Cálculo propio.
+3. **Terceras apariciones retiradas**: -017 deja de repetir el desglose de ARM-004 (la ficha remite por ARG-ID; chalecos, vehículo y moto pasan a la nota de ARM-004) y sale de «Reportado por medios» (la reserva «liberados: 1 o 2» ya está en su trazabilidad) · Campo El Diez: el desglose de armas sale de la fe de erratas y de la introducción de armamento; vive en ARM-010 · San Juan Lachigalla: la discrepancia 6/8 vive solo en la fe de erratas; «Ya contados» remite a ella.
+No aplicado en esta vuelta (pasa a `_pendientes.md`): confianza de -017 (Alto ★★★★☆ sin medio nacional frente a Medio en ARM-004); conclusiones 1, 2 y 5 que reescriben titulares; Malinaltepec en «Vistos» frente a -013 con fuente única; Guerrero en «Sureste» en lectura regional (Sección 1 tiene Pacífico Sur); tarjetas de sentencias que repiten el total del panorama; pie 08:36 frente a consultas 09:12; ciclo de rotación (A) no declarado expresamente.
+Build: `datos-argos-170.py` reproducía byte a byte el cartelón publicado antes del cambio (consulta 09:12, FED17 extraído del propio HTML). Tras el cambio: `validar.js` OK (8 páginas, 18 fichas, 3 recuadros); móvil 10/5/2, tarjetas 18/18; texto regenerado.
