@@ -67,7 +67,7 @@ reparto, cálculo propio · 1 recuperación de la ventana de 169, fuera de los t
   Nuevo León · Monterrey (col. Topo Chico) · JUE 10-DIC, POR RUTA | Homicidio · 1 muerto afuera de su casa | 🟡 Amarillo | SIN BOLETÍN | MVS | ★★☆☆☆ | ARG-170-012
   Sinaloa · Mazatlán (El Toreo) · JUE 10-DIC, POR RUTA | Agresión armada · 1 herida, rehén; agresor herido por la policía | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-170-015
   Sonora · Cajeme (Ciudad Obregón) · PUBL. VIE 11-DIC, POR RUTA | Detención · 2 detenidos por el homicidio de un militar | 🟢 Verde | SIN BOLETÍN | Milenio | ★★★☆☆ | ARG-170-016
-  Sinaloa · Mazatlán (fracc. Jardines de la Rivera) · JUE 10-DIC, AGREGADO | Localización de víctimas · 1 liberada; 1 detenido; 5 armas | 🟢 Verde | Gabinete de Seguridad (agregado leído) | — | ★★★★☆ | ARG-170-017
+  Sinaloa · Mazatlán (fracc. Jardines de la Rivera) · JUE 10-DIC, AGREGADO | Localización de víctimas · 1 liberada; 1 detenido; 5 armas | 🟢 Verde | Gabinete de Seguridad (agregado leído) | — | ★★★☆☆ | ARG-170-017
   Sonora · Cajeme (col. Cajeme, Ciudad Obregón) · VENTANA ARGOS 169 | Agresión a autoridad · 1 militar muerto en la vía pública | 🔴 Rojo (en su ventana) | SIN BOLETÍN | Milenio | ★★★☆☆ | ARG-170-REC-001
 
 ## TOTALES DEL CORTE — CÁLCULO PROPIO DE ARGOS
@@ -485,10 +485,11 @@ AUTORIDAD: Ejército · GN · Fiscalía de Sinaloa · Policía Estatal (agregado
 
 ── TRAZABILIDAD
 
-ARG-170-017 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
-gob.mx/sspc, agregado del 10 (11-dic 09:37) · Los Noticieristas (2026/12/11) · Confirmado ·
-reserva: liberados: 1 o 2 · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 06:22
-del 10, pasa a ARGOS 169 · consulta 09:12 · detalle en el archivo de fuentes
+ARG-170-017 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
+gob.mx/sspc, agregado del 10 (11-dic 09:37) · Los Noticieristas (2026/12/11) · Parcialmente
+corroborado · reserva: liberados: 1 o 2 · ⚠ apertura sin hora; cláusula de retiro: si es
+anterior a las 06:22 del 10, pasa a ARGOS 169 · consulta 09:12 · detalle en el archivo de
+fuentes
 
 ----------------------------------------------------------------------------
   · Versión 3.0 · Fecha: 2026-12-12 · Hora: 08:36 (CDMX) · Corte: Matutino · ARGOS N.° 170 · USO INSTITUCIONAL
@@ -638,31 +639,24 @@ MIN DE 169. CÁLCULO PROPIO.
 
 ── CONCLUSIONES DE INTELIGENCIA CRIMINAL
 
-1. DIRIGENTES POLÍTICOS Y GREMIALES COMO BLANCO: EL COORDINADOR MUNICIPAL DEL PAN EN MATÍAS
-ROMERO, CUYA HIJA, ASPIRANTE A LA ALCALDÍA, FUE ASESINADA EN SEPTIEMBRE, Y UN EXDIRIGENTE
-GANADERO DE CUAJINICUILAPA, CUYA ESPOSA FUE REGIDORA (RESUMEN) (ARG-170-001, -005). Línea:
-solicitar a las fiscalías de Oaxaca y Guerrero si las carpetas se cruzan con los homicidios
-previos de cada familia y municipio, y vigilar a los aspirantes de ambos municipios.
-2. FAMILIAS COMPLETAS COMO VÍCTIMAS: UN NIÑO DE 4 AÑOS ASESINADO CON SUS PADRES EN BUENAVISTA,
-UN MENOR HERIDO CON SU PADRE EN VALLE DE SANTIAGO (RESUMEN) Y DOS PAREJAS ATACADAS EN MAZATLÁN,
-CON TRES MUERTOS (ARG-170-003, -004, -007, -014). Línea: solicitar a las fiscalías de Michoacán,
-Guanajuato y Sinaloa si alguna de las víctimas adultas era el objetivo y las demás, víctimas
-colaterales.
-3. CORREDOR SALAMANCA–IRAPUATO–VALLE DE SANTIAGO: TRES HECHOS VIOLENTOS EN LA VENTANA, Y EN
-CAHUAGEO, VALLE DE SANTIAGO, EL MAYOR ASEGURAMIENTO DE ARMAS DE LA PÁGINA, CON UN MENOR Y UN
-EXTRANJERO ENTRE LOS NUEVE DETENIDOS (ARG-170-002, -004, -011; ARG-170-ARM-006). Línea:
-solicitar a la Fiscalía de Guanajuato el cotejo balístico de las armas de Cahuageo con los
-casquillos de Valle de Santiago e Irapuato.
-4. MUNICIÓN EN ACOPIO EN SINALOA, EN HECHOS ANTERIORES PUBLICADOS EN LA VENTANA: MESILLAS
-(CONCORDIA) Y LA COL. MILITAR (SALVADOR ALVARADO) SUMAN 2,657 CARTUCHOS Y 64 CARGADORES PARA
-CINCO ARMAS LARGAS, MÁS DE 500 CARTUCHOS POR ARMA (ARG-170-ARM-008, -011; cálculo propio); es
-consistente con depósitos de abastecimiento, requiere validación. Línea: solicitar a la Defensa
-el calibre y el lote de la munición.
-5. TALLERES MECÁNICOS EN LA MIRA: DISPAROS E INCENDIO DE VEHÍCULOS EN UN TALLER DE VALLE DE LA
-TRINIDAD Y UN MECÁNICO ASESINADO EN COATZACOALCOS, FRENTE AL TALLER O EN SU CASA SEGÚN EL MEDIO
-(ARG-170-008, -010); sin vínculo publicado entre ambos. Línea: solicitar a las fiscalías de Baja
-California y Veracruz la propiedad de los talleres y de los vehículos, y si había denuncias de
-cobro de piso.
+1. DIRIGENTES POLÍTICOS Y GREMIALES COMO BLANCO, CON ANTECEDENTE DE VIOLENCIA CONTRA LA MISMA
+FAMILIA (ARG-170-001, -005). Línea: solicitar a las fiscalías de Oaxaca y Guerrero si las
+carpetas se cruzan con los homicidios previos de cada familia y municipio, y vigilar a los
+aspirantes de ambos municipios.
+2. FAMILIAS Y PAREJAS ATACADAS JUNTAS: MENORES ENTRE LAS VÍCTIMAS EN DOS DE LOS CUATRO HECHOS
+(ARG-170-003, -004, -007, -014). Línea: solicitar a las fiscalías de Michoacán, Guanajuato y
+Sinaloa si alguna de las víctimas adultas era el objetivo y las demás, víctimas colaterales.
+3. CORREDOR SALAMANCA–IRAPUATO–VALLE DE SANTIAGO: TRES HECHOS VIOLENTOS EN LA VENTANA Y EL MAYOR
+ASEGURAMIENTO DE ARMAS DE LA PÁGINA (ARG-170-002, -004, -011; ARG-170-ARM-006). Línea: solicitar
+a la Fiscalía de Guanajuato el cotejo balístico de las armas de Cahuageo con los casquillos de
+Valle de Santiago e Irapuato.
+4. MUNICIÓN EN ACOPIO EN SINALOA: MÁS DE 500 CARTUCHOS POR ARMA LARGA EN MESILLAS Y LA COL.
+MILITAR, HECHOS ANTERIORES PUBLICADOS EN LA VENTANA (ARG-170-ARM-008, -011; 2,657 cartuchos
+entre 5 armas, cálculo propio); consistente con depósitos de abastecimiento, requiere
+validación. Línea: solicitar a la Defensa el calibre y el lote de la munición.
+5. TALLERES MECÁNICOS COMO BLANCO EN DOS ENTIDADES, SIN VÍNCULO PUBLICADO ENTRE AMBOS
+(ARG-170-008, -010). Línea: solicitar a las fiscalías de Baja California y Veracruz la propiedad
+de los talleres y de los vehículos, y si había denuncias de cobro de piso.
 
 ## INDICADORES OFICIALES
 

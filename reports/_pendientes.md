@@ -3616,10 +3616,8 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
 
 ## Revisión posterior de ARGOS 170 — lo que queda abierto para ARGOS 171
 
-Corregido el 12-dic: totales de ventana y de eventos anteriores separados; detenidos 9 + 16 aparte; terceras apariciones de -017, Campo El Diez y San Juan Lachigalla retiradas (detalle en `argos-2026-12-12-fuentes.md`).
+Corregido el 12-dic: confianza de -017 (🟡 Medio ★★★☆☆; ★★★★☆ exige medio nacional, asertado en el generador); conclusiones reescritas como patrón + ARG-ID + línea; totales de ventana y de eventos anteriores separados; detenidos 9 + 16 aparte; terceras apariciones de -017, Campo El Diez y San Juan Lachigalla retiradas (detalle en `argos-2026-12-12-fuentes.md`).
 
-- **Confianza de fichas con agregado federal sin medio nacional**: -017 publicó 🟢 Alto ★★★★☆ con 0 nacionales; ★★★★☆ exige medio nacional y su desglose solo está en el agregado (Medio en ARM-004). Aplicar el campo peor sostenido en 171.
-- **Conclusiones que reescriben titulares** (170: 1, 2 y 5): en 171, patrón + ARG-ID + línea; nada de víctimas ni circunstancias ya dichas en la ficha.
 - **Criterio de fuente única**: -013 entró con una sola fuente y Malinaltepec (padre e hijo me'phaa, 10-dic, Bajo Palabra) quedó en «Vistos». Verificar si la ruta de Bajo Palabra lleva fecha: si la lleva, es un 🔴 de la ventana de 170 → `-REC-` en 171.
 - **Regionalización de armamento**: Guerrero figuró en «Sureste»; la Sección 1 usa Pacífico Sur. Ajustar `region` de los renglones de armamento.
 - **Tarjetas de sentencias** repiten el total del panorama: dejar solo desglose o remisión.

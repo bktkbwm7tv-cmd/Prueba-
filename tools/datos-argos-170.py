@@ -155,7 +155,7 @@ E = [
     "SINALOA · MAZATLÁN — DETIENEN A UN HOMBRE, ASEGURAN CINCO ARMAS Y LIBERAN A UNA PERSONA PRIVADA DE LA LIBERTAD",
     "Mazatlán · <code>FRACC. JARDINES DE LA RIVERA</code> · jueves 10-DIC, agregado federal de las acciones del 10 (publicado el 11-dic 09:37, leído) · hora no publicada · " + AP + " · " + RET + " · Ejército, GN, Fiscalía y Policía Estatal · <b>1 detenido</b> · <b>1 persona liberada</b> (agregado; 2 según Azteca Sinaloa y Sinaloa Hoy, titulares sin fecha) · <b>5 armas de fuego</b> sin categoría, 15 cargadores y 294 cartuchos (agregado) · sin enfrentamiento publicado",
     "<b>1 liberada</b>; 1 detenido; 5 armas", ["gob.mx/sspc, agregado del 10 (11-dic 09:37)", "Los Noticieristas (2026/12/11)"], I=1, R=4, hk=11, impacto="mediano",
-    conf="★★★★☆", inst="Gabinete de Seguridad (agregado leído)", campo="hora no publicada; liberados 1 o 2",
+    conf="★★★☆☆", inst="Gabinete de Seguridad (agregado leído)", campo="desglose solo en el agregado federal, sin medio nacional; hora no publicada; liberados 1 o 2",
     desl="Sin ficha previa en Jardines de la Rivera. Meganoticias y Café Negro, sin fecha en la ruta: mismo hecho. El resumidor atribuyó al Gabinete una cifra de liberados que el agregado no desglosa más allá de «una persona»."),
 ]
 
@@ -302,7 +302,7 @@ for x in E:
     assert x["I"] + x["N"] + x["R"] + x["A"] + x.get("O", 0) > 0 and (x["fechadas"] or x["conf"] in ("★★☆☆☆", "★★★☆☆")), x["id"]
     assert "2026-12-10" <= x["fecha"] <= "2026-12-12", x["id"]
     assert x["conf"] != "★★★☆☆" or len(x["fechadas"]) + (x["I"] + x["N"] + x["R"]) >= 2, x["id"]
-    assert x["conf"] != "★★★★☆" or x["I"] >= 1, x["id"]
+    assert x["conf"] != "★★★★☆" or (x["I"] >= 1 and x["N"] >= 1), x["id"]  # ★★★★☆ = institucional + medio nacional
     assert x["conf"] != "★★☆☆☆" or "FUENTE ÚNICA" in x["desl"] or x["N"] + x["R"] <= 1, x["id"]
 
 def fmt(n): return f"{n:,}"
@@ -663,11 +663,11 @@ cierre = f'''  <div class="alerta contexto">
   <div class="alerta contexto" style="margin-top:8px;">
     <div class="flag">CONCLUSIONES DE INTELIGENCIA CRIMINAL</div>
     <p>
-      <b>1. DIRIGENTES POLÍTICOS Y GREMIALES COMO BLANCO: EL COORDINADOR MUNICIPAL DEL PAN EN MATÍAS ROMERO, CUYA HIJA, ASPIRANTE A LA ALCALDÍA, FUE ASESINADA EN SEPTIEMBRE, Y UN EXDIRIGENTE GANADERO DE CUAJINICUILAPA, CUYA ESPOSA FUE REGIDORA (RESUMEN)</b> (ARG-170-001, -005). Línea: <b>solicitar a las fiscalías de Oaxaca y Guerrero si las carpetas se cruzan con los homicidios previos de cada familia y municipio, y vigilar a los aspirantes de ambos municipios</b>.
-      <br><b>2. FAMILIAS COMPLETAS COMO VÍCTIMAS: UN NIÑO DE 4 AÑOS ASESINADO CON SUS PADRES EN BUENAVISTA, UN MENOR HERIDO CON SU PADRE EN VALLE DE SANTIAGO (RESUMEN) Y DOS PAREJAS ATACADAS EN MAZATLÁN, CON TRES MUERTOS</b> (ARG-170-003, -004, -007, -014). Línea: <b>solicitar a las fiscalías de Michoacán, Guanajuato y Sinaloa si alguna de las víctimas adultas era el objetivo y las demás, víctimas colaterales</b>.
-      <br><b>3. CORREDOR SALAMANCA–IRAPUATO–VALLE DE SANTIAGO: TRES HECHOS VIOLENTOS EN LA VENTANA, Y EN CAHUAGEO, VALLE DE SANTIAGO, EL MAYOR ASEGURAMIENTO DE ARMAS DE LA PÁGINA, CON UN MENOR Y UN EXTRANJERO ENTRE LOS NUEVE DETENIDOS</b> (ARG-170-002, -004, -011; ARG-170-ARM-006). Línea: <b>solicitar a la Fiscalía de Guanajuato el cotejo balístico de las armas de Cahuageo con los casquillos de Valle de Santiago e Irapuato</b>.
-      <br><b>4. MUNICIÓN EN ACOPIO EN SINALOA, EN HECHOS ANTERIORES PUBLICADOS EN LA VENTANA: MESILLAS (CONCORDIA) Y LA COL. MILITAR (SALVADOR ALVARADO) SUMAN 2,657 CARTUCHOS Y 64 CARGADORES PARA CINCO ARMAS LARGAS, MÁS DE 500 CARTUCHOS POR ARMA</b> (ARG-170-ARM-008, -011; cálculo propio); es consistente con depósitos de abastecimiento, requiere validación. Línea: <b>solicitar a la Defensa el calibre y el lote de la munición</b>.
-      <br><b>5. TALLERES MECÁNICOS EN LA MIRA: DISPAROS E INCENDIO DE VEHÍCULOS EN UN TALLER DE VALLE DE LA TRINIDAD Y UN MECÁNICO ASESINADO EN COATZACOALCOS, FRENTE AL TALLER O EN SU CASA SEGÚN EL MEDIO</b> (ARG-170-008, -010); sin vínculo publicado entre ambos. Línea: <b>solicitar a las fiscalías de Baja California y Veracruz la propiedad de los talleres y de los vehículos, y si había denuncias de cobro de piso</b>.
+      <b>1. DIRIGENTES POLÍTICOS Y GREMIALES COMO BLANCO, CON ANTECEDENTE DE VIOLENCIA CONTRA LA MISMA FAMILIA</b> (ARG-170-001, -005). Línea: <b>solicitar a las fiscalías de Oaxaca y Guerrero si las carpetas se cruzan con los homicidios previos de cada familia y municipio, y vigilar a los aspirantes de ambos municipios</b>.
+      <br><b>2. FAMILIAS Y PAREJAS ATACADAS JUNTAS: MENORES ENTRE LAS VÍCTIMAS EN DOS DE LOS CUATRO HECHOS</b> (ARG-170-003, -004, -007, -014). Línea: <b>solicitar a las fiscalías de Michoacán, Guanajuato y Sinaloa si alguna de las víctimas adultas era el objetivo y las demás, víctimas colaterales</b>.
+      <br><b>3. CORREDOR SALAMANCA–IRAPUATO–VALLE DE SANTIAGO: TRES HECHOS VIOLENTOS EN LA VENTANA Y EL MAYOR ASEGURAMIENTO DE ARMAS DE LA PÁGINA</b> (ARG-170-002, -004, -011; ARG-170-ARM-006). Línea: <b>solicitar a la Fiscalía de Guanajuato el cotejo balístico de las armas de Cahuageo con los casquillos de Valle de Santiago e Irapuato</b>.
+      <br><b>4. MUNICIÓN EN ACOPIO EN SINALOA: MÁS DE 500 CARTUCHOS POR ARMA LARGA EN MESILLAS Y LA COL. MILITAR, HECHOS ANTERIORES PUBLICADOS EN LA VENTANA</b> (ARG-170-ARM-008, -011; 2,657 cartuchos entre 5 armas, cálculo propio); consistente con depósitos de abastecimiento, requiere validación. Línea: <b>solicitar a la Defensa el calibre y el lote de la munición</b>.
+      <br><b>5. TALLERES MECÁNICOS COMO BLANCO EN DOS ENTIDADES, SIN VÍNCULO PUBLICADO ENTRE AMBOS</b> (ARG-170-008, -010). Línea: <b>solicitar a las fiscalías de Baja California y Veracruz la propiedad de los talleres y de los vehículos, y si había denuncias de cobro de piso</b>.
     </p>
   </div>
 
