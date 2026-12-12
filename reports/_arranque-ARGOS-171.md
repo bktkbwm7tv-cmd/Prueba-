@@ -50,7 +50,7 @@ El mensaje para pegar está en `reports/_ordenes-ARGOS-171.txt`. Para la continu
 2. Usa como plantilla `reports/argos-2026-12-12.html`:
    - título: «ARGOS 170 — Reporte Nacional de Seguridad — 2026-12-12»;
    - `WINDOW_DAYS = 3` → 2, con una sola aparición asertada.
-3. Contenido de 170 que hay que vaciar o reescribir: 17 fichas (con `F` criminológico), REC 1, ARM 12 renglones (7 EAP), MED, `DETF = {"016": 2, "017": 1}`, `DARM_OTROS == 22`, SEN 3, `EAPN == 22`, `EAPC == [3217, 257, 16]`, `PENA_M == 3360`.
+3. Contenido de 170 que hay que vaciar o reescribir: 17 fichas (con `F` criminológico), REC 1, ARM 12 renglones (7 EAP), MED, `DETF = {"016": 2, "017": 1}`, `DETVENT == 9`, `TOTV`/`TOTP` (ventana y anteriores, nunca sumados), SEN 3, `EAPN == 22`, `EAPC == [3217, 257, 16]`, `PENA_M == 3360`.
 4. Comandos:
    - móvil: `python3 tools/gen-movil.py 171 <FECHA> 170 2026-12-12 <HORA DE CORTE>`
    - texto: `python3 tools/gen-texto.py reports/argos-<FECHA>.html reports/argos-<FECHA>.txt`
