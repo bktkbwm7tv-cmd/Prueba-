@@ -64,7 +64,7 @@ Detalle en `argos-2026-12-12-lecturas.md`. Resumen:
 - **-001 Matías Romero**: 🔴 por homicidio múltiple; la condición de dirigente partidista no se usa como agravante (no es autoridad ni servidor público en funciones).
 - **-006 Ciudad Juárez**: 🔴 hallazgo múltiple de personas desaparecidas; `cu` = 2 porque la causa de muerte está pendiente de necropsia.
 - **-002 Salamanca**: `mu` = 2 porque los titulares dicen «asesinados»; tipo hallazgo.
-- **-007 y -014**: la misma nota publica dos ataques en dos colonias; se separan (rojo el doble homicidio, amarillo la pareja herida).
+- **-007 y -014**: la misma nota publica dos ataques en dos colonias; se separan. -014 nació 🟡 (pareja herida) y pasó a 🔴 en R1 de cifras al publicarse la muerte del hombre (Línea Directa 2026-12-12).
 - **-015 El Toreo**: 🟡; la policía interviene ante una toma de rehén; el agresor herido no entra en `he`.
 - **-016 / REC-001 Cajeme**: delito (9-dic, ventana de 169, día y hora solo por resumen) y detención (publicada el 11) en dos fichas. La -REC- lleva `DÍA SOLO POR RESUMEN`: si el hecho resultara del 10 después de las 06:22, pasa a ficha del corte.
 - **-017 Jardines de la Rivera**: 🟢 rescate; liberados 1 (agregado) frente a 2 (dos medios sin fecha) → se usa el agregado.
@@ -75,7 +75,7 @@ Detalle en `argos-2026-12-12-lecturas.md`. Resumen:
 - **Control**: 2 (standard + extended).
 - **Coordinador**: 12 de 18 hasta R1 (Poza Rica, Buenavista, Salamanca, Valle de la Trinidad, Cajeme, Valle de Santiago, Cuajinicuilapa, Mazatlán doble homicidio, padre Fili, Matías Romero) + 2 de la triple consulta + 1 tras R1 de cifras (Poza Rica «dos muertos y tres heridos» de La Nigua: corresponde al hecho de mayo de Plaza Garibaldi) = 15 de 18. Última búsqueda ≈09:03 CDMX; consulta del cartelón 09:04.
 - **Ola**: 150 de 150 (6 × 25), todas extended.
-- **procedencia-cifras**: R1 ≤ 24 · R2 ≤ 6 (ver §12).
+- **procedencia-cifras**: R1 24 de 24 · R2 6 de 6 (ver §12).
 
 ## 9. Hallazgos de método (no van al cartelón)
 
@@ -136,3 +136,9 @@ No aplicado: «280 años» se mantiene como suma declarada cálculo propio (el 2
 
 ### editor-duplicidad R2 — CORREGIR (aplicado)
 Sin duplicidad de hechos ni falsos vacíos; coherencia tras el paso de -014 a 🔴 verificada. Aplicado: tarjeta de muertos «8 hechos con 1»; tarjeta de heridos «sin agresores; Valle de la Trinidad 2 o 1»; Cancún SM 219 y Samula retirados de «Vistos» (quedan en armamento «Sin armas»); portada reducida a acciones con ARG-ID, sin re-narrar hechos; detenido de Juárez «ventana de 168 o 169»; motivo de no integrar los 275 cartuchos y 8 cargadores de Lachigalla (discrepancia de detenidos sin arbitrar); Valoración 1 sin conteo del semáforo. `__FED17__` y el índice ARG-ID se resuelven en el build final y en el cierre (previsto). Dos hechos -007 / -014 confirmados como distintos (titular «dos parejas»).
+
+### procedencia-cifras R2 (6 búsquedas) — CORREGIR (aplicado)
+Correcciones de R1 verificadas; aritmética sin descuadres. Aplicado: título de -006 sin «desde el 4» (4 o 5-dic, resumen) y deslinde con La Verdad Juárez 2026/12/12 (mujer policía involucrada, titular; pendiente de confirmación institucional); -005 heridos «2 por titular sin fecha; Reforma, un acompañante (resumen)» en título, índice, reserva y tarjeta; -008 muerto y lesionados «titular sin fecha» en título, índice y reserva; pista El Vigía (otra muerte, km 93+500) no fichada; -007 y -014 sin «vivienda/domicilio» en títulos, «pistoleros» en vez de «dos hombres»; -009 «una sola fuente fechada»; -014 R = 2 regionales (3 notas); detenidos «23 de autoridad + 2 por titular de medio»; Chihuahua y CDMX como PORTAL NO DISPONIBLE revisadas por buscador. `__FED17__` sustituido en el build final (sin alias). No integrado: menor herido en -001 (Imagen Zacatecas, resumen).
+
+### Build final
+Consulta 09:12 CDMX (última búsqueda de los controles). `validar.js`: OK (8 páginas, 18 fichas). Móvil: contadores 10/5/2, tarjetas 18/18, validación OK. Texto: 676 líneas. Sin «__» ni nombres o alias de víctimas o detenidos en cartelón, móvil y texto.

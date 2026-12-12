@@ -3613,3 +3613,34 @@ Los ARG-ID citados abajo como `ARG-139-…` **no existen**: el nuevo 139 asigna 
 3. **Localidad atribuida al titular equivocado** (-003): se escribe qué fuente da cada versión.
 4. **Marcas demasiado conservadoras**: el día de -007 estaba en una ruta (Heraldo) que la ola no trajo. Antes de poner DSR hay que buscar la ruta.
 5. **Presupuesto**: control 2 · coordinador 6 de 18 · ola 150 · procedencia R1 20 de 24 · R2 ≤ 6.
+
+## Cerrados recientemente (ARGOS 170)
+
+- **Agregado federal del 9-dic**: leído (publicado 10-dic 10:50); sus renglones entran como EAP (ARG-170-ARM-006 a -011).
+- **ARG-169-001 Campo El Diez**: menor = niña de 6 años (titulares); armas cuantificadas en el agregado del 9 → ARG-170-ARM-010 (EAP). Fe de erratas compacta en 170.
+- **Kanasín (Yucatán)**: comunicado leído → ARG-170-SEN-003 (10 años). Sale de candidatas.
+- **«Acapulco, taller, 3 muertos»** (visto de 169): hecho del 16-jul-2026 → retirado.
+- **Padre Fili (drones)**: 29-nov, anterior a la ventana → visto.
+- **Cajeme, militar asesinado el 9-dic**: ARG-170-REC-001 (ventana de 169) y detención de 2 en ARG-170-016.
+
+## Abiertos que ARGOS 171 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 170 (7)** | Publicados el día de apertura sin hora: -001 Matías Romero (~09:40 por resumen), -002 Salamanca, -011 Irapuato, -012 Topo Chico, -015 El Toreo; RETP -016 (día de la detención). **FRONTERA**: -009 Poza Rica (noche del 11 o madrugada del 12) y -014 Mazatlán (muerte publicada el 12 sin hora). |
+| **Reservas de 170** | -001 identidad de la mujer (¿«Nayeli R. G.», Milenio por resumen?) y menor herido (Imagen Zacatecas, resumen) · -003 día del hecho; El Sur: jornaleros de Cochoapa y tres niños sobrevivientes · -004 menor y edad solo por resumen · -005 heridos 2 o 1 (Reforma) · -006 causa de muerte; detención 8 o 9-dic; **La Verdad Juárez 2026/12/12: mujer policía involucrada** · -008 muerto y lesionados solo en titulares sin fecha; vehículos 3 o 4; otra muerte en km 93+500 (El Vigía) · -009 bar o campo Ichante · -010 taller o vivienda · -012 edad 50 o 54 · -015 ¿murió el agresor? · -017 liberados 1 o 2. |
+| **Discrepancias** | **Lachigalla / Los Santos** (ARG-169-012, ARG-169-ARM-001): 6 detenidos (FGEO) frente a 8, más 275 cartuchos y 8 cargadores del agregado del 9, no integrados · **ARG-170-ARM-007 Amatlán de Cañas**: 160 cargadores frente a 70 cartuchos (cotejar con la Defensa) · **ARG-166-ARM-001 La Escondida**: sin consultar (tercera edición). |
+| **Cláusulas de 169, 168 y 167** | 169: -002 Cuajinicuilapa (~06:00 del 9 por resumen), -003 Benito Juárez (hora y localidad), -009/-010/-011/-013 no consultadas en 170 · 168: -001 Copalillo, -002, -009, -011, -017, -020, -021 · 167: -002 Reynosa (día solo por resumen en tres ediciones: decidir fe de erratas). |
+| **Sentencias candidatas** | Tamaulipas FGJE-508-2026 (portal denegado por el proxy) · Colima 4983 (homónimo) · Quintana Roo, Cancún SM 247 (portación; sin comunicado) · Tabasco, Zac. · Jalisco robo de vehículo · D'Bar · BC 14993 · Morelos 11716/11712 · Navolato. Solo con cuerpo leído. |
+| **Vistos de 170** | Chilpancingo, col. Progreso · Villahermosa, Las Abejas · Juárez, col. Burócratas · Cajeme, tres ataques del jueves (Meganoticias) · Malinaltepec, padre e hijo me'phaa · Ixtapan de la Sal (captura por la agresión a policías de Coatepec Harinas) · cuatro avisos FGE Guerrero «localizado sin vida» (7703, 7730, 7732, 7734). |
+| **Seguimientos** | Matías Romero (vínculo con el homicidio de septiembre) · Juárez (audiencia del 14-dic) · Cajeme (vinculación de los 2) · Cahuageo (menor y extranjero entre 9 detenidos) · Totolapan/Arcelia · Los Santos · Enjambre. |
+| **Boletín federal del 11-dic** | **No publicado** al cierre (listado leído a las 08:58 del 12; triple consulta sin resultado). En 171 sus renglones son EAP o del corte según la hora; triple consulta. |
+| **Cobertura con prioridad sobre el ciclo en 171** | **Sentencias `NO REVISADA` (10)**: BC, BCS, Son, NL, Mich, Nay, Qro, Chis, Camp, QRoo. `PORTAL NO DISPONIBLE`: Morelos, Chihuahua, CDMX. **Armamento `NO REVISADA` por dominio (14)**: Son, Sin, Dgo, Chih, Col, Jal, Nay, CDMX, Edomex, Hgo, Qro, Tlax, Camp, QRoo. |
+
+## Deuda de método (ARGOS 170)
+
+1. **Muerte posterior de un herido**: -014 cambió de 🟡 a 🔴 por una nota del día de cierre que la ola no trajo. Antes de cerrar, buscar «pierde la vida» / «muere en el hospital» de los heridos de cada ficha amarilla.
+2. **Titular sin fecha como única fuente de la cifra** (-005, -008): el color rojo descansa en titulares sin fecha en la ruta. Declararlo desde la primera vuelta.
+3. **Fuentes citadas que el control no reencuentra** (Heraldo y El Mañana en -006; «16 años» en -004): la ola debe dejar el titular literal en el informe.
+4. **Contexto viejo en titulares nuevos** (Paso Guayabo, hija de septiembre): cotejar el lugar con el hecho, no con el municipio.
+5. **Presupuesto**: control 2 · coordinador 15 de 18 · ola 150 · procedencia R1 24 · R2 6.
