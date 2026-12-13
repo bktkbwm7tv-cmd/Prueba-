@@ -43,12 +43,15 @@ PRIMER COMANDO DE LA SESIÓN, ANTES DE LEER NADA MÁS:
     git merge --ff-only origin/claude/argos-167-nacional-bdh2if
     git merge --ff-only origin/claude/argos-168-nacional-jbpalc
     git merge --ff-only origin/claude/sleepy-shannon-mtah3d
+    git merge --ff-only origin/claude/eager-ramanujan-ns8gkc
     ls reports/ | grep '^argos-' | tail -6
     ls reports/ | wc -l
 
 DEBES ENCONTRAR: última edición argos-2026-12-12 (ARGOS 170) y 450 archivos en
 reports/ (incluida esta orden). ARGOS 139 a 170 NO ESTÁN EN main; 169 y 170 en
-claude/sleepy-shannon-mtah3d, encima de claude/argos-168-nacional-jbpalc.
+claude/sleepy-shannon-mtah3d, encima de claude/argos-168-nacional-jbpalc, y la REVISIÓN
+POSTERIOR DE 170 (versión vigente) en claude/eager-ramanujan-ns8gkc, encima de sleepy-shannon.
+Comprueba: grep -c 'Última consulta' reports/argos-2026-12-12.html debe dar 8.
 SI APARECE UNA RAMA O UN ARCHIVO argos-2026-12-13 (171 YA HECHO), PARA Y AVÍSAME. Si algún merge
 NO es fast-forward, PARA Y AVÍSAME. PEGA ESTA ORDEN EN UNA SOLA SESIÓN.
 
@@ -137,13 +140,27 @@ FORMA, CONSTRUCCIÓN Y CONTROLES
  · Parte de tools/datos-argos-170.py (copia a datos-argos-171.py) y de
    reports/argos-2026-12-12.html como plantilla. Actualiza NUM, FECHA, HORA, CONSULTA,
    DUR, HORAS, RET, RETD y RETP («…ANTERIOR A LAS 08:36 DEL 12…, ARGOS 170»), DIA, DETF,
-   DARM_OTROS, FED17, ARM, MED, R, SEN, EAPN, EAPC, aserciones, el <title> que reemplaza
+   DETVENT, TOTV/TOTP, FED17, ARM, MED, R, SEN, EAPN, EAPC, aserciones, el <title> que reemplaza
    (ARGOS 170 — Reporte Nacional de Seguridad — 2026-12-12) y WINDOW_DAYS (3 → 2).
    Ningún «__» en el cuerpo. Sin nombres ni alias de víctimas o detenidos (tampoco en FED17).
+ · REVISIÓN POSTERIOR DE 170 — YA ESTÁ EN EL GENERADOR; CONSÉRVALA:
+   (1) VENTANA Y EVENTOS ANTERIORES NUNCA SE SUMAN: tarjetas de panorama y armamento dan la
+   cifra de la ventana (TOTV) y los anteriores aparte, «sin sumar» (TOTP); lectura regional
+   partida igual. (2) DETENIDOS = una sola cifra coherente entre tarjeta y nota (en 170: 9 en
+   la ventana + 16 anteriores aparte). (3) TERCERA APARICIÓN PROHIBIDA: una ficha verde con
+   aseguramiento remite a su renglón ARM por ARG-ID y no repite munición; ni el campo hecho del
+   mapa ni «Reportado por medios» repiten una reserva que ya está en la trazabilidad; una
+   discrepancia vive solo en la fe de erratas. (4) ★★★★☆ EXIGE institucional + medio nacional
+   (asertado); agregado federal sin medio nacional = 🟡 Medio ★★★☆☆. (5) CONCLUSIONES = patrón +
+   ARG-ID + línea, sin víctimas ni circunstancias de la ficha. (6) Lectura regional de armamento
+   con Pacífico Sur (Gro, Oax, Chis); el campo region del radar NO cambia. (7) Página de
+   sentencias sin tarjeta «Sentencias condenatorias» (el total va en panorama). (8) Pie: «Hora
+   de corte · Última consulta» (gen-movil y gen-texto lo leen del pie de escritorio).
+   (9) Un excluido de «Vistos» lleva su motivo (sin fecha en la ruta, causa no informada).
  · Rediseño de 160 vigente (CLAUDE.md). Acciones como SOLICITUD, portada sin hechos ni
    cifras, conclusiones sin repetir las de 170 (dirigentes políticos y gremiales como
-   blanco; familias completas como víctimas; corredor Salamanca–Irapuato–Valle de
-   Santiago; munición en acopio en Sinaloa; talleres mecánicos en la mira).
+   blanco; familias y parejas atacadas juntas; corredor Salamanca–Irapuato–Valle de
+   Santiago; munición en acopio en Sinaloa; talleres mecánicos como blanco).
    Valoración sin totales y sin repetir arma ni modus de las Conclusiones.
  · Fe de erratas SIN códigos -FE- en el cartelón; solo lo que 170 PUBLICÓ.
  · Móvil y texto: gen-movil.py 171 <FECHA> 170 2026-12-12 <HORA DE CORTE> · gen-texto.py ·
