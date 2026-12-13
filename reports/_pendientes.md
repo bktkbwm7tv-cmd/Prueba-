@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 168 (corte 2026-12-09; ventana 7-dic 03:10 → 9-dic 06:29, 51 h 19 min).
+**Última actualización**: ARGOS 171 (corte 2026-12-13; ventana 12-dic 08:36 → 13-dic 09:17, 24 h 41 min).
 
 ---
 
@@ -60,6 +60,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 ⚠️ **9-dic: la orden de 168 del 7-dic no se ejecutó** (no hay edición del 8). **Orden rehecha el 9-dic**: ventana larga **7-dic 03:10 → miércoles 9-dic**, archivo `argos-2026-12-09.html`, `WINDOW_DAYS = 3`, recall nacional por día.
 
 **ARGOS 169 publicado el 10-dic** (ventana 9-dic 06:29 → 10-dic 06:22, 23 h 53 min; «Procede» a las 06:55; rama `claude/sleepy-shannon-mtah3d`, encima de `claude/argos-168-nacional-jbpalc`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-170.md`** (y `_ordenes-ARGOS-170.txt`).
+
+**ARGOS 171 publicado el 13-dic** (ventana 12-dic 08:36 → 13-dic 09:17, 24 h 41 min; «Procede» a las 09:17, 7 h 25 min después del Bloque 0, cierre a esa hora ordenado por el Comisario; rama `claude/confident-allen-19da54`, encima de `claude/eager-ramanujan-ns8gkc`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-172.md`** (y `_ordenes-ARGOS-172.txt`).
 
 **ARGOS 168 publicado el 9-dic** (ventana larga 7-dic 03:10 → 9-dic 06:29, 51 h 19 min; «Procede» a las 06:36; rama `claude/argos-168-nacional-jbpalc`, encima de `claude/argos-167-nacional-bdh2if`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-169.md`** (y `_ordenes-ARGOS-169.txt`).
 
@@ -3650,3 +3652,39 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 3. **Fuentes citadas que el control no reencuentra** (Heraldo y El Mañana en -006; «16 años» en -004): la ola debe dejar el titular literal en el informe.
 4. **Contexto viejo en titulares nuevos** (Paso Guayabo, hija de septiembre): cotejar el lugar con el hecho, no con el municipio.
 5. **Presupuesto**: control 2 · coordinador 15 de 18 · ola 150 · procedencia R1 24 · R2 6.
+
+## Cerrados recientemente (ARGOS 171)
+
+- **ARG-167-002 Reynosa**: el hallazgo (~17:00 del 6-dic, resumen) cae dentro de la ventana de 167; sin fe de erratas; seguimiento cerrado.
+- **ARG-166-ARM-001 La Escondida**: tercera edición sin cifra de autoridad; cartuchos y cargadores quedan n/d de forma definitiva salvo comunicado.
+- **ARG-170-ARM-007 Amatlán de Cañas**: 160 cargadores y 70 cartuchos se repiten en Milenio y dos medios de Nayarit; no hay error de transcripción.
+- **ARG-170-015 El Toreo**: el agresor murió (Luz Noticias 2026-12-11) → fe de erratas en 171.
+- **ARG-170-004 Valle de Santiago**: menor de 6 años por titular (Correo 2026/dec/12) → fe de erratas en 171.
+- **ARG-170-008 Valle de la Trinidad**: el km 93+500 es el lugar del mismo ataque, no otra muerte (solo resumen; no va al cartelón).
+- **Ixtapan de la Sal** (visto de 170): captura por la emboscada de 2021 en Coatepec Harinas → fe de erratas compacta en 171.
+- **ARG-170-006 Juárez, mujer policía**: detenida → ARG-171-021 (detención el 11 por resumen, con cláusula).
+- **Boletín federal del 11-dic**: sigue sin publicarse (ver abiertos).
+
+## Abiertos que ARGOS 172 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 171 (18)** | Apertura sin hora (AP + RET, 10): -005 Cuauhtémoc, -006 Sánchez Celis, -007 Pradera Dorada, -008 Fco. I. Madero, -009 Tijuana Torruco, -010 Hermosillo, -011 Tlaxcala (mañana, posible 170), -016 Tecámac, -017 Chilpancingo, -018 Tlapa · **hora o día por resumen anterior a la apertura (4)**: -012 León (~04:20), -014 Camino Verde (~02:00 CDMX), -015 Acayucan (ataque ~07:00, muerte ~17:00), -021 Juárez (detenida el 11) · **RETP (2)**: -019 Iguala, -020 Elota · **RETD (2)**: -002 Acapulco (ninguna ruta con fecha en 9 emisores), -013 Zapopan (11 o 12). Un ancla horaria que confirme el retiro → fe de erratas y retiro del total. |
+| **Reservas de 171** | -001 barrio Zapotal o Hueyapan; 1 o 2 muertos (La Nigua); lesionados «graves» solo por resumen · -002 colonia (La Máquina / El Rastro), identidad de las víctimas · -003 agresor: vehículo o discusión · -004 herido grave: buscar muerte posterior · -006 posible mismo hecho del titular de Quadratín «adulto mayor en silla de ruedas» · -011 identidad (posible desaparecida del 9-dic) y causa de muerte · -012 quién inició; si el muerto era agresor; comunicado de la GN · -020 detenidos 0 (comunicado) o 2 (Línea Directa 2026-12-13) · -021 motivo de la detención (desobediencia o feminicidio). |
+| **Discrepancias** | **Lachigalla / Los Santos** (ARG-169-012, ARG-169-ARM-001): 6 u 8 detenidos; sin arbitrar · **ARG-170-012 Topo Chico**: «noche de un miércoles», posible 9-dic (ventana de 169); sin titular ni comunicado · **ARG-170-009 Poza Rica**: campo deportivo (titulares del 12) o bar (Formato Siete, Imagen del Golfo); «Lorenzo Ichante» solo por resumen · **ARG-170-008**: lesionados 1 o 2 · **Arteaga ARM-002**: cifras de medios (5 armas, 34 cargadores, 3,250 cartuchos, 5 AEI) solo en resumen; no publicar sin titular, fragmento o comunicado. |
+| **Cláusulas de 170, 169 y 168 no consultadas** | 170: -001 Matías Romero, -002 Salamanca, -011 Irapuato, -014 Mazatlán, -016; -010 taller o vivienda; -017 liberados 1 o 2 · 169: -002, -003, -009/-010/-011/-013 (Mazatlán) · 168: -001, -002, -009, -011, -017, -020, -021. Presupuesto del Noroeste agotado dos ediciones seguidas: asignar encargo propio. |
+| **Sentencias candidatas** | Morelos 11716 (Atlatlahucan, 55 años; portal no disponible; pena compuesta) · Colima 4983 (fecha no fijada) · Tamaulipas FGJE-508-2026 (publicada el 9-dic, fuera de ventana) · Quintana Roo SM 247 · Navolato (FGR, 6-dic) · D'Bar · Mayatecún II · Morelos, sentencia de 70 años (Crónica 2026/12/01). **Llevan ≥2 ediciones sin cuerpo leído: no vuelven al cartelón salvo comunicado leído dentro de la ventana.** |
+| **Vistos de 171** | Chihuahua capital, Rancho Enmedio (vie 11) · Pueblo Nuevo, Gto. (vie 11) · Salamanca–Irapuato bajo puente (vie 11) · Coatzintla (dos versiones) · Culiacán, col. Antorchista · Mérida, San Antonio Xluch · Tlacoachistlahuaca, Urvan · Cuautla · San Buenaventura, ejido San Blas · Tierra Blanca, Ver. (rescate y 21 detenidos de los operativos del 9-10 dic) · Chilpancingo FGE 7745 (11-dic) · San Juan Chamula (accidente). |
+| **Seguimientos** | Juárez (audiencia del 14-dic del principal implicado; estatus de la policía detenida; ARG-170-006 / -171-021) · Tecámac (vinculación de los 3; desglose del aseguramiento) · Arteaga (4 detenidos; desglose de la Defensa) · Elota (detenidos) · Chilpancingo «Los Tlacos» (vinculación) · Matías Romero · Cajeme · Cahuageo. |
+| **Boletín federal del 11 y del 12-dic** | **No publicados** al cierre (listado de `gob.mx/sspc` leído a las 09:47 del 13; triple consulta repetida sin resultado). Si salen: renglones del 11 y del 12 anteriores a las 09:17 del 13 = EAP (cotejar con lo publicado en 170 y 171: Elota, Tecámac); del 13 posteriores a las 09:17 = del corte. Triple consulta. |
+| **Cobertura con prioridad sobre el ciclo en 172** | **Sentencias `NO REVISADA` (8)**: Sin, Dgo, Ags, Gto, Edomex, Hgo, Tlax, Camp. `PORTAL NO DISPONIBLE`: Chih (TLS), CDMX (proxy), Morelos. **Armamento `NO REVISADA` por dominio (8)**: BC, BCS, Ags, Gto, Qro, Pue, Mor, Chis. Campeche, novena edición sin dominio de fiscalía confirmado. |
+
+## Deuda de método (ARGOS 171)
+
+1. **Hora por resumen anterior a la apertura**: seis fichas de 171 la tienen; se integraron con cláusula y la línea «Sensibilidad de los totales» declara el efecto (muertos 15 → 9). Criterio fijado en R2: cláusula si el resumen sitúa el hecho el día anterior a la apertura; a vistos si lo sitúa dos o más días antes.
+2. **«Festejos guadalupanos» y titulares de temporada no fijan día**: cubren varios días. Exigir ruta con fecha o comunicado.
+3. **Cifras de medios solo en el resumen** (Arteaga): la tabla «Reportado por medios» exige titular o fragmento; sin ellos, la fila no se publica.
+4. **Muerto + herido = 🔴**: los equipos lo siguen clasificando 🟡. Escribirlo en la plantilla de equipos.
+5. **Rescates y detenciones de operativos de días anteriores publicados el día de apertura** (Tierra Blanca): el equipo debe buscar la fecha del operativo antes de proponer la ficha.
+6. **Presupuesto**: control 2 · coordinador 16 de 18 · ola 150 · procedencia R1 24 · R2 4 = 196 de 200.
+

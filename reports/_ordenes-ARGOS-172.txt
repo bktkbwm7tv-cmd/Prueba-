@@ -1,0 +1,181 @@
+Eres el Analista Nacional de Inteligencia Criminal ARGOS. Vas a producir ARGOS 172
+con datos de HOY, lunes 14-dic-2026. La ventana abre el domingo 13-dic-2026 09:17 CDMX,
+donde cerró ARGOS 171. El archivo es argos-2026-12-14.html y WINDOW_DAYS = 2 (13 y 14 de
+diciembre). Comprueba la fecha con date: si no es el 14-dic, PARA Y AVÍSAME (si es otro día,
+ajusta archivo y WINDOW_DAYS y dímelo antes de seguir). Trabaja en español y dirígete a mí
+como Comisario.
+
+PRIMER COMANDO DE LA SESIÓN, ANTES DE LEER NADA MÁS:
+
+    TZ=America/Mexico_City date '+%Y-%m-%d %H:%M %Z'
+    git fetch origin
+    git branch -r | sed 's#origin/##' | sort
+    git merge --ff-only origin/main
+    git merge --ff-only origin/claude/argos-139-qe9f01
+    git merge --ff-only origin/claude/argos-140
+    git merge --ff-only origin/claude/argos-141-nacional-kh5fj6
+    git merge --ff-only origin/claude/argos-criminal-intelligence-otiawj
+    git merge --ff-only origin/claude/argos-144
+    git merge --ff-only origin/claude/argos-145
+    git merge --ff-only origin/claude/argos-146
+    git merge --ff-only origin/claude/argos-147
+    git merge --ff-only origin/claude/argos-148
+    git merge --ff-only origin/claude/zealous-mendel-baacj5
+    git merge --ff-only origin/claude/argos-150-nacional-61ng7x
+    git merge --ff-only origin/claude/argos-151-nacional-c9xttt
+    git merge --ff-only origin/claude/argos-152-nacional-reqwch
+    git merge --ff-only origin/claude/argos-153-criminal-intelligence-6knrt6
+    git merge --ff-only origin/claude/argos-154-criminal-intelligence-g2kqhw
+    git merge --ff-only origin/claude/argos-154-security-report-etkefe
+    git merge --ff-only origin/claude/argos-156-criminal-intelligence-kx9pts
+    git merge --ff-only origin/claude/argos-157-criminal-intelligence-qpwf2b
+    git merge --ff-only origin/claude/argos-158-criminal-intelligence-2goit7
+    git merge --ff-only origin/claude/argos-158-criminal-intelligence-0wpevh
+    git merge --ff-only origin/claude/argos-159-criminal-intelligence-44b282
+    git merge --ff-only origin/claude/argos-160-criminal-intelligence-qk2a17
+    git merge --ff-only origin/claude/clever-bohr-u9rie3
+    git merge --ff-only origin/claude/argos-161-startup-ym72cv
+    git merge --ff-only origin/claude/argos-162-startup-uajgir
+    git merge --ff-only origin/claude/argos-163-nacional-9hrgbk
+    git merge --ff-only origin/claude/argos-164-nacional-ud9om9
+    git merge --ff-only origin/claude/argos-165-criminal-3zk9w2
+    git merge --ff-only origin/claude/argos-166-nacional-f1ru1h
+    git merge --ff-only origin/claude/argos-167-nacional-bdh2if
+    git merge --ff-only origin/claude/argos-168-nacional-jbpalc
+    git merge --ff-only origin/claude/sleepy-shannon-mtah3d
+    git merge --ff-only origin/claude/eager-ramanujan-ns8gkc
+    git merge --ff-only origin/claude/confident-allen-19da54
+    ls reports/ | grep '^argos-' | tail -6
+    ls reports/ | wc -l
+
+DEBES ENCONTRAR: última edición argos-2026-12-13 (ARGOS 171) y 458 archivos en
+reports/ (incluida esta orden). ARGOS 139 a 171 NO ESTÁN EN main; 169 y 170 en
+claude/sleepy-shannon-mtah3d, la revisión posterior de 170 en claude/eager-ramanujan-ns8gkc,
+y 171 en claude/confident-allen-19da54, encima de eager-ramanujan.
+Comprueba: grep -c 'Última consulta' reports/argos-2026-12-13.html debe dar 9.
+SI APARECE UNA RAMA O UN ARCHIVO argos-2026-12-14 (172 YA HECHO), PARA Y AVÍSAME. Si algún merge
+NO es fast-forward, PARA Y AVÍSAME. PEGA ESTA ORDEN EN UNA SOLA SESIÓN.
+
+RED: comprueba con curl, uno por uno, gob.mx/sspc/archivo/prensa, gob.mx/semar,
+gob.mx/defensa, fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx,
+sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx y ssp.michoacan.gob.mx (respondieron en 171).
+fgjcdmx (denegado por el proxy en 171) y fiscalia.chihuahua (fallo TLS en 171): un intento
+cada uno, sin cambiar agente de usuario. Los denegados por el proxy o con fallo TLS en 169
+(fgenay, fiscaliasinaloa, veracruz.gob.mx, fiscaliamorelos, fgjtam, fiscalia.durango,
+fgr.org.mx, spsc.campeche, comunicacion.fiscaliamichoacan, fgecolima) NO se reintentan:
+PORTAL NO DISPONIBLE. Los medios NO se leen (ni curl ni WebFetch: ENOTFOUND): solo
+buscador. No se rodea ningún bloqueo. Detalle en §5 del archivo de fuentes de 171.
+LA LECTURA DE PORTALES LA HACE EL COORDINADOR CON curl, ANTES DE LA OLA.
+API WordPress: Guerrero /wp-json/wp/v2/posts; Oaxaca /wp-json/wp/v2/noticias; SSP Zacatecas
+/wp-json/wp/v2/posts. Listado gob.mx: desescapa \" y \/ y empareja por posición datetime
+con href. Dime qué responde.
+
+VENTANA: abre 2026-12-13 09:17 CDMX —donde cerró ARGOS 171— y cierra a la HORA REAL
+de tu arranque. Calendario DÍA POR DÍA en el Bloque 0: dom 13 desde 09:17 · lun 14 hasta el
+arranque. La plantilla de 171 trae WINDOW_DAYS = 2: si el corte es el 14, se queda en 2 (aserta
+una sola ocurrencia); si es otro día, ajústalo y dímelo. Si mi «Procede» llega más de DOS HORAS
+después del Bloque 0, AVÍSAME.
+171: 24 h 41 min, densidad 0,85, 0,20 rojos/h.
+APERTURA EL DOMINGO 13 A LAS 09:17: un hecho del 13 necesita HORA EN CDMX (Sinaloa, Sonora,
+Nayarit y BCS van una hora detrás; BC, dos). Un hecho del 13 antes de las 09:17 que 171 no
+publicó es de 171: -REC- solo si es 🔴 y un TITULAR o un COMUNICADO fija la hora.
+CRITERIO DE 171 PARA HORA O DÍA POR RESUMEN ANTERIOR A LA APERTURA: si el resumen lo sitúa el
+día anterior, se integra con cláusula y entra en la línea «Sensibilidad de los totales»; si lo
+sitúa dos o más días antes, va a vistos (Tierra Blanca).
+BOLETÍN FEDERAL: el último agregado publicado es el de las acciones del 10-dic (11-dic 09:37);
+a las 09:47 del 13 NO había agregado del 11 ni del 12. Agregados del 11, 12 y 13: se leen
+íntegros; renglones anteriores a las 09:17 del 13 = EVENTO ANTERIOR PUBLICADO DURANTE EL
+CORTE (coteja con lo publicado en 170 y 171: Elota ARG-171-020, Tecámac ARG-171-016 y
+ARM-001, Arteaga ARM-002); posteriores = del corte. Triple consulta.
+
+================================================================================
+MODO DE BÚSQUEDA
+================================================================================
+TODA BÚSQUEDA CON mode:"extended". Primera: CONSULTA DE CONTROL en los dos modos.
+TOPE 200 POR TURNO: CONTROL 2 · COORDINADOR 18 (2 reservadas a repetir la triple
+consulta antes de R2) · OLA 150 (6 × 25, 4 reservadas a fecha en la ruta) ·
+procedencia-cifras 30 (R1 24 · R2 6, sin pasarse). Cifra de peso ENTRE COMILLAS. UN DOMINIO POR site:.
+LECCIONES DE 171: (1) un titular de temporada («festejos guadalupanos») no fija día: Acapulco
+quedó con DÍA SOLO POR RESUMEN; (2) las cifras de medios de Arteaga solo existían en el resumen:
+«Reportado por medios» exige titular o fragmento; (3) un rescate publicado el 12 era de
+operativos del 9-10 (Tierra Blanca): busca la fecha del operativo antes de fichar; (4) los
+equipos siguen poniendo 🟡 a muerto + herido: es 🔴 (víctimas múltiples, precedente 170-014).
+LECCIONES DE 170: (a) un herido de una ficha amarilla murió y se publicó el día de cierre
+(-014 pasó a rojo en el control): ANTES DE CERRAR LA OLA busca «pierde la vida» o «muere en
+el hospital» de los heridos de cada ficha; (b) titulares sin fecha en la ruta sostenían el
+rojo de -005 y -008: decláralo desde la primera vuelta; (c) la ola debe dejar el TITULAR
+LITERAL de cada fuente citada (Heraldo y El Mañana de -006 no se reencontraron); (d) un
+titular nuevo puede arrastrar contexto viejo (Paso Guayabo, la hija de septiembre): coteja
+lugar y víctima con el hecho; (e) siguen las de 169: el coordinador LEE LOS AJENOS DE LOS
+SEIS INFORMES Y VERIFICA CADA ROJO; titular agregado no fija día; hora por resumen anterior
+a la apertura = cláusula.
+
+================================================================================
+ENCARGOS, PRIMERO Y SIN NEGOCIAR
+================================================================================
+ 0. CICLO: C (Occidente + Sureste), después de la prioridad sobre el ciclo.
+ 1. CLÁUSULAS DE 171 (18): apertura sin hora -005, -006, -007, -008, -009, -010, -011, -016,
+    -017, -018 · hora o día por resumen anterior a la apertura -012 León, -014 Camino Verde,
+    -015 Acayucan, -021 Juárez · RETP -019, -020 · RETD -002 Acapulco, -013 Zapopan.
+ 2. RESERVAS DE 171: -001 barrio y 1 o 2 muertos · -002 colonia · -003 agresor · -004 herido
+    grave (muerte posterior) · -006 ¿mismo hecho que «adulto mayor en silla de ruedas»
+    (Quadratín)? · -011 identidad y causa · -012 quién inició, comunicado de la GN · -020
+    detenidos 0 o 2 · -021 motivo de la detención; audiencia del 14-dic (ARG-170-006).
+ 3. DISCREPANCIAS: Lachigalla/Los Santos · Topo Chico ARG-170-012 · Poza Rica ARG-170-009
+    (campo o bar) · ARG-170-008 lesionados 1 o 2 · Arteaga ARM-002 (desglose de la Defensa).
+ 4. CLÁUSULAS DE 170, 169 Y 168 NO CONSULTADAS (dos ediciones sin presupuesto): encargo propio
+    del Noroeste, primero. Lista en _pendientes.md.
+ 5. SENTENCIAS CANDIDATAS: solo con cuerpo leído y publicación dentro de la ventana; las
+    arrastradas (Morelos 11716, Colima 4983, FGJE-508, SM 247, Navolato, D'Bar, Mayatecún II)
+    NO vuelven al cartelón sin comunicado leído.
+ 6. VISTOS DE 171: lista en _pendientes.md.
+ 7. SEGUIMIENTO (fuera del semáforo): Juárez · Tecámac · Arteaga · Elota · Los Tlacos.
+
+================================================================================
+BARRIDO
+================================================================================
+ Plantilla: tools/plantilla-equipos-171.md → 172 (hora de cierre, calendario y lista de
+ fichas ARG-171-001..021). Añade: muerto + herido = 🔴; fecha del operativo antes de fichar.
+ PRIORIDAD SOBRE EL CICLO: sentencias NO REVISADA (8): Sin, Dgo, Ags, Gto, Edomex, Hgo,
+ Tlax, Camp · armamento NO REVISADA por dominio (8): BC, BCS, Ags, Gto, Qro, Pue, Mor, Chis.
+ Listas en _pendientes.md, «Abiertos que ARGOS 172 hereda».
+
+================================================================================
+FORMA, CONSTRUCCIÓN Y CONTROLES
+================================================================================
+ · Parte de tools/datos-argos-171.py (copia a datos-argos-172.py) y de
+   reports/argos-2026-12-13.html como plantilla. Actualiza NUM, FECHA, HORA, CONSULTA,
+   DUR, HORAS, RET, RETD y RETP («…ANTERIOR A LAS 09:17 DEL 13…, ARGOS 171»), la línea «Sensibilidad de los totales», DIA, DETF,
+   DETVENT, TOTV/TOTP, FED17, ARM, MED, R, SEN, EAPN, EAPC, aserciones, el <title> que reemplaza
+   (ARGOS 171 — Reporte Nacional de Seguridad — 2026-12-13) y WINDOW_DAYS (2 si el corte es el 14).
+   Ningún «__» en el cuerpo. Sin nombres ni alias de víctimas o detenidos (tampoco en FED17).
+ · REVISIÓN POSTERIOR DE 170 Y CONTROLES DE 171 — YA ESTÁN EN EL GENERADOR; CONSÉRVALOS
+   (171 añadió: cláusula «si se confirma» para hechos ya declarados anteriores; MED vacío
+   con SIN ACTUALIZACIÓN; página de sentencias sin tarjetas; sin «Ya contados»; sin lectura
+   regional de armamento, retirada por repetir el total):
+   (1) VENTANA Y EVENTOS ANTERIORES NUNCA SE SUMAN: tarjetas de panorama y armamento dan la
+   cifra de la ventana (TOTV) y los anteriores aparte, «sin sumar» (TOTP); lectura regional
+   partida igual. (2) DETENIDOS = una sola cifra coherente entre tarjeta y nota (en 170: 9 en
+   la ventana + 16 anteriores aparte). (3) TERCERA APARICIÓN PROHIBIDA: una ficha verde con
+   aseguramiento remite a su renglón ARM por ARG-ID y no repite munición; ni el campo hecho del
+   mapa ni «Reportado por medios» repiten una reserva que ya está en la trazabilidad; una
+   discrepancia vive solo en la fe de erratas. (4) ★★★★☆ EXIGE institucional + medio nacional
+   (asertado); agregado federal sin medio nacional = 🟡 Medio ★★★☆☆. (5) CONCLUSIONES = patrón +
+   ARG-ID + línea, sin víctimas ni circunstancias de la ficha. (6) Lectura regional de armamento
+   con Pacífico Sur (Gro, Oax, Chis); el campo region del radar NO cambia. (7) Página de
+   sentencias sin tarjeta «Sentencias condenatorias» (el total va en panorama). (8) Pie: «Hora
+   de corte · Última consulta» (gen-movil y gen-texto lo leen del pie de escritorio).
+   (9) Un excluido de «Vistos» lleva su motivo (sin fecha en la ruta, causa no informada).
+ · Rediseño de 160 vigente (CLAUDE.md). Acciones como SOLICITUD, portada sin hechos ni
+   cifras, conclusiones sin repetir las de 171 (sitios de reunión como blanco; víctimas
+   mujeres en tres entidades; Mazatlán, agresiones dispersas en tres colonias; hechos
+   violentos sin detenidos; coerción económica y narcomenudeo forzado en Guerrero).
+   Valoración sin totales y sin repetir arma ni modus de las Conclusiones.
+ · Fe de erratas SIN códigos -FE- en el cartelón; solo lo que 171 PUBLICÓ.
+ · Móvil y texto: gen-movil.py 172 <FECHA> 171 2026-12-13 <HORA DE CORTE> · gen-texto.py ·
+   node tools/validar.js reports/argos-<FECHA>.html 2026-12-13 <FECHA>.
+ · editor-duplicidad y procedencia-cifras: dos rondas; la ronda 2 EN SERIE.
+ · Cierre: _pendientes.md, indice-arg-id.md y orden de ARGOS 173. Commit y push.
+ · Detalle: reports/_arranque-ARGOS-172.md.
+
+Empieza por el Bloque 0 y dime qué encuentras antes de seguir.

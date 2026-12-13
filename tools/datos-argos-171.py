@@ -49,16 +49,16 @@ E = [
     nac="Milenio", campo="hora no publicada; barrio contradicho; ninguna fuente institucional",
     desl="Sin ficha previa en Oteapan. La Nigua («…deja un muerto y dos heridos», sin fecha en la ruta): cifra discrepante; tres titulares dan dos muertos. El Piñero y Alcalá Noticias, sin fecha en la ruta: mismo hecho."),
  ev(2, "rojo", "MX-GRO", "Sureste", "Guerrero", "Acapulco (bulevar Lázaro Cárdenas)", "2026-12-12",
-    "sábado 12, por titular (festejos guadalupanos); ~19:35–20:00 (solo por resumen)", "SÁB 12-DIC, POR TITULAR", "sábado 12-dic por titular (festejos guadalupanos); ninguna ruta con fecha",
+    "sábado 12 y año solo por resumen; titulares: «festejos guadalupanos»; ~19:35–20:00 (solo por resumen)", "SÁB 12-DIC, POR RESUMEN", "sábado 12-dic, DÍA SOLO POR RESUMEN; ninguna ruta con fecha",
     "GUERRERO · ACAPULCO — ATACAN A BALAZOS UNA CAMIONETA: TRES MUJERES MUERTAS Y UN HOMBRE HERIDO (TITULARES SIN FECHA EN LA RUTA)",
-    "Acapulco · <code>BULEVAR LÁZARO CÁRDENAS</code>, col. La Máquina (Uno TV) o col. El Rastro (Quadratín) " + PR + " · sábado 12-DIC por titular: «En plenos festejos guadalupanos reportan un ataque a una camioneta en Acapulco» (Interacción Noticias); «…acribillan tres mujeres durante festejos guadalupanos en Acapulco» (Diario de México) · ~19:35–20:00 " + PR + " · " + AP + " · " + RET + " · <code>NINGUNA RUTA CON FECHA</code> · <b>3 mujeres muertas y 1 hombre herido</b>, por titular (Milenio, Uno TV, Quadratín, El Sur) (🔴 homicidio múltiple) · " + NOD,
+    "Acapulco · <code>BULEVAR LÁZARO CÁRDENAS</code>, col. La Máquina (Uno TV) o col. El Rastro (Quadratín) " + PR + " · Interacción Noticias, sin fecha en la ruta: «En plenos festejos guadalupanos reportan un ataque a una camioneta en Acapulco» · sábado 12-DIC " + PR + " · ~19:35–20:00 " + PR + " · " + DSR + " · " + RETD + " · <code>NINGUNA RUTA CON FECHA EN 9 EMISORES</code> · <b>3 mujeres muertas y 1 hombre herido</b>, por titular (Milenio, Uno TV, Quadratín, El Sur) (🔴 homicidio múltiple) · " + NOD,
     "<b>3 mujeres muertas y 1 herido</b> en una camioneta", [], N=3, R=5, mu=3, he=1, hk=31, impacto="grande",
-    nac="Milenio · Uno TV · Diario de México", campo="ninguna ruta con fecha: día por titular; año y hora solo por resumen; FGE Guerrero sin comunicado",
+    nac="Milenio · Uno TV · Diario de México", campo="ninguna ruta con fecha: día, año y hora solo por resumen; FGE Guerrero sin comunicado",
     desl="Sin ficha previa (grep: La Máquina, El Rastro, La Sabana). Vehículo: Nissan Frontier o Toyota (resumen). Quinta Fuerza («…tres mujeres y un hombre en bar de Acapulco», sin fecha): otra versión u otro hecho, no se usa. API de la FGE Guerrero: sin comunicado del hecho."),
  ev(3, "rojo", "MX-QUE", "Centro", "Querétaro", "Corregidora (Camino a Villalba, El Romeral)", "2026-12-12",
     "noche del sábado 12 (solo por resumen); publicado el domingo 13, por ruta", "SÁB 12-DIC, NOCHE", "sábado 12-dic, noche, solo por resumen; publicado el 13 por ruta",
     "QUERÉTARO · CORREGIDORA — ATACAN A BALAZOS A UNA PAREJA EN CAMINO A VILLALBA: MUERE EL HOMBRE, LA MUJER QUEDA HERIDA",
-    "Corregidora · <code>CAMINO A VILLALBA, EL ROMERAL</code> (col. San Ángel según la SSP municipal) " + PR + " · noche del sábado 12-DIC " + PR + " · Expreso Querétaro 2026/12/13: «Agreden con arma de fuego a una pareja en Corregidora»; El Universal Querétaro: «Agresión con arma de fuego en Corregidora deja a un hombre sin vida y a una mujer herida» · <b>1 hombre muerto y 1 mujer herida</b>, por titular (🔴 víctimas múltiples) · un agresor que llegó en un vehículo " + PR + " · " + NOD,
+    "Corregidora · <code>CAMINO A VILLALBA, EL ROMERAL</code> (col. San Ángel según la SSP municipal) " + PR + " · noche del sábado 12-DIC " + PR + " · Expreso Querétaro 2026/12/13: «Agreden con arma de fuego a una pareja en Corregidora»; El Universal Querétaro: «Agresión con arma de fuego en Corregidora deja a un hombre sin vida y a una mujer herida» · <b>1 hombre muerto y 1 mujer herida</b>, por titular (🔴 víctimas múltiples) · un agresor; versiones discrepantes " + PR + " · " + NOD,
     "<b>1 muerto y 1 herida</b>: pareja atacada en un camino", ["Expreso Querétaro (2026/12/13)"], R=2, mu=1, he=1, hk=26, impacto="mediano",
     campo="hora no publicada; ninguna fuente institucional", desl="Sin ficha previa (grep: Romeral, Villalba). El Universal Querétaro, sin fecha en la ruta: mismo hecho."),
  ev(4, "rojo", "MX-SIN", "Noroeste", "Sinaloa", "Culiacán (col. Josefa Ortiz de Domínguez)", "2026-12-13",
@@ -89,19 +89,19 @@ E = [
  ev(8, "amarillo", "MX-SIN", "Noroeste", "Sinaloa", "Mazatlán (col. Francisco I. Madero)", "2026-12-12",
     "sábado 12, por ruta; hora no fijada", "SÁB 12-DIC, POR RUTA", "sábado 12-dic, por ruta; hora no fijada",
     "SINALOA · MAZATLÁN — BALEAN A UN HOMBRE MIENTRAS CARGABA GASOLINA A UNA MOTOCICLETA",
-    "Mazatlán · <code>COL. FRANCISCO I. MADERO</code>, carretera México 15 " + PR + " · sábado 12-DIC, por ruta (Los Noticieristas 2026/12/12: «Balean a un hombre mientras cargaba gasolina a una moto en Mazatlán»); Quadratín Sinaloa: «Deja ataque hombre herido en Mazatlán» (sin fecha en la ruta) · " + AP + " · " + RET + " · <b>1 hombre herido</b>, por titular (🟡 agresión armada focalizada) · agresores en otra motocicleta " + PR + " · " + NOD,
-    "<b>1 herido</b> en una gasolinera", ["Los Noticieristas (2026/12/12)"], R=2, he=1, hk=9,
-    campo="una sola fuente fechada; estado del herido no publicado", desl="ARG-167-ARM-001 (misma colonia, 6-dic): otro hecho."),
+    "Mazatlán · <code>COL. FRANCISCO I. MADERO</code>, carretera México 15 " + PR + " · sábado 12-DIC, por ruta (Los Noticieristas 2026/12/12: «Balean a un hombre mientras cargaba gasolina a una moto en Mazatlán»; Luz Noticias 2026-12-12: «Balean a motociclista mientras cargaba gasolina…»; Línea Directa 2026-12-12: «Balean a un hombre en la carretera México 15, al sur de Mazatlán»); Quadratín Sinaloa: «Deja ataque hombre herido en Mazatlán» (sin fecha en la ruta) · " + AP + " · " + RET + " · <b>1 hombre herido</b>, por titular (🟡 agresión armada focalizada) · agresores en otra motocicleta " + PR + " · " + NOD,
+    "<b>1 herido</b> en una gasolinera", ["Los Noticieristas (2026/12/12)", "Luz Noticias (2026-12-12)"], R=4, he=1, hk=9,
+    campo="estado del herido no publicado", desl="ARG-167-ARM-001 (misma colonia, 6-dic): otro hecho."),
  ev(9, "amarillo", "MX-BCN", "Noroeste", "Baja California", "Tijuana (calle Miguel Torruco)", "2026-12-12",
-    "sábado 12, por ruta; ~mediodía hora de BC, ~14:00 CDMX (solo por resumen)", "SÁB 12-DIC, POR RUTA", "sábado 12-dic, por ruta; hora solo por resumen",
+    "sábado 12, por ruta; ~12:00–13:00 hora de BC, ~14:00–15:00 CDMX (solo por resumen; fuentes difieren)", "SÁB 12-DIC, POR RUTA", "sábado 12-dic, por ruta; hora solo por resumen",
     "BAJA CALIFORNIA · TIJUANA — ASESINAN A BALAZOS A UN CONTRATISTA MIENTRAS TRABAJABA EN UNA OBRA",
-    "Tijuana · <code>CALLE MIGUEL TORRUCO</code> " + PR + " · sábado 12-DIC, por ruta (El Imparcial 2026/12/12 y Periodismo Negro 2026/12/12: «Asesinan a balazos a contratista mientras trabajaba en una obra») · ~mediodía hora local " + PR + " · " + AP + " · " + RET + " · <b>1 hombre muerto</b>, contratista, por titular (🟡 homicidio doloso único) · el agresor huyó en un automóvil " + PR + " · " + NOD,
+    "Tijuana · <code>CALLE MIGUEL TORRUCO</code> " + PR + " · sábado 12-DIC, por ruta (El Imparcial 2026/12/12 y Periodismo Negro 2026/12/12: «Asesinan a balazos a contratista mientras trabajaba en una obra») · ~12:00–13:00 hora local " + PR + " · " + AP + " · " + RET + " · <b>1 hombre muerto</b>, contratista, por titular (🟡 homicidio doloso único) · el agresor huyó en un automóvil " + PR + " · " + NOD,
     "<b>1 muerto</b>, contratista, en una obra", ["El Imparcial (2026/12/12)", "Periodismo Negro (2026/12/12)"], R=3, mu=1, hk=12,
     desl="Sin ficha previa (grep: Torruco). Diario Tijuana (ruta solo con mes): mismo titular."),
  ev(10, "amarillo", "MX-SON", "Noroeste", "Sonora", "Hermosillo (col. El Ranchito)", "2026-12-12",
-    "sábado 12, por ruta; ~19:15 hora de Sonora, ~20:15 CDMX (solo por resumen)", "SÁB 12-DIC, POR RUTA", "sábado 12-dic, por ruta; hora solo por resumen",
+    "sábado 12, por ruta; ~19:00–19:15 hora de Sonora, ~20:00–20:15 CDMX (solo por resumen)", "SÁB 12-DIC, POR RUTA", "sábado 12-dic, por ruta; hora solo por resumen",
     "SONORA · HERMOSILLO — ASESINAN A BALAZOS A UN HOMBRE EN UN CAMINO DE LA COLONIA EL RANCHITO",
-    "Hermosillo · <code>COL. EL RANCHITO</code>, oriente de la ciudad · sábado 12-DIC, por ruta (Proyecto Puente 2026/12/12: «Hombre pierde la vida por agresión con arma de fuego en El Ranchito, al oriente de Hermosillo»); Entorno Informativo: «Asesinan a balazos a transeúnte en El Ranchito» (sin fecha en la ruta) · ~19:15 hora local " + PR + " · " + AP + " · " + RET + " · <b>1 hombre muerto</b>, por titular (🟡 homicidio doloso único) · " + NOD,
+    "Hermosillo · <code>COL. EL RANCHITO</code>, oriente de la ciudad · sábado 12-DIC, por ruta (Proyecto Puente 2026/12/12: «Hombre pierde la vida por agresión con arma de fuego en El Ranchito, al oriente de Hermosillo»); Entorno Informativo: «Asesinan a balazos a transeúnte en El Ranchito» (sin fecha en la ruta) · ~19:00–19:15 hora local " + PR + " · " + AP + " · " + RET + " · <b>1 hombre muerto</b>, por titular (🟡 homicidio doloso único) · " + NOD,
     "<b>1 muerto</b>, transeúnte", ["Proyecto Puente (2026/12/12)"], R=2, mu=1, hk=11,
     campo="una sola fuente fechada; hora solo por resumen", desl="ARG-135-007 (El Ranchito, Culiacán): otro hecho."),
  ev(11, "amarillo", "MX-TLA", "Centro", "Tlaxcala", "Tlaxcala (av. Zaragoza, puente del Periférico)", "2026-12-12",
@@ -112,30 +112,30 @@ E = [
     campo="hora y causa de muerte solo por resumen; FGJE citada por medios",
     desl="Sin ficha previa (grep: Atlahapa, periférico de Tlaxcala). La Prensa de Tlaxcala (ruta solo con mes), 385 Grados y Estilotlax: mismo hecho. Identidad de una posible persona desaparecida: no se reproduce."),
  ev(12, "amarillo", "MX-GUA", "Occidente", "Guanajuato", "León (col. León I)", "2026-12-12",
-    "sábado 12, por ruta; primeras horas (solo por resumen)", "SÁB 12-DIC, POR RUTA", "sábado 12-dic, por ruta; hora solo por resumen",
+    "sábado 12, por ruta; ~04:20, madrugada (solo por resumen), anterior a la apertura", "SÁB 12-DIC, POR RUTA", "sábado 12-dic, por ruta; hora solo por resumen",
     "GUANAJUATO · LEÓN — ENFRENTAMIENTO CON LA GUARDIA NACIONAL EN LA COLONIA LEÓN I: UN MUERTO Y DOS DETENIDOS (FUENTE ÚNICA)",
-    "León · <code>COL. LEÓN I</code> · sábado 12-DIC, por ruta (Correo 2026/dec/12: «Balacera en León hoy: enfrentamiento con Guardia Nacional deja un muerto y dos detenidos») · primeras horas " + PR + " · " + AP + " · " + RET + " · " + FU + " · <b>1 muerto y 2 detenidos</b>, por titular; el muerto, sin precisar si agresor (🟡 enfrentamiento) · " + QNI + ": según el resumen, los ocupantes de un sedán dispararon contra la GN",
+    "León · <code>COL. LEÓN I</code> · sábado 12-DIC, por ruta (Correo 2026/dec/12: «Balacera en León hoy: enfrentamiento con Guardia Nacional deja un muerto y dos detenidos»; titular con forma «hoy») · ~04:20 " + PR + ", anterior a la apertura · " + RET + " · " + FU + " · <b>1 muerto y 2 detenidos</b>, por titular; el muerto, sin precisar si agresor (🟡 enfrentamiento) · " + QNI + ": según el resumen, los ocupantes de un sedán dispararon contra la GN",
     "<b>1 muerto</b> (sin precisar) y <b>2 detenidos</b> en un enfrentamiento", ["Correo (2026/dec/12)"], R=1, hk=8, conf="★★☆☆☆",
     campo="fuente única; quién inició no determinado; sin comunicado de la GN",
-    desl="FUENTE ÚNICA. Sin ficha previa (grep: León I). La sala de prensa de la GN no publica desde el 10-dic. El muerto no entra en el total de muertos por agresión mientras no se precise si era agresor."),
+    desl="FUENTE ÚNICA fechada; Heraldo de León («Enfrentamiento en León I», sin fecha en la ruta): mismo hecho. Hora por resumen anterior a la apertura: cláusula. Sin ficha previa (grep: León I). La sala de prensa de la GN no publica desde el 10-dic. El muerto no entra en el total de muertos por agresión mientras no se precise si era agresor."),
  ev(13, "amarillo", "MX-JAL", "Occidente", "Jalisco", "Zapopan (av. López Mateos, zona Las Fuentes)", "2026-12-12",
-    "sábado 12, ~22:02 (solo por resumen)", "SÁB 12-DIC, POR RESUMEN", "sábado 12-dic, DÍA SOLO POR RESUMEN",
-    "JALISCO · ZAPOPAN — ASESINAN A UN HOMBRE DE 74 AÑOS MIENTRAS CONDUCÍA SOBRE LA AVENIDA LÓPEZ MATEOS (FUENTE ÚNICA, SIN FECHA EN LA RUTA)",
-    "Zapopan · <code>AV. LÓPEZ MATEOS, ZONA LAS FUENTES</code> " + PR + " · Excélsior: «Asesinan a hombre de 74 años mientras conducía sobre avenida López Mateos, en Zapopan» (titular sin fecha en la ruta) · " + DSR + " · " + RETD + " · " + FU + " · <b>1 hombre muerto</b>, 74 años, por titular (🟡 homicidio doloso único) · " + NOD,
-    "<b>1 muerto</b>, conductor de 74 años", [], N=1, mu=1, hk=7, conf="★★☆☆☆", nac="Excélsior",
-    campo="fuente única sin fecha en la ruta; día solo por resumen", desl="FUENTE ÚNICA, sin fecha en la ruta. ARG-155-005 (col. Adolfo López Mateos, Morelia): otro hecho."),
+    "~22:02 del sábado 12 o del viernes 11 (solo por resumen: el resumen mezcla las dos fechas)", "11 O 12-DIC, POR RESUMEN", "11 o 12-dic, DÍA SOLO POR RESUMEN",
+    "JALISCO · ZAPOPAN — ASESINAN A UN HOMBRE DE 74 AÑOS MIENTRAS CONDUCÍA SOBRE LA AVENIDA LÓPEZ MATEOS (DÍA NO FIJADO)",
+    "Zapopan · <code>AV. LÓPEZ MATEOS, ZONA LAS FUENTES</code> " + PR + " · Excélsior: «Asesinan a hombre de 74 años mientras conducía sobre avenida López Mateos, en Zapopan» (sin fecha en la ruta); Guardia Nocturna (ruta solo con mes): «Hombre de 74 años muere tras recibir un disparo en el tórax en Zapopan»; Mural: «Muere hombre en López Mateos tras conducir herido de bala» · 11 o 12-DIC " + PR + " · " + DSR + " · " + RETD + " · <b>1 hombre muerto</b>, 74 años, por titular (🟡 homicidio doloso único) · " + NOD,
+    "<b>1 muerto</b>, conductor de 74 años", [], N=1, R=4, mu=1, hk=7, nac="Excélsior",
+    campo="ninguna ruta con día; día solo por resumen (11 o 12)", desl="Beloud, Telediario, Mural y Guardia Nocturna: mismo hecho, sin día en la ruta. Si es del 11, es de la ventana de 170 y se retira. ARG-155-005 (col. Adolfo López Mateos, Morelia): otro hecho."),
  ev(14, "amarillo", "MX-BCN", "Noroeste", "Baja California", "Tijuana (col. Camino Verde)", "2026-12-12",
-    "sábado 12, por ruta; madrugada, reporte ~medianoche hora de BC (solo por resumen)", "SÁB 12-DIC, POR RUTA", "sábado 12-dic, por ruta; hora solo por resumen",
+    "sábado 12, por ruta; madrugada, reporte ~medianoche hora de BC, ~02:00 CDMX (solo por resumen), anterior a la apertura", "SÁB 12-DIC, POR RUTA", "sábado 12-dic, por ruta; hora solo por resumen",
     "BAJA CALIFORNIA · TIJUANA — LOCALIZAN SIN VIDA A UN HOMBRE CON IMPACTOS DE BALA EN LA COLONIA CAMINO VERDE",
-    "Tijuana · <code>COL. CAMINO VERDE</code> · sábado 12-DIC, por ruta (El Imparcial 2026/12/12: «Localizan sin vida a un hombre con impactos de bala en Camino Verde de Tijuana»; Periodismo Negro 2026/12/12: «Asesinan a balazos a hombre en la colonia Camino Verde») · madrugada " + PR + " · " + AP + " · " + RET + " · <b>1 hombre muerto</b>, por titular (🟡 homicidio doloso único) · " + NOD,
+    "Tijuana · <code>COL. CAMINO VERDE</code> · sábado 12-DIC, por ruta (El Imparcial 2026/12/12: «Localizan sin vida a un hombre con impactos de bala en Camino Verde de Tijuana»; Periodismo Negro 2026/12/12: «Asesinan a balazos a hombre en la colonia Camino Verde») · madrugada " + PR + ", anterior a la apertura · " + RET + " · <b>1 hombre muerto</b>, por titular (🟡 homicidio doloso único) · " + NOD,
     "<b>1 muerto</b> con impactos de bala", ["El Imparcial (2026/12/12)", "Periodismo Negro (2026/12/12)"], R=3, mu=1, hk=6,
     desl="Hora por resumen anterior a la apertura: cláusula. Sin ficha previa (grep: Camino Verde). PSN (2026/12/12): mismo hecho."),
  ev(15, "amarillo", "MX-VER", "Golfo", "Veracruz", "Acayucan", "2026-12-12",
-    "sábado 12, por ruta; hallado ~07:00 (solo por resumen)", "SÁB 12-DIC, POR RUTA", "sábado 12-dic, por ruta; hora solo por resumen",
+    "sábado 12, por ruta; atacado ~07:00, anterior a la apertura; murió ~17:00 (solo por resumen)", "SÁB 12-DIC, POR RUTA", "sábado 12-dic, por ruta; hora solo por resumen",
     "VERACRUZ · ACAYUCAN — MUERE UN DJ TRAS SER ATACADO A BALAZOS",
-    "Acayucan · sábado 12-DIC, por ruta (Imagen de Veracruz 20261212: «Muere el DJ … tras ser atacado a balazos en Acayucan»; La Silla Rota 2026/12/12) · hallado ~07:00 " + PR + " · " + AP + " · " + RET + " · <b>1 hombre muerto</b>, DJ, por titular (🟡 homicidio doloso único) · " + NOD,
-    "<b>1 muerto</b>, DJ", ["Imagen de Veracruz (20261212)", "La Silla Rota (2026/12/12)"], N=1, R=1, mu=1, hk=5, nac="La Silla Rota",
-    desl="Hora por resumen anterior a la apertura: cláusula. Sin ficha previa en Acayucan en la ventana de 170."),
+    "Acayucan · sábado 12-DIC, por ruta (Imagen de Veracruz 20261212: «Muere el DJ … tras ser atacado a balazos en Acayucan»; Diario del Istmo 20261212: «Muere … en hospital de Oluta tras ataque armado en Acayucan»; La Silla Rota 2026/12/12) · atacado ~07:00 " + PR + ", anterior a la apertura · murió ~17:00 en el hospital de Oluta " + PR + " · " + RET + " · <b>1 hombre muerto</b>, DJ, por titular (🟡 homicidio doloso único) · " + NOD,
+    "<b>1 muerto</b>, DJ", ["Imagen de Veracruz (20261212)", "Diario del Istmo (20261212)"], N=1, R=2, mu=1, hk=5, nac="La Silla Rota",
+    desl="Ataque anterior a la apertura y muerte dentro de la ventana (resumen): se asigna a 171 con cláusula. Sin ficha previa (ARG-169-006, col. Villalta: otro hecho)."),
  # ======================= VERDES
  ev(16, "verde", "MX-MEX", "Centro", "Estado de México", "Tecámac (carretera México–Pachuca)", "2026-12-12",
     "sábado 12 («esta fecha», comunicado); hora no publicada", "SÁB 12-DIC, COMUNICADO", "sábado 12-dic por comunicado; hora no publicada",
@@ -171,45 +171,38 @@ E = [
     conf="★★★★☆", inst="SSPC · Semar (comunicados leídos)", nac="La Razón · Infobae", campo="día de la acción no publicado",
     desl="Sin ficha previa (grep: Elota). Línea Directa (2026-12-13) titula «…detienen a dos personas, este sábado»: el comunicado dice que los ocupantes huyeron; detenidos no integrados."),
  ev(21, "verde", "MX-CHH", "Noroeste", "Chihuahua", "Ciudad Juárez", "2026-12-12",
-    "publicado el sábado 12, por ruta; hora no fijada", "PUBL. SÁB 12-DIC, POR RUTA", "publicado el sábado 12-dic, por ruta; hora no fijada",
+    "detenida el viernes 11 (solo por resumen), anterior a la apertura; publicado el sábado 12, por ruta", "PUBL. SÁB 12-DIC · DET. VIE 11, RESUMEN", "publicado el sábado 12-dic, por ruta; detención el 11 por resumen",
     "CHIHUAHUA · CIUDAD JUÁREZ — DETIENEN A UNA POLICÍA MUNICIPAL, MADRE DEL PRINCIPAL IMPLICADO EN EL CASO DE LAS HERMANAS",
-    "Ciudad Juárez · publicado el sábado 12-DIC, por ruta (El Financiero 2026/12/12: «Caso …: Detienen a madre de implicado en desaparición de las hermanas; es policía municipal»); La Jornada 2026/12/13: «Detienen a una policía por doble feminicidio de hermanas en Chihuahua» · " + AP + " · " + RET + " · <b>1 detenida</b>, agente de la Policía Municipal · <code>MOTIVO CONTRADICHO</code> · el hallazgo es ARG-170-006",
+    "Ciudad Juárez · publicado el sábado 12-DIC, por ruta (El Financiero 2026/12/12: «Caso …: Detienen a madre de implicado en desaparición de las hermanas; es policía municipal»); La Jornada 2026/12/13: «Detienen a una policía por doble feminicidio de hermanas en Chihuahua» · detenida el viernes 11 " + PR + ", anterior a la apertura · " + RET + " · <b>1 detenida</b>, agente de la Policía Municipal · <code>MOTIVO CONTRADICHO</code> · el hallazgo es ARG-170-006",
     "<b>1 detenida</b>, policía municipal", ["El Financiero (2026/12/12)", "La Jornada (2026/12/13)"], N=2, hk=10,
     nac="El Financiero · La Jornada", campo="motivo de la detención contradicho; FGE Chihuahua citada, portal no disponible",
-    desl="Hallazgo (11-dic, ARG-170-006) y detención en ventanas distintas: dos fichas. La Verdad Juárez (2026/12/12) la involucró antes de la detención."),
- ev(22, "verde", "MX-VER", "Golfo", "Veracruz", "Tierra Blanca", "2026-12-12",
-    "sábado 12, por ruta; hora no fijada", "SÁB 12-DIC, POR RUTA", "sábado 12-dic, por ruta; hora no fijada",
-    "VERACRUZ · TIERRA BLANCA — RESCATAN A UNA PERSONA PRIVADA DE LA LIBERTAD (FUENTE ÚNICA)",
-    "Tierra Blanca · sábado 12-DIC, por ruta (Imagen de Veracruz 20261212: «Rescatan a persona privada de la libertad en Tierra Blanca, Veracruz; esto se sabe») · " + AP + " · " + RET + " · " + FU + " · <b>1 persona rescatada</b>, por titular",
-    "<b>1 persona rescatada</b>", ["Imagen de Veracruz (20261212)"], R=1, hk=5, conf="★★☆☆☆",
-    campo="fuente única; solo titular y ruta", desl="FUENTE ÚNICA. Sin ficha previa (grep: Tierra Blanca; ARG-142-008 es Tierra Blanca de San Luis Potosí, otro hecho)."),
+    desl="Seguimiento de ARG-170-006: detención el 11 por resumen, cláusula. La Verdad Juárez (2026/12/12) la involucró antes de la detención."),
 ]
 
 # ---------------------------------------------------------------- CAMPOS CRIMINOLÓGICOS (lo que lee el mando)
 AF = "Arma de fuego; calibre no publicado"
 F = {
- "001": dict(tipo="homicidio", lug="Bar «El Bienestar», calle 18 de Octubre, barrio Zapotal (Diario del Istmo) o barrio Hueyapan, junto al panteón (Milenio), Oteapan, sur de Veracruz (resumen)", cuando="Sáb 12-dic, noche (resumen) · publicado el dom 13 (ruta)", vic="<b>2 hombres muertos</b>, a quienes iba dirigido el ataque (resumen) · <b>2 clientes lesionados</b> (titular de Diario del Istmo)", agr="Al menos tres hombres armados que llegaron de improviso (resumen) · <b>0 detenidos</b>", modus="<b>Irrupción armada en un bar y disparos directos contra dos hombres</b>; los clientes, alcanzados (resumen)", armas=AF, aut="Policía Estatal · Policía Municipal · Ejército acordonaron la zona (resumen)", rsv="barrio contradicho; 1 o 2 muertos"),
- "002": dict(tipo="homicidio", lug="Bulevar Lázaro Cárdenas, col. La Máquina, a la altura de La Sabana (Uno TV) o col. El Rastro (Quadratín); «zona rural de Acapulco» (titular de El Sur)", cuando="Sáb 12-dic, durante los festejos guadalupanos (titulares) · ~19:35–20:00 (resumen)", vic="<b>3 mujeres muertas</b>, dos de ellas madre e hija (resumen) · <b>1 hombre herido</b> (titulares) · llevados por familiares a un domicilio, donde se confirmaron las muertes (resumen)", agr="No identificados · <b>0 detenidos</b>", modus="<b>Ataque a balazos contra los ocupantes de una camioneta</b> (titulares de Uno TV y Zócalo)", armas=AF, aut="FGE Guerrero, diligencias (resumen); sin comunicado", rsv="ninguna ruta con fecha"),
- "003": dict(tipo="homicidio", lug="Camino a Villalba, comunidad El Romeral; col. San Ángel según la SSP municipal, Corregidora (resumen)", cuando="Sáb 12-dic, noche (resumen) · publicado el dom 13 (ruta)", vic="<b>1 hombre muerto</b>, ~28 años (resumen) · <b>1 mujer herida</b> en un brazo (resumen); caminaban por un camino de terracería (resumen)", agr="Un hombre que llegó en un vehículo, según vecinos (resumen) · <b>0 detenidos</b>", modus="<b>Ataque a balazos contra una pareja que caminaba</b> (titular de Expreso: «agreden… a una pareja»)", armas=AF, aut="SSP municipal de Corregidora · FGE Querétaro, peritos y policía de investigación (resumen)", rsv="hora no publicada"),
+ "001": dict(tipo="homicidio", lug="Bar «El Bienestar», calle 18 de Octubre, barrio Zapotal (Diario del Istmo) o barrio Hueyapan, junto al panteón (Milenio), Oteapan, sur de Veracruz (resumen)", cuando="Sáb 12-dic, noche (resumen) · publicado el dom 13 (ruta)", vic="<b>2 hombres muertos</b>, a quienes iba dirigido el ataque (resumen) · <b>2 clientes lesionados</b> (titular de Diario del Istmo)", agr="Al menos tres hombres armados que llegaron de improviso, en motocicleta según dos medios (resumen) · <b>0 detenidos</b>", modus="<b>Irrupción armada en un bar y disparos directos contra dos hombres</b>; los clientes, alcanzados (resumen)", armas=AF, aut="Policía Estatal · Policía Municipal · Ejército acordonaron la zona (resumen)", rsv="barrio contradicho; 1 o 2 muertos"),
+ "002": dict(tipo="homicidio", lug="Bulevar Lázaro Cárdenas, col. La Máquina, a la altura de La Sabana (Uno TV) o col. El Rastro (Quadratín); «zona rural de Acapulco» (titular de El Sur)", cuando="Sáb 12-dic (resumen); «durante los festejos guadalupanos» (titular sin fecha) · ~19:35–20:00 (resumen)", vic="<b>3 mujeres muertas</b>, dos de ellas madre e hija (resumen) · <b>1 hombre herido</b> (titulares) · llevados por familiares a un domicilio, donde se confirmaron las muertes (resumen)", agr="No identificados · <b>0 detenidos</b>", modus="<b>Ataque a balazos contra los ocupantes de una camioneta</b> (titulares de Uno TV y Zócalo)", armas=AF, aut="FGE Guerrero, diligencias (resumen); sin comunicado", rsv="día solo por resumen"),
+ "003": dict(tipo="homicidio", lug="Camino a Villalba, comunidad El Romeral; col. San Ángel según la SSP municipal, Corregidora (resumen)", cuando="Sáb 12-dic, noche (resumen) · publicado el dom 13 (ruta)", vic="<b>1 hombre muerto</b>, ~28 años (resumen) · <b>1 mujer herida</b> en un brazo (resumen); caminaban por un camino de terracería (resumen)", agr="Un agresor: llegó en un vehículo según vecinos, o disparó tras una discusión (resumen; versiones discrepantes) · <b>0 detenidos</b>", modus="<b>Ataque a balazos contra una pareja que caminaba</b> (titular de Expreso: «agreden… a una pareja»)", armas=AF, aut="SSP municipal de Corregidora · FGE Querétaro, peritos y policía de investigación (resumen)", rsv="hora no publicada; versión del agresor discrepante"),
  "004": dict(tipo="homicidio", lug="Av. Alberto Terrones, col. Josefa Ortiz de Domínguez, Culiacán (resumen)", cuando="Dom 13-dic (ruta) · poco antes de la 01:00 hora de Sinaloa, ~02:00 CDMX (resumen)", vic="<b>1 hombre muerto</b>, chofer de transporte (titular de Luz Noticias: «un transportista muerto»), 31 años (resumen) · <b>1 herido grave</b> (titular), 36 años (resumen)", agr="No identificados · <b>0 detenidos</b>", modus="<b>Disparos contra choferes reunidos en un convivio</b> (titulares de Línea Directa y Los Noticieristas)", armas=AF, aut="—", rsv="hora por resumen"),
  "005": dict(tipo="homicidio", lug="Callejón de una plaza comercial, bulevar Fernando Baeza y calle 52, Cuauhtémoc (resumen)", cuando="Sáb 12-dic (ruta) · noche (resumen)", vic="<b>1 hombre muerto</b> · <b>1 lesionada</b> (titular); al parecer mujer (resumen)", agr="No identificados · <b>0 detenidos</b>", modus="<b>Ataque a balazos en una plaza comercial</b> (resumen)", armas=AF, aut="Policía Municipal · Policía Estatal · Ejército (resumen)", rsv="un solo grupo editorial; datos preliminares"),
  "006": dict(tipo="homicidio", lug="Vivienda de la calle Pachuca, entre Sinaloa y Campeche, col. Sánchez Celis, Mazatlán (resumen)", cuando="Sáb 12-dic (ruta) · ~18:00 (resumen)", vic="<b>1 hombre muerto</b>, adulto mayor (titulares), de 75 a 80 años; cuidaba la vivienda (resumen)", agr="Hombres armados que entraron y huyeron en un vehículo (resumen) · <b>0 detenidos</b>", modus="<b>Irrupción armada en un domicilio</b> y disparos repetidos (resumen)", armas="Arma de fuego; casquillos de grueso calibre (resumen)", aut="FGE Sinaloa, peritos (resumen)", rsv="hora por resumen"),
  "007": dict(tipo="homicidio", lug="Afuera de su casa, col. Pradera Dorada 5, Mazatlán (titular)", cuando="Sáb 12-dic (ruta; «el sábado», titular de Sinaloa en Línea) · hora no fijada", vic="<b>1 mujer muerta</b> (titular)", agr="No identificados · <b>0 detenidos</b>", modus="<b>Ataque a balazos frente a su domicilio</b> (titular)", armas=AF, aut="—", rsv="hora no fijada"),
  "008": dict(tipo="agresion", lug="Gasolinera de la carretera México 15, col. Francisco I. Madero, Mazatlán (resumen)", cuando="Sáb 12-dic (ruta) · hora no fijada", vic="<b>1 hombre herido</b> (titular); dos impactos en la cabeza (resumen)", agr="Dos hombres en otra motocicleta (resumen) · <b>0 detenidos</b>", modus="<b>Ataque a balazos mientras cargaba gasolina a una motocicleta</b> (titular)", armas=AF, aut="—", rsv="estado del herido no publicado"),
- "009": dict(tipo="homicidio", lug="Obra en la calle Miguel Torruco, Tijuana (resumen)", cuando="Sáb 12-dic (ruta) · ~mediodía hora de BC, ~14:00 CDMX (resumen)", vic="<b>1 hombre muerto</b>, contratista (titular), 58 años (resumen)", agr="Un hombre que huyó en un automóvil compacto (resumen) · <b>0 detenidos</b>", modus="<b>Ataque a balazos mientras trabajaba en una obra</b> (titular)", armas=AF, aut="—", rsv="hora por resumen"),
- "010": dict(tipo="homicidio", lug="Camino de un cerro, col. El Ranchito, oriente de Hermosillo (titular y resumen)", cuando="Sáb 12-dic (ruta) · ~19:15 hora de Sonora, ~20:15 CDMX (resumen)", vic="<b>1 hombre muerto</b>, transeúnte (titular de Entorno Informativo)", agr="No identificados · <b>0 detenidos</b>", modus="<b>Ataque a balazos contra un transeúnte</b> (titular)", armas=AF, aut="—", rsv="hora por resumen"),
+ "009": dict(tipo="homicidio", lug="Obra en la calle Miguel Torruco, Tijuana (resumen)", cuando="Sáb 12-dic (ruta) · ~12:00–13:00 hora de BC, ~14:00–15:00 CDMX (resumen; fuentes difieren)", vic="<b>1 hombre muerto</b>, contratista (titular), 58 años (resumen)", agr="Un hombre que huyó en un automóvil compacto (resumen) · <b>0 detenidos</b>", modus="<b>Ataque a balazos mientras trabajaba en una obra</b> (titular)", armas=AF, aut="—", rsv="hora por resumen"),
+ "010": dict(tipo="homicidio", lug="Camino de un cerro, col. El Ranchito, oriente de Hermosillo (titular y resumen)", cuando="Sáb 12-dic (ruta) · ~19:00–19:15 hora de Sonora, ~20:00–20:15 CDMX (resumen)", vic="<b>1 hombre muerto</b>, transeúnte (titular de Entorno Informativo)", agr="No identificados · <b>0 detenidos</b>", modus="<b>Ataque a balazos contra un transeúnte</b> (titular)", armas=AF, aut="—", rsv="hora por resumen"),
  "011": dict(tipo="hallazgo", lug="Entre basura junto a la av. Zaragoza, a la altura del puente del Periférico, camino a Atlahapa, Tlaxcala capital (resumen)", cuando="Sáb 12-dic, mañana (ruta; hora por resumen)", vic="<b>1 mujer sin vida</b>, con huellas de violencia (titular de Quadratín Tlaxcala); posible agresión sexual y asfixia, versión extraoficial (titular de Estilotlax); se coteja con una mujer de 25 años desaparecida el 9-dic (resumen)", agr="No identificados · <b>0 detenidos</b>", modus="<b>Cuerpo abandonado entre basura junto a una vialidad</b> (resumen)", armas="—", aut="FGJE Tlaxcala, Fiscalía Especializada en Personas Desaparecidas, durante diligencias de búsqueda (resumen)", rsv="causa de muerte no informada"),
- "012": dict(tipo="agresion", lug="Col. León I, León (titular)", cuando="Sáb 12-dic (ruta) · primeras horas (resumen)", agr="Ocupantes de un sedán que, según el resumen, dispararon contra los federales · <b>1 muerto</b>, sin precisar si agresor (titular) · <b>2 detenidos</b> (titular)", modus="<b>Enfrentamiento con la Guardia Nacional</b> (titular); quién inició, no determinado", armas="Arma de fuego; aseguramiento no publicado", aut="Guardia Nacional (titular)", rsv="fuente única; quién inició"),
- "013": dict(tipo="homicidio", lug="Av. López Mateos, zona Las Fuentes, Zapopan (resumen)", cuando="Sáb 12-dic, ~22:02 (resumen)", vic="<b>1 hombre muerto</b>, 74 años (titular); condujo cerca de 1.5 km herido (resumen)", agr="Un agresor que escapó entre el tráfico (resumen) · <b>0 detenidos</b>", modus="<b>Ataque a balazos contra un conductor</b> (titular)", armas=AF, aut="—", rsv="día solo por resumen"),
+ "012": dict(tipo="agresion", lug="Col. León I, León (titular)", cuando="Sáb 12-dic (ruta) · ~04:20, madrugada (resumen), anterior a la apertura", agr="Ocupantes de un sedán que, según el resumen, dispararon contra los federales · <b>1 muerto</b>, sin precisar si agresor (titular) · <b>2 detenidos</b> (titular)", modus="<b>Enfrentamiento con la Guardia Nacional</b> (titular); quién inició, no determinado", armas="Arma de fuego; aseguramiento no publicado", aut="Guardia Nacional (titular)", rsv="hora anterior a la apertura; quién inició"),
+ "013": dict(tipo="homicidio", lug="Av. López Mateos, zona Las Fuentes, Zapopan (resumen)", cuando="Sáb 12 o vie 11-dic, ~22:02 (resumen)", vic="<b>1 hombre muerto</b>, 74 años (titular); condujo cerca de 1.5 km herido (resumen)", agr="Un agresor que escapó entre el tráfico (resumen) · <b>0 detenidos</b>", modus="<b>Ataque a balazos contra un conductor</b> (titular)", armas=AF, aut="—", rsv="día solo por resumen"),
  "014": dict(tipo="homicidio", lug="Col. Camino Verde, Tijuana (titulares)", cuando="Sáb 12-dic (ruta) · madrugada; reporte ~medianoche hora de BC (resumen)", vic="<b>1 hombre muerto</b> con impactos de bala (titular)", agr="No identificados · <b>0 detenidos</b>", modus="<b>Ataque a balazos</b>; hallado en la vía (resumen)", armas=AF, aut="—", rsv="hora por resumen, anterior a la apertura"),
- "015": dict(tipo="homicidio", lug="Acayucan, sur de Veracruz (titular)", cuando="Sáb 12-dic (ruta) · hallado ~07:00 (resumen)", vic="<b>1 hombre muerto</b>, DJ (titular)", agr="No identificados · <b>0 detenidos</b>", modus="<b>Ataque a balazos</b> (titular)", armas=AF, aut="—", rsv="hora por resumen, anterior a la apertura"),
+ "015": dict(tipo="homicidio", lug="Acayucan, sur de Veracruz (titular)", cuando="Sáb 12-dic (ruta) · atacado ~07:00, anterior a la apertura; murió ~17:00 en el hospital de Oluta (resumen)", vic="<b>1 hombre muerto</b>, DJ (titular)", agr="No identificados · <b>0 detenidos</b>", modus="<b>Ataque a balazos</b> (titular)", armas=AF, aut="—", rsv="ataque anterior a la apertura"),
  "016": dict(tipo="detencion", lug="Carretera México–Pachuca, a la altura de Tecámac (comunicado)", cuando="Sáb 12-dic («esta fecha», comunicado) · hora no publicada", agr="<b>3 detenidos</b>: un señalado jefe regional del CJNG con presencia en cinco municipios del Edomex (titular de Infobae) y dos integrantes más (comunicado)", modus="<b>Aprehensión en carretera</b> (comunicado)", armas="Desglose en <a href=\"#ARG-171-ARM-001\"><code>ARG-171-ARM-001</code></a>", aut="Fuerzas Especiales de la GN · Fuerza Especial de Seguridad del Edomex · FGJEM (comunicado)", rsv="hora no publicada"),
  "017": dict(tipo="detencion", lug="Col. Temixco II, Chilpancingo (comunicado)", cuando="Sáb 12-dic (comunicado) · hora no publicada", vic="<b>1 mujer</b> asesinada el 9-dic: agredida en la col. Zapata por el cobro del dinero de la venta de droga que la obligaban a comercializar, privada de la libertad y llevada a la col. Las Estrellas, donde murió por las lesiones (comunicado)", agr="<b>2 aprehendidos</b>: una mujer y un hombre, señalados integrantes de «Los Tlacos» (comunicado)", modus="<b>Orden de aprehensión por feminicidio</b> (comunicado)", aut="FGE Guerrero (comunicado)", rsv="hora no publicada"),
  "018": dict(tipo="detencion", lug="Tlapa de Comonfort, Montaña (comunicado)", cuando="Sáb 12-dic (comunicado) · hora no publicada", vic="Víctima de un secuestro agravado de octubre de 2024 (comunicado)", agr="<b>1 aprehendido</b> (comunicado)", modus="<b>Orden de aprehensión por secuestro agravado</b> (comunicado)", aut="FGE · Defensa · SSP Guerrero (comunicado)", rsv="hora no publicada"),
  "019": dict(tipo="detencion", lug="Col. Centro, Iguala (comunicado)", cuando="Publicado sáb 12-dic 14:59 · día de la detención no publicado", vic="Deudor de un préstamo con intereses: se le exigían 3,500 pesos (comunicado)", agr="<b>2 detenidos en flagrancia</b>, una mujer y un hombre (comunicado)", modus="<b>Extorsión por cobro de préstamos con intereses</b> (comunicado)", aut="FGE Guerrero (comunicado)", rsv="día de la detención no publicado"),
  "020": dict(tipo="aseguramiento", lug="Inmediaciones del ejido Culiacán, Elota (comunicado)", cuando="Publicado sáb 12-dic 11:54 · día de la acción no publicado", agr="Dos ocupantes del tractocamión que huyeron (comunicado) · <b>0 detenidos</b> (comunicado); 2 según un titular de Línea Directa del 13, no integrados", modus="<b>Aseguramiento en un recorrido de vigilancia</b>: tractocamión con 478 paquetes (comunicado)", aut="Marina, Cuarta Región Naval · SSPC · FGR (comunicado)", rsv="detenidos: 0 o 2"),
- "021": dict(tipo="detencion", lug="Ciudad Juárez (titulares)", cuando="Publicado sáb 12-dic (ruta) · hora no fijada", vic="Dos hermanas halladas sin vida el 11-dic (<code>ARG-170-006</code>); causa: traumatismo craneoencefálico por proyectil de arma de fuego, según la FGE (resumen)", agr="<b>1 detenida</b>, agente de la Policía Municipal, 46 años, madre del principal implicado, ya en proceso (resumen) · motivo: desobediencia y resistencia de particulares (resumen de El Financiero) o feminicidio (titular de La Jornada)", modus="<b>Detención de una policía municipal</b> vinculada al caso (titulares)", aut="FGE Chihuahua (citada; portal no disponible)", rsv="motivo de la detención contradicho"),
- "022": dict(tipo="rescate", lug="Tierra Blanca (titular)", cuando="Sáb 12-dic (ruta) · hora no fijada", vic="<b>1 persona privada de la libertad, rescatada</b> (titular)", modus="<b>Rescate</b> (titular)", aut="—", rsv="fuente única; solo titular"),
+ "021": dict(tipo="detencion", lug="Ciudad Juárez (titulares)", cuando="Vie 11-dic (resumen), anterior a la apertura · publicado sáb 12-dic (ruta)", vic="Dos hermanas halladas sin vida el 11-dic (<code>ARG-170-006</code>); causa: traumatismo craneoencefálico por proyectil de arma de fuego, según la FGE (resumen)", agr="<b>1 detenida</b>, agente de la Policía Municipal, 46 años, madre del principal implicado, ya en proceso (resumen) · motivo: desobediencia y resistencia de particulares (resumen de El Financiero) o feminicidio (titular de La Jornada)", modus="<b>Detención de una policía municipal</b> vinculada al caso (titulares)", aut="FGE Chihuahua (citada; portal no disponible)", rsv="motivo contradicho; día por resumen"),
 }
 for x in E:
     x["F"] = F[x["id"][-3:]]
@@ -242,9 +235,7 @@ ARM = [
    "vie 11-dic (comunicado) · " + EAP, nd=[0, 1, 2, 4, 5, 7], fuentes=[DEFA], conf="Alto"),
 ]
 # REPORTADO POR MEDIOS: cifras publicadas por medios y no leídas en fuente primaria. NUNCA se suman al total.
-MED = [
- ("ARG-171-ARM-002", "Michoacán", "Arteaga", "5 armas de fuego, 34 cargadores, 3,250 cartuchos y 5 AEI (solo por resumen; los titulares dicen «armas y explosivos»)", "SinEmbargo, Info7, A Tiempo, Contramuro y Línea Directa (2026-12-12), citando a la Defensa; el comunicado leído no trae cantidades"),
-]
+MED = []
 
 
 TOT = [sum(a["c"][i] for a in ARM if a["integra"]) for i in range(10)]
@@ -284,11 +275,11 @@ assert EAPN == 0, EAPN
 EAPC = [sum(a["c"][i] for a in ARM if a["integra"] and "EVENTO ANTERIOR" in a["fecha_txt"]) for i in (4, 5, 9)]
 assert EAPC == [0, 0, 4], EAPC
 assert AREG == {"Centro": [0, 0, 0, 3], "Occidente": [0, 0, 0, 4]}, AREG
-assert cnt == {"rojo": 5, "amarillo": 10, "verde": 7}, cnt
+assert cnt == {"rojo": 5, "amarillo": 10, "verde": 6}, cnt
 assert cnt_rec == {"rojo": 0, "amarillo": 0, "verde": 0}, cnt_rec
 assert (MU, HE, CU) == (15, 7, 1), (MU, HE, CU)
-assert DENS == "0,89" and RPH == "0,20", (DENS, RPH)
-assert (NAP, NFR, NRET) == (16, 0, 19), (NAP, NFR, NRET)
+assert DENS == "0,85" and RPH == "0,20", (DENS, RPH)
+assert (NAP, NFR, NRET) == (10, 0, 18), (NAP, NFR, NRET)
 assert len(ENT) == 11 and len(ENT_ROJO) == 5, (ENT, ENT_ROJO)
 assert RREG == {"Noroeste": 2, "Noreste": 0, "Occidente": 0, "Centro": 1, "Golfo": 1, "Sureste": 1}, RREG
 assert sorted(e["id"] for e in E) == [f"ARG-171-{i+1:03d}" for i in range(len(E))]
@@ -347,9 +338,10 @@ def ficha(e, rec=False):
     marcas = []
     if "DÍA DE APERTURA" in e["hecho"]: marcas.append("apertura sin hora")
     if "FRONTERA DE VENTANA" in e["hecho"]: marcas.append("frontera de ventana")
-    if RET in e["hecho"]: marcas.append("cláusula de retiro: si es anterior a las 08:36 del 12, pasa a ARGOS 170")
+    if RET in e["hecho"] and "anterior a la apertura" in e["hecho"]: marcas.append("cláusula de retiro: hora o día por resumen anterior a las 08:36 del 12; si se confirma, pasa a ARGOS 170")
+    elif RET in e["hecho"]: marcas.append("cláusula de retiro: si es anterior a las 08:36 del 12, pasa a ARGOS 170")
     elif RETP in e["hecho"]: marcas.append("cláusula de retiro: día de la acción no publicado")
-    elif "SE RETIRA DE ESTE TOTAL" in e["hecho"]: marcas.append("cláusula de retiro: día solo por resumen")
+    elif "SE RETIRA DE ESTE TOTAL" in e["hecho"]: marcas.append("cláusula de retiro: si el hecho es del 11-dic, pasa a ARGOS 170")
     if "VENTANA DE ORIGEN" in e["hecho"]: marcas.append("ventana de origen: " + e["orig"] + "; fuera de los totales")
     if "DÍA SOLO POR RESUMEN" in e["hecho"]: marcas.append("día solo por resumen")
     if "POSIBLE DUPLICIDAD" in e["desl"]: marcas.append("posible duplicidad")
@@ -458,7 +450,7 @@ port = f'''<section class="page">
       <br><b>2. SOLICITE A LA FISCALÍA DE GUERRERO EL PARTE DEL ATAQUE EN ACAPULCO: LUGAR, HORA, IDENTIDAD DE LAS VÍCTIMAS Y MÓVIL</b> (ARG-171-002).
       <br><b>3. SOLICITE A LAS FISCALÍAS DE QUERÉTARO, SINALOA Y CHIHUAHUA LA HORA DE CADA ATAQUE Y EL ESTADO DE LOS HERIDOS</b> (ARG-171-003, -004, -005).
       <br><b>4. SOLICITE A LA FISCALÍA DE CHIHUAHUA EL DELITO IMPUTADO A LA POLICÍA DETENIDA; VIGILE LA AUDIENCIA DEL PRINCIPAL IMPLICADO ANUNCIADA PARA EL 14-DIC</b> (ARG-171-021; ARG-170-006).
-      <br><b>5. SOLICITE A LA DEFENSA EL DESGLOSE DE LO ASEGURADO EN TECÁMAC Y ARTEAGA, Y A LA MARINA SI HUBO DETENIDOS EN ELOTA</b> (ARG-171-ARM-001, -002; ARG-171-020).
+      <br><b>5. SOLICITE A LA DEFENSA EL DESGLOSE DE LO ASEGURADO EN LOS DOS RENGLONES DE ARMAMENTO, Y A LA MARINA EL NÚMERO DE DETENIDOS DEL ASEGURAMIENTO DE DROGA</b> (ARG-171-ARM-001, -002; ARG-171-020).
     </p>
   </div>
 
@@ -469,7 +461,7 @@ ORD = {"rojo": 0, "amarillo": 1, "verde": 2}
 rows_rec = "\n".join(prow(r, True) for r in R)
 rows_own = "\n".join(prow(e) for e in sorted(E, key=lambda x: (ORD[x["color"]], [-ord(ch) for ch in x["fecha"]], -x["hk"])))
 DIA = {d: sum(1 for e in E if e["fecha"] == d) for d in ("2026-12-12", "2026-12-13")}
-assert DIA == {"2026-12-12": 21, "2026-12-13": 1}, DIA
+assert DIA == {"2026-12-12": 20, "2026-12-13": 1}, DIA
 DETF = {"012": 2, "017": 2, "018": 1, "019": 2, "021": 1}
 NDETF = sum(DETF.values())
 assert NDETF == 8
@@ -482,12 +474,12 @@ ptiles = "\n".join([
  ptile("hechos", "Hechos propios", len(E), f"{len(ENT)} entidades · {DENS} por hora"),
  ptile("homicidio", "🔴 Alto impacto", cnt["rojo"], "Veracruz · Guerrero · Querétaro · Sinaloa · Chihuahua"),
  ptile("agresion", "🟡 Violencia operativa", cnt["amarillo"], "Sinaloa (3) · Baja California (2) · Veracruz · Sonora · Tlaxcala · Guanajuato · Jalisco"),
- ptile("detencion", "🟢 Acción institucional", cnt["verde"], "Guerrero (3) · Edomex · Sinaloa · Chihuahua · Veracruz"),
- ptile("muertos", "Muertos por agresión", MU, "Acapulco 3 · Oteapan 2 · 10 hechos con 1 · sin el muerto del enfrentamiento de León, sin precisar si agresor; cálculo propio"),
- ptile("heridos", "Heridos", HE, "Oteapan 2 · Acapulco, Corregidora, Culiacán, Cuauhtémoc y Mazatlán 1 cada uno"),
+ ptile("detencion", "🟢 Acción institucional", cnt["verde"], "Guerrero (3) · Edomex · Sinaloa · Chihuahua"),
+ ptile("muertos", "Muertos por agresión", MU, "Acapulco 3 · Oteapan 2 (1 según un titular) · 10 hechos con 1 · sin el muerto de León, sin precisar si agresor; cálculo propio"),
+ ptile("heridos", "Heridos", HE, "Oteapan 2 · Acapulco, Corregidora, Culiacán, Cuauhtémoc y Mazatlán 1 cada uno; cálculo propio"),
  ptile("cuerpos", "Cuerpos hallados", CU, "Tlaxcala; sin causa informada"),
- ptile("armas", "Armas aseguradas", ARMASV, "con cifra de autoridad en la ventana · Tecámac: cargadores y cartuchos sin cantidad · aparte: Arteaga, hecho anterior, sin cantidad"),
- ptile("detenidos", "Detenidos", DETVENT, f"{TOTV[9]} de Tecámac y 5 de la FGE Guerrero, de autoridad · 3 por titular: León 2, Ciudad Juárez 1 · aparte, sin sumar: {TOTP[9]} de Arteaga, hecho anterior; cálculo propio"),
+ ptile("armas", "Armas aseguradas", ARMASV, "con cifra de autoridad · desglose en la página de armamento"),
+ ptile("detenidos", "Detenidos", DETVENT, f"{TOTV[9]} de Tecámac y 5 de la FGE Guerrero, de autoridad · 3 por titular: León 2, Ciudad Juárez 1 · cálculo propio"),
  ptile("sentencia", "Sentencias", NSEN, "Oaxaca; comunicado leído"),
  ptile("recup", "Recuperaciones", len(R), "ninguna"),
  ptile("entidades", "Entidades", len(ENT), "con hechos propios"),
@@ -511,9 +503,9 @@ panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
 {ptiles}
   </div>
   <p class="muted-note" style="margin:6px 0 0 0;">
-    <b>Detenidos</b>: {DETVENT} en la ventana = {TOTV[9]} de Tecámac, en el renglón de armamento + 5 de la FGE Guerrero (Chilpancingo 2, Iguala 2, Tlapa 1), con comunicado leído + 3 solo por titular de medio (León 2, Ciudad Juárez 1); cálculo propio · {TOTP[9]} de Arteaga, hecho anterior publicado en la ventana, no se suman · Elota: 0 según el comunicado · <b>muertos</b>: víctimas que los titulares dan por asesinadas; <b>cuerpos</b>: hallados sin causa de muerte informada
-    <br><b>Vistos, fuera de totales</b>: <b>Chihuahua capital</b>, Rancho Enmedio, hombre asesinado de 11 balazos, hallado el viernes 11 (El Diario 2026/dec/11): ventana de 170 · <b>Pueblo Nuevo, Gto.</b>, conductor asesinado el viernes 11, ~17:20 (AM 2026/12/12; hora por resumen): ventana de 170 · <b>Salamanca–Irapuato</b>, conductor asesinado bajo un puente el viernes 11, ~23:00 (AM 2026/12/12; resumen): ventana de 170 · <b>Coatzintla</b>, col. Antonio M. Quirasco: dos versiones incompatibles, sin ruta con fecha · <b>Culiacán</b>, col. Antorchista, hombre hallado en un baldío (sin fecha en la ruta) · <b>Mérida</b>, San Antonio Xluch, 2 heridos (sin fecha en la ruta) · <b>Tlacoachistlahuaca</b>, ataque a una Urvan, 1 muerto y 1 herido (viernes 11 solo por resumen; sin ruta) · <b>Cuautla</b>, hombre asesinado «la madrugada del sábado» (sin fecha en la ruta) · <b>San Buenaventura, Coah.</b>, ejido San Blas: búsqueda de restos iniciada el 9-dic, anterior a la ventana · <b>San Juan Chamula</b>: explosión de cohetes en un festejo, accidente, fuera del semáforo.
-    <br><code>FE DE ERRATAS — ARGOS 170</code>: <b>ARG-170-015</b> (El Toreo): el agresor murió el viernes 11 (Luz Noticias 2026-12-11: «Fallece hombre que tomó como rehén a una mujer en cenaduría de El Toreo en Mazatlán»); la Fiscalía lo calificó de violencia familiar, era expareja de la víctima (titular); no cambia los totales: los agresores no se cuentan · <b>ARG-170-004</b> (Valle de Santiago): el menor herido tiene <b>6 años, por titular</b> (Correo 2026/dec/12: «Niño de 6 años herido en ataque en Valle de Santiago lucha por su vida en León»), no solo por resumen · <b>ARG-170-009</b> (Poza Rica): el lugar es el <b>campo deportivo Lorenzo Ichante</b> según cuatro titulares del 12 (Heraldo, Hora Cero, La Clave, Imagen de Veracruz); hora, noche del 11 o madrugada del 12: se queda en 170 · <b>ARG-170-008</b> (Valle de la Trinidad): el km 93+500 es el lugar del mismo ataque, no otra muerte · <b>Vistos de 170</b>: la captura de Ixtapan de la Sal es por la emboscada a policías de Coatepec Harinas de marzo de 2021 (resumen), no por una agresión reciente.
+    <b>Sensibilidad de los totales</b> (cálculo propio): con hora o día por resumen anterior a la apertura (ARG-171-012, -014, -015, -021) o con día solo por resumen (ARG-171-002, -013): si se retiran, muertos {MU} → {MU - 6}, heridos {HE} → {HE - 1}, detenidos {DETVENT} → {DETVENT - 3} · además, Iguala (ARG-171-019, día de la detención no publicado): detenidos → {DETVENT - 5} · con los seis retirados y Oteapan en 1 muerto, según un titular: muertos → {MU - 7} · aparte, sin sumar: {TOTP[9]} detenidos de un hecho anterior publicado en la ventana (página de armamento) · Elota: 0 detenidos según el comunicado
+    <br><b>Vistos, fuera de totales</b>: <b>Chihuahua capital</b>, Rancho Enmedio, hombre asesinado de 11 balazos, hallado el viernes 11 (El Diario 2026/dec/11): ventana de 170 · <b>Pueblo Nuevo, Gto.</b>, conductor asesinado el viernes 11, ~17:20 (AM 2026/12/12; hora por resumen): ventana de 170 · <b>Salamanca–Irapuato</b>, conductor asesinado bajo un puente el viernes 11, ~23:00 (AM 2026/12/12; resumen): ventana de 170 · <b>Coatzintla</b>, col. Antonio M. Quirasco: dos versiones incompatibles, sin ruta con fecha · <b>Culiacán</b>, col. Antorchista, hombre hallado en un baldío (sin fecha en la ruta) · <b>Mérida</b>, San Antonio Xluch, 2 heridos (sin fecha en la ruta) · <b>Tlacoachistlahuaca</b>, ataque a una Urvan, 1 muerto y 1 herido (viernes 11 solo por resumen; sin ruta) · <b>Cuautla</b>, hombre asesinado «la madrugada del sábado» (sin fecha en la ruta) · <b>San Buenaventura, Coah.</b>, ejido San Blas: búsqueda de restos iniciada el 9-dic, anterior a la ventana · <b>Tierra Blanca, Ver.</b>, rescate de una persona privada de la libertad y 21 detenidos (Imagen del Golfo 20261212, titular) en operativos del 9 y 10-dic (resumen): anterior a la ventana, publicado el 12 · <b>Chilpancingo</b>, FGE Guerrero 7745, captura por extorsión cumplimentada el 11-dic: ventana de 170 · <b>San Juan Chamula</b>: explosión de cohetes en un festejo, accidente, fuera del semáforo.
+    <br><code>FE DE ERRATAS — ARGOS 170</code>: <b>ARG-170-015</b> (El Toreo): publicado «agresor herido por la policía»; <b>murió</b> (Luz Noticias 2026-12-11: «Fallece hombre que tomó como rehén a una mujer en cenaduría de El Toreo en Mazatlán»); no cambia los totales: los agresores no se cuentan · <b>ARG-170-004</b> (Valle de Santiago): el menor herido tiene <b>6 años, por titular</b> (Correo 2026/dec/12: «Niño de 6 años herido en ataque en Valle de Santiago lucha por su vida en León»), no solo por resumen · <b>Vistos de 170</b>: la captura de Ixtapan de la Sal es por la emboscada a policías de Coatepec Harinas de 2021 (titular de Comunicación XXI), no por una agresión reciente.
   </p>
 '''
 
@@ -521,7 +513,7 @@ byid = {e["id"]: e for e in E}
 co1 = "\n".join(ficha(byid[f"ARG-171-{i:03d}"]) for i in (1, 2, 3, 4, 5))
 co2 = "\n".join(ficha(byid[f"ARG-171-{i:03d}"]) for i in (6, 7, 8, 9, 10))
 co3 = "\n".join(ficha(byid[f"ARG-171-{i:03d}"]) for i in (11, 12, 13, 14, 15))
-co4 = "\n".join(ficha(byid[f"ARG-171-{i:03d}"]) for i in (16, 17, 18, 19, 20, 21, 22))
+co4 = "\n".join(ficha(byid[f"ARG-171-{i:03d}"]) for i in (16, 17, 18, 19, 20, 21))
 assert sorted(re.findall(r'id="(ARG-171-0\d\d)"', co1 + co2 + co3 + co4)) == sorted(byid)
 
 ico = re.findall(r'<div class="tile[^"]*"><svg class="ico ico-lg"[^>]*>.*?</svg>', tpl)
@@ -531,22 +523,22 @@ def tile(i, lbl, num, sub):
     cero = " cero" if num in (0, "0", "n/d") else ""
     return f'    <div class="tile{cero}">{icos[i]}<span class="lbl">{lbl}</span><span class="num">{num}</span><span class="sub">{sub}</span></div>'
 tiles = "\n".join([
- tile(0, "Armas cortas", tvp(0), "ninguna con cifra de autoridad · Arteaga: «armamento» sin cantidad, hecho anterior"),
+ tile(0, "Armas cortas", tvp(0), "ninguna con cifra de autoridad"),
  tile(1, "Armas largas", tvp(1), "ninguna con cifra de autoridad"),
  tile(2, "Sin categoría", tvp(2), "ninguna con cifra de autoridad"),
- tile(3, "Cartuchos", tvp(4, fmt), "Tecámac: sin cantidad · Arteaga: sin cantidad, hecho anterior"),
- tile(4, "Cargadores", tvp(5), "Tecámac: sin cantidad · Arteaga: sin cantidad, hecho anterior"),
+ tile(3, "Cartuchos", tvp(4, fmt), "sin cantidad publicada"),
+ tile(4, "Cargadores", tvp(5), "sin cantidad publicada"),
  tile(5, "Granadas", tv(6), "ninguna con cifra de autoridad"),
- tile(6, "AEI", tv(7), "Arteaga: AEI sin cantidad, hecho anterior"),
+ tile(6, "AEI", tv(7), "sin cantidad publicada"),
  tile(7, "Explosivos", tv(8), "ninguno con cifra de autoridad"),
  tile(8, "Armamento especial", tv(3), "ninguno con cifra de autoridad"),
- tile(9, "Detenidos", tvp(9), f"Tecámac, en evento con aseguramiento · aparte, sin sumar: {TOTP[9]} de Arteaga, hecho anterior"),
+ tile(9, "Detenidos", tvp(9), "en evento con aseguramiento"),
 ])
 
 assert len(icos) == 10, len(icos)
 
 arm1 = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
-    <b>Total nacional del corte</b>: en la página de panorama · dos renglones con comunicado de autoridad leído, los dos <b>sin cantidades de armamento</b>: uno de la ventana (Tecámac) y un hecho anterior publicado en la ventana (Arteaga), que aporta {EAPC[2]} detenidos y no se suma (cálculo propio).
+    <b>Total nacional del corte</b>: en la página de panorama · dos renglones con comunicado de autoridad leído, los dos <b>sin cantidades de armamento</b>: uno de la ventana y un hecho anterior publicado en la ventana, que no se suma.
   </p>
   <div class="conteo">
 {tiles}
@@ -567,7 +559,7 @@ def armrow(a):
     return f'      <tr id="{a["id"]}"{st}><td><code>{a["id"]}</code>{fl}</td><td>{a["ent"]}</td><td>{a["mun"]}</td><td>{a["fecha_txt"]}</td>{cells}<td>{det}</td><td>{a["corp"]}</td><td><b>{a["conf"]}</b><br><span class="muted-note">{a["nota"]}</span></td></tr>'
 
 def mlink(x): return x if not x.startswith("ARG-") else (f'<a href="#{x}"><code>{x}</code></a>' if x.startswith(f"ARG-{NUM}-") else f'<code>{x}</code>')
-medrows = "\n".join(f'      <tr><td>{mlink(m[0])}</td><td><b>{m[1]}</b><br>{m[2]}</td><td>{m[3]}</td><td><span class="muted-note">{m[4]}</span></td></tr>' for m in MED)
+medrows = "\n".join(f'      <tr><td>{mlink(m[0])}</td><td><b>{m[1]}</b><br>{m[2]}</td><td>{m[3]}</td><td><span class="muted-note">{m[4]}</span></td></tr>' for m in MED) or '      <tr><td colspan="4"><code>SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE</code>: ninguna cifra de medios sostenida por titular o fragmento en la ventana</td></tr>'
 armrows = "\n".join(armrow(a) for a in ARM)
 def pl(n, s, p): return f"{fmt(n)} {s if n == 1 else p}"
 def regtxt(D): return " · ".join(f"{g} {pl(v[0], 'arma', 'armas')}, {pl(v[3], 'detenido', 'detenidos')}" for g, v in D.items())
@@ -584,7 +576,7 @@ arm2 = f'''  <div class="table-wrap"><table class="exec wide">
     </tbody>
   </table></div>
   <p class="muted-note" style="margin:6px 0 0 0;">
-    <b>Fuente</b>: comunicados de la Defensa del 12-dic (15:12, Tecámac; 19:44, Arteaga), <b>leídos en el portal</b> · <b>Lectura regional</b> (cálculo propio): {REG}.
+    <b>Fuente</b>: comunicados de la Defensa del 12-dic (15:12, Tecámac; 19:44, Arteaga), <b>leídos en el portal</b>.
   </p>
   <div class="section-head" style="margin-top:10px;">REPORTADO POR MEDIOS — NO SE SUMA AL TOTAL</div>
   <div class="table-wrap"><table class="exec wide">
@@ -594,19 +586,12 @@ arm2 = f'''  <div class="table-wrap"><table class="exec wide">
     </tbody>
   </table></div>
   <p class="muted-note" style="margin:6px 0 0 0;">
-    <br><b>BOLETÍN FEDERAL</b>: __FED17__.
-    <br><b>Ya contados en ediciones anteriores, no se suman</b>: San Juan Lachigalla (ARG-169-ARM-001; discrepancia de detenidos abierta en ARGOS 170) · Amatlán de Cañas (ARG-170-ARM-007; la relación de 160 cargadores y 70 cartuchos es la cifra publicada, sin corrección) · Concordia, La Escondida (ARG-166-ARM-001): cartuchos y cargadores siguen sin cifra de autoridad.
+    <b>BOLETÍN FEDERAL</b>: __FED17__.
   </p>
 '''
 
 senrows = "\n".join(f'      <tr id="{x["id"]}"><td><code>{x["id"]}</code></td><td>{x["fis"]}</td><td>{x["ent"]}</td><td>{x["delito"]}</td><td><b>{x["n"]}</b></td><td><b>{x["pena"]}</b></td><td>{x["multa"]}</td><td>{x["rep"]}</td><td>{x["tipo"]}</td><td>{x["firme"]}</td><td>Fuente oficial leída</td><td>Medio</td></tr>' for x in SEN)
 sent = f'''  <p class="muted-note" style="margin:0 0 6px 0;"><b>Total nacional del corte</b> (sentencias condenatorias, firmeza no informada): en la página de panorama · aquí, el desglose por sentencia.</p>
-  <div class="conteo">
-    <div class="tile">{svg("detenidos", 22)}<span class="lbl">Personas sentenciadas</span><span class="num">{NPERS}</span><span class="sub">violación</span></div>
-    <div class="tile">{svg("cuando", 22)}<span class="lbl">Pena</span><span class="num">{PENA_M // 12} años {PENA_M % 12} meses</span><span class="sub">una persona; boletín</span></div>
-    <div class="tile">{svg("rescate", 22)}<span class="lbl">Reparación del daño</span><span class="num">32,400</span><span class="sub">pesos; boletín</span></div>
-    <div class="tile">{svg("aut", 22)}<span class="lbl">Fiscalías con resultado</span><span class="num">1</span><span class="sub">Oaxaca</span></div>
-  </div>
   <div class="table-wrap"><table class="exec wide">
     <thead><tr><th>ARG-ID</th><th>Fiscalía</th><th>Entidad</th><th>Delito</th><th>Sentenciados</th><th>Pena</th><th>Multa</th><th>Reparación del daño</th><th>Tipo de sentencia</th><th>Firmeza</th><th>Fuente oficial</th><th>Confianza</th></tr></thead>
     <tbody>
@@ -615,14 +600,7 @@ sent = f'''  <p class="muted-note" style="margin:0 0 6px 0;"><b>Total nacional d
   </table></div>
   <p class="muted-note" style="margin:6px 0 0 0;">ARG-171-SEN-001: boletín del sábado 12-dic a las 13:00, dentro de la ventana · nombre: no se reproduce.</p>
   <div class="section-head" style="margin-top:10px;">REPORTADAS POR MEDIOS O SIN COMUNICADO LEÍDO — NO SE INTEGRAN</div>
-  <div class="table-wrap"><table class="exec wide">
-    <thead><tr><th>Entidad · Municipio</th><th>Caso</th><th>Pena publicada</th><th>Autoridad</th><th>Por qué NO se integra</th><th>Confianza</th></tr></thead>
-    <tbody>
-      <tr><td><b>Morelos</b><br>Atlatlahucan</td><td>Feminicidio y robo de vehículo, 1 persona · titular oficial indexado: «CONDENAN A 55 AÑOS DE PRISIÓN A UN HOMBRE POR FEMINICIDIO Y ROBO DE VEHÍCULO EN ATLATLAHUCAN» (fiscaliamorelos.gob.mx, noticia 11716)</td><td>55 años por titular; 40 + 15 {RES}</td><td>FGE Morelos</td><td><code>PENDIENTE DE CONFIRMACIÓN OFICIAL — NO INTEGRAR AL CONTEO NACIONAL</code> · ruta sin fecha, publicación del 3-dic solo por resumen; portal no disponible · <code>PENA COMPUESTA — REQUIERE REVISIÓN JURÍDICA</code></td><td>No confirmado</td></tr>
-      <tr><td><b>Colima</b><br>Colima</td><td>Tentativa de homicidio, procedimiento abreviado (boletín 4983, sin fecha en la ruta; AFmedios, titular)</td><td>más de 7 años, por titular</td><td>FGE Colima</td><td><code>PENDIENTE DE CONFIRMACIÓN OFICIAL</code> · fecha no fijada; portal no disponible</td><td>No confirmado</td></tr>
-      <tr><td colspan="6"><b>Fuera de ventana o sin comunicado leído</b>: Tamaulipas, FGJE-508-2026, extorsión agravada (publicado el 9-dic) · Quintana Roo, Cancún SM 247 (sin comunicado) · Sinaloa, Navolato (FGR; publicada el 6-dic) · Tabasco, D'Bar (1-dic; sin boletín) · Campeche, Mayatecún II (6-nov) · Morelos, 70 años, caso de Aylin (Crónica 2026/12/01).</td></tr>
-    </tbody>
-  </table></div>
+  <p class="muted-note" style="margin:0 0 6px 0;"><code>SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE</code>: ninguna sentencia reportada por medios con publicación dentro de la ventana.</p>
   <div class="section-head" style="margin-top:10px;">INDICADOR DE COBERTURA</div>
   <div class="table-wrap"><table class="exec">
     <thead><tr><th>Renglón</th><th>Resultado</th></tr></thead>
@@ -632,11 +610,12 @@ sent = f'''  <p class="muted-note" style="margin:0 0 6px 0;"><b>Total nacional d
       <tr><td><b>Fiscalías con sentencia publicada en la ventana</b></td><td><b>1</b> con comunicado leído: Oaxaca</td></tr>
       <tr><td><code>SIN ACTUALIZACIÓN CONSTATADA</code> en ventana</td><td><b>3</b>: Guerrero · Yucatán · Coahuila</td></tr>
       <tr><td><code>SIN RESULTADO INDEXADO EN VENTANA</code></td><td><b>18</b>: BC, BCS, Son · NL, Tamps, SLP, Zac · Jal, Col, Nay, Mich · Qro, Pue, Mor · Ver, Tab · Chis, QRoo</td></tr>
-      <tr><td><code>NO REVISADA</code> — sentencias</td><td><b>10</b>: Chih, Sin, Dgo · Ags, Gto · CDMX, Edomex, Hgo, Tlax · Camp</td></tr>
+      <tr><td><code>NO REVISADA</code> — sentencias</td><td><b>8</b>: Sin, Dgo · Ags, Gto · Edomex, Hgo, Tlax · Camp</td></tr>
+      <tr><td><code>PORTAL NO DISPONIBLE</code> — sentencias</td><td><b>2</b>: Chih (fallo TLS) · CDMX (denegado por el proxy)</td></tr>
       <tr><td><b>Páginas no disponibles · errores de acceso</b></td><td>Respuesta 200 por <code>curl</code>: <code>gob.mx</code> (SSPC, Defensa, Semar, GN), <code>fiscaliaguerrero.gob.mx</code>, <code>portal.fgeo.gob.mx</code>, <code>fge.yucatan.gob.mx</code>, <code>sitio.fgecoahuila.gob.mx</code>, <code>ssp.zacatecas.gob.mx</code>, <code>ssp.michoacan.gob.mx</code> · <b>denegado por el proxy</b>: <code>fgjcdmx.gob.mx</code> · <b>fallo TLS</b>: <code>fiscalia.chihuahua.gob.mx</code> · los portales denegados o con fallo TLS en ARGOS 169 no se reintentaron: <code>PORTAL NO DISPONIBLE</code></td></tr>
       <tr><td><b>Alto impacto y armamento</b></td><td><b>Alto impacto</b>: barrido por día (sáb 12 desde las 08:36 y dom 13 hasta las 09:17) de los seis equipos y verificación de cada rojo por el coordinador · <b>armamento</b>: lectura directa de SSPC, Defensa, Semar, GN, FGEO, FGE Guerrero, FGE Yucatán, FGE Coahuila, SSP Zacatecas y SSP Michoacán; <b>24 de 32 por dominio oficial o búsqueda dirigida</b> · <code>NO REVISADA</code> por dominio (8): BC, BCS · Ags, Gto · Qro, Pue, Mor · Chis</td></tr>
       <tr><td><b>Boletín federal</b></td><td>ver página de armamento</td></tr>
-      <tr><td><b>Techo de confianza del producto</b></td><td><b>★★★★☆</b>: documento oficial leído en 5 fichas (22 en total), en los 2 renglones de armamento y en la sentencia; ningún rojo con comunicado de fiscalía</td></tr>
+      <tr><td><b>Techo de confianza del producto</b></td><td><b>★★★★☆</b>: documento oficial leído en 5 fichas (21 en total), en los 2 renglones de armamento y en la sentencia</td></tr>
     </tbody>
   </table></div>
 '''
@@ -644,22 +623,22 @@ sent = f'''  <p class="muted-note" style="margin:0 0 6px 0;"><b>Total nacional d
 cierre = f'''  <div class="alerta contexto">
     <div class="flag">VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL</div>
     <p>
-      <b>1.</b> <b>El nivel lo fijan homicidios con víctimas múltiples en cinco entidades</b>; ninguno es un ataque contra autoridades ni un uso de explosivos.
-      <br><b>2.</b> <b>Los rojos se concentran en la noche del sábado 12 y la madrugada del domingo 13</b>, en plena fiesta guadalupana.
-      <br><b>3.</b> <b>Ningún rojo registra detenidos ni comunicado de fiscalía</b>: todos se sostienen solo en medios.
-      <br><b>4.</b> <b>La respuesta institucional leída en portal</b>: capturas federales y estatales en Edomex y Guerrero, un aseguramiento de droga en Sinaloa y una sentencia en Oaxaca, sin armas cuantificadas.
-      <br><b>5.</b> <code>TOTALES NO COMPARABLES: VENTANA DE 24 H 41 MIN, DOS FECHAS DE CALENDARIO, FRENTE A 50 H 14 MIN DE 170; LA MAYORÍA DE LOS HECHOS, CON HORA SOLO POR RESUMEN Y CLÁUSULA DE APERTURA. CÁLCULO PROPIO.</code>
+      <b>1.</b> <b>Nivel sostenido por homicidios con víctimas múltiples</b>, sin ataques contra autoridades, explosivos ni bloqueos (ARG-171-001 a -005).
+      <br><b>2.</b> <b>Los rojos se concentran entre la noche del sábado 12 y la madrugada del domingo 13</b>, en plena fiesta guadalupana.
+      <br><b>3.</b> <b>La violencia operativa se agrupa en Sinaloa y Baja California</b>, la mitad de los amarillos.
+      <br><b>4.</b> <b>Ninguna captura del corte responde a un ataque de la ventana</b>: la respuesta institucional atiende delitos anteriores.
+      <br><b>5.</b> <code>TOTALES NO COMPARABLES: VENTANA DE 24 H 41 MIN, DOS FECHAS DE CALENDARIO, FRENTE A 50 H 14 MIN DE 170; LA MAYORÍA DE LOS HECHOS, CON HORA SOLO POR RESUMEN Y CLÁUSULA DE RETIRO. CÁLCULO PROPIO.</code>
     </p>
   </div>
 
   <div class="alerta contexto" style="margin-top:8px;">
     <div class="flag">CONCLUSIONES DE INTELIGENCIA CRIMINAL</div>
     <p>
-      <b>1. LUGARES DE REUNIÓN COMO ESCENARIO DEL ATAQUE: UN BAR, UN CONVIVIO Y UNA PLAZA COMERCIAL</b> (ARG-171-001, -004, -005). Línea: <b>solicitar a las fiscalías de Veracruz, Sinaloa y Chihuahua si había un objetivo identificado entre los asistentes y si el establecimiento pagaba cuota</b>.
-      <br><b>2. VIOLENCIA LETAL CONTRA MUJERES EN TRES ENTIDADES, CON UNA POSIBLE PERSONA DESAPARECIDA</b> (ARG-171-002, -007, -011). Línea: <b>solicitar a las fiscalías de Guerrero, Sinaloa y Tlaxcala si los casos se investigan como feminicidio, y a la de Tlaxcala el cotejo con las fichas de búsqueda activas</b>.
-      <br><b>3. MAZATLÁN: TRES AGRESIONES EN TRES COLONIAS EN UN SOLO DÍA; CUARTA EDICIÓN CONSECUTIVA CON HECHOS EN EL MUNICIPIO</b> (ARG-171-006, -007, -008; ARG-170-007, ARG-169-009, ARG-168-021). Línea: <b>solicitar a la Fiscalía de Sinaloa el cotejo balístico de los casquillos de las tres colonias</b>.
-      <br><b>4. PERSONAL DE SEGURIDAD DETENIDO EN UN CASO DE DESAPARICIÓN Y MUERTE DE DOS MUJERES</b> (ARG-171-021; ARG-170-006). Línea: <b>solicitar a la Policía Municipal de Ciudad Juárez el resultado de su investigación interna</b>.
-      <br><b>5. COERCIÓN PARA VENDER DROGA Y COBROS ILEGALES COMO DETONANTE DE VIOLENCIA EN GUERRERO</b> (ARG-171-017, -019). Línea: <b>solicitar a la FGE Guerrero si la víctima de Chilpancingo figura en otras carpetas de reclutamiento forzado para el narcomenudeo</b>.
+      <b>1. SITIOS DE REUNIÓN COMO BLANCO</b> (ARG-171-001, -004, -005). Línea: <b>solicitar a las fiscalías de Veracruz, Sinaloa y Chihuahua si había un objetivo identificado entre los asistentes y si el establecimiento pagaba cuota</b>.
+      <br><b>2. VÍCTIMAS MUJERES EN TRES ENTIDADES</b> (ARG-171-002, -007, -011). Línea: <b>solicitar a las fiscalías de Guerrero, Sinaloa y Tlaxcala si los casos se investigan como feminicidio, y a la de Tlaxcala el cotejo con las fichas de búsqueda activas</b>.
+      <br><b>3. MAZATLÁN: AGRESIONES DISPERSAS EN TRES COLONIAS EN UN SOLO DÍA</b> (ARG-171-006, -007, -008). Línea: <b>solicitar a la Fiscalía de Sinaloa el cotejo balístico de los casquillos de las tres colonias</b>.
+      <br><b>4. CATORCE DE LOS QUINCE HECHOS VIOLENTOS, SIN DETENIDOS</b> (ARG-171-001 a -015). Línea: <b>solicitar a las fiscalías estatales, por hecho, las carpetas abiertas y las órdenes de aprehensión solicitadas</b>.
+      <br><b>5. COERCIÓN ECONÓMICA Y NARCOMENUDEO FORZADO EN GUERRERO</b> (ARG-171-017, -019). Línea: <b>solicitar a la FGE Guerrero si la víctima de Chilpancingo figura en otras carpetas de reclutamiento forzado para el narcomenudeo</b>.
     </p>
   </div>
 
