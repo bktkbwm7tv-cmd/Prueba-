@@ -588,13 +588,13 @@ la ventana, que no se suma.
 
   · Sin categoría: 0 — ninguna con cifra de autoridad
 
-  · Cartuchos: 0 — sin cantidad publicada
+  · Cartuchos: n/d — Tecámac aseguró cartuchos sin cantidad publicada: no se integra
 
-  · Cargadores: 0 — sin cantidad publicada
+  · Cargadores: n/d — Tecámac aseguró cargadores sin cantidad publicada: no se integra
 
   · Granadas: 0 — ninguna con cifra de autoridad
 
-  · AEI: 0 — sin cantidad publicada
+  · AEI: 0 — ninguno en la ventana
 
   · Explosivos: 0 — ninguno con cifra de autoridad
 
@@ -668,8 +668,9 @@ explosivos ni bloqueos (ARG-171-001 a -005).
 2. Los rojos se concentran entre la noche del sábado 12 y la madrugada del domingo 13, en plena
 fiesta guadalupana.
 3. La violencia operativa se agrupa en Sinaloa y Baja California, la mitad de los amarillos.
-4. Ninguna captura del corte responde a un ataque de la ventana: la respuesta institucional
-atiende delitos anteriores.
+4. Salvo León (ARG-171-012: 2 detenidos en el propio enfrentamiento, con cláusula de retiro),
+ninguna captura del corte responde a un ataque de la ventana: la respuesta institucional atiende
+delitos anteriores.
 5. TOTALES NO COMPARABLES: VENTANA DE 24 H 41 MIN, DOS FECHAS DE CALENDARIO, FRENTE A 50 H 14
 MIN DE 170; LA MAYORÍA DE LOS HECHOS, CON HORA SOLO POR RESUMEN Y CLÁUSULA DE RETIRO. CÁLCULO
 PROPIO.

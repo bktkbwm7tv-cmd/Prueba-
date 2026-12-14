@@ -172,6 +172,9 @@ FORMA, CONSTRUCCIÓN Y CONTROLES
    violentos sin detenidos; coerción económica y narcomenudeo forzado en Guerrero).
    Valoración sin totales y sin repetir arma ni modus de las Conclusiones.
  · Fe de erratas SIN códigos -FE- en el cartelón; solo lo que 171 PUBLICÓ.
+ · Fe de erratas de 171 corregido el 14-dic (sin efecto en totales): Valoración 4,
+   «salvo León (ARG-171-012)»; tarjetas Cartuchos y Cargadores 0 → n/d (Tecámac);
+   tarjeta AEI «ninguno en la ventana». Detalle: _pendientes.md.
  · Móvil y texto: gen-movil.py 172 <FECHA> 171 2026-12-13 <HORA DE CORTE> · gen-texto.py ·
    node tools/validar.js reports/argos-<FECHA>.html 2026-12-13 <FECHA>.
  · editor-duplicidad y procedencia-cifras: dos rondas; la ronda 2 EN SERIE.

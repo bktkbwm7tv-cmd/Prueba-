@@ -522,14 +522,15 @@ def tvp(i, f=str): return f"{f(TOTV[i])}"
 def tile(i, lbl, num, sub):
     cero = " cero" if num in (0, "0", "n/d") else ""
     return f'    <div class="tile{cero}">{icos[i]}<span class="lbl">{lbl}</span><span class="num">{num}</span><span class="sub">{sub}</span></div>'
+assert TOTV[4] == TOTV[5] == 0 and {4, 5} <= set(ARM[0]["nd"])  # tarjetas n/d: cantidad no publicada
 tiles = "\n".join([
  tile(0, "Armas cortas", tvp(0), "ninguna con cifra de autoridad"),
  tile(1, "Armas largas", tvp(1), "ninguna con cifra de autoridad"),
  tile(2, "Sin categoría", tvp(2), "ninguna con cifra de autoridad"),
- tile(3, "Cartuchos", tvp(4, fmt), "sin cantidad publicada"),
- tile(4, "Cargadores", tvp(5), "sin cantidad publicada"),
+ tile(3, "Cartuchos", "n/d", "Tecámac aseguró cartuchos sin cantidad publicada: no se integra"),
+ tile(4, "Cargadores", "n/d", "Tecámac aseguró cargadores sin cantidad publicada: no se integra"),
  tile(5, "Granadas", tv(6), "ninguna con cifra de autoridad"),
- tile(6, "AEI", tv(7), "sin cantidad publicada"),
+ tile(6, "AEI", tv(7), "ninguno en la ventana"),
  tile(7, "Explosivos", tv(8), "ninguno con cifra de autoridad"),
  tile(8, "Armamento especial", tv(3), "ninguno con cifra de autoridad"),
  tile(9, "Detenidos", tvp(9), "en evento con aseguramiento"),
@@ -626,7 +627,7 @@ cierre = f'''  <div class="alerta contexto">
       <b>1.</b> <b>Nivel sostenido por homicidios con víctimas múltiples</b>, sin ataques contra autoridades, explosivos ni bloqueos (ARG-171-001 a -005).
       <br><b>2.</b> <b>Los rojos se concentran entre la noche del sábado 12 y la madrugada del domingo 13</b>, en plena fiesta guadalupana.
       <br><b>3.</b> <b>La violencia operativa se agrupa en Sinaloa y Baja California</b>, la mitad de los amarillos.
-      <br><b>4.</b> <b>Ninguna captura del corte responde a un ataque de la ventana</b>: la respuesta institucional atiende delitos anteriores.
+      <br><b>4.</b> <b>Salvo León (ARG-171-012: 2 detenidos en el propio enfrentamiento, con cláusula de retiro), ninguna captura del corte responde a un ataque de la ventana</b>: la respuesta institucional atiende delitos anteriores.
       <br><b>5.</b> <code>TOTALES NO COMPARABLES: VENTANA DE 24 H 41 MIN, DOS FECHAS DE CALENDARIO, FRENTE A 50 H 14 MIN DE 170; LA MAYORÍA DE LOS HECHOS, CON HORA SOLO POR RESUMEN Y CLÁUSULA DE RETIRO. CÁLCULO PROPIO.</code>
     </p>
   </div>

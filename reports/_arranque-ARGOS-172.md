@@ -43,6 +43,8 @@ El mensaje para pegar está en `reports/_ordenes-ARGOS-172.txt`. Para la continu
 | Fe de erratas sobre algo que la edición anterior no publicó (km 93+500) | Cotejar con el HTML, no con el archivo de fuentes |
 | Sentencias arrastradas varias ediciones sin cuerpo leído | Fuera del cartelón |
 | Cláusula condicional («si es anterior») en un hecho ya declarado anterior | «Si se confirma, pasa a la edición anterior» |
+| Tarjeta de conteo en 0 cuando hubo aseguramiento sin cantidad (Tecámac, corregido el 14-dic) | Tarjeta en **n/d** con la explicación; el 0 se reserva para «no hubo» |
+| Valoración que niega capturas ligadas a la ventana mientras una ficha suma detenidos de un enfrentamiento propio (León, corregido el 14-dic) | Cotejar cada línea de la Valoración contra los detenidos de las fichas |
 
 ## BLOQUE 4 — CONSTRUCCIÓN
 
