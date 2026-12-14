@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 171 (corte 2026-12-13; ventana 12-dic 08:36 → 13-dic 09:17, 24 h 41 min).
+**Última actualización**: ARGOS 172 (corte 2026-12-14; ventana 13-dic 09:17 → 14-dic 12:32, 27 h 15 min).
 
 ---
 
@@ -64,6 +64,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 **ARGOS 171 publicado el 13-dic** (ventana 12-dic 08:36 → 13-dic 09:17, 24 h 41 min; «Procede» a las 09:17, 7 h 25 min después del Bloque 0, cierre a esa hora ordenado por el Comisario; rama `claude/confident-allen-19da54`, encima de `claude/eager-ramanujan-ns8gkc`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-172.md`** (y `_ordenes-ARGOS-172.txt`).
 
 **ARGOS 171 corregido después de publicarse (14-dic, revisión del destinatario)**: tres cambios de texto, **sin efecto en totales, colores ni ARG-ID**: (1) Valoración, punto 4: «ninguna captura responde a un ataque de la ventana» chocaba con los 2 detenidos de León (ARG-171-012) → «Salvo León (ARG-171-012…)»; (2) tarjetas de Cartuchos y Cargadores de 0 a **n/d** (Tecámac, ARM-001, aseguró ambos sin cantidad publicada); (3) tarjeta AEI: «sin cantidad publicada» → «ninguno en la ventana» (el AEI sin cantidad es de Arteaga, ARM-002, evento anterior que no se suma). Regenerados escritorio, móvil y texto desde `tools/datos-argos-171.py`; `validar.js` y `gen-movil.py` OK. **ARGOS 172 publica la fe de erratas compacta** de estos tres renglones. Pendiente de criterio, no aplicado: León como dos eventos (enfrentamiento 🟡 + detención 🟢) según «un delito y su detención son dos eventos»; ★★★☆☆ con una sola fuente institucional y ningún medio (-017, -018, -019) no está en la escala; títulos de ficha con marcas de método (-002, -012, -013).
+
+**ARGOS 172 publicado el 14-dic** (ventana 13-dic 09:17 → 14-dic 12:32, 27 h 15 min; «Continúa con el argos de hoy» a las 12:32, un minuto después del Bloque 0; rama `claude/affectionate-ritchie-xrw2m5`, encima de `claude/confident-allen-19da54`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-173.md`** (y `_ordenes-ARGOS-173.txt`).
 
 **ARGOS 168 publicado el 9-dic** (ventana larga 7-dic 03:10 → 9-dic 06:29, 51 h 19 min; «Procede» a las 06:36; rama `claude/argos-168-nacional-jbpalc`, encima de `claude/argos-167-nacional-bdh2if`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-169.md`** (y `_ordenes-ARGOS-169.txt`).
 
@@ -3689,4 +3691,37 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 4. **Muerto + herido = 🔴**: los equipos lo siguen clasificando 🟡. Escribirlo en la plantilla de equipos.
 5. **Rescates y detenciones de operativos de días anteriores publicados el día de apertura** (Tierra Blanca): el equipo debe buscar la fecha del operativo antes de proponer la ficha.
 6. **Presupuesto**: control 2 · coordinador 16 de 18 · ola 150 · procedencia R1 24 · R2 4 = 196 de 200.
+
+## Cerrados recientemente (ARGOS 172)
+
+- **Boletín federal del 11, 12 y 13-dic**: publicado el 14-dic 09:54 como agregado de tres días, sin día por renglón; leído íntegro. Renglones → ARG-172-ARM-002, -003, -005 a -008 (aparte, sin sumar) y actualizaciones ARM-009 (Tecámac) y ARM-010 (Arteaga).
+- **ARG-171-ARM-001 Tecámac y ARG-171-ARM-002 Arteaga**: desglose publicado en el agregado federal (89 cartuchos y 4 cargadores; 5 largas, 34 cargadores y 3,250 cartuchos). Fe de erratas compacta en 172; no se suman.
+- **ARG-171-020 Elota**: 0 detenidos por titular de Meganoticias → fe de erratas en 172.
+- **ARG-170-012 Topo Chico**: día 9-dic por resumen (MVS 2026/12/10) → fe de erratas condicional en 172 (si se confirma, ventana de 169).
+- **ARG-170-009 Poza Rica**: campo deportivo, por titular (La Jornada 2026/12/12) → fe de erratas en 172.
+- **Coatzintla** (visto de 171): fichado en 172 como ARG-172-008 (Hora Cero 2026/12/13), con cláusula.
+- **Cláusulas de 170, 169 y 168 (encargo de 172)**: ninguna ancla anterior a la apertura; 170-011 Irapuato confirma en ventana con reserva; 170-010, cerrado el día.
+- **Corrección posterior de 171** (14-dic): publicada su fe de erratas compacta en 172.
+
+## Abiertos que ARGOS 173 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 172 (15)** | Publicados el 13 sin hora (AP + RET, 6): -001 Villa Juárez, -002 Irapuato militar, -005 Morelia, -006 Pénjamo, -012 Mazatlán Iturbe, -017 Escuinapa · **noche del sábado 12 por resumen (RET, 3)**: -007 Las Mercedes, -008 Coatzintla, -009 Tuxpan · **día solo por resumen (DSR + RETD, 2)**: -003 Las Heras, -013 Acayucan · **día de la acción no publicado (RETP, 3)**: -018 Manzanillo, -019 Los Cromos, -020 usura. -014 Coatzacoalcos: día solo por resumen, fuente única. |
+| **Reservas de 172** | **-009 Tuxpan: muerte solo en titulares sin fecha (N+, Al Calor Político); ruta fechada «dos heridos». Si no se confirma: fe de erratas, pasa a 🟡 (rojos 9 → 8, muertos −1, heridos +1)** · -007 heridos 3 o 4 (Posta); menor solo en fuente abierta; comunicado de la FGE Tabasco no leído · -003 herido solo en el cuerpo de las notas · -002 estado del militar herido · -011 colonia (Juan de Dios Bátiz o Lomas del Sol) · -012 posible segundo hecho del 14 en Iturbe · -013 mecánico o albañil · -016 causa de muerte · -018 cantidad de metanfetamina (peritaje). |
+| **Agregado federal sin día por renglón** | ARM-005 Quilá, -006 San Ignacio, -007 Tuxtuac, -008 La Polvareda: si un comunicado de la Defensa o de la GN fija el día y cae en la ventana de 172 (13-dic desde 09:17), fe de erratas en 173 y se suman. |
+| **Cláusulas de 168 no consultadas (tres ediciones)** | -002, -009, -011, -017, -020, -021. Encargo propio en 173; si no se resuelven, cierre por caducidad anotado. |
+| **Cláusulas abiertas de 170 y 169** | 170: -001 Matías Romero y -002 Salamanca (sin ancla literal); 170-011 Irapuato (21:30 del 10 por resumen) · 169: lista en «Abiertos que ARGOS 172 hereda». |
+| **Sentencias candidatas** | FGR Sinaloa, 23 años (Línea Directa) · Nuevo León, 25 años (MVS): solo por medios en 172. Solo con comunicado leído y dentro de ventana. Las arrastradas de 171 no vuelven al cartelón. |
+| **Vistos de 172** | Apodaca (posible 171) · Tijuana col. Obrera · Uruapan · Salamanca · Yecapixtla, Temixco y Jiutepec · Charapan · Ciudad Juárez, policía estatal (sin fecha) · Huatusco y Perote · Candelaria · **Jonuta, policía municipal asesinado en un retén (portada sin nota fechada: si se fecha en ventana, 🔴 -REC-)** · Tlaxcala, detenido por ARG-171-011. |
+| **Seguimientos** | Juárez (resultado de la audiencia del 14-dic; ARG-170-006 / -171-021) · Los Cromos (dos homicidios investigados; vinculación de los 3) · Manzanillo (exportador, agente aduanal) · Tecámac · Arteaga · Marcos Castellanos (extradición). |
+| **Cobertura con prioridad sobre el ciclo en 173** | **Sentencias `NO REVISADA` (10)**: Son, Sin, NL, Zac, Mich, Col, Qro, Pue, Mor, Camp. **Armamento `NO REVISADA` (15)**: Son, Chih, Sin, Dgo, NL, Jal, Col, Nay, Gto, Edomex, Hgo, Tlax, CDMX, Camp, QRoo. `PORTAL NO DISPONIBLE`: Chih, CDMX y los diez de 169. Campeche, décima edición sin dominio de fiscalía confirmado. |
+
+## Deuda de método (ARGOS 172)
+
+1. **Agregado federal sin día por renglón**: se creó la marca DNP (aparte, sin sumar). Deja fuera del total 3,314 cartuchos y 52 cargadores que pueden ser de la ventana (cálculo propio). Pedir el día en la línea de acción y buscar el comunicado de cada corporación.
+2. **La noche del día anterior a la apertura** concentra rojos con hora por resumen (3 de 9 en 172). Búscala por titular desde la primera vuelta.
+3. **Saldo en dos tiempos** (Tuxpan): titulares sin fecha con un muerto frente a una ruta fechada con dos heridos. Renglón propio en la sensibilidad desde el borrador.
+4. **Recuento de fuentes**: un dato de fuente abierta usado en el hecho cuenta en «abiertas» (Las Mercedes; corregido en R2).
+5. **Presupuesto**: control 2 · coordinador 11 · ola 150 + encargo 10 · procedencia R1 24 · R2 hasta 3. Procedencia R2 quedó con la mitad de lo previsto: en 173, encargo de 6 y coordinador de 12.
 
