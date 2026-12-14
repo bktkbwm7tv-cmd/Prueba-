@@ -133,8 +133,8 @@ BARRIDO
 ================================================================================
  Plantilla: tools/plantilla-equipos-172.md → 173 (hora de cierre, calendario y lista de
  fichas ARG-172-001..020). PRIORIDAD SOBRE EL CICLO: sentencias NO REVISADA (10): Son, Sin, NL,
- Zac, Mich, Col, Qro, Pue, Mor, Camp · armamento NO REVISADA (15): Son, Chih, Sin, Dgo, NL, Jal,
- Col, Nay, Gto, Edomex, Hgo, Tlax, CDMX, Camp, QRoo. Listas en _pendientes.md, «Abiertos que
+ Zac, Mich, Col, Qro, Pue, Mor, Camp · armamento NO REVISADA (13): Son, Sin, Dgo, NL, Jal,
+ Col, Nay, Gto, Edomex, Hgo, Tlax, Camp, QRoo (Chih y CDMX: PORTAL NO DISPONIBLE). Listas en _pendientes.md, «Abiertos que
  ARGOS 173 hereda».
 
 ================================================================================

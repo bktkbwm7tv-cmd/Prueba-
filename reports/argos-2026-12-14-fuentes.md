@@ -14,7 +14,7 @@
     - Las dos candidatas de medios, Sinaloa-FGR y NL, salieron de Noroeste y Noreste, no de las regiones del ciclo.
   - **Quedan NO REVISADA para 173**:
     - Sentencias (10): Son, Sin, NL, Zac, Mich, Col, Qro, Pue, Mor, Camp.
-    - Armamento (15): Son, Chih, Sin, Dgo, NL, Jal, Col, Nay, Gto, Edomex, Hgo, Tlax, CDMX, Camp, QRoo.
+    - Armamento (13): Son, Sin, Dgo, NL, Jal, Col, Nay, Gto, Edomex, Hgo, Tlax, Camp, QRoo. `PORTAL NO DISPONIBLE`: Chih, CDMX.
 - **Consulta**: ver §12; es la hora de la última búsqueda de la edición.
 
 ## 2. Resultado del corte
@@ -22,10 +22,10 @@
 - **Hechos**: 20 (🔴 9 · 🟡 8 · 🟢 3); 10 entidades (Chih, Col, Gto, Mich, NL, Oax, Pue, Sin, Tab, Ver); 5 con rojo (Chih, Gto, Mich, Tab, Ver). Sin recuperaciones `-REC-`.
 - **Densidad** (cálculo propio): 0,73 hechos/h y 0,33 rojos/h sobre 27 h 15 min.
 - **Víctimas**: muertos por agresión 20, heridos 9, cuerpos hallados 1 (Cadereyta, -016).
-- **Armamento**: en ventana, solo ARM-001 (Oaxaca, FGEO 3,071): 1 arma corta, 1 cargador, 3 detenidos. **Aparte, sin sumar** (EAP y día no publicado en el agregado del 11, 12 y 13-dic): 8 cortas, 2 largas, 7 granadas (Calderitas: 3 + 4 armas largas del texto literal → «7» es **cálculo propio**; ver §7), 3,489 cartuchos, 71 cargadores, 9 granadas para aditamento (Tuxtuac), 18 detenidos. ARM-009 (Tecámac) y ARM-010 (Arteaga) son actualizaciones de renglones de 171: **no se suman**.
+- **Armamento**: en ventana, solo ARM-001 (Oaxaca, FGEO 3,071): 1 arma corta, 1 cargador, 3 detenidos. **Aparte, sin sumar** (EAP y día no publicado en el agregado del 11, 12 y 13-dic): 8 cortas, 2 largas, 7 sin categoría (Calderitas: 3 + 4 armas largas del texto literal → «7» es **cálculo propio**; ver §7), 3,489 cartuchos, 71 cargadores, 9 granadas para aditamento (Tuxtuac), 18 detenidos. ARM-009 (Tecámac) y ARM-010 (Arteaga) son actualizaciones de renglones de 171: **no se suman**.
 - **Detenidos de la ventana**: 5 (FGEO 3,071: 3; FGEO 3,072: 2).
 - **Sentencias**: 0 integradas. 2 en «reportadas por medios — no se integran» (FGR Sinaloa 23 años; NL 25 años).
-- **Marcas**: 6 de apertura sin hora (AP + RET: -001, -002, -005, -006, -012, -017); 3 rojos con hora por resumen en la noche del sábado 12, anterior a la apertura (RET: -007, -008, -009); 2 con día solo por resumen (DSR + RETD: -003, -013); 3 verdes con día de la acción no publicado (RETP: -018, -019, -020). 15 cláusulas en total. Línea de sensibilidad en el panorama. Sin fronteras de ventana.
+- **Marcas**: 6 de apertura sin hora (AP + RET: -001, -002, -005, -006, -012, -017); 3 rojos con hora por resumen en la noche del sábado 12, anterior a la apertura (RET: -007, -008, -009); 3 con día solo por resumen (DSR + RETD: -003, -013; -014 fuente única); 3 verdes con día de la acción no publicado (RETP: -018, -019, -020). 15 cláusulas en total (6 + 3 + 3 + 3). Línea de sensibilidad en el panorama. Sin fronteras de ventana.
 - **Distribución por día de publicación**: 15 del domingo 13, 5 del lunes 14.
 
 ## 3. Fe de erratas
@@ -85,8 +85,8 @@ Detalle en `argos-2026-12-14-equipos.md` (§ENCARGO — cláusulas 168-170 y §E
 - **Control**: 2.
 - **Coordinador**: 9 (triple consulta y verificación de rojos) + 2 (triple consulta repetida antes de R2) = 11.
 - **Ola**: 6 regiones × 25 = 150, más el encargo de cláusulas 168-170, 10. Total 160. Todas extended, sin WebFetch.
-- **procedencia-cifras**: R1 24 de 24 · R2 hasta 3 (tope de la edición).
-- **Total**: 2 + 11 + 160 + 24 = 197 antes de R2.
+- **procedencia-cifras**: R1 24 de 24 · R2 3 de 3.
+- **Total**: 2 + 11 + 160 + 24 + 3 = **200 de 200**.
 
 ## 9. Hallazgos de método (no van al cartelón)
 
@@ -102,15 +102,18 @@ Ver el campo `desl` de cada ficha en `tools/datos-argos-172.py`. Grep de cotejo 
 
 ## 11. Fuentes por ficha
 
+Fuentes que no figuran en `-equipos.md` (-001 La Gaceta y La Paradoja; -002 AM y hora ~18:20; -003 La Jornada; -004 Calibre 800, calles, edades y detonaciones; -005 Media News, Grupo Marmor y edades; -008 Hora Cero) proceden de las búsquedas de verificación de rojos del coordinador y de procedencia-cifras R1 (sustituciones de fuente). Edades, calles y horas van rotuladas «(resumen)» en la ficha.
+
+
 - **-001 Villa Juárez**: El Bordo 20261213 · El Diario del Noroeste 2026/dec/13 · La Gaceta 2026/12/13 · El Diario de Chihuahua y diario.mx 2026/dec/14 (seguimiento, misma casa) · Omnia (sin fecha).
-- **-002 Irapuato, militar**: Correo 2026/dec/13 (173823) · AM 2026/12/13 · Heraldo de México 2026/12/14.
+- **-002 Irapuato, militar**: Correo 2026/dec/13 (173851) · AM 2026/12/13 · Heraldo de México 2026/12/14. Señuelo: Correo 2026/dec/09 (173599), otro homicidio en la misma colonia el 9-dic.
 - **-003 Irapuato, Las Heras**: La Jornada 2026/12/14 · Infobae 2026/12/14; herido solo en el cuerpo de las notas.
 - **-004 Juárez, Sulaimán**: Calibre 800 2026/12/14 («Anoche…») · El Diario de Chihuahua 2026/dec/14 · La Paradoja · Puente Libre.
 - **-005 Morelia**: Media News 2026/12/13 · Grupo Marmor 2026/12/13 · Contramuro · La Voz de Michoacán · CB Televisión.
-- **-006 Pénjamo**: Correo 2026/dec/13 (173851). Fuente única.
+- **-006 Pénjamo**: Correo 2026/dec/13 (173823). Fuente única.
 - **-007 Las Mercedes**: Proceso 2026/12/13 · regionales; comunicado de la FGE Tabasco citado por medios, no leído; menor herida solo en fuente abierta.
 - **-008 Coatzintla**: Hora Cero 2026/12/13 · Imagen del Golfo 20261213 · La Nigua · La Opinión.
-- **-009 Tuxpan**: Hora Cero 2026/12/13 («dos heridos») · N+ y Al Calor Político (sin fecha, «un muerto»).
+- **-009 Tuxpan**: Hora Cero 2026/12/13 («dos heridos») · Imagen del Golfo 20261213-0027 (agregado Coatzintla–Tuxpan: «dos personas sin vida y tres lesionados», coherente con 2 heridos en Tuxpan) · N+ y Al Calor Político (sin fecha, «un muerto») · La Nigua, e-veracruz, Meganoticias (sin fecha, «dos heridos») · Desde el Balcón (sin fecha, dos muertos en Tuxpan; no se usa) · Plumas Libres 2026/12/13 (agregado que no cuadra; no se usa). «Murió horas más tarde», 54 años: solo resumen.
 - **-010 García**: El Mañana 2026/12/14 · MVS 2026/12/14 · Enfoque 2026/12/14.
 - **-011 Culiacán, Versa**: Los Noticieristas 2026/12/14.
 - **-012 Mazatlán, Iturbe**: Luz Noticias 2026-12-13 · Línea Directa 2026-12-13.
@@ -124,3 +127,26 @@ Ver el campo `desl` de cada ficha en `tools/datos-argos-172.py`. Grep de cotejo 
 - **-020 Usura**: FGEO 3,072 (14-dic 09:00, leído).
 - **ARM-002 a ARM-003, ARM-005 a ARM-010**: agregado SSPC del 11, 12 y 13-dic (14-dic 09:54, leído); ARM-003 día por Noticaribe 2026/12/11. **ARM-004**: Defensa 13-dic 20:55 (leído).
 - **Sentencias de medios**: ver tabla del cartelón; sin comunicado leído.
+
+## 12. Controles editoriales
+
+### Ronda 1 (en paralelo)
+
+**editor-duplicidad R1 — CORREGIR ANTES DE PUBLICAR.** Aplicado: alias de la víctima de -003 retirado del tooltip de `EVENTOS`; PD de -012 reformulada («segundo hecho del 14 no descartado»); deslindes de -008 (visto en 171 sin ruta fechada) y -013; repetición entre portada, Valoración y Conclusiones retirada; referencia no verificada a una masacre previa en Chihuahua retirada. `__FED17__` se rellena en la compilación final.
+
+**procedencia-cifras R1 — CORREGIR ANTES DE PUBLICAR** (24 búsquedas). Aplicado: falsa contradicción de -008 (Avi Veracruz es de enero); reserva de -009 (rutas fechadas con 2 heridos); herido de -003 solo en el cuerpo de las notas, «acompañante» en vez de «empleado»; fuentes sustituidas (-005 Media News por Changoonga; -001 La Gaceta por Diario de Yucatán; -004 Calibre 800 por Puente Libre); menor de -007 solo en fuente abierta; AM 2026/12/13 en -002; Elota «por titular de Meganoticias»; Calderitas 7 como cálculo propio; cobertura desglosada por método.
+
+### Triple consulta repetida antes de R2
+
+12:56 listado de `gob.mx/sspc` (curl): último agregado, el del 11, 12 y 13-dic (14-dic 09:54). 12:57–12:58: dos búsquedas extended (por día «14 de diciembre de 2026» y por título sin dominio): sin agregado del 14. **Ningún hecho nuevo que fichar.**
+
+### Ronda 2 (en serie)
+
+**editor-duplicidad R2 — CORREGIR ANTES DE PUBLICAR** (sin duplicidad real, sin nombres, sin «EXIJA»). Aplicado: A1 renglón propio en la sensibilidad para -009 (rojos 9 → 8, muertos 20 → 19, heridos 9 → 10); A2 -007 con 1 fuente abierta y reserva «heridos 3 o 4»; A3 `EVENTOS_ARM` con fecha de publicación cuando el día del hecho no se publicó; D1 deslinde de -013 en la trazabilidad; portada: líneas 1 y 4 fusionadas (Irapuato), nueva línea 4 (Morelia); Valoración 1 sin narrar hechos y 5 sin repetir la sensibilidad; Conclusión 4 sin -007 (cobro de piso no sostenido); Conclusión 3 con -007 «solo por fuente abierta»; «además» en la sensibilidad acumulada.
+
+**procedencia-cifras R2 — CORREGIR ANTES DE PUBLICAR** (3 búsquedas; sin cambio de totales). Tuxpan: ninguna fuente fechada confirma ni niega la muerte; se integra con reserva y renglón de sensibilidad (ya aplicado). Irapuato, Morelia y Coatzintla: sin muerte posterior de los heridos. Aplicado: Correo 173851/173823 intercambiados en el deslinde de -002 y en §11; -007 heridos «(resumen; la menor, solo fuente abierta)»; -018 «binomio canino» atribuido a El Imparcial; ARM-002 y ARM-003 con fecha «hecho ≤ 11-dic» por publicación y contradicciones de medios (FESC; 3 largas + 4 cortas) declaradas; «1 policía herido» → «1 lesionado según titulares»; sensibilidad del herido de -003 (rojos 9 → 8, heridos 9 → 8); -009 «(saldo en dos tiempos)» en el panel; tarjeta de heridos con el de Las Heras «solo en el cuerpo de las notas»; cartuchos y cargadores aparte «al menos» (ARM-004 sin cantidad); Chih y CDMX en armamento como `PORTAL NO DISPONIBLE`; §2, §8 y §11 de este archivo corregidos. **No aplicado**: marcas en el título de -009 (los títulos de ficha sin marcas de método, pendiente de criterio desde 171; la marca va en el panel).
+
+Tras R2 no se lanzó una tercera ronda: presupuesto de búsqueda agotado (200 de 200) y correcciones de rotulado sin efecto en totales.
+
+**Consulta**: 13:08 CDMX, cierre de procedencia-cifras R2 (la hora exacta de su última búsqueda no se conoce; es posterior a las 13:03 y anterior a las 13:08).
+

@@ -3715,7 +3715,7 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 | **Sentencias candidatas** | FGR Sinaloa, 23 años (Línea Directa) · Nuevo León, 25 años (MVS): solo por medios en 172. Solo con comunicado leído y dentro de ventana. Las arrastradas de 171 no vuelven al cartelón. |
 | **Vistos de 172** | Apodaca (posible 171) · Tijuana col. Obrera · Uruapan · Salamanca · Yecapixtla, Temixco y Jiutepec · Charapan · Ciudad Juárez, policía estatal (sin fecha) · Huatusco y Perote · Candelaria · **Jonuta, policía municipal asesinado en un retén (portada sin nota fechada: si se fecha en ventana, 🔴 -REC-)** · Tlaxcala, detenido por ARG-171-011. |
 | **Seguimientos** | Juárez (resultado de la audiencia del 14-dic; ARG-170-006 / -171-021) · Los Cromos (dos homicidios investigados; vinculación de los 3) · Manzanillo (exportador, agente aduanal) · Tecámac · Arteaga · Marcos Castellanos (extradición). |
-| **Cobertura con prioridad sobre el ciclo en 173** | **Sentencias `NO REVISADA` (10)**: Son, Sin, NL, Zac, Mich, Col, Qro, Pue, Mor, Camp. **Armamento `NO REVISADA` (15)**: Son, Chih, Sin, Dgo, NL, Jal, Col, Nay, Gto, Edomex, Hgo, Tlax, CDMX, Camp, QRoo. `PORTAL NO DISPONIBLE`: Chih, CDMX y los diez de 169. Campeche, décima edición sin dominio de fiscalía confirmado. |
+| **Cobertura con prioridad sobre el ciclo en 173** | **Sentencias `NO REVISADA` (10)**: Son, Sin, NL, Zac, Mich, Col, Qro, Pue, Mor, Camp. **Armamento `NO REVISADA` (13)**: Son, Sin, Dgo, NL, Jal, Col, Nay, Gto, Edomex, Hgo, Tlax, Camp, QRoo. `PORTAL NO DISPONIBLE`: Chih, CDMX y los diez de 169. Campeche, décima edición sin dominio de fiscalía confirmado. |
 
 ## Deuda de método (ARGOS 172)
 
@@ -3723,5 +3723,5 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 2. **La noche del día anterior a la apertura** concentra rojos con hora por resumen (3 de 9 en 172). Búscala por titular desde la primera vuelta.
 3. **Saldo en dos tiempos** (Tuxpan): titulares sin fecha con un muerto frente a una ruta fechada con dos heridos. Renglón propio en la sensibilidad desde el borrador.
 4. **Recuento de fuentes**: un dato de fuente abierta usado en el hecho cuenta en «abiertas» (Las Mercedes; corregido en R2).
-5. **Presupuesto**: control 2 · coordinador 11 · ola 150 + encargo 10 · procedencia R1 24 · R2 hasta 3. Procedencia R2 quedó con la mitad de lo previsto: en 173, encargo de 6 y coordinador de 12.
+5. **Presupuesto**: control 2 · coordinador 11 · ola 150 + encargo 10 · procedencia R1 24 · R2 3 = 200 de 200. Procedencia R2 quedó con la mitad de lo previsto: en 173, encargo de 6 y coordinador de 12.
 
