@@ -57,9 +57,11 @@ Comprueba: grep -c 'Última consulta' reports/argos-2026-12-17.html debe dar 12.
 SI APARECE UNA RAMA O UN ARCHIVO argos-2026-12-18 (174 YA HECHO), PARA Y AVÍSAME. Si algún merge
 NO es fast-forward, PARA Y AVÍSAME. PEGA ESTA ORDEN EN UNA SOLA SESIÓN.
 
-PERMISO DE LECTURA (NUEVO): en 173 el modo automático DENEGÓ el curl a fiscaliamorelos.gob.mx,
-fgecolima.mx, fgjtam.gob.mx, fiscalianl.gob.mx y ssp.michoacan.gob.mx/wp-json. EN EL BLOQUE 0
-PREGÚNTAME si autorizo leerlos. Sin mi autorización expresa no se intentan por otra vía.
+PERMISO DE LECTURA (AUTORIZADO): en 173 el modo automático DENEGÓ el curl a fiscaliamorelos.gob.mx,
+fgecolima.mx, fgjtam.gob.mx, fiscalianl.gob.mx y ssp.michoacan.gob.mx/wp-json. EL 17-DIC AUTORICÉ
+EXPRESAMENTE LEERLOS EN ARGOS 174: léelos con curl en el Bloque 0, uno por uno, una petición por
+portal, sin cambiar agente de usuario. Si el proxy o el portal los rechaza, PORTAL NO DISPONIBLE:
+no se rodea. Si la sesión vuelve a pedir permiso, dímelo para que lo apruebe.
 
 RED: comprueba con curl, uno por uno, gob.mx/sspc/archivo/prensa, gob.mx/semar,
 gob.mx/defensa, fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx,

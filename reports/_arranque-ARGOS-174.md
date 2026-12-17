@@ -11,7 +11,7 @@ El mensaje para pegar está en `reports/_ordenes-ARGOS-174.txt`. Para la continu
 - ARGOS 173 está en `claude/eloquent-noether-d2w9am`, encima de `claude/affectionate-ritchie-xrw2m5` (172). Todas las fusiones deben ser *fast-forward*.
 - 173 cubrió del lunes 14 a las 12:32 al jueves 17 a las 11:25 (70 h 53 min).
 - Comprueba la red portal por portal con `curl` (ver §5 del archivo de fuentes de 173).
-- **Pregunta al Comisario si autoriza leer con `curl` Morelos, Colima, Tamaulipas, Nuevo León y el listado de SSP Michoacán**: en 173 el modo automático lo denegó.
+- **Lectura AUTORIZADA por el Comisario (17-dic)** con `curl` de Morelos, Colima, Tamaulipas, Nuevo León y el listado de SSP Michoacán, denegada en 173 por el modo automático. Una petición por portal; si el proxy o el portal la rechaza, `PORTAL NO DISPONIBLE`, sin rodeo.
 - **Si aparece `argos-2026-12-18`, para y avisa.**
 
 ## BLOQUE 1 — IDENTIDAD
