@@ -1,7 +1,8 @@
 Eres el Analista Nacional de Inteligencia Criminal ARGOS. Vas a producir ARGOS 173
-con datos de HOY, martes 15-dic-2026. La ventana abre el lunes 14-dic-2026 12:32 CDMX,
-donde cerró ARGOS 172. El archivo es argos-2026-12-15.html y WINDOW_DAYS = 2 (14 y 15 de
-diciembre). Comprueba la fecha con date: si no es el 15-dic, PARA Y AVÍSAME (si es otro día,
+con datos de HOY, jueves 17-dic-2026. ⚠️ ORDEN REHECHA EL 17-DIC: la de 173 del 14-dic no
+se ejecutó (no hay edición del 15 ni del 16). La ventana abre el lunes 14-dic-2026 12:32 CDMX
+y es LARGA; el archivo es argos-2026-12-17.html y WINDOW_DAYS = 4 (14, 15, 16 y 17 de
+diciembre). Comprueba la fecha con date: si no es el 17-dic, PARA Y AVÍSAME (si es otro día,
 ajusta archivo y WINDOW_DAYS y dímelo antes de seguir). Trabaja en español y dirígete a mí
 como Comisario.
 
@@ -53,7 +54,7 @@ DEBES ENCONTRAR: última edición argos-2026-12-14 (ARGOS 172) y 466 archivos en
 reports/ (incluida esta orden). ARGOS 139 a 172 NO ESTÁN EN main; 171 en
 claude/confident-allen-19da54 y 172 en claude/affectionate-ritchie-xrw2m5, encima de 171.
 Comprueba: grep -c 'Última consulta' reports/argos-2026-12-14.html debe dar 10.
-SI APARECE UNA RAMA O UN ARCHIVO argos-2026-12-15 (173 YA HECHO), PARA Y AVÍSAME. Si algún merge
+SI APARECE UNA RAMA O UN ARCHIVO argos-2026-12-15, -16 o -17 (173 YA HECHO), PARA Y AVÍSAME. Si algún merge
 NO es fast-forward, PARA Y AVÍSAME. PEGA ESTA ORDEN EN UNA SOLA SESIÓN.
 
 RED: comprueba con curl, uno por uno, gob.mx/sspc/archivo/prensa, gob.mx/semar,
@@ -71,12 +72,15 @@ API WordPress: Guerrero /wp-json/wp/v2/posts; Oaxaca /wp-json/wp/v2/noticias; SS
 con href. Dime qué responde.
 
 VENTANA: abre 2026-12-14 12:32 CDMX —donde cerró ARGOS 172— y cierra a la HORA REAL
-de tu arranque. Calendario DÍA POR DÍA en el Bloque 0: lun 14 desde 12:32 · mar 15 hasta el
-arranque. La plantilla de 172 trae WINDOW_DAYS = 2: si el corte es el 15, se queda en 2 (aserta
-una sola ocurrencia); si es otro día, ajústalo y dímelo. Si mi «Procede» llega más de DOS HORAS
-después del Bloque 0, AVÍSAME.
+de tu arranque (~71 h o más). Calendario DÍA POR DÍA en el Bloque 0: lun 14 desde 12:32 ·
+mar 15 completo · mié 16 completo · jue 17 hasta el arranque. La plantilla de 172 trae
+WINDOW_DAYS = 2: cámbialo a 4 en el script y aserta 4 con una sola ocurrencia. VENTANA LARGA =
+RECALL NACIONAL POR DÍA: cada equipo barre la tarde del lunes 14, el martes 15 y el miércoles 16
+por separado, y la madrugada y mañana del 17 aparte; reparte la ola por día, no solo por región
+(precedentes: ARGOS 156, 62 h 54 min; ARGOS 168, 51 h 19 min). Si mi «Procede» llega más de
+DOS HORAS después del Bloque 0, AVÍSAME.
 172: 27 h 15 min, densidad 0,73, 0,33 rojos/h.
-APERTURA EL LUNES 14 A LAS 12:32: un hecho del 14 necesita HORA EN CDMX (Sinaloa, Sonora,
+APERTURA EL LUNES 14 A LAS 12:32: un hecho del lunes 14 necesita HORA EN CDMX (Sinaloa, Sonora,
 Nayarit y BCS van una hora detrás; BC, dos). Un hecho del 14 antes de las 12:32 que 172 no
 publicó es de 172: -REC- solo si es 🔴 y un TITULAR o un COMUNICADO fija la hora.
 CRITERIO PARA HORA O DÍA POR RESUMEN ANTERIOR A LA APERTURA: si el resumen lo sitúa el
@@ -86,7 +90,12 @@ BOLETÍN FEDERAL: el último agregado es el de las acciones del 11, 12 y 13-dic 
 SIN DÍA POR RENGLÓN; sus renglones entraron en 172 como DNP (aparte, sin sumar) o como
 actualización (Tecámac, Arteaga). A las 12:58 del 14 NO había agregado del 14. Agregado del 14
 (o agregado que lo incluya): léelo íntegro; coteja cada renglón con ARG-172-ARM-001 a -010 y con
-las fichas 018-020; renglones de la ventana = del corte; sin día = DNP. Triple consulta.
+las fichas 018-020; renglones de la ventana = del corte; sin día = DNP. Con la ventana larga
+los agregados del 14, 15 y 16 SON del corte: léelos íntegros y extrae armas, cartuchos,
+cargadores, granadas y detenidos por entidad; sus renglones anteriores a las 12:32 del 14 son
+EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE. Triple consulta del 14 en adelante.
+ANTES DE ABRIR FICHA VERDE DE UNA APREHENSIÓN ESTATAL SIN DÍA, coteja los agregados
+federales de los tres días previos.
 
 ================================================================================
 MODO DE BÚSQUEDA
@@ -145,7 +154,7 @@ FORMA, CONSTRUCCIÓN Y CONTROLES
    DUR, HORAS, AP, RET, RETD, RETP y DNP («…ANTERIOR A LAS 12:32 DEL 14…, ARGOS 172»), la línea
    «Sensibilidad de los totales» y sus conjuntos SR_*, DIA, DETF, DETVENT, TOTV/TOTP, FED17, ARM,
    MED, R, SEN, SENMED, EAPN, EAPC, aserciones, el <title> que reemplaza (ARGOS 172 — Reporte
-   Nacional de Seguridad — 2026-12-14) y WINDOW_DAYS (2 si el corte es el 15).
+   Nacional de Seguridad — 2026-12-14) y WINDOW_DAYS (4 si el corte es el 17).
    Ningún «__» en el cuerpo. Sin nombres ni alias de víctimas o detenidos (tampoco en FED17
    ni en el JS EVENTOS).
  · CONTROLES HEREDADOS, YA EN EL GENERADOR; CONSÉRVALOS: ventana y anteriores nunca se suman

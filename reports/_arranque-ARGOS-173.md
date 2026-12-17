@@ -11,17 +11,18 @@ El mensaje para pegar está en `reports/_ordenes-ARGOS-173.txt`. Para la continu
 - ARGOS 172 está en `claude/affectionate-ritchie-xrw2m5`, encima de `claude/confident-allen-19da54` (171). Todas las fusiones deben ser *fast-forward*.
 - 172 cubrió del domingo 13 a las 09:17 al lunes 14 a las 12:32 (27 h 15 min).
 - Comprueba la red portal por portal con `curl` (ver §5 del archivo de fuentes de 172).
-- **Si aparece `argos-2026-12-15` o posterior, para y avisa.**
+- **Si aparece `argos-2026-12-15`, `-16` o `-17`, para y avisa.**
+- ⚠️ **Orden rehecha el 17-dic**: la del 14-dic no se ejecutó (no hay edición del 15 ni del 16).
 
 ## BLOQUE 1 — IDENTIDAD
 
 | Campo | Valor |
 |---|---|
 | Número | ARGOS 173 |
-| Ventana | abre el **2026-12-14 a las 12:32 CDMX** y cierra a la hora real de arranque |
+| Ventana | abre el **2026-12-14 a las 12:32 CDMX** y cierra a la hora real de arranque (**larga**, ~71 h o más; recall nacional por día) |
 | Serie | 24 h 41 (171) · **27 h 15 (172)** |
 | Ciclo | **A** (Noroeste + Centro), después de la prioridad sobre el ciclo |
-| Archivo | `argos-<FECHA>.html` · `WINDOW_DAYS` = 2 si el corte es el 15 (14 y 15-dic; la plantilla de 172 ya trae 2) |
+| Archivo | `argos-2026-12-17.html` · `WINDOW_DAYS` = **4** (14, 15, 16 y 17-dic; la plantilla de 172 trae 2: cambiar y asertar una sola ocurrencia) |
 
 ## BLOQUE 2 — ORDEN DE TRABAJO
 
