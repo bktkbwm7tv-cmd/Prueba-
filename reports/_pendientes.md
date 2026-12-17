@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 172 (corte 2026-12-14; ventana 13-dic 09:17 → 14-dic 12:32, 27 h 15 min).
+**Última actualización**: ARGOS 173 (corte 2026-12-17; ventana larga 14-dic 12:32 → 17-dic 11:25, 70 h 53 min).
 
 ---
 
@@ -68,6 +68,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 **ARGOS 172 publicado el 14-dic** (ventana 13-dic 09:17 → 14-dic 12:32, 27 h 15 min; «Continúa con el argos de hoy» a las 12:32, un minuto después del Bloque 0; rama `claude/affectionate-ritchie-xrw2m5`, encima de `claude/confident-allen-19da54`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-173.md`** (y `_ordenes-ARGOS-173.txt`).
 
 ⚠️ **17-dic: la orden de 173 del 14-dic no se ejecutó** (no hay edición del 15 ni del 16). **Orden rehecha el 17-dic**: ventana larga **14-dic 12:32 → jueves 17-dic**, archivo `argos-2026-12-17.html`, `WINDOW_DAYS = 4`, recall nacional por día.
+
+**ARGOS 173 publicado el 17-dic** (ventana larga 14-dic 12:32 → 17-dic 11:25, 70 h 53 min; «Procede» a las ~12:45, 1 h 20 min después del Bloque 0; rama `claude/eloquent-noether-d2w9am`, encima de `claude/affectionate-ritchie-xrw2m5`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-174.md`** (y `_ordenes-ARGOS-174.txt`).
 
 **ARGOS 168 publicado el 9-dic** (ventana larga 7-dic 03:10 → 9-dic 06:29, 51 h 19 min; «Procede» a las 06:36; rama `claude/argos-168-nacional-jbpalc`, encima de `claude/argos-167-nacional-bdh2if`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-169.md`** (y `_ordenes-ARGOS-169.txt`).
 
@@ -3727,3 +3729,38 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 4. **Recuento de fuentes**: un dato de fuente abierta usado en el hecho cuenta en «abiertas» (Las Mercedes; corregido en R2).
 5. **Presupuesto**: control 2 · coordinador 11 · ola 150 + encargo 10 · procedencia R1 24 · R2 3 = 200 de 200. Procedencia R2 quedó con la mitad de lo previsto: en 173, encargo de 6 y coordinador de 12.
 
+
+## Cerrados recientemente (ARGOS 173)
+
+- **ARG-172-009 Tuxpan**: la muerte no se confirmó con ruta fechada → fe de erratas en 173: pasa a 🟡 con 2 heridos (rojos 9 → 8, amarillos 8 → 9, muertos 20 → 19, heridos 9 → 10).
+- **Reservas de 172**: -003, el herido queda sostenido por un titular de Correo · -007, 3 heridos (el «4» no se reproduce) · -014, segunda fuente sin fecha.
+- **Cláusulas RET de 172**: ninguna se resuelve hacia 171 → sin retiros.
+- **Cláusulas de 168** (-002, -009, -011, -017, -020, -021): **cerradas por caducidad**; ninguna resulta de 167. -009 Cuautla: 7 u 8-dic, las dos dentro de 168.
+- **Cláusulas abiertas de 170 y 169**: cerradas por caducidad (tres ediciones sin ancla).
+- **Sentencia FGR Sinaloa, 23 años**: comunicado 911/26 del 13-dic, anterior a la apertura de 173 → no se integra; se cierra.
+- **Boletín federal**: volvió al formato diario (14, 15 y 16-dic, leídos íntegros).
+- **Totolapan (ARG-168-005/-018)**: 3 vinculados (FGE Guerrero 7794, 17-dic).
+- **Juárez, hermanas (ARG-170-006 / -171-021)**: vinculación el 15-dic.
+
+## Abiertos que ARGOS 174 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Cláusulas de retiro de 173 (12)** | Apertura sin hora (AP + RET, 4): -008 Faja de Oro (resumen: «cerca del mediodía» del 14, **anterior a la apertura**; si un titular o comunicado lo fija antes de las 12:32 → fe de erratas y -REC- de 172), -016 Valle de Santiago, -017 Salamanca tostadas, -025 El Rosario · RET -010 Santa Elena · día solo por resumen (RETD): -009 Pénjamo, -014 Nuevo Zirosto · día de la acción no publicado (RETP): -022 y -023 Acapulco, -024 Naranjos, -028 Oaxaca, -029 Aduana de Toluca. |
+| **Reservas de 173** | -001: 2 o 3 heridos; autoría de los linchados no ministerial · -002: el saldo 2 y 4 (versión temprana 1 y 2); Tribuna 2026/12/17 dice que murió un herido, sin confirmación · -003: 2 abatidos y 3 detenidos (Infobae) o 2 detenidos y 3 muertos (Heraldo); policía herido solo en fuente abierta · -005: 5 o 6 cuerpos · -006 La Salada: cifra oficial de cuerpos; investigación interna · -013: el herido solo por titular sin fecha; si no se confirma, pasa a 🟡 · -017 frente al visto de 172 «Salamanca, hombre asesinado en el centro». |
+| **Sentencias candidatas** | **FGEO 3,083 (22 años, violación equiparada, 17-dic 11:32)** y 3,084 (11:42): **posteriores al cierre de 173 → son de la ventana de 174**: leer en `portal.fgeo.gob.mx` · Morelos 11756 (16 a 8 m, extorsión; posible caso homónimo) · Colima 5018 (Tecomán, 3 a 9 m) · Nuevo León, 25 años (MVS 2026/12/17; hora frente a las 11:25 no fijada) · Tamaulipas FGJE-511 a -514. Solo con comunicado leído. |
+| **Lecturas de portal denegadas por el clasificador de la sesión** | En 173, el `curl` a fiscaliamorelos, fgecolima, fgjtam, fiscalianl y ssp.michoacan/wp-json lo denegó el modo automático. **Pedir al Comisario, en el Bloque 0, autorización expresa para leer esos portales**; sin ella, siguen sin comunicado leído. |
+| **Agregado federal sin día de 172 (DNP)** | ARM-005 Quilá, -006 San Ignacio, -007 Tuxtuac, -008 La Polvareda: sin comunicado que fije el día. Si aparece y cae en la ventana de 172 → fe de erratas. |
+| **Vistos de 173** | Tala, empresario (Infobae 2026/12/17; hora frente a las 11:25 → posible 174) · Valle de Santiago, Ranchos Unidos (15 o 17) · Tulum · Anacleto Canabal y Teapa · CDMX Benito Juárez / V. Carranza (2 policías heridos) · Tehuixtla y Emiliano Zapata · Izúcar · Tijuana, 3 homicidios del 15 · Culiacán/Mazatlán, viviendas con posible explosivo · Guadalajara, Villa Guerrero · Acapulco, Mercado Central (posible -022) · Tenango del Valle (13-dic, 5 detenidos) · Sabinas Hidalgo, Matamoros, Hermosillo, Jalapa del Marqués. |
+| **Seguimientos** | Villa Juárez (172-001: 3 aprehendidos solo por resumen) · Los Cromos (172-019, 173-026) · Tecámac · Manzanillo (peritaje) · Oteapan (investigación del linchamiento) · La Salada (investigación interna, cruce con desaparecidos) · Nuevo Zirosto · diputada de NL y aspirante de Tilzapotla · Tlaxcala 171-011. |
+| **Cobertura con prioridad sobre el ciclo en 174** | **Sentencias `NO REVISADA` (9)**: BC, BCS, Son, Dgo, SLP, Ags, Gto, Nay, QRoo. **Armamento `NO REVISADA` (9)**: BC, BCS, Sin, Mich, Ags, CDMX, Mor, Pue, Qro. `PORTAL NO DISPONIBLE`: Chih. Ciclo de 174: **B** (Noreste + Golfo). |
+
+## Deuda de método (ARGOS 173)
+
+1. **Marca APB** (boletín federal diario del día de apertura, sin hora por renglón): se integra con la marca y una sensibilidad propia. Consagrarla en CLAUDE.md si se repite.
+2. **Cifra contradicha entre dos rutas fechadas** (Villa Unión 5 o 6): se suma la menor y se declara como cota inferior.
+3. **Detenidos solo por medios** (Apatzingán): aparte, fuera del total de detenidos del panorama.
+4. **Hora por resumen anterior a la apertura el mismo día** (Faja de Oro): se integra con RET y sensibilidad, por precedente de 172. procedencia-cifras lo considera defendible pero sin holgura: si se repite, valorar -REC-.
+5. **Los medios rehacen el saldo con la misma URL** (AM, velorio de Temascatío): la versión temprana va en la reserva.
+6. **Exceso de presupuesto en la ola** (Noroeste 26, Sureste 28): el tope de 25 debe ir en el encabezado del informe de cada equipo.
+7. **Presupuesto**: control 2 · coordinador 12 (8 + 4 de exceso) · ola 150 · encargo 6 · procedencia R1 22 · R2 2 = 194 de 200.

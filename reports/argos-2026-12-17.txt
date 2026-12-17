@@ -1,0 +1,887 @@
+ARGOS 173 — REPORTE NACIONAL DE SEGURIDAD
+REPORTE DIARIO DE INTELIGENCIA CRIMINAL
+«INVESTIGACIONES, BÚSQUEDA Y VERDAD»
+
+Corte informativo: 2026-12-17 · 11:25 (CDMX)
+Ventana: 14-dic 12:32 → 17-dic 11:25 CDMX (70 h 53 min)
+Versión 3.0 · Corte matutino · USO INSTITUCIONAL
+
+============================================================================
+
+[ RADAR CENTRAL — EN VIVO ]
+
+  · 🔴 Alto impacto · 13
+  · 🟡 Violencia operativa · 9
+  · 🟢 Acciones institucionales · 7
+
+[ MAPA NACIONAL — FOCOS DEL CORTE — GIS POR ENTIDAD ]
+
+Pase el cursor sobre un estado.
+
+## SEMÁFORO ARGOS
+
+  · 🔴 ROJO — ALTO IMPACTO — 13 eventos
+
+  · 🟡 AMARILLO — VIOLENCIA OPERATIVA — 9 eventos
+
+  · 🟢 VERDE — ACCIONES INSTITUCIONALES — 7 eventos
+
+── LO QUE DEBE HACER EL MANDO
+
+1. SOLICITE A LA FISCALÍA DE GUANAJUATO LOS PARTES, LAS ARMAS Y EL ESTADO DE LOS HERIDOS
+(ARG-173-002, -009, -010).
+2. SOLICITE A LA SSP Y A LA FISCALÍA DE MICHOACÁN EL SALDO OFICIAL Y EL PARTE DE CADA HECHO
+(ARG-173-003, -014).
+3. SOLICITE A LAS FISCALÍAS DE CHIHUAHUA Y SINALOA LA CIFRA OFICIAL DE CUERPOS Y EL AVANCE DE
+IDENTIFICACIÓN (ARG-173-005, -006).
+4. SOLICITE A LA FISCALÍA DE VERACRUZ LA AUTORÍA DEL ATAQUE INICIAL Y EL PARTE DE LA ACTUACIÓN
+POLICIAL (ARG-173-001).
+5. SOLICITE A LAS FISCALÍAS DE NUEVO LEÓN Y MORELOS LA LÍNEA DE INVESTIGACIÓN Y SI HUBO AMENAZAS
+PREVIAS (ARG-173-011, -012).
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-17 · Hora de corte: 11:25 · Última consulta: 13:19 (CDMX) · Corte: Matutino · ARGOS N.° 173 · USO INSTITUCIONAL
+
+============================================================================
+
+## PANORAMA DEL CORTE — ÍNDICE EJECUTIVO POR ENTIDAD
+
+Ventana 14-dic 12:32 → 17-dic 11:25 CDMX (70 h 53 min) · lun 14 (desde 12:32; 11 h 28) · mar 15
+(24 h) · mié 16 (24 h) · jue 17 (hasta 11:25; 11 h 25) · por fecha asignada: lun 14 5 · mar 15
+10 · mié 16 13 · jue 17 1; reparto, cálculo propio · sin recuperaciones de la ventana de 172
+
+  Entidad · Municipio | Hecho | Nivel de riesgo | Fuente institucional | Fuente nacional | Confianza | ARG-ID
+  Michoacán · Apatzingán (Pinzándaro, carretera Apatzingán–Aguililla) y Buenavista · MIÉ 16-DIC, POR RUTA | Agresión a autoridad · 2 emboscadas a policías, bloqueos con quema; 2 agresores abatidos y 3 detenidos | 🔴 Rojo | SIN BOLETÍN | Infobae · La Silla Rota · Heraldo de México · Excélsior | ★★★☆☆ | ARG-173-003
+  Sinaloa · Culiacán (col. Miguel Hidalgo) · MIÉ 16-DIC, POR RUTA | Agresión a autoridad · 1 policía municipal muerto en un domicilio | 🔴 Rojo | SIN BOLETÍN | Infobae · El Universal | ★★★☆☆ | ARG-173-004
+  Sinaloa · Mazatlán (zona rural entre Escamillas y Lomas de Monterrey, Villa Unión) · MIÉ 16-DIC, POR RUTA | Hallazgo de cuerpos · Fosas con 5 o 6 cuerpos | 🔴 Rojo | SIN BOLETÍN | UnoTV · El Universal | ★★★☆☆ | ARG-173-005
+  Chihuahua · Ascensión (predio La Salada) · MIÉ 16-DIC, POR RUTA | Hallazgo de cuerpos · 10 puntos con restos; cuerpos sin cifra de autoridad | 🔴 Rojo | SIN BOLETÍN | Heraldo de México · La Razón · Infobae | ★★★☆☆ | ARG-173-006
+  Chihuahua · Ciudad Juárez (km 29 de la carretera a Casas Grandes) · MIÉ 16-DIC, POR RUTA | Homicidio · 2 muertos, hombre y mujer, en el desierto | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-173-007
+  Nuevo León · Área metropolitana de Monterrey (municipio no fijado) · PUBL. MIÉ 16-DIC | Agresión a autoridad · Disparos contra el auto de una diputada local; sin heridos | 🔴 Rojo | SIN BOLETÍN | Reporte Índigo · Radio Fórmula · Excélsior | ★★★☆☆ | ARG-173-012
+  Quintana Roo · Solidaridad (carretera federal 307, tramo Playa del Carmen–Cancún) · MIÉ 16-DIC, POR RUTA | Homicidio · 1 muerto y 1 herido en la carretera 307 | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-173-013
+  Veracruz · Oteapan (col. El Porvenir) · MAR 15-DIC, POR RUTA | Homicidio · 3 muertos y 2 heridos: ataque a una familia y linchamiento | 🔴 Rojo | SIN BOLETÍN | La Silla Rota · Proceso · Infobae · Excélsior | ★★★☆☆ | ARG-173-001
+  Guanajuato · Irapuato (Trinidad de Temascatío, calle Benito Juárez, velorio) · MAR 15-DIC, POR RESUMEN | Homicidio · 2 muertos y 4 heridos en un velorio | 🔴 Rojo | SIN BOLETÍN | Informador · Latinus · El Universal · Debate | ★★★☆☆ | ARG-173-002
+  Guanajuato · Irapuato (Santa Elena) · PUBL. MAR 15-DIC | Agresión a autoridad · 1 agente ministerial herido | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-173-010
+  Morelos · Puente de Ixtla (Tilzapotla) · MAR 15-DIC, POR RESUMEN | Homicidio · 1 muerto: aspirante a la alcaldía | 🔴 Rojo | SIN BOLETÍN | La Silla Rota · Informador · La Razón · La Jornada · Infobae | ★★★☆☆ | ARG-173-011
+  Guanajuato · Salamanca (bulevar Faja de Oro y Ezequiel Ordóñez) · LUN 14-DIC, POR RUTA | Homicidio · 2 muertos en el bulevar Faja de Oro | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-173-008
+  Guanajuato · Pénjamo (col. Cruz Verde, calle Tanhuato) · LUN 14-DIC, POR RESUMEN | Agresión a autoridad · 1 policía municipal herido grave en su domicilio | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-173-009
+  Sinaloa · Culiacán (fracc. Paseos del Río) · MIÉ 16-DIC, POR RUTA | Homicidio · 1 muerto, conductor | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-173-018
+  Guerrero · Acapulco (domicilio de la víctima; colonia no publicada) · PUBL. MIÉ 16-DIC | Homicidio · 1 mujer muerta en su domicilio | 🟡 Amarillo | FGE Guerrero (comunicado leído) | — | ★★★☆☆ | ARG-173-022
+  Michoacán · Uruapan (Nuevo Zirosto) · MAR 15-DIC, POR RESUMEN | Agresión a autoridad · 39 policías retenidos más de 24 h y liberados | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-173-014
+  Puebla · Cuautlancingo (Periférico Ecológico, a la altura de Prolongación San Lorenzo) · MAR 15-DIC, POR RUTA | Agresión armada · 2 heridos: disparos contra un autobús | 🟡 Amarillo | SIN BOLETÍN | El Financiero · La Silla Rota · Debate | ★★★☆☆ | ARG-173-015
+  Sinaloa · Mazatlán (col. Estero) · MAR 15-DIC, POR RUTA | Homicidio · 1 muerto | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-173-019
+  Sonora · Nogales · MAR 15-DIC, POR RESUMEN | Hallazgo de cuerpos · 1 joven hallado sin vida con impactos de bala | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-173-020
+  Chiapas · Mazatán · MAR 15-DIC, POR RESUMEN | Homicidio · 1 muerto, mototaxista | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-173-021
+  Guanajuato · Valle de Santiago (col. Emiliano Zapata) · LUN 14-DIC, POR RUTA | Homicidio · 1 muerto, motociclista | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-173-016
+  Guanajuato · Salamanca (Zona Centro, negocio de tostadas) · LUN 14-DIC, POR RUTA | Homicidio · 1 muerto en un comercio | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-173-017
+  Oaxaca · Oaxaca de Juárez (inmediaciones de la Central de Abasto) · PUBL. JUE 17-DIC | Detención · 3 detenidos por asaltos a mano armada | 🟢 Verde | FGEO (boletín leído) | — | ★★★☆☆ | ARG-173-028
+  Guerrero · Acapulco · PUBL. MIÉ 16-DIC | Detención · 1 detenido en flagrancia por el homicidio de una mujer | 🟢 Verde | FGE Guerrero (comunicado leído) | — | ★★★☆☆ | ARG-173-023
+  Veracruz · Naranjos Amatlán (carretera Tuxpan–Tampico) · PUBL. MIÉ 16-DIC | Detención · 1 detenido, presunto mando de «Los Rojos» | 🟢 Verde | Semar (comunicado leído) | El Financiero · La Razón · Debate · La Silla Rota | ★★★★☆ | ARG-173-024
+  Jalisco · Zapopan (col. Jardines de la Patria) · MIÉ 16-DIC, POR COMUNICADO | Detención · 1 detenido, presunto operador del CJNG | 🟢 Verde | Defensa · Gabinete de Seguridad (leídos) | La Razón | ★★★★☆ | ARG-173-027
+  Estado de México · Aduana de Toluca · PUBL. MIÉ 16-DIC | Aseguramiento de droga · ~5.6 kg de metanfetamina en bombas sumergibles | 🟢 Verde | SSPC (comunicado leído) | — | ★★★☆☆ | ARG-173-029
+  Oaxaca · Juchitán de Zaragoza (col. Mártires 31 de Julio) · MAR 15-DIC, POR BOLETÍN | Detención · 2 detenidos con un fusil y una pistola | 🟢 Verde | FGEO (boletín leído) | Infobae · Excélsior | ★★★★☆ | ARG-173-026
+  Sinaloa · El Rosario (col. La Cruz) · LUN 14-DIC, POR COMUNICADO | Detención · 3 detenidos con lanzagranadas y granada | 🟢 Verde | Defensa · Gabinete de Seguridad (leídos) | Milenio · Debate | ★★★★☆ | ARG-173-025
+
+## TOTALES DEL CORTE — CÁLCULO PROPIO DE ARGOS
+
+NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
+
+  · Hechos propios: 29 — 15 entidades · 0,41 por hora
+
+  · 🔴 Alto impacto: 13 — Guanajuato (4) · Chihuahua (2) · Sinaloa (2) · Michoacán · Morelos · Nuevo León · Quintana Roo · Veracruz
+
+  · 🟡 Violencia operativa: 9 — Guanajuato (2) · Sinaloa (2) · Chiapas · Guerrero · Michoacán · Puebla · Sonora
+
+  · 🟢 Acción institucional: 7 — Oaxaca (2) · Estado de México · Guerrero · Jalisco · Sinaloa · Veracruz
+
+  · Muertos por agresión: 18 — Oteapan 3 (2 de ellos linchados) · Temascatío, km 29 y Faja de Oro 2 cada uno · 9 hechos con 1 · no incluye 2 agresores abatidos en Apatzingán; cálculo propio
+
+  · Heridos: 11 — Temascatío 4 · Oteapan y Cuautlancingo 2 cada uno · Pénjamo, Santa Elena y carretera 307, 1 cada uno (el de la 307, por titular sin fecha); cálculo propio
+
+  · Cuerpos hallados: 6 — Villa Unión 5 (cifra menor; otro titular da 6) · Nogales 1 · La Salada: cantidad no determinada, no se suma
+
+  · Armas aseguradas: 44 — 12 cortas · 32 largas, con cifra de autoridad · más 2 lanzagranadas, aparte
+
+  · Detenidos: 21 — 16 en aseguramientos con cifra de autoridad · 5 en fichas sin armamento (Oaxaca 3, Acapulco 1, Naranjos 1) · aparte, sin sumar: Apatzingán 3, solo por medios · cálculo propio
+
+  · Sentencias: 5 — Oaxaca 3 · Yucatán 2, con comunicado leído
+
+  · Recuperaciones: 0 — ninguna
+
+  · Entidades: 15 — con hechos propios · 8 con alto impacto
+
+Sensibilidad de los totales (cálculo propio): si se retiran los publicados el lun 14 sin hora
+(ARG-173-008, -016, -017, -025): rojos 13 → 12, muertos 18 → 14 · si además los de día solo por
+resumen (ARG-173-009, -014): rojos → 11, heridos 11 → 10 · si el homicidio de Acapulco resulta
+anterior a la apertura (ARG-173-022): muertos → 13 · si el herido de la carretera 307 no se
+confirma (ARG-173-013, por sí solo): heridos 11 → 10, y el hecho pasa a 🟡.
+Vistos, fuera de totales: Tulum, 1 muerto y 1 herida (sin fecha en la ruta) · Tabasco, ataque en
+una vulcanizadora en Anacleto Canabal y hecho en Teapa (sin fecha en la ruta) · CDMX, Benito
+Juárez y Venustiano Carranza, 1 muerto y 2 policías heridos (sin fecha) · Morelos, Tehuixtla y
+Emiliano Zapata (sin fecha en la ruta) · Izúcar (sin fecha en la ruta) · Valle de Santiago,
+Ranchos Unidos (día 15 o 17, no fijado) · Tijuana, 3 homicidios del 15 (agregado sin día en la
+ruta) · Tala, empresario hallado sin vida (Infobae 2026/12/17; hora no fijada frente a las
+11:25) · Culiacán y Mazatlán, viviendas atacadas, posible explosivo no verificado · Guadalajara,
+Villa Guerrero, 2 muertos (sin fecha) · Acapulco, Mercado Central (posible mismo hecho que
+ARG-173-022) · Coatzacoalcos, madrugada del 14, ventana de 172 · Candelaria, 13-dic, ventana de
+172 · Tenango del Valle, 5 detenidos por agresión a policías el 13-dic (sin hora) · Sabinas
+Hidalgo, Matamoros, Hermosillo y Jalapa del Marqués (sin ruta fechada en la ventana) ·
+Lumbreras: hecho de agosto, ya publicado (ARG-110-REC-001).
+Seguimientos: Juárez, caso de las hermanas (ARG-170-006, ARG-171-021): vinculación a proceso el
+15-dic · Villa Juárez (ARG-172-001): 3 aprehendidos, solo por resumen · Totolapan: 3 vinculados
+(FGE Guerrero, boletín 7794) · Tecámac y Los Cromos (ARG-172-019): sin vinculación localizada ·
+Tlaxcala (ARG-171-011): detención probablemente anterior a la apertura.
+FE DE ERRATAS — ARGOS 172: ARG-172-009 (Tuxpan): la muerte no tiene ruta fechada; pasa a 🟡 con 2
+heridos · efecto en los totales de 172 (cálculo propio): rojos 9 → 8 (Veracruz 2 → 1), amarillos
+8 → 9, muertos 20 → 19, heridos 9 → 10.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-17 · Hora de corte: 11:25 · Última consulta: 13:19 (CDMX) · Corte: Matutino · ARGOS N.° 173 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (I) — ALTO IMPACTO
+
+### VERACRUZ · OTEAPAN — ATACAN A BALAZOS A UNA FAMILIA Y POBLADORES LINCHAN Y QUEMAN A DOS PRESUNTOS AGRESORES: TRES MUERTOS [ROJO]
+
+── HECHO
+
+LUGAR: Vivienda de la col. El Porvenir, Oteapan; los presuntos agresores, alcanzados camino a
+Jáltipan (resumen)
+CUÁNDO: Mar 15-dic (ruta) · poco después de las 20:00 (resumen) · los linchados murieron en la
+madrugada del 16 (resumen)
+VÍCTIMAS: 1 hombre muerto y 2 heridos, de una misma familia (titular de Primera Línea) · 2
+presuntos agresores muertos tras ser golpeados y quemados por pobladores (titulares)
+AGRESORES: Dos hombres armados, retenidos por pobladores con policías presentes (titulares y
+resumen) · autoría no confirmada por la Fiscalía
+MODUS: Disparos contra una familia en su vivienda, seguidos de linchamiento de los señalados
+(titulares)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: SSP Veracruz: murieron en el Hospital de Jáltipan (resumen) · FGE Veracruz
+
+── TRAZABILIDAD
+
+ARG-173-001 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 4 nac. · 5 reg. · 0 abiertas · con fecha: La
+Silla Rota (2026/12/15) · Proceso (2026/12/16) · Parcialmente corroborado · reserva: heridos 2 o
+3; autoría no ministerial · consulta 13:19 · detalle en el archivo de fuentes
+
+### GUANAJUATO · IRAPUATO — COMANDO ARMADO DISPARA CONTRA LOS ASISTENTES A UN VELORIO EN TRINIDAD DE TEMASCATÍO [ROJO]
+
+── HECHO
+
+LUGAR: Velorio en la calle Benito Juárez, Trinidad de Temascatío, Irapuato (resumen)
+CUÁNDO: Mar 15-dic, ~22:30 (resumen) · publicado el mié 16 (ruta)
+VÍCTIMAS: 2 hombres muertos, uno de ellos padre del joven al que se velaba (titular de AM) · 4
+heridos (titulares)
+AGRESORES: Grupo armado que llegó en un vehículo y huyó (resumen) · 0 detenidos
+MODUS: Disparos contra los asistentes a un velorio (titulares)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: FGE Guanajuato (resumen)
+
+── TRAZABILIDAD
+
+ARG-173-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 4 nac. · 3 reg. · 0 abiertas · con fecha:
+Informador (20261216) · Latinus (2026/12/16) · Parcialmente corroborado · reserva: versión
+temprana 1 y 2 (Correo, Milenio) · consulta 13:19 · detalle en el archivo de fuentes
+
+### MICHOACÁN · APATZINGÁN — EMBOSCAN DOS VECES A POLICÍAS TRAS UN OPERATIVO: DOS AGRESORES ABATIDOS, TRES DETENIDOS Y BLOQUEOS CON VEHÍCULOS QUEMADOS [ROJO]
+
+── HECHO
+
+LUGAR: Entrada a Pinzándaro, carretera Apatzingán–Aguililla, y terracerías Apatzingán–Buenavista
+(resumen)
+CUÁNDO: Mié 16-dic (ruta) · primera nota a las 07:23 (resumen)
+VÍCTIMAS: Policías de la Guardia Civil y municipales; 1 policía herido, solo fuente abierta ·
+patrulla con impactos (resumen)
+AGRESORES: Ocupantes de una camioneta señalados como del CJNG (resumen) · 2 abatidos · 3
+detenidos (titulares)
+MODUS: Dos emboscadas contra policías tras una persecución; bloqueos con vehículos atravesados e
+incendiados (titulares)
+ARMAS: Arma de fuego; calibre no publicado; armas de los detenidos sin cifra publicada
+AUTORIDAD: SSP Michoacán · Guardia Civil · Policía Municipal · Defensa en el operativo posterior
+(resumen)
+
+── TRAZABILIDAD
+
+ARG-173-003 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 4 nac. · 3 reg. · 1 abiertas · con fecha:
+Infobae (2026/12/16) · La Silla Rota (2026/12/16) · Parcialmente corroborado · reserva: saldo
+contradicho; hora no fijada · consulta 13:19 · detalle en el archivo de fuentes
+
+### SINALOA · CULIACÁN — ASESINAN A UN POLICÍA MUNICIPAL DENTRO DE UN DOMICILIO EN LA COLONIA MIGUEL HIDALGO [ROJO]
+
+── HECHO
+
+LUGAR: Vivienda o inmueble de la col. Miguel Hidalgo, avenida Revolución y Colón, Culiacán
+(resumen)
+CUÁNDO: Mié 16-dic (ruta) · ~21:00 hora de Sinaloa (resumen)
+VÍCTIMAS: 1 policía municipal muerto, 38 años, en su día de descanso (titular de Infobae; edad
+por resumen)
+AGRESORES: Hombres armados que entraron al inmueble y huyeron (resumen) · 0 detenidos
+MODUS: Irrupción armada en un domicilio: varios disparos (resumen)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: SSPE Sinaloa condenó el ataque (titular de Los Noticieristas)
+
+── TRAZABILIDAD
+
+ARG-173-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 3 nac. · 4 reg. · 0 abiertas · con fecha:
+Línea Directa (2026-12-16) · Luz Noticias (2026-12-16) · Parcialmente corroborado · reserva:
+hora por resumen; lugar con dos versiones · consulta 13:19 · detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — UN COLECTIVO LOCALIZA FOSAS CLANDESTINAS CON CUERPOS AL SUR DEL MUNICIPIO [ROJO]
+
+── HECHO
+
+LUGAR: Zona rural entre Escamillas y Lomas de Monterrey, Villa Unión, sur de Mazatlán (resumen)
+CUÁNDO: Mié 16-dic (ruta) · búsqueda continuada el jue 17 (resumen)
+VÍCTIMAS: 5 cuerpos (titular de Línea Directa) o 6 (titular de Los Noticieristas)
+MODUS: Inhumación clandestina; hallazgo del colectivo Por las Voces Sin Justicia (titulares)
+AUTORIDAD: Peritos de la FGE Sinaloa (resumen)
+
+── TRAZABILIDAD
+
+ARG-173-005 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 3 reg. · 0 abiertas · con fecha:
+Línea Directa (2026-12-16) · Los Noticieristas (2026/12/16) · Parcialmente corroborado ·
+reserva: 5 o 6 cuerpos; se suma 5 · consulta 13:19 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-17 · Hora de corte: 11:25 · Última consulta: 13:19 (CDMX) · Corte: Matutino · ARGOS N.° 173 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (II) — ALTO IMPACTO
+
+### CHIHUAHUA · ASCENSIÓN — COLECTIVOS LOCALIZAN FOSAS CLANDESTINAS EN EL PREDIO LA SALADA; LA FISCALÍA CONFIRMA DIEZ PUNTOS CON RESTOS [ROJO]
+
+── HECHO
+
+LUGAR: Predio La Salada, municipio de Ascensión, noroeste de Chihuahua (titulares)
+CUÁNDO: Hallazgos del mar 15 y el mié 16 (resumen) · publicado el 16 (ruta)
+VÍCTIMAS: 10 puntos con restos humanos (titular); colectivos: 11 o 12 cuerpos, posibles restos
+de niños y grilletes de alambre (titular de Infobae; cifra por resumen)
+AGRESORES: Zona atribuida por la Fiscalía a un grupo criminal (resumen)
+MODUS: Fosas clandestinas en una zona ya intervenida: la Fiscalía exhumó restos ahí en 2024
+(resumen)
+AUTORIDAD: FGE Chihuahua: investigación interna por posibles omisiones; coordinación con la FGR
+(titular de La Razón; resumen)
+
+── TRAZABILIDAD
+
+ARG-173-006 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 3 nac. · 3 reg. · 0 abiertas · con fecha:
+Heraldo de México (2026/12/16) · La Razón (2026/12/16) · Parcialmente corroborado · reserva:
+cuerpos sin cifra de autoridad · consulta 13:19 · detalle en el archivo de fuentes
+
+### CHIHUAHUA · CIUDAD JUÁREZ — MATAN A UN HOMBRE Y UNA MUJER Y DEJAN LOS CUERPOS EN EL DESIERTO, KM 29 [ROJO]
+
+── HECHO
+
+LUGAR: Terreno desértico del km 29 de la carretera a Casas Grandes, entre Del Futuro y Valle del
+Paraíso, Ciudad Juárez (resumen)
+CUÁNDO: Hallazgo el mié 16-dic por la mañana (resumen) · día del homicidio no fijado
+VÍCTIMAS: 1 hombre y 1 mujer muertos, impactos en la cabeza (resumen)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ejecución y abandono de los cuerpos en el desierto (titulares)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: Policía Municipal, Distrito Sur · Policía Ministerial · peritos de la Fiscalía Zona
+Norte (resumen)
+
+── TRAZABILIDAD
+
+ARG-173-007 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
+diario.mx (2026/dec/16) · Somos Juárez (2026/12/16) · Parcialmente corroborado · reserva: día
+del homicidio no fijado · consulta 13:19 · detalle en el archivo de fuentes
+
+### GUANAJUATO · SALAMANCA — ATAQUE ARMADO EN EL BULEVAR FAJA DE ORO: DOS HOMBRES MUERTOS [ROJO]
+
+── HECHO
+
+LUGAR: Afuera de una tienda en bulevar Faja de Oro y Ezequiel Ordóñez, Salamanca (resumen)
+CUÁNDO: Lun 14-dic (ruta) · cerca del mediodía (resumen)
+VÍCTIMAS: 2 hombres muertos: uno en el lugar y otro en el hospital (titulares; resumen)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque a balazos en la vía pública (titulares)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: FGE Guanajuato (resumen)
+
+── TRAZABILIDAD
+
+ARG-173-008 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
+Correo (2026/dec/14) · AM (2026/12/14) · Parcialmente corroborado · reserva: hora no fijada · ⚠
+apertura sin hora; cláusula de retiro: hora o día por resumen anterior a las 12:32 del 14; si se
+confirma, pasa a ARGOS 172 · consulta 13:19 · detalle en el archivo de fuentes
+
+### GUANAJUATO · PÉNJAMO — ATACAN A UN POLICÍA MUNICIPAL EN SU DÍA DE DESCANSO EN SU DOMICILIO; QUEDA GRAVE [ROJO]
+
+── HECHO
+
+LUGAR: Su domicilio («dentro», Correo; «en la puerta», AM), calle Tanhuato, col. Cruz Verde,
+Pénjamo (resumen)
+CUÁNDO: Lun 14-dic, ~19:00 (resumen) · publicado el mar 15 (ruta)
+VÍCTIMAS: 1 policía municipal herido grave, en su día de descanso (titulares)
+AGRESORES: Hombres armados en un vehículo (resumen) · 0 detenidos
+MODUS: Disparos contra un policía a la puerta de su domicilio (titulares)
+ARMAS: Arma larga: casquillo en el lugar (resumen)
+AUTORIDAD: Dirección de Seguridad Pública de Pénjamo · FGE Guanajuato (resumen)
+
+── TRAZABILIDAD
+
+ARG-173-009 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
+Correo (2026/dec/15) · AM (2026/12/15) · Parcialmente corroborado · reserva: día y hora por
+resumen · ⚠ cláusula de retiro: si resulta anterior a las 12:32 del 14, pasa a ARGOS 172; día
+solo por resumen · consulta 13:19 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-17 · Hora de corte: 11:25 · Última consulta: 13:19 (CDMX) · Corte: Matutino · ARGOS N.° 173 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (III) — ALTO IMPACTO
+
+### GUANAJUATO · IRAPUATO — UN AGENTE MINISTERIAL, HERIDO EN UN ATAQUE DURANTE UNA DILIGENCIA EN SANTA ELENA [ROJO]
+
+── HECHO
+
+LUGAR: Santa Elena, Irapuato (titular)
+CUÁNDO: Publicado el mar 15-dic (ruta) · día y hora no fijados
+VÍCTIMAS: 1 agente ministerial herido (titular)
+MODUS: Ataque (titular)
+
+── TRAZABILIDAD
+
+ARG-173-010 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
+Correo (2026/dec/15) · AM (2026/12/15) · Parcialmente corroborado · reserva: solo titulares; día
+no fijado · ⚠ cláusula de retiro: si es anterior a las 12:32 del 14, pasa a ARGOS 172 · consulta
+13:19 · detalle en el archivo de fuentes
+
+### MORELOS · PUENTE DE IXTLA — ASESINAN A BALAZOS A UN ASPIRANTE A LA ALCALDÍA AL SALIR DE UN EVENTO DEPORTIVO [ROJO]
+
+── HECHO
+
+LUGAR: Campo deportivo de Tilzapotla, Puente de Ixtla (resumen)
+CUÁNDO: Mar 15-dic, ~22:00 (resumen) · publicado el mié 16 (ruta)
+VÍCTIMAS: 1 hombre muerto, coordinador de un partido y aspirante a la alcaldía (titulares)
+AGRESORES: Hombres armados en motocicleta que lo interceptaron y huyeron (resumen) · 0 detenidos
+MODUS: Interceptación y disparos al salir de un evento deportivo (resumen)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: FGE Morelos, Fiscalía Regional Sur Poniente (resumen)
+
+── TRAZABILIDAD
+
+ARG-173-011 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 5 nac. · 2 reg. · 0 abiertas · con fecha: La
+Silla Rota (2026/12/16) · Informador (20261216) · Parcialmente corroborado · reserva: móvil no
+establecido · consulta 13:19 · detalle en el archivo de fuentes
+
+### NUEVO LEÓN · MONTERREY — DISPARAN CONTRA EL AUTO DE UNA DIPUTADA LOCAL; ELLA Y SU FAMILIA, ILESAS [ROJO]
+
+── HECHO
+
+LUGAR: Área metropolitana de Monterrey; municipio no fijado (resumen)
+CUÁNDO: Mar 15-dic noche o mié 16 madrugada (resumen) · publicado el 16 (ruta)
+VÍCTIMAS: Una diputada local y su familia, ilesas (resumen); vehículo con impactos (titulares)
+AGRESORES: Dos hombres en motocicleta; uno se detuvo frente al vehículo y disparó (resumen) · 0
+detenidos
+MODUS: Disparos contra el vehículo de una legisladora que había denunciado amenazas (titular de
+Radio Fórmula)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: FGJ Nuevo León investiga (resumen)
+
+── TRAZABILIDAD
+
+ARG-173-012 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 3 nac. · 1 reg. · 1 abiertas · con fecha:
+Reporte Índigo (20261216) · Radio Fórmula (20261217) · Parcialmente corroborado · reserva:
+municipio y hora no fijados · consulta 13:19 · detalle en el archivo de fuentes
+
+### QUINTANA ROO · PLAYA DEL CARMEN — EJECUTAN A UN HOMBRE A LA ORILLA DE LA CARRETERA 307; SU ACOMPAÑANTE, HERIDO [ROJO]
+
+── HECHO
+
+LUGAR: Carretera federal 307, a la altura de un hotel del tramo Playa del Carmen–Cancún
+(titulares)
+CUÁNDO: Mié 16-dic (ruta) · ~06:00 hora local (resumen)
+VÍCTIMAS: 1 hombre muerto, extranjero, 41 años (titular de Noticaribe; edad por resumen) · 1
+acompañante herido, 32 años (titular; edad por resumen)
+AGRESORES: Ocupantes de un vehículo blanco que huyeron (resumen) · 0 detenidos
+MODUS: Disparos contra dos hombres que cambiaban un neumático a la orilla de la carretera
+(resumen)
+ARMAS: Arma de fuego; calibre no publicado; casquillos en el lugar (resumen)
+AUTORIDAD: Policía Estatal · FGE Quintana Roo, levantamiento (resumen)
+
+── TRAZABILIDAD
+
+ARG-173-013 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 5 reg. · 1 abiertas · con fecha:
+Noticaribe (2026/12/16) · PorEsto (2026/12/16) · Parcialmente corroborado · reserva: herido por
+titular sin fecha · consulta 13:19 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-17 · Hora de corte: 11:25 · Última consulta: 13:19 (CDMX) · Corte: Matutino · ARGOS N.° 173 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (IV) — VIOLENCIA OPERATIVA
+
+### MICHOACÁN · URUAPAN — PRODUCTORES DE AGUACATE RETIENEN A 39 POLICÍAS EN NUEVO ZIROSTO POR UNA ORDEN DE APREHENSIÓN [AMARILLO]
+
+── HECHO
+
+LUGAR: Nuevo Zirosto, Uruapan (titulares)
+CUÁNDO: Inicio el 14 o el 15 (no fijado) · liberación tras más de 24 h (titular con ruta del 16)
+VÍCTIMAS: 39 policías retenidos, sin lesionados publicados (titulares)
+AGRESORES: Productores de aguacate (titulares)
+MODUS: Retención de personal que intentaba cumplir una orden de aprehensión por homicidio
+calificado; desarme según un medio (titular de A Tiempo)
+AUTORIDAD: Guardia Civil · FGE Michoacán; liberación por diálogo y mediación (resumen)
+
+── TRAZABILIDAD
+
+ARG-173-014 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha: En
+Blanco y Negro (2026/12/16) · Parcialmente corroborado · reserva: día de inicio; corporación
+discrepante · ⚠ cláusula de retiro: si resulta anterior a las 12:32 del 14, pasa a ARGOS 172;
+día solo por resumen · consulta 13:19 · detalle en el archivo de fuentes
+
+### PUEBLA · CUAUTLANCINGO — DISPARAN CONTRA EL AUTOBÚS DE UN GRUPO MUSICAL EN EL PERIFÉRICO: DOS HERIDOS [AMARILLO]
+
+── HECHO
+
+LUGAR: Periférico Ecológico a la altura de Prolongación San Lorenzo, Cuautlancingo (resumen)
+CUÁNDO: Mar 15-dic, madrugada (resumen; ruta del 15)
+VÍCTIMAS: 2 hombres heridos, de 38 y 34 años: uno en la cabeza, grave; otro en el abdomen
+(titulares; heridas y edades por resumen) · el resto de los ocupantes, ilesos
+AGRESORES: Dos hombres en motocicleta (resumen) · 0 detenidos
+MODUS: Disparos contra un autobús en circulación; posible intento de asalto (titular de La Silla
+Rota)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: FGE Puebla, peritaje balístico · SSP Puebla · Policía de Cuautlancingo (resumen)
+
+── TRAZABILIDAD
+
+ARG-173-015 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 3 nac. · 4 reg. · 0 abiertas · con fecha: El
+Financiero (2026/12/15) · La Silla Rota (2026/12/15) · Parcialmente corroborado · reserva: móvil
+por un medio · consulta 13:19 · detalle en el archivo de fuentes
+
+### GUANAJUATO · VALLE DE SANTIAGO — ATAQUE ARMADO DEJA UN MOTOCICLISTA MUERTO (FUENTE ÚNICA) [AMARILLO]
+
+── HECHO
+
+LUGAR: Col. Emiliano Zapata, cerca de La Lindavista, Valle de Santiago (resumen)
+CUÁNDO: Lun 14-dic (ruta) · hora no fijada
+VÍCTIMAS: 1 hombre muerto, motociclista (titular) · 1 herido grave, solo por resumen
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque armado contra un motociclista (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-173-016 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha: AM
+(2026/12/14) · Pendiente de corroboración · reserva: fuente única; herido por resumen · ⚠
+apertura sin hora; cláusula de retiro: si es anterior a las 12:32 del 14, pasa a ARGOS 172 ·
+consulta 13:19 · detalle en el archivo de fuentes
+
+### GUANAJUATO · SALAMANCA — ASESINAN A UN HOMBRE EN UN NEGOCIO DE TOSTADAS DE LA ZONA CENTRO (FUENTE ÚNICA) [AMARILLO]
+
+── HECHO
+
+LUGAR: Negocio de tostadas, Zona Centro de Salamanca (titular)
+CUÁNDO: Lun 14-dic (ruta) · hora no fijada
+VÍCTIMAS: 1 hombre muerto (titular)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque armado en un comercio (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-173-017 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha: AM
+(2026/12/14) · Pendiente de corroboración · reserva: fuente única · ⚠ apertura sin hora;
+cláusula de retiro: si es anterior a las 12:32 del 14, pasa a ARGOS 172 · consulta 13:19 ·
+detalle en el archivo de fuentes
+
+### SINALOA · CULIACÁN — ASESINAN A BALAZOS AL CONDUCTOR DE UN VEHÍCULO JUNTO A UN PARQUE EN PASEOS DEL RÍO [AMARILLO]
+
+── HECHO
+
+LUGAR: Junto a un parque del fracc. Paseos del Río, Culiacán (titulares)
+CUÁNDO: Mié 16-dic (ruta) · hora no fijada
+VÍCTIMAS: 1 hombre muerto, conductor de un vehículo (titular)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque a balazos contra un conductor (titulares)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-173-018 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha: Luz
+Noticias (2026-12-16) · Línea Directa (2026-12-16) · Parcialmente corroborado · reserva: hora no
+fijada · consulta 13:19 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-17 · Hora de corte: 11:25 · Última consulta: 13:19 (CDMX) · Corte: Matutino · ARGOS N.° 173 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (V) — VIOLENCIA OPERATIVA
+
+### SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UN HOMBRE EN LA COLONIA ESTERO (FUENTE ÚNICA) [AMARILLO]
+
+── HECHO
+
+LUGAR: Col. Estero, Mazatlán (titular)
+CUÁNDO: Mar 15-dic (ruta) · hora no fijada
+VÍCTIMAS: 1 hombre muerto, 43 años (titular; edad por resumen)
+AGRESORES: No identificados · 0 detenidos
+MODUS: Ataque a balazos (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-173-019 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha: Luz
+Noticias (2026-12-15) · Pendiente de corroboración · reserva: fuente única · consulta 13:19 ·
+detalle en el archivo de fuentes
+
+### SONORA · NOGALES — LOCALIZAN SIN VIDA A UN JOVEN CON IMPACTOS DE BALA (FUENTE ÚNICA) [AMARILLO]
+
+── HECHO
+
+LUGAR: Nogales (titular)
+CUÁNDO: Mar 15-dic (resumen) · publicado el mié 16 (ruta)
+VÍCTIMAS: 1 joven sin vida con impactos de bala (titular)
+MODUS: Hallazgo de un cuerpo (titular)
+ARMAS: Arma de fuego (titular)
+AUTORIDAD: Policía Municipal (resumen)
+
+── TRAZABILIDAD
+
+ARG-173-020 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha: El
+Imparcial (2026/12/16) · Pendiente de corroboración · reserva: fuente única; causa no informada
+· ⚠ día solo por resumen · consulta 13:19 · detalle en el archivo de fuentes
+
+### CHIAPAS · MAZATÁN — DOS HOMBRES EN MOTOCICLETA ASESINAN A UN MOTOTAXISTA (FUENTE ÚNICA) [AMARILLO]
+
+── HECHO
+
+LUGAR: Mazatán (titular y resumen)
+CUÁNDO: Mar 15-dic (resumen) · publicado el mié 16 (ruta)
+VÍCTIMAS: 1 hombre muerto, mototaxista; disparo en el rostro (resumen)
+AGRESORES: Dos hombres en motocicleta que lo alcanzaron (resumen) · 0 detenidos
+MODUS: Persecución y disparos contra un mototaxista (resumen)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-173-021 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha: El
+Orbe (2026/12/16) · Pendiente de corroboración · reserva: fuente única; día por resumen · ⚠ día
+solo por resumen · consulta 13:19 · detalle en el archivo de fuentes
+
+### GUERRERO · ACAPULCO — UNA MUJER, ASESINADA CON ARMA BLANCA EN SU DOMICILIO; EL AGRESOR, DETENIDO EN FLAGRANCIA [AMARILLO]
+
+── HECHO
+
+LUGAR: Domicilio de la víctima, Acapulco; colonia no publicada (comunicado)
+CUÁNDO: Publicado el mié 16-dic 08:53 · día no publicado
+VÍCTIMAS: 1 mujer muerta (comunicado)
+AGRESORES: 1 detenido en flagrancia: ficha ARG-173-023
+MODUS: Agresión con arma blanca dentro de la vivienda (comunicado)
+ARMAS: Arma blanca, asegurada (comunicado)
+AUTORIDAD: FGE Guerrero (comunicado)
+
+── TRAZABILIDAD
+
+ARG-173-022 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
+fiscaliaguerrero.gob.mx, 7776 (16-dic 08:53) · Parcialmente corroborado · reserva: día no
+publicado · ⚠ cláusula de retiro: día de la acción no publicado · consulta 13:19 · detalle en el
+archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-17 · Hora de corte: 11:25 · Última consulta: 13:19 (CDMX) · Corte: Matutino · ARGOS N.° 173 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (VI) — ACCIONES INSTITUCIONALES
+
+### GUERRERO · ACAPULCO — DETIENEN EN FLAGRANCIA AL PRESUNTO RESPONSABLE DEL HOMICIDIO DE UNA MUJER [VERDE]
+
+── HECHO
+
+LUGAR: Acapulco (comunicado)
+CUÁNDO: Publicado mié 16-dic 08:53 · día no publicado
+AGRESORES: 1 detenido en flagrancia por homicidio calificado (comunicado)
+MODUS: Detención en el lugar del hecho tras el homicidio de una mujer en su domicilio
+(comunicado)
+ARMAS: Arma blanca asegurada (comunicado)
+AUTORIDAD: Policía Municipal · Defensa · GN · Semar · FGE Guerrero (comunicado)
+
+── TRAZABILIDAD
+
+ARG-173-023 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
+fiscaliaguerrero.gob.mx, 7776 (16-dic 08:53) · Parcialmente corroborado · reserva: día no
+publicado · ⚠ cláusula de retiro: día de la acción no publicado · consulta 13:19 · detalle en el
+archivo de fuentes
+
+### VERACRUZ · NARANJOS — MARINA Y SSP DETIENEN A UN PRESUNTO COORDINADOR OPERATIVO DE «LOS ROJOS», FACCIÓN DEL CÁRTEL DEL GOLFO [VERDE]
+
+── HECHO
+
+LUGAR: Carretera Tuxpan–Tampico, Naranjos (comunicado)
+CUÁNDO: Publicado mié 16-dic 06:04 · día no publicado
+AGRESORES: 1 detenido, presunto coordinador operativo de segundo nivel de «Los Rojos», facción
+del Cártel del Golfo (comunicado)
+MODUS: Detención en recorrido de vigilancia; equipo para hacerse pasar por GN y cartuchos sin
+cantidad (resumen)
+AUTORIDAD: Marina · SSP Veracruz (comunicado)
+
+── TRAZABILIDAD
+
+ARG-173-024 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 4 nac. · 2 reg. · 0 abiertas · con fecha:
+gob.mx/semar (16-dic 06:04) · El Financiero (2026/12/16) · Confirmado · reserva: día no
+publicado · ⚠ cláusula de retiro: día de la acción no publicado · consulta 13:19 · detalle en el
+archivo de fuentes
+
+### SINALOA · EL ROSARIO — DETIENEN A TRES PRESUNTOS INTEGRANTES DE «LOS CHAPITOS» CON UN LANZAGRANADAS [VERDE]
+
+── HECHO
+
+LUGAR: Col. La Cruz, El Rosario (comunicado)
+CUÁNDO: Lun 14-dic (comunicado) · hora no publicada
+AGRESORES: 3 detenidos en flagrancia; uno, operador financiero y logístico de «Los Chapitos»
+(comunicado)
+MODUS: Detención con arsenal: 15,500 envoltorios de metanfetamina, 2 kg de marihuana y 27
+pasaportes (boletín federal)
+ARMAS: Desglose en ARG-173-ARM-004: lanzagranadas y granada de 40 mm
+AUTORIDAD: GN · Ejército · Fuerzas Especiales (comunicado)
+
+── TRAZABILIDAD
+
+ARG-173-025 · 🟢 Alto ★★★★☆ · Fuentes: 2 instit. · 2 nac. · 2 reg. · 0 abiertas · con fecha:
+gob.mx/defensa, comunicado sobre El Rosario, 15-dic 17:26 (leído) · Luz Noticias (2026-12-15) ·
+Confirmado · reserva: hora no publicada · ⚠ apertura sin hora; cláusula de retiro: si es
+anterior a las 12:32 del 14, pasa a ARGOS 172 · consulta 13:19 · detalle en el archivo de
+fuentes
+
+### OAXACA · JUCHITÁN — DETIENEN A DOS PRESUNTOS INTEGRANTES DE «LOS CROMOS» CON UN FUSIL 7.62×39 Y UNA PISTOLA 9 MM [VERDE]
+
+── HECHO
+
+LUGAR: Col. Mártires 31 de Julio, Juchitán de Zaragoza (boletín)
+CUÁNDO: Mar 15-dic, madrugada (boletín)
+AGRESORES: 2 detenidos de una célula remanente de «Los Cromos»; se investiga su relación con
+homicidios (boletín)
+MODUS: Detención con armas y droga: 62 bolsitas de cristal y una motocicleta (boletín)
+ARMAS: Fusil 7.62×39 y pistola 9 mm: ARG-173-ARM-011
+AUTORIDAD: FGEO · Defensa · GN · Policía Estatal (boletín)
+
+── TRAZABILIDAD
+
+ARG-173-026 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 2 nac. · 3 reg. · 1 abiertas · con fecha:
+portal.fgeo.gob.mx, boletín 3,079, 16-dic 08:29 (leído) · Infobae (2026/12/16) · Confirmado ·
+reserva: homicidios no identificados · consulta 13:19 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-17 · Hora de corte: 11:25 · Última consulta: 13:19 (CDMX) · Corte: Matutino · ARGOS N.° 173 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (VII) — ACCIONES INSTITUCIONALES
+
+### JALISCO · ZAPOPAN — FUERZAS ESPECIALES DETIENEN EN FLAGRANCIA A UN PRESUNTO OPERADOR LOGÍSTICO Y FINANCIERO DEL CJNG [VERDE]
+
+── HECHO
+
+LUGAR: Col. Jardines de la Patria, Zapopan (boletín federal)
+CUÁNDO: Mié 16-dic (comunicado)
+AGRESORES: 1 detenido en flagrancia, presunto operador logístico y financiero del CJNG en la
+zona metropolitana (comunicado)
+MODUS: Detención con arma y droga: 1 kg y 500 dosis de metanfetamina (boletín federal)
+ARMAS: ARG-173-ARM-012
+AUTORIDAD: Fuerzas Especiales de la GN y el Ejército (comunicado)
+
+── TRAZABILIDAD
+
+ARG-173-027 · 🟢 Alto ★★★★☆ · Fuentes: 2 instit. · 1 nac. · 0 reg. · 0 abiertas · con fecha:
+gob.mx/defensa, comunicado sobre Zapopan, 16-dic 17:55 (leído) · La Razón (2026/12/16) ·
+Confirmado · reserva: ubicación contradicha por un medio · consulta 13:19 · detalle en el
+archivo de fuentes
+
+### OAXACA · OAXACA DE JUÁREZ — DETIENEN A TRES PRESUNTOS INTEGRANTES DE UNA CÉLULA DE ASALTOS A MANO ARMADA [VERDE]
+
+── HECHO
+
+LUGAR: Inmediaciones de la Central de Abasto, Oaxaca de Juárez (boletín)
+CUÁNDO: Publicado jue 17-dic 09:00 · día no publicado
+AGRESORES: 3 detenidos de una célula de asaltos a mano armada (boletín)
+MODUS: Detención con droga: cristal, heroína y marihuana; una motocicleta; ningún arma (boletín)
+AUTORIDAD: FGEO (boletín)
+
+── TRAZABILIDAD
+
+ARG-173-028 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
+portal.fgeo.gob.mx, 3,082 (17-dic 09:00) · Parcialmente corroborado · reserva: día no publicado
+· ⚠ cláusula de retiro: día de la acción no publicado · consulta 13:19 · detalle en el archivo
+de fuentes
+
+### ESTADO DE MÉXICO · ADUANA DE TOLUCA — ASEGURAN METANFETAMINA OCULTA EN CUATRO BOMBAS SUMERGIBLES CON DESTINO A GRECIA [VERDE]
+
+── HECHO
+
+LUGAR: Aduana de Toluca (comunicado)
+CUÁNDO: Publicado mié 16-dic 14:53 · día no publicado
+AGRESORES: 0 detenidos (comunicado)
+MODUS: Metanfetamina oculta en cuatro bombas sumergibles con destino a Grecia: ~5.6 kg
+(comunicado)
+AUTORIDAD: ANAM · GN · SSPC (comunicado)
+
+── TRAZABILIDAD
+
+ARG-173-029 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
+gob.mx/sspc (16-dic 14:53) · Parcialmente corroborado · reserva: día no publicado · ⚠ cláusula
+de retiro: día de la acción no publicado · consulta 13:19 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-17 · Hora de corte: 11:25 · Última consulta: 13:19 (CDMX) · Corte: Matutino · ARGOS N.° 173 · USO INSTITUCIONAL
+
+============================================================================
+
+## CONTEO NACIONAL DE ARMAMENTO Y ARTEFACTOS EXPLOSIVOS ASEGURADOS
+
+Total nacional del corte: en la página de panorama · 14 renglones de la ventana, todos con cifra
+de autoridad leída en su portal · ningún renglón aparte · los 7 del boletín del lun 14 llevan la
+marca de apertura sin hora · sensibilidad (cálculo propio): sin esos 7 renglones, 10 cortas, 12
+largas, 1,776 cartuchos, 52 cargadores, 0 granadas, 0 armamento especial y 12 detenidos.
+
+  · Armas cortas: 12 — León 2 · San Luis Potosí 5 · 5 renglones con 1
+
+  · Armas largas: 32 — Los Reyes y León 7 cada uno · Noria de Ángeles 5 (una Barrett) · Matías Romero 4
+
+  · Sin categoría: 0 — ninguna
+
+  · Cartuchos: 13,360 — Los Reyes 8,313 · Mesillas 1,507 · Noria de Ángeles 1,297 · 3 renglones sin cantidad
+
+  · Cargadores: 160 — Los Reyes 52 · Noria de Ángeles 35 · León 31
+
+  · Granadas: 4 — Noria de Ángeles 3 · El Rosario 1 (40 mm)
+
+  · AEI: 0 — ninguno
+
+  · Explosivos: 0 — ninguno con cifra de autoridad
+
+  · Armamento especial: 2 — 2 lanzagranadas: El Rosario y Noria de Ángeles
+
+  · Detenidos: 16 — en evento con aseguramiento
+
+  ARG-ID | Entidad | Municipio | Fecha del hecho | Cortas | Largas | Sin categoría | Especial | Cartuchos | Cargadores | Granadas | AEI | Explosivos | Detenidos | Corporación | Confianza
+  ARG-173-ARM-001 | Michoacán | Los Reyes (col. La Loma) | lun 14-dic (boletín); hora no publicada · 14-DIC, HORA NO PUBLICADA: APERTURA SIN HORA | 0 | 7 | 0 | 0 | 8,313 | 52 | 0 | 0 | 0 | 0 | Ejército, Fiscalía y Policía Estatal | Medio · boletín federal leído; cateo; 2 chalecos, 10 placas balísticas, 5 vehículos (1 blindado); sin detenidos
+  ARG-173-ARM-002 | Morelos | Temixco | lun 14-dic (boletín); hora no publicada · 14-DIC, HORA NO PUBLICADA: APERTURA SIN HORA | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | FGR, SSPC y GN | Medio · boletín federal leído; vehículo abandonado con 6 kg de metanfetamina; sin detenidos
+  ARG-173-ARM-003 | Oaxaca | Matías Romero (col. Centro) | lun 14-dic (boletín); hora no publicada · 14-DIC, HORA NO PUBLICADA: APERTURA SIN HORA | 0 | 4 | 0 | 0 | 87 | 6 | 0 | 0 | 0 | 1 | Marina y Policía Estatal | Medio · boletín federal leído; sin relación acreditada con el ataque del 10-dic en la zona centro (ARG-170-001)
+  ARG-173-ARM-004 · ARG-173-025 | Sinaloa | El Rosario (col. La Cruz) | lun 14-dic (boletín); hora no publicada · 14-DIC, HORA NO PUBLICADA: APERTURA SIN HORA | 1 | 2 | 0 | 1 | 380 | 14 | 1 | 0 | 0 | 3 | GN, Ejército y Fuerzas Especiales | Alto · boletín federal y comunicado de la Defensa leídos, un solo hecho; 1 lanzagranadas (aditamento) y 1 granada de 40 mm
+  ARG-173-ARM-005 | Sinaloa | Escuinapa (Tecualilla) | lun 14-dic (boletín); hora no publicada · 14-DIC, HORA NO PUBLICADA: APERTURA SIN HORA | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Marina | Medio · boletín federal leído; patrullaje; sin detenidos
+  ARG-173-ARM-006 | Sinaloa | Mazatlán (Mesillas) | lun 14-dic (boletín); hora no publicada · 14-DIC, HORA NO PUBLICADA: APERTURA SIN HORA | 0 | 0 | 0 | 0 | 1,507 | 0 | 0 | 0 | 0 | 0 | Ejército | Medio · boletín federal leído; cartuchos en una mochila; sin detenidos
+  ARG-173-ARM-007 | Zacatecas | Noria de Ángeles | lun 14-dic (boletín); hora no publicada · 14-DIC, HORA NO PUBLICADA: APERTURA SIN HORA | 0 | 5 | 0 | 1 | 1,297 | 35 | 3 | 0 | 0 | 0 | GN, Ejército y Policía Estatal | Medio · boletín federal leído; las 5 largas incluyen un fusil Barrett; 1 lanzagranadas; 3 chalecos y 2 vehículos; sin detenidos
+  ARG-173-ARM-008 | Guanajuato | León (col. Valle de las Haciendas) | mar 15-dic (boletín) | 2 | 7 | 0 | 0 | 813 | 31 | 0 | 0 | 0 | 1 | GN, Ejército y Policía Municipal | Medio · boletín federal leído; 16 placas, 8 chalecos y 12 radios
+  ARG-173-ARM-009 | Puebla | Santa María Coatepec (laboratorio) | mar 15-dic (boletín) | 0 | 0 | 0 | 0 | n/d | n/d | 0 | 0 | 0 | 0 | Gabinete de Seguridad | Medio · boletín federal leído; cargadores y cartuchos sin cantidad: cualitativo; 11 reactores y 15 condensadores
+  ARG-173-ARM-010 | San Luis Potosí | San Luis Potosí y Soledad de Graciano Sánchez (4 cateos) | mar 15-dic (boletín) | 5 | 3 | 0 | 0 | 855 | 18 | 0 | 0 | 0 | 4 | Gabinete de Seguridad | Medio · boletín federal leído; 1 caja de cartuchos sin cantidad; 1 kg de metanfetamina y 1 kg de cocaína
+  ARG-173-ARM-011 · ARG-173-026 | Oaxaca | Juchitán de Zaragoza (col. Mártires 31 de Julio) | mar 15-dic, madrugada (boletín) | 1 | 1 | 0 | 0 | n/d | 3 | 0 | 0 | 0 | 2 | FGEO, Defensa, GN y Policía Estatal | Alto · boletín leído; fusil 7.62×39 con su cargador y pistola 9 mm con dos cargadores: 3 cargadores, cálculo propio (1 + 2); cartuchos sin cantidad
+  ARG-173-ARM-012 · ARG-173-027 | Jalisco | Zapopan (col. Jardines de la Patria) | mié 16-dic (boletín y comunicado) | 0 | 1 | 0 | 0 | 108 | 0 | 0 | 0 | 0 | 1 | GN y Ejército | Alto · boletín federal y comunicado de la Defensa leídos, un solo hecho; el comunicado no da cantidades
+  ARG-173-ARM-013 | Puebla | Atlixco, Pue., y Ayala, Mor. (3 cateos) | mié 16-dic (boletín) | 1 | 0 | 0 | 0 | n/d | 0 | 0 | 0 | 0 | 3 | SSPC, FGR, Fiscalía y Policía Estatal | Alto · boletín federal y comunicado del Plan Cuautla leídos, un solo hecho; cartuchos sin cantidad; 3 presuntos líderes de una organización de extorsión y homicidio
+  ARG-173-ARM-014 | Puebla | Quecholac | mié 16-dic (boletín) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | Gabinete de Seguridad | Medio · boletín federal leído; detenido por robo a transporte
+
+Fuente: boletines federales «Acciones relevantes» del 14, 15 y 16-dic (15-dic 08:47, 16-dic
+10:15, 17-dic 10:14), comunicados de la Defensa (15-dic 17:26 y 16-dic 17:55), comunicado del
+Plan Cuautla (SSPC, 16-dic 17:19) y boletín 3,079 de la FGEO (16-dic 08:29), leídos en el portal
+· 14-DIC, HORA NO PUBLICADA: APERTURA SIN HORA: el boletín del 14 no da hora por renglón; se
+integra con la marca porque 172 cerró sin él.
+
+## REPORTADO POR MEDIOS — NO SE SUMA AL TOTAL
+
+  Ficha | Entidad · Municipio | Cifra publicada | Quién la publica
+  SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE: ninguna cifra de medios sostenida por titular o fragmento en la ventana
+
+BOLETÍN FEDERAL: boletines diarios del Gabinete de Seguridad del 14, 15 y 16-dic, leídos
+íntegros en gob.mx/sspc; el formato volvió a diario tras el agregado del 11, 12 y 13-dic. Además
+de los renglones de armamento de la tabla, sin armas con cifra: Tijuana, 14 kg y 5 kg de
+metanfetamina (14 y 16-dic) · Villa de Almoloya de Juárez, 2 órdenes de aprehensión por
+homicidio calificado (14-dic) · Cuautla, 2 adolescentes detenidos por extorsión (14-dic) ·
+Ensenada, 3 detenidos por desaparición cometida por particulares (15-dic) · San Luis Río
+Colorado, 200 kg de metanfetamina y 1 kg de cocaína (15-dic) · Fresnillo, 3 detenidos por
+extorsión (15-dic) · Cuautitlán Izcalli y Tepotzotlán, 40 y 50 kg de marihuana en paquetería
+(16-dic) · Culiacán y Cosalá, áreas de concentración con 1,400, 2,965 y 1,550 litros de químicos
+(14, 15 y 16-dic). Ninguno de estos renglones entra en el total de armamento ni en el de
+detenidos del panorama, porque no traen armas o no son hechos del semáforo.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-17 · Hora de corte: 11:25 · Última consulta: 13:19 (CDMX) · Corte: Matutino · ARGOS N.° 173 · USO INSTITUCIONAL
+
+============================================================================
+
+## RASTREO NACIONAL DE SENTENCIAS Y RESULTADOS JUDICIALES
+
+Total nacional del corte: en la página de panorama · pena acumulada: 39 años 8 meses, 5 personas
+distintas, sin penas concurrentes (cálculo propio) · reparación con monto: 145,470 pesos
+(ARG-173-SEN-003).
+
+  ARG-ID | Fiscalía | Entidad | Delito | Sentenciados | Pena | Multa | Reparación del daño | Tipo de sentencia | Firmeza | Fuente oficial | Confianza
+  ARG-173-SEN-001 | FGE Oaxaca · boletín 3,075 del 15-dic 08:33 (leído) | Oaxaca · Oaxaca de Juárez (col. Reforma) | Extorsión telefónica y asociación delictuosa (hechos desde el 6-nov-2020) | 1 | 7 años 4 meses (boletín) | impuesta (boletín) | previamente cubierta (boletín) | Procedimiento abreviado con sentencia condenatoria | no informada | Fuente oficial leída | Medio
+  ARG-173-SEN-002 | FGE Oaxaca · boletín 3,075 del 15-dic 08:33 (leído) | Oaxaca · San Francisco Lachigoló | Extorsión: cobro de piso con arma de fuego (hecho del 23-dic-2024) | 1 | 2 años (boletín) | impuesta (boletín) | ordenada (boletín) | Procedimiento abreviado con sentencia condenatoria | no informada | Fuente oficial leída | Medio
+  ARG-173-SEN-003 | FGE Oaxaca · boletín 3,077 del 15-dic 14:30 (leído) | Oaxaca · Putla Villa de Guerrero | Homicidio simple (hecho del 14-feb-2013) | 1 | 12 años (boletín) | no informada | 145,470 pesos (boletín) | Sentencia condenatoria | no informada | Fuente oficial leída | Medio
+  ARG-173-SEN-004 | FGE Yucatán · comunicado del 14-dic, sin hora (leído) · 14-DIC, HORA NO PUBLICADA: APERTURA SIN HORA; el listado leído por 172 llegaba al 12-dic | Yucatán · Mérida (col. Nueva San José Tecoh III) | Homicidio en grado de tentativa (hecho del 7-nov-2024); causa 455/2024 | 1 | 11 años 8 meses (comunicado) | no informada | ordenada, sin monto (comunicado) | Sentencia en juicio oral | no informada | Fuente oficial leída | Medio
+  ARG-173-SEN-005 | FGE Yucatán · comunicado del 15-dic (leído) | Yucatán · Akil | Violencia familiar; causa 91/2025 | 1 | 6 años 8 meses (comunicado) | no informada | no informada | Juicio abreviado con sentencia condenatoria | no informada | Fuente oficial leída | Medio
+
+## REPORTADAS POR MEDIOS O SIN COMUNICADO LEÍDO — NO SE INTEGRAN
+
+  Entidad · Autoridad | Delito | Sentenciados | Pena | Quién la publica
+  Nuevo León · Fiscalía (por medio) | Homicidio calificado, Monterrey (col. La Alianza; hecho del 6-abr-2025) | 1 | 25 años (titular) | MVS 2026/12/17: «Condenan a 25 años a joven por homicidio en Monterrey» · hora del 17 no fijada frente a las 11:25 · fiscalianl.gob.mx sin comunicado indexado
+  Morelos · FGE | Extorsión, Cuautla (hecho del 3-oct-2025, por resumen) | 1 | 16 años 8 meses (título del boletín) | fiscaliamorelos.gob.mx, noticia 11756, sin fecha en la ruta: fecha 14 o 15-dic solo por resumen · portal no leído · POSIBLE CASO HOMÓNIMO — NO INTEGRAR HASTA VALIDACIÓN
+  Colima · FGE | Homicidio culposo y daño culposo en propiedad ajena, Tecomán | 1 | 3 años 9 meses (resumen) | fgecolima.mx/boletines, rutas sin fecha: 16-dic solo por resumen · portal no leído
+  Sinaloa · FGR | Armas y narcóticos, Culiacán | 2 | 23 años 1 mes 10 días (resumen) | Comunicado FGR 911/26 del 13-dic, por resumen; Línea Directa 2026-12-13 · anterior a la apertura: no es de este corte
+
+PENDIENTE DE CONFIRMACIÓN OFICIAL — NO INTEGRAR AL CONTEO NACIONAL · nombres: no se reproducen.
+
+## INDICADOR DE COBERTURA
+
+  Renglón | Resultado
+  FGR revisada | Sí, solo por buscador: su listado en gob.mx/fgr sigue sin actualizarse · comunicado 911/26 del 13-dic, anterior a la apertura
+  Fiscalías revisadas en sentencias | 22 de 32: 4 por lectura directa del portal (Oaxaca, Guerrero, Yucatán, Coahuila) y 18 por buscador (Sin, NL, Zac, Tamps, Mich, Col, Jal, CDMX, Edomex, Mor, Pue, Tlax, Hgo, Qro, Ver, Tab, Chis, Camp)
+  Fiscalías con sentencia publicada en la ventana | 2 con comunicado leído: Oaxaca (3) · Yucatán (2)
+  SIN ACTUALIZACIÓN CONSTATADA en ventana | 2: Guerrero · Coahuila
+  SIN RESULTADO INDEXADO EN VENTANA | 15 de las 18 por buscador · NL, Mor y Col dieron resultado no integrable (tabla de arriba)
+  NO REVISADA — sentencias | 9: BC, BCS, Son, Dgo · SLP · Ags, Gto, Nay · QRoo
+  PORTAL NO DISPONIBLE — sentencias | 1: Chih (conexión reiniciada)
+  Páginas no disponibles · errores de acceso | Respuesta 200 por curl: gob.mx (SSPC, Defensa, Semar), fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx, sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx · ssp.michoacan.gob.mx: portada 200, listado 403 del sitio · sin conexión: fgjcdmx.gob.mx, fiscalia.chihuahua.gob.mx · lectura directa no realizada en Morelos, Colima, Tamaulipas y Nuevo León (revisadas por buscador; cuentan entre las 22) · CDMX, sin conexión, revisada por buscador
+  Alto impacto y armamento | Alto impacto: barrido por día (lun 14 desde las 12:32, mar 15, mié 16 y jue 17 hasta las 11:25) de los seis equipos y verificación de cada rojo por el coordinador · armamento: 22 de 32: 5 por lectura directa (Oax, Gro, Yuc, Coah, Zac) y 17 por buscador (NL, SLP, Tamps, Son, Dgo, Jal, Col, Nay, Gto, Edomex, Hgo, Tlax, Ver, Tab, Chis, QRoo, Camp) · NO REVISADA (9): BC, BCS, Sin, Mich, Ags, CDMX, Mor, Pue, Qro; el boletín federal cubre renglones de Sin, Mich, Mor y Pue · PORTAL NO DISPONIBLE (1): Chih
+  Boletín federal | ver página de armamento
+  Techo de confianza del producto | ★★★★☆: documento oficial leído en 8 fichas (29 en total), en los 14 renglones de armamento y en las 5 sentencias
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-17 · Hora de corte: 11:25 · Última consulta: 13:19 (CDMX) · Corte: Matutino · ARGOS N.° 173 · USO INSTITUCIONAL
+
+============================================================================
+
+## VALORACIÓN ARGOS, CONCLUSIONES E INDICADORES
+
+── VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL
+
+1. Nivel elevado: alto impacto en ocho entidades; Guanajuato concentra el mayor número de rojos
+(ARG-173-002, -008, -009, -010).
+2. Occidente y Noroeste reúnen nueve de los trece rojos (ARG-173-002, -003, -008, -009, -010;
+-004, -005, -006, -007).
+3. Solo un rojo tiene detenidos publicados (ARG-173-003); la respuesta institucional del corte
+son aseguramientos y capturas sin relación con los rojos.
+4. Tres rojos llevan cláusula de retiro (ARG-173-008, -009, -010); sin ellos el nivel sigue
+elevado.
+5. TOTALES NO COMPARABLES CON 172: VENTANA DE 70 H 53 MIN FRENTE A 27 H 15 MIN. CÁLCULO PROPIO.
+
+── CONCLUSIONES DE INTELIGENCIA CRIMINAL
+
+1. ATAQUES ARMADOS CONTRA CARGOS DE ELECCIÓN Y ASPIRANTES EN NUEVO LEÓN Y MORELOS (ARG-173-011,
+-012). Línea: valorar medidas de protección para cargos de elección y aspirantes de esas zonas.
+2. TIERRA CALIENTE Y MESETA: EMBOSCADA CON BLOQUEOS E INCENDIO DE VEHÍCULOS, Y RETENCIÓN DE
+POLICÍAS (ARG-173-003, -014). Línea: vigilar el corredor Apatzingán–Aguililla–Buenavista y los
+bloqueos como reacción a operativos.
+3. FOSAS EN ZONAS YA INTERVENIDAS: LA SALADA SE EXHUMÓ EN 2024 (ARG-173-006). Línea: solicitar a
+la FGE Chihuahua el resultado de su investigación interna por posibles omisiones.
+4. ARSENALES DE ALTO PODER EN EL SUR DE SINALOA Y ZACATECAS: LANZAGRANADAS Y FUSIL BARRETT
+(ARG-173-ARM-004, -007). Línea: solicitar a la Defensa el rastreo de los números de serie.
+5. JUSTICIA POR PROPIA MANO CON POLICÍAS PRESENTES EN OTEAPAN (ARG-173-001). Línea: vigilar
+nuevas retenciones por pobladores en el sur de Veracruz.
+
+## INDICADORES OFICIALES
+
+SESNSP, SSPC e INEGI: SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE en lo leído: el listado de
+gob.mx/sspc no trae informe de indicadores en la ventana.
+Toda cifra de este cartelón sin emisor nombrado es cálculo propio de ARGOS.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-17 · Hora de corte: 11:25 · Última consulta: 13:19 (CDMX) · Corte: Matutino · ARGOS N.° 173 · USO INSTITUCIONAL
