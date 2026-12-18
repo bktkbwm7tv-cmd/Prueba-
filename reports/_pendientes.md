@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 173 (corte 2026-12-17; ventana larga 14-dic 12:32 → 17-dic 11:25, 70 h 53 min).
+**Última actualización**: ARGOS 174 (corte 2026-12-18; ventana 17-dic 11:25 → 18-dic 06:19, 18 h 54 min).
 
 ---
 
@@ -70,6 +70,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 ⚠️ **17-dic: la orden de 173 del 14-dic no se ejecutó** (no hay edición del 15 ni del 16). **Orden rehecha el 17-dic**: ventana larga **14-dic 12:32 → jueves 17-dic**, archivo `argos-2026-12-17.html`, `WINDOW_DAYS = 4`, recall nacional por día.
 
 **ARGOS 173 publicado el 17-dic** (ventana larga 14-dic 12:32 → 17-dic 11:25, 70 h 53 min; «Procede» a las ~12:45, 1 h 20 min después del Bloque 0; rama `claude/eloquent-noether-d2w9am`, encima de `claude/affectionate-ritchie-xrw2m5`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-174.md`** (y `_ordenes-ARGOS-174.txt`).
+
+**ARGOS 174 publicado el 18-dic** (ventana 17-dic 11:25 → 18-dic 06:19, 18 h 54 min; Bloque 0 a las 06:19, «Procede» a las 06:21; rama `claude/relaxed-feynman-xlgyfu`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-175.md`** (y `_ordenes-ARGOS-175.txt`).
 
 **ARGOS 168 publicado el 9-dic** (ventana larga 7-dic 03:10 → 9-dic 06:29, 51 h 19 min; «Procede» a las 06:36; rama `claude/argos-168-nacional-jbpalc`, encima de `claude/argos-167-nacional-bdh2if`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-169.md`** (y `_ordenes-ARGOS-169.txt`).
 
@@ -3764,3 +3766,37 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 5. **Los medios rehacen el saldo con la misma URL** (AM, velorio de Temascatío): la versión temprana va en la reserva.
 6. **Exceso de presupuesto en la ola** (Noroeste 26, Sureste 28): el tope de 25 debe ir en el encabezado del informe de cada equipo.
 7. **Presupuesto**: control 2 · coordinador 12 (8 + 4 de exceso) · ola 150 · encargo 6 · procedencia R1 22 · R2 2 = 194 de 200.
+
+
+## Cerrados recientemente (ARGOS 174)
+
+- **Lecturas autorizadas por el Comisario (Morelos, Colima, Tamaulipas, NL, SSP Michoacán)**: ejecutadas en el Bloque 0, una petición por portal. Ninguna se pudo leer: Morelos, Colima y Tamaulipas dieron 403 del proxy; NL y Michoacán rechazaron desde el propio sitio. Todas quedan como `PORTAL NO DISPONIBLE`.
+- **FGEO 3,083 y 3,084**: leídos con `curl`. Se integran a 174 como ARG-174-SEN-001 (22 años) y ARG-174-018 (aprehensión).
+- **Reserva -013 de 173 (carretera 307)**: el herido queda sostenido por una ruta fechada (Noticias Playa del Carmen 2026/12/16). Cerrada; el hecho sigue 🔴.
+- **Visto de 173: Tala, empresario**: se publica en 174 como ARG-174-015 (🟡, hallazgo de un cuerpo), «visto por ARGOS 173 fuera de sus totales».
+- **Fe de erratas a 173**: ninguna.
+- **Totolapan (ARG-168-005/-018)**: ya cerrado por 173; retirado de los seguimientos de 174.
+- **Valle de Santiago, Cahuageo**: el boletín estatal del 17-dic (9 detenidos, 12 armas) es ARG-170-ARM-006, ya publicado. Se fichó en el borrador de 174 y se retiró en R2 (editor-duplicidad). No se vuelve a fichar.
+
+## Abiertos que ARGOS 175 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Boletín federal del 17-dic** | No estaba publicado a las 06:46 del 18 (triple consulta hecha dos veces). Entra en 175 con la marca `17-DIC, HORA NO PUBLICADA: APERTURA SIN HORA`; el último diario integrado es el del 16, en 173. |
+| **Cláusulas de retiro de 174 (9)** | Apertura sin hora (AP + RET, 5): -001 Villanueva, -004 Juárez, -007 Dolores Hidalgo El Llanito, -009 Acayucan, -011 Culiacán Toledo Corro (posiblemente anterior a la apertura). Día solo por resumen (RETD, 2): -015 Tala, -017 Edomex. Día de la acción no publicado (RETP, 2): -016 Cosalá (los medios dicen que Marina informó el 16; el comunicado leído es del 17, 14:13), -018 Tehuantepec. |
+| **Reservas de 174** | -001: rol de patrullaje (si no lo era, pasa a 🟡) y detenidos contradichos (2 o ninguno) · -004: parentesco de la herida (madre o pareja) · -005: la gravedad del herido, solo por resumen · -014: la persona menor de edad, solo por resumen · -017: día y lugar contradichos. |
+| **Sentencias candidatas (no integradas)** | NL, 25 años (MVS; sin comunicado leído) · Morelos 11756 (posible caso homónimo; `PORTAL NO DISPONIBLE`) · Colima 5018 (`PORTAL NO DISPONIBLE`) · Aguascalientes, 60 años (16-dic; `PORTAL NO DISPONIBLE`). |
+| **Herencias de 173** | -016 Valle de Santiago (un resumen lo sitúa el 13, en la ventana de 172: si un titular o comunicado lo fija, fe de erratas) · -008 Faja de Oro · -017 Salamanca · RETP -022/-023 Acapulco, -024 Naranjos, -025 El Rosario, -028 Oaxaca, -029 Aduana de Toluca · Villa Unión: 8 restos según medios, frente a los 5 sumados por 173. |
+| **Vistos de 174** | Zamora, anexo (sin causa delictiva informada) · Santa Teresa · Playa Azul · Demetrio Vallejo · Mexicali · Ranchos Unidos · Gusano Blanco (Semar, órdenes cumplimentadas en prisión; sin ficha previa) · Cahuageo (= ARG-170-ARM-006) · Villa Guerrero · Las Pencas · Barra de Copalita / Pinotepa · Tecolutla · Chetumal. |
+| **Seguimientos** | Oteapan · Villa Unión · La Salada · Naranjos · Villa Juárez · Los Cromos · Zamora, anexo (candidato a -REC- de 173 si un titular o comunicado fija la hora y la causa). |
+| **Cobertura con prioridad sobre el ciclo en 175** | **Sentencias `NO REVISADA` (10)**: Sin, Jal, Nay (segunda edición seguida), Mich, Edomex, Hgo, Pue, Qro, Tlax, Camp. **Armamento `NO REVISADA` (13)**: BC, Son, Sin, Dgo, NL, Tamps, Jal, Col, Nay, Edomex, Hgo, Tlax, QRoo. **`PORTAL NO DISPONIBLE`**: Chih (los dos módulos); Gto (armamento); CDMX, Mor y Col (sentencias). Ciclo de 175: **C** (Occidente + Sureste). |
+
+## Deuda de método (ARGOS 174)
+
+1. **Bloqueos de red**: el proxy del entorno rechaza Morelos, Colima, Tamaulipas, Aguascalientes, CDMX y `boletines.guanajuato.gob.mx`. Abrirlos es decisión del Comisario; no se pidió ni se rodeó.
+2. **Las sentencias integrables salen de la lectura directa** (FGEO y FGE Yucatán), igual que en 173. El buscador no aportó ninguna sentencia integrable.
+3. **Cruce de cifras con el índice antes de fichar**: el borrador fichó como nuevo un boletín estatal (Cahuageo) que repetía ARG-170-ARM-006. Antes de fichar un titular con armas y detenidos, el coordinador cruza las cifras con las filas `-ARM-` de `indice-arg-id.md`.
+4. **Fuentes únicas que no lo eran** (-013, -015 y el retirado Cahuageo): procedencia-cifras R1 halló segundas rutas fechadas. Antes de marcar FU, el coordinador busca una vez por el titular sin `site:`.
+5. **Ventana corta con apertura a media mañana**: el día de apertura concentra las marcas AP (5 de 19). En Sinaloa, la hora local es CDMX −1 h.
+6. **Procedencia R2 retiró detalles de resumen que habían llegado a ficha** (motocicleta en -006/-007, franja horaria de -003, arma y vehículos de -001): el criterio de R1 debe aplicarse a todas las fichas, no solo a la señalada.
+7. **Presupuesto**: control 2 · coordinador 9 de 12 · ola 150 · procedencia R1 24 · R2 6 = 191 de 200.
