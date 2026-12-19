@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 174 (corte 2026-12-18; ventana 17-dic 11:25 → 18-dic 06:19, 18 h 54 min).
+**Última actualización**: ARGOS 175 (corte 2026-12-19; ventana 18-dic 06:19 → 19-dic 08:16, 25 h 57 min).
 
 ---
 
@@ -72,6 +72,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 **ARGOS 173 publicado el 17-dic** (ventana larga 14-dic 12:32 → 17-dic 11:25, 70 h 53 min; «Procede» a las ~12:45, 1 h 20 min después del Bloque 0; rama `claude/eloquent-noether-d2w9am`, encima de `claude/affectionate-ritchie-xrw2m5`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-174.md`** (y `_ordenes-ARGOS-174.txt`).
 
 **ARGOS 174 publicado el 18-dic** (ventana 17-dic 11:25 → 18-dic 06:19, 18 h 54 min; Bloque 0 a las 06:19, «Procede» a las 06:21; rama `claude/relaxed-feynman-xlgyfu`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-175.md`** (y `_ordenes-ARGOS-175.txt`).
+
+**ARGOS 175 publicado el 19-dic** (ventana 18-dic 06:19 → 19-dic 08:16, 25 h 57 min; Bloque 0 a las 08:16, «Procede» a las 10:02; rama `claude/gracious-feynman-cnruq6`, encima de `claude/relaxed-feynman-xlgyfu`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-176.md`** (y `_ordenes-ARGOS-176.txt`).
 
 **ARGOS 168 publicado el 9-dic** (ventana larga 7-dic 03:10 → 9-dic 06:29, 51 h 19 min; «Procede» a las 06:36; rama `claude/argos-168-nacional-jbpalc`, encima de `claude/argos-167-nacional-bdh2if`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-169.md`** (y `_ordenes-ARGOS-169.txt`).
 
@@ -3800,3 +3802,38 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 5. **Ventana corta con apertura a media mañana**: el día de apertura concentra las marcas AP (5 de 19). En Sinaloa, la hora local es CDMX −1 h.
 6. **Procedencia R2 retiró detalles de resumen que habían llegado a ficha** (motocicleta en -006/-007, franja horaria de -003, arma y vehículos de -001): el criterio de R1 debe aplicarse a todas las fichas, no solo a la señalada.
 7. **Presupuesto**: control 2 · coordinador 9 de 12 · ola 150 · procedencia R1 24 · R2 6 = 191 de 200.
+
+## Cerrados recientemente (ARGOS 175)
+
+- **Boletín federal del 17-dic**: publicado el 18 a las 09:41 y leído con `curl`. Sus 3 renglones con armas son ARG-175-ARM-005 a -007, aparte y sin sumar (EAP).
+- **Fe de erratas a 174** (publicada en 175): -007 deja de ser fuente única y su municipio queda contradicho; -014 «un menor»; Zamora «motín» retirado; Morelos 11756 = Cuautla, extorsión; la Conclusión 2 y las líneas 1–2 de la Valoración de 174 quedan condicionadas por el municipio de -007.
+- **Sentencias candidatas de 174** (Morelos 11756, Colima 5018, Aguascalientes): todas son anteriores a la apertura de 175. Salen del cartelón y quedan solo aquí (ver abajo).
+- **GN 17-dic 18:28, Tuxtuac**: fija el 12-dic, en patrullaje, para ARG-172-ARM-007. No se ficha de nuevo.
+- **Presas de Guanajuato**: publicado como ARG-175-REC-001 (🔴 de la ventana de 173; +1 rojo, +2 muertos, +2 heridos en 173, cálculo propio).
+- **Cuautlancingo (ARG-173-015)**: muerte del herido reportada el 18-dic por medios. Sin efecto sobre los totales de 173 ni de 175. Cerrado salvo comunicado.
+
+## Abiertos que ARGOS 176 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Boletín federal del 18-dic** | No estaba publicado a las 10:30 del 19 (triple consulta hecha dos veces y listado leído). Entra en 176 con marca APB del 18, aparte y sin sumar. |
+| **Cláusulas de retiro de 175 (13)** | AP + RET: -002 Tepito, -006 Zapopan (madrugada del vie según Telediario o noche del jue según Mural), -009 Mazatlán reciclado, -010 Montuosa (~16:45 solo por resumen) · RET: -004 Las Américas (noche o mañana), -020 Corral de Piedra (mañana) · RETD: -011 Monterrey · RETP: -013 Querétaro (jueves 17 según un medio), -014 Tlalpan, -015 Ejutla, -016 aduana SLRC, -017 Tuxtepec, -018 Tapachula · FR: -007 km 19, -008 Rincón de Urías. |
+| **Reservas de 175** | -001 hora y esposo herido (un resumen) · -016 conteo exacto de cartuchos (slug «más de 700», cuerpo «aproximadamente 725») · -018 boletines de la FGE Chiapas indexados, `PORTAL NO DISPONIBLE` · -019 comunicado de la FGR (solo por resumen) y vínculo con Enjambre contradicho · -020 cartulinas contra un grupo rival (resumen); si un comunicado acredita ataque coordinado, sube a 🔴 por fe de erratas. |
+| **Monterrey, Ampliación Municipal (posible duplicidad)** | Milenio y Zócalo, sin fecha en la ruta: hombre de 24 años muerto dentro de su casa, la madrugada del sáb 19 por resumen. ARG-175-011 es la noche del vie 18 en la calle. Si una fuente con fecha los separa: +1 muerto en la ventana de 175 (fe de erratas) o ficha en 176 según la hora. |
+| **Pénjamo** | Correspondencia de los «tres muertos» de La Silla Rota con -003, -004 y -020, sostenida solo por resumen · lesionada del cuarto ataque (lugar por resumen) · advertencias de un grupo criminal en dos casos. |
+| **Herencias de 174** | -001 Villanueva: «poco antes de las 11:00» en dos resúmenes; con titular o comunicado pasa a 173 · -007 municipio (Dolores Hidalgo o San Miguel de Allende) · -004 Juárez, detención solo por medios · -009, -011, -015, -016, -017: cláusulas abiertas sin retiro. |
+| **Herencias de 173** | -016 Valle de Santiago y ARG-174-005: patrón compartido, duplicidad no acreditada · Oteapan (2 o 3 heridos) · La Salada (11 o 12 cuerpos) · Villa Unión (8 restos por colectivo) · RETP -022/-023/-024/-025/-028/-029. |
+| **Sentencias candidatas (no integradas, fuera del cartelón)** | NL 25 años (MVS; sin comunicado) · Morelos 11756, Cuautla, 16 años 8 meses, 14-dic · Colima 5018, Tecomán, 16-dic (tercera edición) · Aguascalientes, entradas del 3 y del 16-dic. Solo entran con comunicado leído EN VENTANA. |
+| **Vistos de 175** | Tihuatlán · Poza Rica · Hermosillo, La Matanza · Guasave · Tlajomulco, Los Silos (restos; causa no informada; versión del morador) · Zamora, El Valle · Mazatlán, FGR (3 funcionarios por la desaparición de turistas) · Puebla, Triángulo Rojo (vinculación) · Culiacán y Xalapa del boletín del 17 (sin armas). |
+| **Cobertura con prioridad sobre el ciclo en 176** | **Sentencias `NO REVISADA` (9)**: BC, BCS, Son, Chih, Dgo, Zac, SLP, Gto, CDMX. **Armamento `NO REVISADA` (13)**: BCS, Son, Chih, **Dgo (tercera edición seguida)**, Chis, Camp, CDMX, Mor, Pue, Qro, Gto, Ags, Mich. **`PORTAL NO DISPONIBLE`**: Chih (los dos módulos); Gto (armamento); CDMX, Mor, Col, **Chis** (nuevo en 175). Ciclo de 176: **A** (Noroeste + Centro). |
+
+## Deuda de método (ARGOS 175)
+
+1. **Bloqueos de red**: `fge.chiapas.gob.mx` se suma a los hosts que rechaza el proxy del entorno (Morelos, Colima, Tamaulipas, Aguascalientes, CDMX, `boletines.guanajuato.gob.mx`). Abrirlos es decisión del Comisario; no se pidió ni se rodeó.
+2. **Fuentes únicas que no lo eran, por segunda edición seguida**: R1 halló segunda ruta fechada en -005, -006, -008, -010 y -011. La lección de 174 (buscar por el titular sin `site:` antes de marcar FU) no se aplicó en la ola: debe ir escrita en la plantilla de equipos.
+3. **Recuentos agregados**: un titular con «tres muertos» en Pénjamo convivía con dos fichas. Antes de cerrar el borrador, cotejar cada titular agregado con las fichas del municipio.
+4. **Medios no verificados como fuente nacional** (TV Azteca, Récord, Excélsior en -001, -002 y -016): retirados en R1. Un medio nacional solo se cita si su titular o su ruta se vio en el buscador.
+5. **Recall de la noche del viernes y del sábado**: solo Mazatlán dio rutas del 19. Las búsquedas de ruta en Occidente estaban mal formadas (`periodicocorreo 2026/dec/18`).
+6. **Sentencias**: en 175 ni la lectura directa ni el buscador dieron una sola integrable. Los arrastres de medios anteriores a la apertura se sacan del cartelón y se quedan aquí.
+7. **Presupuesto**: control 2 · coordinador 8 de 12 (2 de ellas tras procedencia R2) · ola 150 · procedencia R1 24 · R2 6 = 190 de 200.
+

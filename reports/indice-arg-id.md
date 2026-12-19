@@ -1754,3 +1754,31 @@ en que el ARG-ID fue **definido por primera vez**.
 | `ARG-174-018` | 174 | 2026-12-17 | ARG-174-018 — OAXACA · TEHUANTEPEC — LA FISCALÍA APREHENDE A UN INVESTIGADO POR ROBO DE MOTOCICLETA CON AMAGO DE ARMAS DE FUEGO; 🟢; ★★★☆☆ |
 | `ARG-174-SEN-001` | 174 | 2026-12-17 | ARG-174-SEN-001 — Oaxaca · Villa de Tututepec (comunidad La Luz): Violación equiparada contra un menor (hecho del 22-ago-2022); 1 sentenciado; 22 años y multa de 178,000 pesos (boletín FGEO 3,083); Sentencia condenatoria |
 | `ARG-174-SEN-002` | 174 | 2026-12-17 | ARG-174-SEN-002 — Yucatán · Kanasín: Robo calificado (hecho del 10-ene-2026); causa 02/2026; 2 sentenciados; 6 años cada uno y 133 días de multa (comunicado); Procedimiento abreviado con fallo condenatorio |
+| `ARG-175-001` | 175 | 2026-12-18 | ARG-175-001 — PUEBLA · PUEBLA — ASESINAN A UNA MUJER DENTRO DE UN NEGOCIO DE COMIDA FRENTE A UNA SECUNDARIA TÉCNICA; 🟡; ★★★☆☆ |
+| `ARG-175-002` | 175 | 2026-12-18 | ARG-175-002 — CIUDAD DE MÉXICO · CUAUHTÉMOC — MATAN A BALAZOS A UN VELADOR EN UN ESTACIONAMIENTO DE LA COLONIA MORELOS; 🟡; ★★★☆☆ |
+| `ARG-175-003` | 175 | 2026-12-18 | ARG-175-003 — GUANAJUATO · PÉNJAMO — MATAN A UN DESPACHADOR DE GASOLINERA; 🟡; ★★★☆☆ |
+| `ARG-175-004` | 175 | 2026-12-18 | ARG-175-004 — GUANAJUATO · PÉNJAMO — MATAN A UN JOVEN EN LA COLONIA LAS AMÉRICAS; 🟡; ★★★☆☆ |
+| `ARG-175-005` | 175 | 2026-12-18 | ARG-175-005 — GUANAJUATO · SALAMANCA — ASESINAN A BALAZOS A UNA MUJER QUE CAMINABA EN LA COLONIA 1910; 🟡; ★★★☆☆ |
+| `ARG-175-006` | 175 | 2026-12-18 | ARG-175-006 — JALISCO · ZAPOPAN — ASESINAN A BALAZOS A UN GUARDIA DE SEGURIDAD PRIVADA; 🟡; ★★★☆☆ |
+| `ARG-175-007` | 175 | 2026-12-19 | ARG-175-007 — SINALOA · MAZATLÁN — HALLAN A UN HOMBRE ASESINADO EN EL KILÓMETRO 19 DE LA AUTOPISTA MAZATLÁN–CULIACÁN; 🟡; ★★★☆☆ |
+| `ARG-175-008` | 175 | 2026-12-19 | ARG-175-008 — SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UN HOMBRE EN RINCÓN DE URÍAS; 🟡; ★★★☆☆ |
+| `ARG-175-009` | 175 | 2026-12-18 | ARG-175-009 — SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UN HOMBRE EN UN CUARTO DE MATERIAL RECICLADO; 🟡; ★★☆☆☆ |
+| `ARG-175-010` | 175 | 2026-12-18 | ARG-175-010 — SINALOA · MAZATLÁN — ASESINAN A UN PESCADOR DE 64 AÑOS DENTRO DE SU DOMICILIO EN LA COLONIA MONTUOSA; 🟡; ★★★☆☆ |
+| `ARG-175-011` | 175 | 2026-12-18 | ARG-175-011 — NUEVO LEÓN · MONTERREY — MUERE UN HOMBRE ATACADO A BALAZOS EN LA COLONIA AMPLIACIÓN MUNICIPAL; 🟡; ★★★☆☆ |
+| `ARG-175-012` | 175 | 2026-12-18 | ARG-175-012 — VERACRUZ · COATZACOALCOS — BALEAN A UN HOMBRE DE 40 AÑOS EN LA COLONIA FERTIMEX; 🟡; ★★☆☆☆ |
+| `ARG-175-013` | 175 | 2026-12-18 | ARG-175-013 — QUERÉTARO · QUERÉTARO — DETIENEN A CUATRO PERSONAS VINCULADAS CON LA EXTORSIÓN A UNA EMPRESA TRANSPORTISTA; 🟢; ★★★☆☆ |
+| `ARG-175-014` | 175 | 2026-12-18 | ARG-175-014 — CIUDAD DE MÉXICO · TLALPAN — CATEO: DETIENEN A UN PRESUNTO RESPONSABLE DE HOMICIDIO CALIFICADO; 🟢; ★★★☆☆ |
+| `ARG-175-015` | 175 | 2026-12-18 | ARG-175-015 — OAXACA · EJUTLA DE CRESPO — CATEO CONTRA UNA RED DE DISTRIBUCIÓN DE DROGA: DOS DETENIDOS, PISTOLA 5.7×28 Y ESCOPETA; 🟢; ★★★★☆ |
+| `ARG-175-016` | 175 | 2026-12-18 | ARG-175-016 — SONORA · SAN LUIS RÍO COLORADO — ADUANA: UN DETENIDO CON CARTUCHOS Y 12 CARGADORES EN UNA PICK-UP PROCEDENTE DE ARIZONA; 🟢; ★★★★☆ |
+| `ARG-175-017` | 175 | 2026-12-18 | ARG-175-017 — OAXACA · TUXTEPEC — APREHENDEN A UN INVESTIGADO POR HOMICIDIO CALIFICADO COMETIDO EN SAN FELIPE USILA; 🟢; ★★★☆☆ |
+| `ARG-175-018` | 175 | 2026-12-18 | ARG-175-018 — CHIAPAS · TAPACHULA — APREHENDEN A TRES POR EL DOBLE HOMICIDIO DEL BAR CLANDESTINO «LOS LAURELES»; 🟢; ★★★☆☆ |
+| `ARG-175-019` | 175 | 2026-12-18 | ARG-175-019 — ESTADO DE MÉXICO · DONATO GUERRA — LA FGR DETIENE A LA ALCALDESA POR PRESUNTO PECULADO (OPERACIÓN ENJAMBRE); 🟢; ★★★☆☆ |
+| `ARG-175-020` | 175 | 2026-12-18 | ARG-175-020 — GUANAJUATO · PÉNJAMO — MATAN A UN HOMBRE EN CORRAL DE PIEDRA, A METROS DE UNA SECUNDARIA; 🟡; ★★★☆☆ |
+| `ARG-175-REC-001` | 175 | 2026-12-17 | ARG-175-REC-001 — GUANAJUATO · GUANAJUATO — ATAQUE ARMADO DENTRO DE UNA VIVIENDA EN LA COLONIA PRESAS DE GUANAJUATO: DOS MUERTOS Y DOS HERIDOS; 🔴 en la ventana de ARGOS 173; fuera de los totales de 175; ★★★☆☆ |
+| `ARG-175-ARM-001` | 175 | 2026-12-18 | ARG-175-ARM-001 — Querétaro · Querétaro (zona Centro Sur): 0 cortas, 0 largas, 3 sin categoría, 25 cartuchos, 3 cargadores, 4 detenidos; SSPC, FGR y Policía Estatal; ventana |
+| `ARG-175-ARM-002` | 175 | 2026-12-18 | ARG-175-ARM-002 — Sonora · San Luis Río Colorado (aduana): 0 cortas, 0 largas, 0 sin categoría, n/d cartuchos, 12 cargadores, 1 detenidos; ANAM, GN y SSPC; ventana |
+| `ARG-175-ARM-003` | 175 | 2026-12-18 | ARG-175-ARM-003 — Ciudad de México · Tlalpan (col. Miguel Hidalgo): 1 cortas, 0 largas, 0 sin categoría, n/d cartuchos, n/d cargadores, 1 detenidos; Marina, SSC y FGJ CDMX; ventana |
+| `ARG-175-ARM-004` | 175 | 2026-12-18 | ARG-175-ARM-004 — Oaxaca · Ejutla de Crespo (Santa Cruz Nexila): 1 cortas, 1 largas, 0 sin categoría, n/d cartuchos, n/d cargadores, 2 detenidos; FGEO, Semar, Defensa, GN y Policía Estatal; ventana |
+| `ARG-175-ARM-005` | 175 | 2026-12-17 | ARG-175-ARM-005 — Baja California · Tecate (col. California): 1 cortas, 5 largas, 0 sin categoría, 80 cartuchos, 16 cargadores, 0 detenidos; GN, Ejército y Fiscalía Estatal; aparte, boletín federal del 17 (EAP) |
+| `ARG-175-ARM-006` | 175 | 2026-12-17 | ARG-175-ARM-006 — Sinaloa · Concordia (poblado Zavala): 0 cortas, 0 largas, 0 sin categoría, 1130 cartuchos, 12 cargadores, 0 detenidos; Ejército; aparte, boletín federal del 17 (EAP) |
+| `ARG-175-ARM-007` | 175 | 2026-12-17 | ARG-175-ARM-007 — Veracruz · Ignacio de la Llave y Medellín de Bravo (2 cateos): 3 cortas, 10 largas, 0 sin categoría, 11 cartuchos, 3 cargadores, 1 detenidos; Marina, FGR y Policía Estatal; aparte, boletín federal del 17 (EAP) |
