@@ -77,7 +77,7 @@ VENTANA: abre 2026-12-18 06:19 CDMX —donde cerró ARGOS 174— y cierra a la H
 arranque. Calendario DÍA POR DÍA en el Bloque 0. La plantilla de 174 trae WINDOW_DAYS = 2:
 ajústalo a las fechas de calendario que toque la ventana y aserta una sola ocurrencia.
 Si mi «Procede» llega más de DOS HORAS después del Bloque 0, AVÍSAME.
-174: 18 h 54 min, densidad 1,01, 0,32 rojos/h (no comparable con 173).
+174: 18 h 54 min, densidad 0,95, 0,32 rojos/h (no comparable con 173).
 APERTURA EL VIERNES 18 A LAS 06:19: un hecho del 18 necesita HORA EN CDMX (Sinaloa, Sonora,
 Nayarit, Chihuahua y BCS, una hora detrás; BC, dos; QRoo, una delante). Un hecho del 18 antes de
 las 06:19 que 174 no publicó es de 174: -REC- solo si es 🔴 y un TITULAR o un COMUNICADO fija la
@@ -154,9 +154,9 @@ FORMA, CONSTRUCCIÓN Y CONTROLES
    ni en el JS EVENTOS).
  · Rediseño de 160 vigente. Acciones como SOLICITUD; portada sin hechos ni cifras; conclusiones
    sin repetir las de 174 (Culiacán: vehículos y negocios de comida como blanco, con sustracción
-   de trabajadores; agresores en motocicleta en Dolores Hidalgo y Acayucan; heridos ajenos al
-   objetivo en espacios con afluencia; laboratorio industrial en la sierra de Sinaloa sin
-   detenidos; sentencias solo por delitos comunes). Valoración sin totales ni hechos.
+   de trabajadores; Dolores Hidalgo: dos ataques a balazos el mismo día, cotejo balístico;
+   heridos en espacios con afluencia; laboratorio con toneladas de metanfetamina en Cosalá sin
+   detenidos; sentencias solo por violación y robo). Valoración sin totales ni hechos.
  · Fe de erratas SIN códigos -FE-; solo lo que 174 PUBLICÓ.
  · Móvil y texto: gen-movil.py 175 <FECHA> 174 2026-12-18 <HORA DE CORTE> · gen-texto.py ·
    node tools/validar.js reports/argos-<FECHA>.html 2026-12-18 <FECHA>.
