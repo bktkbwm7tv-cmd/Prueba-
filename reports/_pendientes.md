@@ -3837,3 +3837,40 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 6. **Sentencias**: en 175 ni la lectura directa ni el buscador dieron una sola integrable. Los arrastres de medios anteriores a la apertura se sacan del cartelón y se quedan aquí.
 7. **Presupuesto**: control 2 · coordinador 8 de 12 (2 de ellas tras procedencia R2) · ola 150 · procedencia R1 24 · R2 6 = 190 de 200.
 
+## Cerrados recientemente (ARGOS 176)
+
+- **Boletín federal del 18-dic**: sigue sin publicarse a las 11:34 del 20 (listado de `gob.mx/sspc` leído tres veces; triple consulta hecha dos veces). No hay renglones APB en 176. Se cierra como vacío constatado de la ventana; si aparece, entra con APB en la edición que lo vea.
+- **Churipitzeo (Pénjamo)**: publicado como ARG-176-004 (🔴, AP y cláusula): hora ~02:30 solo por resumen, anterior a la apertura. No es `-REC-` porque ningún titular ni comunicado fija la hora.
+- **Fe de erratas a 175** (publicada en 176): -009 deja de ser fuente única; -010 sin el «~16:45».
+- **Sentencias candidatas de 175** (NL 25 años, Morelos 11756, Colima 5018, Aguascalientes): ninguna con comunicado leído en ventana. Siguen aquí, fuera del cartelón.
+- **174-007**: municipio San Miguel de Allende por titular de Correo (ya en la fe de erratas de 175).
+
+## Abiertos que ARGOS 177 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Boletín federal del 18-dic y del 19-dic** | El del 18 no estaba publicado a las 11:34 del 20. El del 19 sale previsiblemente el 20: sus renglones son de la ventana de 176 (sin hora: APB del 19, aparte y sin sumar, con sensibilidad). Triple consulta y listado de `gob.mx/sspc`. `gabinetedeseguridad.gob.mx`: 403 del proxy desde 176. |
+| **SSPC 20-dic 10:55, psicotrópicos en la aduana del AICM** | Publicado 18 min después del cierre de 176: es de 177. Leer y fichar si procede. |
+| **FGEO 3,091 (20-dic 11:01)** | Tres detenidos por robo de motocicleta en el Istmo; publicado tras el cierre de 176. Cotejar con ARG-174-018 y con el 3,090 (Tehuantepec). |
+| **Tehuantepec, FGEO 3,090 (19-dic 16:41)** | Mismo lugar, delito, fecha del hecho (4-ene-2026) y corporación que el 3,084 (ARG-174-018). `POSIBLE DUPLICIDAD — NO INTEGRAR`. Si la fiscalía distingue a un segundo participante, ficha propia de 176 por fe de erratas (+1 🟢, +1 detenido). |
+| **Cláusulas de retiro de 176 (9)** | AP + RET: -002 Culiacán (~19:30 o «poco antes de las 8», resumen), -004 Churipitzeo (~02:30 / ~02:00 / 01:29, resumen; si un titular o comunicado la fija antes de las 08:16: `-REC-` de 175, 🔴, fe de erratas en 176), -005 terminal, -006 Velarde (tarde), -007 Guadalajara (mañana) · RETD + FR: -001 Atoyac (noche del sáb 19, ~19:40 en una versión), -003 Apatzingán (sáb 19, rutas del 20) · RETP: -008 Carricitos, -009 Gusano Blanco. |
+| **Reservas de 176** | -001 comunicado de la SSP Guerrero (`ssp.guerrero.gob.mx`: 403) y lugar de la muerte (traslado u hospital) · -002 calle o vivienda · -003 punto exacto y tipo de artefacto (minas o explosivos improvisados) · -004 quién inició (AM: «enfrentamiento»), «cinco» agresores, arma larga o de fuego, lesionado civil o agresor · -005 identidad con Los Noticieristas 166888 y Línea Directa 1753856 (novenario) · -006 4 o 5 disparos · -007 causa de muerte (bala u objeto contundente) · -008 municipio (¿Tamazula, como el Carricitos del agregado de 172?) · -009 día y municipio. |
+| **Mazatlán, subregistro posible** | El Universal (resumen): «cuatro asesinadas y cuatro heridas» el sábado 19. Vistos con ruta del 19 no fichados: motociclista del Centro (LD 1753793, fuente única), novenario (LD 1753856), Pradera Dorada (4 heridos; día 19 solo por resumen), tres jóvenes atacados en un vehículo (Luz Noticias 320145, solo titular), joven en la av. del Sol (El Universal, resumen; ¿= -005?). Si se acreditan, fe de erratas a 176. |
+| **Vistos de 176** | Tonalá, col. Jalisco (🔴 si se fija el día: muerto + herido) · Zamora, col. Ramírez y López Mateos · Mazatlán, El Venadillo (dom 20), Zona Dorada · Culiacán, col. Esthela Ortiz · Juárez, Chih., col. Aldama y estacionamiento de plaza · Juárez, N.L. · Hermosillo, menor con droga y arma · Salagua, San Felipe, Uruapan · Tlajomulco, San Agustín · Guasave, calcinado · Puebla, feminicidio y Tecamachalco. |
+| **Seguimientos** | Mazatlán, fosas (ARG-173-005): colectivo 5 o 6 → 8 → 16 o 17; sin cifra de autoridad · La Salada (ARG-173-006) · Cuautlancingo (ARG-173-015) · Nuevo Imperio (ARG-174-017) · Gusano Blanco (fases del 15 y del 17-dic). |
+| **Herencias de 175** | Cláusulas abiertas sin retiro: -002, -004, -006, -007, -008, -009, -010, -011, -013 a -018, -020 · -011 POSIBLE DUPLICIDAD con el hombre muerto en su casa (Ampliación Municipal) · -019 comunicado de la FGR no localizado · ARG-175-REC-001 Presas: hora sin fijar. |
+| **Herencias de 174 y 173** | 174-001 Villanueva (hora) · 173-016 / 174-005 Valle de Santiago (NO REVISADA en 176) · FGR Mazatlán, tres funcionarios (NO REVISADO en 176). |
+| **Sentencias candidatas (fuera del cartelón)** | NL 25 años (MVS 2026/12/17) · Morelos 11756, Cuautla · Colima 5018, Tecomán (cuarta edición) · Aguascalientes, entradas del 3 y del 16-dic · CDMX CS2026-450. Solo con comunicado leído EN VENTANA. |
+| **Cobertura con prioridad sobre el ciclo en 177** | **Sentencias `NO REVISADA` (5)**: Sin, NL, Jal, Nay, Mich. **Armamento `NO REVISADA` (10)**: BC, BCS, Sin, **Dgo (cuarta edición seguida)**, Tamps, NL, Jal, Col, Nay, Gto. **`PORTAL NO DISPONIBLE`**: Mor, Col, Tamps, Ags, CDMX, Chis (403 del proxy); NL y API SSP Mich (403 del sitio); Chih (sin respuesta); **nuevos en 176**: `gabinetedeseguridad.gob.mx` y `ssp.guerrero.gob.mx` (403 del proxy). Ciclo de 177: **B** (Noreste + Golfo). |
+
+## Deuda de método (ARGOS 176)
+
+1. **Bloqueos de red nuevos**: `gabinetedeseguridad.gob.mx` (respondía 200 en 175) y `ssp.guerrero.gob.mx` dan 403 del proxy del entorno. Abrirlos es decisión del Comisario; no se pidió ni se rodeó.
+2. **Duplicidad con boletines institucionales ya publicados**: el FGEO 3,090 repetía ARG-174-018 y llegó a ficha. Antes de fichar un boletín estatal, cruzar lugar, delito y fecha del hecho con `indice-arg-id.md` y con el `-lecturas.md` de las tres ediciones anteriores.
+3. **Identidad entre notas de un mismo municipio y noche** (terminal de Mazatlán): coincidir en lugar y noche no basta. Hacen falta dos campos individualizadores, como en la regla del *slug*.
+4. **Recall de Mazatlán incompleto**: un agregado de El Universal da 4 muertos y 4 heridos el sábado; ARGOS fichó 2 muertos. Los portales con ruta fechada (Línea Directa, Luz Noticias, Los Noticieristas) deben recorrerse por número de nota del día.
+5. **Señuelo de aniversario**: un *liveblog* «hoy 20 de diciembre» agregaba un hecho de 2024. Añadir a la plantilla de equipos: comprobar el año del hecho, no solo el día.
+6. **Fuente única sin búsqueda por titular**: cinco hechos acabaron en vistos porque el presupuesto no alcanzó para la búsqueda por titular sin `site:` (lección 2 de 175). Reservar consultas del coordinador para eso.
+7. **Recall nulo del sábado en Centro, Golfo y Noreste**: las consultas por día y por ruta solo devolvieron el 18 u otras regiones.
+8. **Dominios estatales sin confirmar**: SSP Durango y SSP BCS (la búsqueda `site:` devuelve páginas argentinas) y SSPE Aguascalientes.
+9. **Presupuesto**: control 2 · coordinador 12 de 12 (2 en la triple consulta antes de R2) · ola 150 · procedencia R1 21 de 24 · R2 6 de 6 = 191 de 200.

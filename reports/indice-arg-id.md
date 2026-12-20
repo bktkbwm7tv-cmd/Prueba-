@@ -1782,3 +1782,13 @@ en que el ARG-ID fue **definido por primera vez**.
 | `ARG-175-ARM-005` | 175 | 2026-12-17 | ARG-175-ARM-005 — Baja California · Tecate (col. California): 1 cortas, 5 largas, 0 sin categoría, 80 cartuchos, 16 cargadores, 0 detenidos; GN, Ejército y Fiscalía Estatal; aparte, boletín federal del 17 (EAP) |
 | `ARG-175-ARM-006` | 175 | 2026-12-17 | ARG-175-ARM-006 — Sinaloa · Concordia (poblado Zavala): 0 cortas, 0 largas, 0 sin categoría, 1130 cartuchos, 12 cargadores, 0 detenidos; Ejército; aparte, boletín federal del 17 (EAP) |
 | `ARG-175-ARM-007` | 175 | 2026-12-17 | ARG-175-ARM-007 — Veracruz · Ignacio de la Llave y Medellín de Bravo (2 cateos): 3 cortas, 10 largas, 0 sin categoría, 11 cartuchos, 3 cargadores, 1 detenidos; Marina, FGR y Policía Estatal; aparte, boletín federal del 17 (EAP) |
+| `ARG-176-001` | 176 | 2026-12-19 | ARG-176-001 — GUERRERO · ATOYAC DE ÁLVAREZ — ASESINAN A UN COMANDANTE DE LA POLICÍA ESTATAL EN UN ATAQUE A UNA PATRULLA; 🔴; ★★★☆☆ |
+| `ARG-176-002` | 176 | 2026-12-19 | ARG-176-002 — SINALOA · CULIACÁN — ATAQUE ARMADO EN LA COLONIA 10 DE MAYO: UN MUERTO Y UN HERIDO; 🔴; ★★★☆☆ |
+| `ARG-176-003` | 176 | 2026-12-19 | ARG-176-003 — MICHOACÁN · APATZINGÁN — EXPLOTA UNA MINA TERRESTRE Y HIERE A UN AGENTE DURANTE LA DESACTIVACIÓN DE OCHO ARTEFACTOS; 🔴; ★★★☆☆ |
+| `ARG-176-004` | 176 | 2026-12-19 | ARG-176-004 — GUANAJUATO · PÉNJAMO — AGRESIÓN ARMADA CONTRA POLICÍAS MUNICIPALES EN CHURIPITZEO: UN AGRESOR ABATIDO Y UN LESIONADO; 🔴; ★★★☆☆ |
+| `ARG-176-005` | 176 | 2026-12-19 | ARG-176-005 — SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UN JOVEN AFUERA DE UNA TERMINAL DE AUTOBUSES; 🟡; ★★☆☆☆ |
+| `ARG-176-006` | 176 | 2026-12-19 | ARG-176-006 — SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UNA MUJER EN UNA CALLE DE LA COLONIA FEDERICO VELARDE; 🟡; ★★★☆☆ |
+| `ARG-176-007` | 176 | 2026-12-19 | ARG-176-007 — JALISCO · GUADALAJARA — MATAN A UN COMERCIANTE EN LA COLONIA CUAUHTÉMOC; 🟡; ★★★☆☆ |
+| `ARG-176-008` | 176 | 2026-12-19 | ARG-176-008 — DURANGO · CARRICITOS — MARINA DESMANTELA UN LABORATORIO DE METANFETAMINA CON NUEVE REACTORES; 🟢; ★★★★☆ |
+| `ARG-176-009` | 176 | 2026-12-19 | ARG-176-009 — AGUASCALIENTES — OPERACIÓN GUSANO BLANCO: DETIENEN A UN BUSCADO POR LA FISCALÍA DE COLIMA POR SECUESTRO AGRAVADO; 🟢; ★★★★☆ |
+| `ARG-176-SEN-001` | 176 | 2026-12-19 | ARG-176-SEN-001 — Yucatán · Motul: robo con violencia, juicio abreviado, 2 sentenciados, 1 año 11 meses 29 días enunciada para ambos; FGE Yucatán (comunicado leído); causa 87/2025 |
