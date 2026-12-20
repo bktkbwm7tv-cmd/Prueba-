@@ -56,7 +56,7 @@ DEBES ENCONTRAR: última edición argos-2026-12-19 (ARGOS 175) y 490 archivos en
 reports/ (incluida esta orden). ARGOS 139 a 175 NO ESTÁN EN main; 174 en
 claude/relaxed-feynman-xlgyfu y 175 en claude/gracious-feynman-cnruq6, encima de 174.
 Comprueba: grep -c 'Última consulta' reports/argos-2026-12-19.html debe dar 10.
-SI APARECE UNA RAMA O UN ARCHIVO DE LA FECHA DE HOY (175 YA HECHO), PARA Y AVÍSAME. Si algún
+SI APARECE UNA RAMA O UN ARCHIVO DE LA FECHA DE HOY (176 YA HECHO), PARA Y AVÍSAME. Si algún
 merge NO es fast-forward, PARA Y AVÍSAME. PEGA ESTA ORDEN EN UNA SOLA SESIÓN.
 
 PORTALES QUE NO SE PUDIERON LEER: Morelos, Colima, Tamaulipas, Aguascalientes, CDMX y, desde
@@ -114,13 +114,17 @@ ENCARGOS, PRIMERO Y SIN NEGOCIAR
 ================================================================================
  0. CICLO: A (Noroeste + Centro), después de la prioridad sobre el ciclo.
  1. BOLETÍN FEDERAL DEL 18-DIC: leerlo y fecharlo; integrar con APB y sensibilidad.
- 2. CLÁUSULAS DE 175 (12): AP+RET -002 Tepito, -006 Zapopan, -009 Mazatlán reciclado, -010
-    Montuosa · RET -020 Corral de Piedra (mañana por resumen) · RETD -011 Monterrey · RETP
+ 2. CLÁUSULAS DE 175 (13): AP+RET -002 Tepito, -006 Zapopan, -009 Mazatlán reciclado, -010
+    Montuosa · RET -004 Las Américas (noche o mañana), -020 Corral de Piedra (mañana por
+    resumen) · RETD -011 Monterrey · RETP
     -013 Querétaro (jueves 17 según un medio), -014 Tlalpan, -015 Ejutla, -016 aduana SLRC,
     -017 Tuxtepec, -018 Tapachula · FR -007 y -008 (Mazatlán, publicados el 19).
  3. RESERVAS DE 175: -001 hora y esposo herido · -006 madrugada del 18 o noche del 17 · -016
     conteo exacto de cartuchos · -019 comunicado de la FGR (solo por resumen) y vínculo con
-    Enjambre · -020 cartulinas contra un grupo rival (una fuente; no se elevó a 🔴).
+    Enjambre · -020 cartulinas contra un grupo rival (una fuente; no se elevó a 🔴) ·
+    -011 POSIBLE DUPLICIDAD: Milenio y Zócalo (sin fecha en la ruta) dan un hombre de 24 años
+    muerto dentro de su casa en Ampliación Municipal la madrugada del sáb 19; si una fuente con
+    fecha lo separa de -011, es +1 muerto de la ventana de 175 (fe de erratas) o ficha de 176.
  4. HERENCIAS DE 174 Y 173: 174-001 hora («poco antes de las 11:00»: si se fija, pasa a 173)
     · 174-007 municipio (Dolores Hidalgo o San Miguel de Allende) · 173-016 / 174-005 Valle de
     Santiago (patrón compartido, duplicidad no acreditada) · ARG-175-REC-001 Presas de
@@ -128,7 +132,7 @@ ENCARGOS, PRIMERO Y SIN NEGOCIAR
  5. SENTENCIAS: NL 25 años · Morelos 11756 · Colima 5018 · Aguascalientes: solo con comunicado
     leído EN VENTANA; si no, quedan en pendientes, no en el cartelón. Lee FGEO, FGE Guerrero,
     FGE Yucatán y FGE Coahuila desde el 19-dic 08:16.
- 6. VISTOS DE 175: Pénjamo lesionada (cuarto ataque) · Los Silos (Tlajomulco; causa no
+ 6. VISTOS DE 175: Pénjamo lesionada (uno de los cuatro ataques) · Los Silos (Tlajomulco; causa no
     informada) · Tihuatlán · Poza Rica · Hermosillo La Matanza · Guasave · Zamora El Valle ·
     Mazatlán FGR (3 funcionarios).
  7. SEGUIMIENTO (fuera del semáforo): Oteapan · La Salada · Villa Unión · Tala · Nuevo
