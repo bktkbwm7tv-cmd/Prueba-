@@ -1792,3 +1792,42 @@ en que el ARG-ID fue **definido por primera vez**.
 | `ARG-176-008` | 176 | 2026-12-19 | ARG-176-008 — DURANGO · CARRICITOS — MARINA DESMANTELA UN LABORATORIO DE METANFETAMINA CON NUEVE REACTORES; 🟢; ★★★★☆ |
 | `ARG-176-009` | 176 | 2026-12-19 | ARG-176-009 — AGUASCALIENTES — OPERACIÓN GUSANO BLANCO: DETIENEN A UN BUSCADO POR LA FISCALÍA DE COLIMA POR SECUESTRO AGRAVADO; 🟢; ★★★★☆ |
 | `ARG-176-SEN-001` | 176 | 2026-12-19 | ARG-176-SEN-001 — Yucatán · Motul: robo con violencia, juicio abreviado, 2 sentenciados, 1 año 11 meses 29 días enunciada para ambos; FGE Yucatán (comunicado leído); causa 87/2025 |
+| `ARG-177-001` | 177 | 2026-12-20 | ARG-177-001 — JALISCO · TLAQUEPAQUE — ASESINAN A UN MANDO DE LA POLICÍA MUNICIPAL EN SU DÍA DE DESCANSO; SU HIJO, HERIDO; 🔴; ★★★☆☆ |
+| `ARG-177-002` | 177 | 2026-12-20 | ARG-177-002 — MICHOACÁN · INDAPARAPEO — EMBOSCAN A MILITARES: UNO MUERTO Y OTRO HERIDO; 🔴; ★★★☆☆ |
+| `ARG-177-003` | 177 | 2026-12-20 | ARG-177-003 — MICHOACÁN · CHARO — TRES PRESUNTOS SECUESTRADORES ABATIDOS EN UN ENFRENTAMIENTO CON FUERZAS DE SEGURIDAD; 🟡; ★★★☆☆ |
+| `ARG-177-004` | 177 | 2026-12-20 | ARG-177-004 — NUEVO LEÓN · VALLECILLO — UN CIVIL ARMADO ABATIDO EN UN ENFRENTAMIENTO CON FUERZA CIVIL; 🟡; ★★★☆☆ |
+| `ARG-177-005` | 177 | 2026-12-20 | ARG-177-005 — GUANAJUATO · LEÓN — ATAQUE ARMADO EN SAN FELIPE DE JESÚS: UN JOVEN MUERTO; 🟡; ★★☆☆☆ |
+| `ARG-177-006` | 177 | 2026-12-20 | ARG-177-006 — VERACRUZ · MINATITLÁN — ASESINAN A BALAZOS A UNA MUJER AFUERA DE UN CENTRO NOCTURNO; 🟡; ★★★☆☆ |
+| `ARG-177-007` | 177 | 2026-12-20 | ARG-177-007 — OAXACA · TEHUANTEPEC — ASESINAN A BALAZOS A UN HOMBRE LIGADO A UNA ORGANIZACIÓN SINDICAL; 🟡; ★★★☆☆ |
+| `ARG-177-008` | 177 | 2026-12-20 | ARG-177-008 — MICHOACÁN · MORELIA — ASESINAN A BALAZOS A UN HOMBRE EN LA COLONIA WENCESLAO VICTORIA; 🟡; ★★★☆☆ |
+| `ARG-177-009` | 177 | 2026-12-20 | ARG-177-009 — MICHOACÁN · JACONA — ASESINAN A BALAZOS A UN COMERCIANTE EN LA COLONIA REVOLUCIÓN; 🟡; ★★★☆☆ |
+| `ARG-177-010` | 177 | 2026-12-20 | ARG-177-010 — SINALOA · MAZATLÁN — MATAN A BALAZOS A UN HOMBRE EN LA COLONIA FRANCISCO I. MADERO; 🟡; ★★★☆☆ |
+| `ARG-177-011` | 177 | 2026-12-20 | ARG-177-011 — SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UN CICLISTA EN LOMAS DEL MAR; 🟡; ★★★☆☆ |
+| `ARG-177-012` | 177 | 2026-12-20 | ARG-177-012 — SINALOA · MAZATLÁN — EJECUTAN A UN MESERO EN EL MALECÓN; 🟡; ★★★☆☆ |
+| `ARG-177-013` | 177 | 2026-12-20 | ARG-177-013 — SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UN HOMBRE EN SU CASA DE LA COLONIA SANTA TERESA; 🟡; ★★★☆☆ |
+| `ARG-177-014` | 177 | 2026-12-21 | ARG-177-014 — SINALOA · MAZATLÁN — BALEAN A UN HOMBRE BAJO UN PASO A DESNIVEL EN EL NORTE DEL PUERTO; 🟡; ★★★☆☆ |
+| `ARG-177-015` | 177 | 2026-12-21 | ARG-177-015 — SINALOA · CULIACÁN — ASESINAN A UN JOVEN JUNTO A UN CASINO EN TRES RÍOS; 🟡; ★★★☆☆ |
+| `ARG-177-016` | 177 | 2026-12-20 | ARG-177-016 — SINALOA · CULIACÁN — HIEREN DE BALA A UN HOMBRE AL LLEGAR A SU CASA EN CAPISTRANO; 🟡; ★★★☆☆ |
+| `ARG-177-017` | 177 | 2026-12-21 | ARG-177-017 — SINALOA · CULIACÁN — HOMBRES ARMADOS IRRUMPEN EN UN GIMNASIO Y DISPARAN CONTRA UNA CAMIONETA; 🟡; ★★★☆☆ |
+| `ARG-177-018` | 177 | 2026-12-21 | ARG-177-018 — CHIHUAHUA · JUÁREZ — MUERE EN EL HOSPITAL UN JOVEN BALEADO DE MADRUGADA; SEÑALAN A UN FAMILIAR; 🟡; ★★★☆☆ |
+| `ARG-177-019` | 177 | 2026-12-21 | ARG-177-019 — PUEBLA · SAN MARTÍN TEXMELUCAN — MATAN A UN HOMBRE DENTRO DE UNA CASA; 🟡; ★★★☆☆ |
+| `ARG-177-020` | 177 | 2026-12-21 | ARG-177-020 — ESTADO DE MÉXICO · TLALNEPANTLA — HALLAN MUERTO A UN HOMBRE EN LA CALLE TRAS UN ATAQUE ARMADO; 🟡; ★★★☆☆ |
+| `ARG-177-021` | 177 | 2026-12-21 | ARG-177-021 — NUEVO LEÓN · GENERAL ZUAZUA — BALEAN A DOS TRABAJADORES EN EL ASALTO A UNA CARNICERÍA; 🟡; ★★★☆☆ |
+| `ARG-177-022` | 177 | 2026-12-21 | ARG-177-022 — OAXACA · LOMA BONITA — DETIENEN A UN PRESUNTO OPERADOR CRIMINAL DE LA CUENCA DEL PAPALOAPAN CON DOS ARMAS; 🟢; ★★★★☆ |
+| `ARG-177-023` | 177 | 2026-12-21 | ARG-177-023 — OAXACA · SAN MIGUEL PANIXTLAHUACA — APREHENDEN AL REGIDOR DE SEGURIDAD EN FUNCIONES POR HOMICIDIO CALIFICADO; 🟢; ★★★★☆ |
+| `ARG-177-024` | 177 | 2026-12-21 | ARG-177-024 — SINALOA · EL ZAPOTE DE LOS MOYA — MARINA INHABILITA DOS LABORATORIOS DE METANFETAMINA; 🟢; ★★★★☆ |
+| `ARG-177-025` | 177 | 2026-12-20 | ARG-177-025 — GUERRERO · ACAPULCO — APREHENDEN A UN HOMBRE POR ROBO AGRAVADO A UNA TIENDA DE CONVENIENCIA; 🟢; ★★★☆☆ |
+| `ARG-177-026` | 177 | 2026-12-20 | ARG-177-026 — ZACATECAS · TABASCO — DOS DETENIDOS CON DROGA EN DOSIS Y 33 PONCHALLANTAS EN EL CHIQUE; 🟢; ★★★☆☆ |
+| `ARG-177-027` | 177 | 2026-12-20 | ARG-177-027 — CIUDAD DE MÉXICO · AICM — ASEGURAN TRES ENVÍOS POSTALES CON METANFETAMINA A CATAR, ITALIA Y ESPAÑA; 🟢; ★★★☆☆ |
+| `ARG-177-028` | 177 | 2026-12-20 | ARG-177-028 — CIUDAD DE MÉXICO · AICM — ASEGURAN 450 COMPRIMIDOS DE UN PSICOTRÓPICO PROCEDENTES DE FRANCIA; 🟢; ★★★☆☆ |
+| `ARG-177-ARM-001` | 177 | 2026-12-20 | ARG-177-ARM-001 — Baja California · San Quintín: 2 largas, 343 cartuchos, 6 cargadores, 1 detenido; aparte, no se suma (agregado del 18 al 20-dic, día no publicado) |
+| `ARG-177-ARM-002` | 177 | 2026-12-20 | ARG-177-ARM-002 — Michoacán · Indaparapeo y Charo: 7 sin categoría, 1 especial, 320 cartuchos, 13 cargadores, 2 granadas; aparte, no se suma (agregado del 18 al 20-dic, día no publicado) |
+| `ARG-177-ARM-003` | 177 | 2026-12-20 | ARG-177-ARM-003 — Oaxaca · Loma Bonita (col. La Escobeta): 1 corta, 1 larga, 3 cartuchos, 1 cargador, 1 detenido; aparte, no se suma (agregado del 18 al 20-dic, día no publicado) |
+| `ARG-177-ARM-004` | 177 | 2026-12-20 | ARG-177-ARM-004 — Sinaloa · Escuinapa (Copales): 2 granadas; aparte, no se suma (agregado del 18 al 20-dic, día no publicado) |
+| `ARG-177-ARM-005` | 177 | 2026-12-20 | ARG-177-ARM-005 — Sinaloa · Mazatlán y Concordia (El Habalito del Tubo y Mesillas): 4 largas, 833 cartuchos, 31 cargadores; aparte, no se suma (agregado del 18 al 20-dic, día no publicado) |
+| `ARG-177-ARM-006` | 177 | 2026-12-20 | ARG-177-ARM-006 — Zacatecas · Jalpa (Los Santiagos): 11 largas, 442 cartuchos, 21 cargadores, 2 detenidos; aparte, no se suma (agregado del 18 al 20-dic, día no publicado) |
+| `ARG-177-ARM-007` | 177 | 2026-12-19 | ARG-177-ARM-007 — Sinaloa · Mazatlán (cateo): 1 larga, 30 cartuchos, 1 cargador, 1 detenido; evento anterior publicado durante el corte, no se suma |
+| `ARG-177-SEN-001` | 177 | 2026-12-20 | ARG-177-SEN-001 — Jalisco · Zapopan: robo calificado en vivienda, procedimiento abreviado, 1 sentenciado, 7 años 2 meses 12 días; comunicado 2347, Fiscalía de Jalisco (leído) |
+| `ARG-177-SEN-002` | 177 | 2026-12-20 | ARG-177-SEN-002 — Jalisco · Ixtlahuacán de los Membrillos: robo calificado a comercio, procedimiento abreviado, 1 sentenciado, 4 años 6 meses; comunicado 2349, Fiscalía de Jalisco (leído) |
+| `ARG-177-SEN-003` | 177 | 2026-12-21 | ARG-177-SEN-003 — Jalisco · Guadalajara: robo calificado de camioneta, 1 sentenciado, 6 años 9 meses; comunicado 2351, Fiscalía de Jalisco (leído) |
+| `ARG-177-SEN-004` | 177 | 2026-12-21 | ARG-177-SEN-004 — Jalisco · Zapopan: abuso sexual infantil agravado, procedimiento abreviado, 1 sentenciado, 4 años 11 meses 29 días; comunicado 2352, Fiscalía de Jalisco (leído) |

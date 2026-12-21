@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 175 (corte 2026-12-19; ventana 18-dic 06:19 → 19-dic 08:16, 25 h 57 min).
+**Última actualización**: ARGOS 177 (corte 2026-12-21; ventana 20-dic 10:37 → 21-dic 13:38, 27 h 01 min).
 
 ---
 
@@ -74,6 +74,10 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 **ARGOS 174 publicado el 18-dic** (ventana 17-dic 11:25 → 18-dic 06:19, 18 h 54 min; Bloque 0 a las 06:19, «Procede» a las 06:21; rama `claude/relaxed-feynman-xlgyfu`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-175.md`** (y `_ordenes-ARGOS-175.txt`).
 
 **ARGOS 175 publicado el 19-dic** (ventana 18-dic 06:19 → 19-dic 08:16, 25 h 57 min; Bloque 0 a las 08:16, «Procede» a las 10:02; rama `claude/gracious-feynman-cnruq6`, encima de `claude/relaxed-feynman-xlgyfu`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-176.md`** (y `_ordenes-ARGOS-176.txt`).
+
+**ARGOS 176 publicado el 20-dic** (ventana 19-dic 08:16 → 20-dic 10:37, 26 h 21 min; rama `claude/eager-mayer-z6le9g`, encima de `claude/gracious-feynman-cnruq6`).
+
+**ARGOS 177 publicado el 21-dic** (ventana 20-dic 10:37 → 21-dic 13:38, 27 h 01 min; Bloque 0 a las 13:38, «Procede» a las 15:18; rama `claude/nice-albattani-35ky10`, encima de `claude/eager-mayer-z6le9g`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-178.md`** (y `_ordenes-ARGOS-178.txt`).
 
 **ARGOS 168 publicado el 9-dic** (ventana larga 7-dic 03:10 → 9-dic 06:29, 51 h 19 min; «Procede» a las 06:36; rama `claude/argos-168-nacional-jbpalc`, encima de `claude/argos-167-nacional-bdh2if`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-169.md`** (y `_ordenes-ARGOS-169.txt`).
 
@@ -3874,3 +3878,41 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 7. **Recall nulo del sábado en Centro, Golfo y Noreste**: las consultas por día y por ruta solo devolvieron el 18 u otras regiones.
 8. **Dominios estatales sin confirmar**: SSP Durango y SSP BCS (la búsqueda `site:` devuelve páginas argentinas) y SSPE Aguascalientes.
 9. **Presupuesto**: control 2 · coordinador 12 de 12 (2 en la triple consulta antes de R2) · ola 150 · procedencia R1 21 de 24 · R2 6 de 6 = 191 de 200.
+
+## Cerrados recientemente (ARGOS 177)
+
+- **Boletín federal del 18 al 20-dic**: leído (SSPC, 21-dic 08:47); en tabla aparte, marca DNP.
+- **SSPC 20-dic 10:55, psicotrópicos en el AICM**: ficha ARG-177-028.
+- **FGEO 3,091**: otro hecho (17-dic, Juchitán y Unión Hidalgo), anterior a la ventana.
+- **Municipios de ARG-176-008 (Tamazula) y -009 (Aguascalientes)**: fe de erratas de 177.
+- **Vistos de 176**: El Venadillo, motociclista del Centro y Esthela Ortiz tienen segundo emisor; plaza Las Misiones, ataque el 18 y hallazgo el 20.
+- **Jalisco en sentencias y armamento**: portal leído por su API; deja de ser NO REVISADA.
+
+## Abiertos que ARGOS 178 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Boletín federal del 21-dic** | No publicado a las 15:39 del 21. Triple consulta y listado de `gob.mx/sspc`. |
+| **Publicado tras el cierre de 177** | FGEO 3,095 (21-dic 14:30) · Jalisco 2354 (14:57, 24 personas localizadas del 14 al 20-dic) y 2355 (15:02, vinculación a proceso). Son de 178. |
+| **Cláusulas de retiro de 177 (24)** | AP + RET (12): -001 Tlaquepaque, -002 Indaparapeo, -003 Charo, -006 Minatitlán, -007 Tehuantepec, -008 Morelia, -009 Jacona, -010 a -013 Mazatlán, -025 Acapulco · RETD + FR (6): -004 Vallecillo, -005 León, -016 Culiacán, -019 Texmelucan, -020 Tlalnepantla, -021 Zuazua · RETP (6): -022, -023, -024, -026, -027, -028. Un titular o comunicado que fije la hora de Indaparapeo antes de las 10:37 del 20 la pasa a `-REC-` de 176, con fe de erratas. |
+| **Reservas de 177** | -001 hora, vehículo, edad del hijo · -002 hora (tres versiones) y estado del herido · -003 y -004 quién inició: si fue agresión a un patrullaje, pasan a rojo · -005 si la nota de AM del 20 (dos lesionados) es el mismo ataque; con heridos acreditados sería rojo · -006 posible relación con otro homicidio · -012 modo de ataque (motocicleta o vehículo) · -014 y -016 evolución de los heridos · -018 parentesco y detención, contradichos; si se acredita la detención, ficha verde · -020 «maniatado» y «emplayado»: mismo cuerpo u otro · -021 comercio o vivienda. |
+| **Agregado federal, renglones sin día** | ARG-177-ARM-001 a -006: si un comunicado fija el día dentro de la ventana, se integran por fe de erratas. Relación de las 7 armas de Indaparapeo y Charo con las fichas -002 y -003: no acreditada. |
+| **Vistos de 177** | Ecatepec, col. Granjas (🔴 si se fija el día y el saldo) · Acapulco, mujer y restos en bolsas (los restos, 🔴) · Jacona, col. 20 de Noviembre · Zamora, La Estancia · Acayucan · Culiacán, detenido del domingo · Juárez, tres detenidos por Las Misiones · Cancún · Puebla, San Diego Manzanilla · Ensenada y Tijuana · Cócorit. Tonalá, col. Jalisco: sigue sin día. |
+| **Jalisco, ventana de 176** | Comunicados 2340 (3 sentenciados, 7 años 4 meses), 2345 y 2346: 176 declaró el portal NO REVISADA. Subregistro anotado en las fuentes de 177. |
+| **Cláusulas y reservas de 176** | -001 a -007 siguen abiertas; -008 y -009, sin día. Tehuantepec, FGEO 3,090: POSIBLE DUPLICIDAD con ARG-174-018. |
+| **Herencias de 175 y anteriores** | Las de la tabla de 177, sin novedad. ARG-175-012 tiene segundo emisor (golpepolitico.com 2026/12/18). |
+| **Seguimientos** | Fosas de Mazatlán (ARG-173-005) · La Salada (ARG-173-006) · Cuautlancingo (ARG-173-015) · Nuevo Imperio (ARG-174-017) · Gusano Blanco. |
+| **Sentencias candidatas** | NL, Zuazua, 25 años · Ahome, 5 a 54 años · Morelos 11756 · Colima 5018 · CDMX CS2026-450. Solo con comunicado leído EN VENTANA. |
+| **Cobertura con prioridad sobre el ciclo en 178** | **Sentencias `NO REVISADA` (10)**: NL, Sin, BC, BCS, Son, Chih, Dgo, Gto, Ags, Camp. **Armamento `NO REVISADA` (17)**: BC, Son, Chih, Sin, Nay, Ags, Mich, CDMX, Edomex, Mor, Pue, Tlax, Hgo, Qro, Chis, Camp, QRoo. **`PORTAL NO DISPONIBLE` (14)**: Mor, Col, Tamps, Ags, CDMX, Chis, `gabinetedeseguridad.gob.mx`, `ssp.guerrero.gob.mx`, `seguridad.durango.gob.mx`, `sspbcs.gob.mx` (403 del proxy); NL, API SSP Mich, `fgenay.gob.mx` (403 del sitio); Chih (sin respuesta). Ciclo de 178: **C** (Occidente + Sureste). |
+
+## Deuda de método (ARGOS 177)
+
+1. **Fuente única falsa**: Jacona, Lomas del Mar y Zuazua llegaron al borrador como fuente única y tenían de dos a siete emisores. La búsqueda por titular sin `site:` va antes de marcar la ficha.
+2. **Titular de otro caso**: un titular de Milenio sin fecha en la ruta se unió a la víctima de Minatitlán por municipio y sexo. Sin fecha en la ruta hacen falta dos campos individualizadores.
+3. **«0 detenidos» no es un dato** si ninguna autoridad lo publicó: «sin detenidos publicados».
+4. **Hora local**: las horas de Sinaloa se escriben con su equivalencia en CDMX (el malecón, 23:00 allí, son las 00:00 del 21 en CDMX).
+5. **Suma propia en un titular** («85 dosis»): declararla o publicar los sumandos.
+6. **Cobertura de sentencias y armamento en retroceso** (22 y 15 de 32): la ola gastó en hechos. En 178, reservar por equipo un mínimo de consultas para cada módulo.
+7. **Discrepancia no es errata**: si 176 publicó lo que decía su comunicado, la versión distinta de otro emisor va como discrepancia.
+8. **Presupuesto**: control 2 · coordinador 12 de 12 (2 en la triple consulta antes de R2) · ola 150 · procedencia R1 24 de 24 (10 en el arbitraje previo) · R2 6 de 6 = 194 de 200.
+9. **Titular visto solo en la lista de enlaces**: «12 balazos» (Noroeste) entró en R1 y salió en R2. Sin fecha ni segundo campo, no entra.
