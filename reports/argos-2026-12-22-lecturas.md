@@ -8,7 +8,14 @@ Todo lo de este archivo se leyó con `curl` en el portal emisor. Los nombres y a
 - **200**: `gob.mx/sspc`, `gob.mx/semar`, `gob.mx/defensa`, `gob.mx/guardianacional` (archivo/prensa); `fiscaliaguerrero.gob.mx`, `portal.fgeo.gob.mx`, `sitio.fgecoahuila.gob.mx`, `ssp.zacatecas.gob.mx` (API WP); `fge.yucatan.gob.mx/comunicacion-social/listado`; `fiscalia.jalisco.gob.mx` (API propia).
 - **FGE Coahuila**: responde, pero su última entrada es del 31-ago-2026: no cubre la ventana.
 - **FGE Guerrero**: dos entradas en inglés sobre casinos (7814, 21-dic 18:58; 7818, 20:06) entre los boletines: contenido ajeno al emisor. No se usan; lo que salga de este portal se coteja con otro emisor.
+- **`gob.mx/fgr` (archivo/prensa)**: 200, pero su listado termina en enero de 2023: no cubre la ventana.
+- **Nuevos sin acceso**: `sseguridad.edomex.gob.mx` (403 del proxy); `fgr.org.mx` y `fiscalia.durango.gob.mx` (sin respuesta). `PORTAL NO DISPONIBLE`; no se rodean.
 - No se reintentan (orden del Comisario): Morelos, Colima, Tamaulipas, Aguascalientes, CDMX, Chiapas, `gabinetedeseguridad.gob.mx`, `ssp.guerrero.gob.mx`, `seguridad.durango.gob.mx`, `sspbcs.gob.mx` (403 del proxy); Nuevo León, API de SSP Michoacán, `fgenay.gob.mx` (403 del sitio); Chihuahua (sin respuesta). `PORTAL NO DISPONIBLE`.
+
+## Relectura de las 08:29
+
+- `gob.mx/sspc`: última entrada, 21-dic 13:34; **sin boletín del 21-dic**. Defensa: 21-dic 17:21. Semar: 22-dic 06:23. FGE Guerrero: 7824. Jalisco: 2355. Sin entradas nuevas.
+- **FGE Guerrero 7815**, sintaxis cotejada: el grupo está «relacionado con actividades de venta y distribución de droga, extorsión a transportistas, así como con la planeación y ejecución de homicidios en las colonias La Mira, Potrerillo, Palomares, Barra de Coyuca y Luces del mar».
 
 ## Federales
 

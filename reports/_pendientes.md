@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 177 (corte 2026-12-21; ventana 20-dic 10:37 → 21-dic 13:38, 27 h 01 min).
+**Última actualización**: ARGOS 178 (corte 2026-12-22; ventana 21-dic 13:38 → 22-dic 08:12, 18 h 34 min).
 
 ---
 
@@ -78,6 +78,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 **ARGOS 176 publicado el 20-dic** (ventana 19-dic 08:16 → 20-dic 10:37, 26 h 21 min; rama `claude/eager-mayer-z6le9g`, encima de `claude/gracious-feynman-cnruq6`).
 
 **ARGOS 177 publicado el 21-dic** (ventana 20-dic 10:37 → 21-dic 13:38, 27 h 01 min; Bloque 0 a las 13:38, «Procede» a las 15:18; rama `claude/nice-albattani-35ky10`, encima de `claude/eager-mayer-z6le9g`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-178.md`** (y `_ordenes-ARGOS-178.txt`).
+
+**ARGOS 178 publicado el 22-dic** (ventana 21-dic 13:38 → 22-dic 08:12, 18 h 34 min; Bloque 0 a las 08:12, «Procede» a las 08:18; rama `claude/quirky-tesla-e48o6y`, encima de `claude/nice-albattani-35ky10`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-179.md`** (y `_ordenes-ARGOS-179.txt`).
 
 **ARGOS 168 publicado el 9-dic** (ventana larga 7-dic 03:10 → 9-dic 06:29, 51 h 19 min; «Procede» a las 06:36; rama `claude/argos-168-nacional-jbpalc`, encima de `claude/argos-167-nacional-bdh2if`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-169.md`** (y `_ordenes-ARGOS-169.txt`).
 
@@ -3916,3 +3918,38 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 7. **Discrepancia no es errata**: si 176 publicó lo que decía su comunicado, la versión distinta de otro emisor va como discrepancia.
 8. **Presupuesto**: control 2 · coordinador 12 de 12 (2 en la triple consulta antes de R2) · ola 150 · procedencia R1 24 de 24 (10 en el arbitraje previo) · R2 6 de 6 = 194 de 200.
 9. **Titular visto solo en la lista de enlaces**: «12 balazos» (Noroeste) entró en R1 y salió en R2. Sin fecha ni segundo campo, no entra.
+
+## Cerrados en ARGOS 178
+
+- **ARG-177-ARM-002, día**: Defensa fija el 20-dic; armamento integrado al total de 177 por fe de erratas.
+- **ARG-177-002, quién inició**: agresión a militares que atendían un reporte municipal (Defensa, leído). El rojo se sostiene.
+- **San Andrés Tuxtla, vehículo de traslados incendiado**: es del 24-feb-2026.
+- **Cobertura**: las 10 fiscalías y 14 de las 17 secretarías heredadas quedaron revisadas.
+
+## Abiertos que ARGOS 179 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Boletín federal del 21-dic** | No publicado a las 08:29 del 22. Los renglones con día 21 y hora sin publicar son frontera entre 177 y 178. |
+| **Cláusulas de retiro de 178 (12)** | AP + RET (7): -001 Centro Histórico, -003 Tijuana, -004 Culiacán, -005 Salamanca, -006 Zamora, -007 Mazatlán, -011 Salamanca (detención) · RETD (2): -002 y -012 Tlaxco · RETP (3): -008 Acapulco, -009 Tonameca, -010 Magdalena Apasco. La hora de Salamanca antes de las 13:38 del 21, por titular o comunicado, la pasa a `-REC-` de 177. |
+| **Reservas de 178** | -001 segundo herido; mujer de Circunvalación · -002 día, hora, privación de la libertad · -003 uno o dos hechos · -005 una o dos mujeres heridas (un solo titular) y estado del precandidato · -007 posible duplicidad con LN 2026/12/22 167038 · -011 y -012 corporación. |
+| **Indaparapeo y Charo** | Hora del ataque de Pueblo Nuevo y si los tres abatidos de San Felipe (Charo) son los mismos. Con hora anterior a las 10:37 del 20, `-REC-` de 176. |
+| **Reservas de 177** | -004 Vallecillo (patrullaje: rojo) · -005 León (heridos: rojo) · -006 relación con otro homicidio · -007 posible segundo homicidio en la misma colonia · -018 detención y parentesco · -020 cuerpo envuelto en Tlalnepantla (Cúspide México 2026/12/22). Siguen abiertas las demás cláusulas de 177. |
+| **Agregado federal del 18 al 20** | ARG-177-ARM-001 y -003 a -006, sin día. |
+| **Vistos de 178** | Coquimatlán (🔴 si se fija el día) · Cuernavaca (🔴 si se fijan día y año) · Zapopan, San Juan de Ocotán · Acapulco, mujer y restos, y hombre con huellas de tortura · Jojutla · Buenavista · Ojinaga · Ecatepec, col. Granjas · SLP, tres civiles armados muertos · Tijuana, Otay y Buenos Aires Norte · Ensenada, Valle de la Trinidad. |
+| **Armamento, Sinaloa** | Línea Directa 2026-12-21 (1754437), «saldo preliminar» del lunes: sin cantidad. Buscar el comunicado. |
+| **Herencias de 176, 175 y anteriores** | Las de la tabla de 178, sin novedad. |
+| **Seguimientos** | La Salada (ARG-173-006): 13 restos en 9 fosas, titular atribuido a la FGE; investigación a un exfiscal (La Jornada 2026/12/22) · fosas de Mazatlán (ARG-173-005) · Cuautlancingo (ARG-173-015) · Nuevo Imperio (ARG-174-017) · Gusano Blanco · Viesca. |
+| **Sentencias candidatas** | Ahome, 5 personas, 270 años en conjunto · FGR DPE/5782/2026 San Marcos, DPE/5781/2026 Cancún y 941/26 Culiacán · NL Zuazua, 25 años · Zacatecas, Jalpa federal, 10 años. Solo con comunicado leído. |
+| **Cobertura con prioridad sobre el ciclo en 179** | **Sentencias `NO REVISADA` (1)**: Qro. **Armamento `NO REVISADA` (5)**: NL, Dgo, Ags, Hgo, Qro. **`PORTAL NO DISPONIBLE` (17)**: los 14 de 178 más `sseguridad.edomex.gob.mx` (403 del proxy), `fgr.org.mx` y `fiscalia.durango.gob.mx` (sin respuesta). Ciclo de 179: **A** (Noroeste + Centro). |
+
+## Deuda de método (ARGOS 178)
+
+1. **Presupuesto de procedencia mal repartido**: las 6 búsquedas del arbitraje de Indaparapeo no se descontaron de R1; R2 se hizo sin búsquedas. Llevar la cuenta tras cada lanzamiento.
+2. **Cifra de víctimas con un solo titular** (Salamanca): fija la confianza de la ficha.
+3. **Medio nacional sin buscar**: Excélsior y El Universal faltaban en tres fichas.
+4. **Coletilla automática**: «ningún detenido publicado» se colaba en el globo del mapa cuando la detención iba en ficha propia. Corregido en `add()`.
+5. **Fe de erratas de una cifra**: arrastra eventos, estados, lectura regional y sensibilidad de la edición corregida.
+6. **Durango** quedó fuera del encargo del equipo Noroeste: lo cubrió Noreste. Asignarlo de forma expresa.
+7. **Noche del 21 y madrugada del 22**: casi sin indexar a las 08:12. Un cierre tan temprano deja esa franja para la edición siguiente.
+8. **Presupuesto**: control 2 · coordinador 12 · ola 150 · procedencia 30 = 194 de 200.

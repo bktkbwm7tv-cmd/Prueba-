@@ -38,7 +38,7 @@ E, F, K = [], {}, {}
 # clave, color, (estado, región, entidad), municipio, fecha, hora, día, título, lugar, publicación, marcas, saldo, panel, fechadas, campos F, …
 def add(k, color, geo, mun, fecha, hora, dia, title, lugar, pub, marcas, saldo, panel, fech, f, **kw):
     i = len(E) + 1
-    hecho = " · ".join([lugar, pub] + marcas + [saldo] + ([] if color == "verde" or "detenid" in saldo else [NOD]))
+    hecho = " · ".join([lugar, pub] + marcas + [saldo] + ([] if color == "verde" or "detenid" in saldo or "detención" in saldo else [NOD]))
     e = ev(i, color, *geo, mun, fecha, hora, dia, hora, title, hecho, panel, fech, hk=100 - i, **kw)
     e["F"] = f; E.append(e); K[k] = e["id"]; F[f"{i:03d}"] = f
 
@@ -52,47 +52,47 @@ BCN, TLA = ("MX-BCN", "Noroeste", "Baja California"), ("MX-TLA", "Centro", "Tlax
 add("centro", "rojo", CMX, "Cuauhtémoc (Centro Histórico)", D21, "lunes 21, por ruta; tarde (solo por resumen)", RUTA21,
     "CIUDAD DE MÉXICO · CENTRO HISTÓRICO — MATAN A UN HOMBRE EN PLENA ZONA COMERCIAL; HAY OTRA PERSONA HERIDA",
     "Cuauhtémoc · <code>CORREGIDORA Y JESÚS MARÍA</code>, por titular", "lunes 21-DIC, por ruta (La Razón 2026/12/21: «Asesinan a un hombre en la colonia Centro; ataque directo deja otra persona lesionada»; adn40 2026-12-21: «matan a un hombre en Corregidora y Jesús María»)",
-    ["tarde " + PR, AP, RET], "<b>1 hombre muerto y 1 persona herida</b>, por titulares · N+ titula «segundo herido»: no se suma",
+    ["tarde" + PR, AP, RET], "<b>1 hombre muerto y 1 persona herida</b>, por titulares · N+ titula «segundo herido»: no se suma",
     "<b>1 hombre muerto y 1 herido</b> ajeno al ataque", ["La Razón (2026/12/21)", "adn40 (2026-12-21)", "Radio Fórmula (20261221)", "La Jornada (2026/12/22)"],
-    dict(tipo="homicidio", lug="Corregidora y Jesús María, col. Centro (titular de adn40)", cuando="Lun 21-dic (ruta) · tarde (resumen)", vic="<b>1 hombre muerto</b>, 25 años (titular de Radio Fórmula) · <b>1 persona herida</b>, ajena a los hechos (titular)", agr="Dos hombres (titular de La Jornada); prófugos (resumen) · sin detenidos publicados", modus="<b>Ataque directo a balazos</b> entre comerciantes y clientes (titulares)", armas=AF, aut="SSC CDMX (citada por medios); sin comunicado leído", rsv="hora por resumen; posible segundo herido"),
+    dict(tipo="homicidio", lug="Corregidora y Jesús María, col. Centro (titular)", cuando="Lun 21-dic (ruta) · tarde (resumen)", vic="<b>1 hombre muerto</b>, 25 años (titular) · <b>1 persona herida</b>, ajena a los hechos (titular)", agr="Dos hombres (titular); no detenidos, según lo publicado · sin detenidos publicados", modus="<b>Ataque directo a balazos</b> entre comerciantes y clientes (titulares)", armas=AF, aut="SSC CDMX (citada por medios); sin comunicado leído", rsv="hora por resumen; segundo herido"),
     N=5, R=2, mu=1, he=1, impacto="grande", nac="La Razón · adn40 · Radio Fórmula", campo="hora solo por resumen; ningún comunicado de la SSC leído",
     desl="Sin ficha previa. Mujer lesionada en Circunvalación (N+): no se une ni se suma; mismo hecho, no acreditado.")
 add("tlax", "rojo", TLA, "Tlaxco (Xaloztoc)", D21, "publicado el lunes 21, por ruta; día y hora del hecho no fijados", P21,
     "TLAXCALA · TLAXCO — ASESINAN A MADRE E HIJA EN XALOZTOC",
     "Tlaxco · <code>XALOZTOC</code>, por titular", "publicado el lunes 21-DIC, por ruta (Gentetlx 2026/12/21: «Asesinan a madre e hija en Xaloztoc, Tlaxco; hay dos detenidos, uno menor de edad»)",
-    ["hora contradicha: ~21:48 o por la mañana " + PR, RETD], "<b>2 mujeres muertas</b>, madre e hija, por titulares · los detenidos van en ficha propia (@tlaxdet@)",
+    ["hora contradicha: ~21:48 o por la mañana" + PR, RETD], "<b>2 mujeres muertas</b>, madre e hija, por titulares · los detenidos van en ficha propia (@tlaxdet@)",
     "<b>2 mujeres muertas</b>, madre e hija", ["Gentetlx (2026/12/21)"],
-    dict(tipo="homicidio", lug="Xaloztoc, Tlaxco (titular); camino de terracería (resumen)", cuando="Publicado el lun 21-dic (ruta) · día no fijado; hora contradicha (resumen)", vic="<b>2 mujeres muertas</b>, madre e hija (titular); una murió en el hospital (resumen)", agr="Ver detención (@tlaxdet@)", modus="<b>Ataque armado</b> (titular de 385 Grados); «en huida de sus captores», un solo titular (Enfoque): privación de la libertad no confirmada", armas=AF, rsv="día y hora no fijados"),
-    R=5, mu=2, impacto="grande", campo="día y hora del hecho no fijados; ninguna fuente institucional", desl="Sin ficha previa. Las primeras notas daban una muerta y una herida; la actualización, dos muertas.")
+    dict(tipo="homicidio", lug="Xaloztoc, Tlaxco (titular); camino de terracería (resumen)", cuando="Publicado el lun 21-dic (ruta) · día no fijado; hora contradicha (resumen)", vic="<b>2 mujeres muertas</b>, madre e hija (titular); una murió en el hospital (resumen)", agr="Ver detención (@tlaxdet@)", modus="<b>Ataque armado</b> (titular); «en huida de sus captores», un solo titular: privación de la libertad no confirmada", armas=AF, rsv="día y hora no fijados"),
+    N=1, R=5, mu=2, impacto="grande", nac="Excélsior (sin fecha en la ruta)", campo="día y hora del hecho no fijados; ninguna fuente institucional", desl="Sin ficha previa. Las primeras notas daban una muerta y una herida; la actualización, dos muertas.")
 add("tij", "rojo", BCN, "Tijuana (Aguaje de la Tuna)", D21, "lunes 21, por ruta; 16:09 de Tijuana, 18:09 CDMX (solo por resumen)", RUTA21,
     "BAJA CALIFORNIA · TIJUANA — ATAQUE ARMADO EN AGUAJE DE LA TUNA: UN MUERTO Y UN ADOLESCENTE HERIDO",
     "Tijuana · <code>AGUAJE DE LA TUNA</code>, por titulares", "lunes 21-DIC, por ruta (El Imparcial 2026/12/21: «Ataque armado deja un hombre sin vida y un adolescente herido en Aguaje de la Tuna»; Periodismo Negro 2026/12/21)",
-    ["reporte a las 16:09 locales, 18:09 CDMX " + PR, AP, RET], "<b>1 hombre muerto y 1 adolescente herido</b>, por titulares",
+    ["reporte a las 16:09 locales, 18:09 CDMX" + PR, AP, RET], "<b>1 hombre muerto y 1 adolescente herido</b>, por titulares",
     "<b>1 hombre muerto y 1 adolescente herido</b>", ["El Imparcial (2026/12/21)", "Periodismo Negro (2026/12/21)"],
-    dict(tipo="homicidio", lug="Aguaje de la Tuna, Tijuana (titulares)", cuando="Lun 21-dic (ruta) · 16:09 local, 18:09 CDMX (resumen)", vic="<b>1 hombre muerto</b> y <b>1 adolescente herido</b> (titulares); 17 años (resumen)", agr=NI, modus="<b>Ataque armado</b>, uno solo según los titulares; el resumen habla de dos hechos sin relación confirmada", armas=AF, rsv="hora por resumen; posibles dos hechos"),
-    R=3, mu=1, he=1, impacto="mediano", campo="hora solo por resumen; un ataque o dos, contradicho; ninguna fuente institucional", desl="Sin ficha previa. Tres capturas por tentativa de homicidio (Periodismo Negro 2026/12/21): no vinculadas a este hecho.")
+    dict(tipo="homicidio", lug="Aguaje de la Tuna, Tijuana (titulares)", cuando="Lun 21-dic (ruta) · 16:09 local, 18:09 CDMX (resumen)", vic="<b>1 hombre muerto</b> y <b>1 adolescente herido</b> (titulares); 17 años (resumen)", agr=NI, modus="<b>Ataque armado</b>, uno solo según los titulares; el resumen habla de dos hechos sin relación confirmada", armas=AF, rsv="hora por resumen; ¿dos hechos?"),
+    R=4, mu=1, he=1, impacto="mediano", campo="hora solo por resumen; un ataque o dos, contradicho; ninguna fuente institucional", desl="Sin ficha previa. Tres capturas por tentativa de homicidio (Periodismo Negro 2026/12/21): no vinculadas a este hecho.")
 add("sat", "rojo", SIN, "Culiacán (col. Villa Satélite)", D21, "lunes 21, por ruta; ~16:30 a 17:00 de Sinaloa, ~17:30 a 18:00 CDMX (solo por resumen)", RUTA21,
     "SINALOA · CULIACÁN — ATAQUE EN UN TALLER DE VILLA SATÉLITE: UN MUERTO Y UN EXAGENTE MINISTERIAL HERIDO",
     "Culiacán · <code>VILLA SATÉLITE</code>, por titulares", "lunes 21-DIC, por ruta (Línea Directa 2026-12-21: «Ataque armado en taller deja un muerto y un exministerial herido en Villa Satélite, Culiacán»; Los Noticieristas 2026/12/21)",
-    ["~16:30 a 17:00 de Sinaloa, ~17:30 a 18:00 CDMX " + PR, AP, RET], "<b>1 hombre muerto y 1 herido</b>, por titulares",
+    ["~16:30 a 17:00 de Sinaloa, ~17:30 a 18:00 CDMX" + PR, AP, RET], "<b>1 hombre muerto y 1 herido</b>, por titulares",
     "<b>1 mecánico muerto y 1 exagente ministerial herido</b>", ["Línea Directa (2026-12-21)", "Los Noticieristas (2026/12/21)", "Luz Noticias (2026-12-21)"],
-    dict(tipo="homicidio", lug="Taller, Villa Satélite, Culiacán (titulares)", cuando="Lun 21-dic (ruta) · ~17:30 a 18:00 CDMX (resumen)", vic="<b>1 mecánico muerto</b> y <b>1 exagente ministerial herido</b> (titulares)", agr=NI, modus="<b>Ataque a balazos en un taller</b> (titular)", armas=AF, rsv="hora por resumen"),
-    R=6, mu=1, he=1, impacto="mediano", desl="Sin ficha previa. El herido es exagente: no cuenta como autoridad en funciones.")
+    dict(tipo="homicidio", lug="Taller, Villa Satélite, Culiacán (titulares)", cuando="Lun 21-dic (ruta) · ~16:30 a 17:00 local, ~17:30 a 18:00 CDMX (resumen)", vic="<b>1 mecánico muerto</b> y <b>1 exagente ministerial herido</b> (titulares)", agr=NI, modus="<b>Ataque a balazos en un taller</b> (titular)", armas=AF, rsv="hora por resumen"),
+    N=1, R=6, mu=1, he=1, impacto="mediano", nac="El Universal (sin fecha en la ruta)", campo="hora solo por resumen; ninguna fuente institucional", desl="Sin ficha previa. El herido es exagente: no cuenta como autoridad en funciones.")
 add("sal", "rojo", GUA, "Salamanca (zona centro, por resumen)", D21, "lunes 21, por ruta; entre 12:30 y 13:30 (solo por resumen; anterior a la apertura)", RUTA21,
-    "GUANAJUATO · SALAMANCA — ATENTADO CONTRA UN PRECANDIDATO A LA ALCALDÍA; DOS MUJERES, TAMBIÉN HERIDAS",
-    "Salamanca · blvd. Faja de Oro " + PR, "lunes 21-DIC, por ruta (Ríodoce 2026/12/21: «Balean a precandidato del PAN en Salamanca; dos mujeres resultan heridas»; La Razón 2026/12/21)",
-    ["entre 12:30 y 13:30 " + PR + ": anterior a la apertura", AP, RET], "<b>3 personas heridas</b> (1 + 2, suma propia), por titular · la detención va en ficha propia (@saldet@)",
-    "Atentado: <b>1 precandidato y 2 mujeres heridos</b> (3, suma propia)", ["Ríodoce (2026/12/21)", "La Razón (2026/12/21)", "Radio Fórmula (20261221)", "Infobae (2026/12/22)"],
-    dict(tipo="agresion", lug="Blvd. Faja de Oro, zona centro de Salamanca (resumen)", cuando="Lun 21-dic (ruta) · entre 12:30 y 13:30 (resumen)", vic="<b>1 precandidato del PAN y 2 mujeres heridos</b> (titular de Ríodoce); estable, por titular de El Universal; grave en otro medio (resumen)", agr="Huyeron en motocicleta (resumen) · ver detención (@saldet@)", modus="<b>Atentado a balazos</b> contra un precandidato (titulares), secuestrado en febrero según la ruta de Radio Fórmula", armas=AF, rsv="hora por resumen, anterior a la apertura"),
-    N=4, R=3, he=3, impacto="grande", nac="La Razón · Radio Fórmula · Infobae · El Universal", campo="hora solo por resumen y anterior a la apertura; ningún comunicado leído",
-    desl="Sin ficha previa. Un precandidato no es autoridad: rojo por atentado con varios heridos (criterio de ARGOS).")
+    "GUANAJUATO · SALAMANCA — ATENTADO CONTRA UN PRECANDIDATO A LA ALCALDÍA; REPORTAN DOS MUJERES HERIDAS",
+    "Salamanca · blvd. Faja de Oro" + PR, "lunes 21-DIC, por ruta (Ríodoce 2026/12/21: «Balean a precandidato del PAN en Salamanca; dos mujeres resultan heridas»; La Razón 2026/12/21)",
+    ["entre 12:30 y 13:30" + PR + ": anterior a la apertura", AP, RET], "<b>3 personas heridas</b> (1 + 2, suma propia); las 2 mujeres, por un solo titular; otra versión, 1 (solo por resumen) · la detención va en ficha propia (@saldet@)",
+    "Atentado: <b>1 precandidato herido</b>; reportan <b>2 mujeres heridas</b> (otra versión: 1)", ["Ríodoce (2026/12/21)", "La Razón (2026/12/21)", "Proceso (2026/12/21)", "Radio Fórmula (20261221)", "Infobae (2026/12/22)"],
+    dict(tipo="agresion", lug="Blvd. Faja de Oro, zona centro de Salamanca (resumen)", cuando="Lun 21-dic (ruta) · entre 12:30 y 13:30 (resumen)", vic="<b>1 precandidato del PAN herido</b> (titulares); estable (titular) o grave (resumen) · <b>2 mujeres heridas</b> (un solo titular); otra versión, 1 (resumen)", agr="Huyeron en motocicleta (resumen) · ver detención (@saldet@)", modus="<b>Atentado a balazos</b> contra un precandidato, secuestrado antes (titulares)", armas=AF, rsv="heridas contradichas; hora previa (resumen)"),
+    N=6, R=3, he=3, conf="★★☆☆☆", impacto="grande", nac="La Razón · Radio Fórmula · Proceso · El Universal", campo="2 mujeres heridas por un solo titular, contradicho (1 por resumen); hora solo por resumen y anterior a la apertura; ningún comunicado leído",
+    desl="Sin ficha previa. FUENTE ÚNICA en las dos mujeres heridas (Ríodoce). Nacionales: La Razón, Radio Fórmula, Infobae, El Universal, Proceso y La Jornada. Fecha del secuestro anterior: contradicha.")
 # ======================= AMARILLOS
 add("zam", "amarillo", MIC, "Zamora (col. Miguel Regalado)", D21, "lunes 21, por ruta; tarde (solo por resumen)", RUTA21,
     "MICHOACÁN · ZAMORA — ASESINAN A BALAZOS A UN HOMBRE EN LA COLONIA MIGUEL REGALADO",
     "Zamora · <code>COL. MIGUEL REGALADO</code>, por titular", "lunes 21-DIC, por ruta (Red Michoacán 2026/12/21); Contramuro, sin fecha en la ruta: «Asesinan a balazos a hombre en la colonia Miguel Regalado de Zamora» (según la ruta)",
-    ["tarde " + PR, AP, RET], "<b>1 hombre muerto</b>, por titulares", "<b>1 hombre muerto</b> a balazos", ["Red Michoacán (2026/12/21)"],
-    dict(tipo="homicidio", lug="Col. Miguel Regalado, Zamora (ruta de Contramuro)", cuando="Lun 21-dic (ruta) · tarde (resumen)", vic="<b>1 hombre muerto</b> (ruta); 35 a 40 años (resumen)", agr=NI, modus="<b>Ataque a balazos</b> (ruta)", armas=AF, rsv="hora por resumen"),
-    R=3, mu=1, desl="Sin ficha previa. Zamora, La Estancia (visto de 177): otro hecho.")
+    ["tarde" + PR, AP, RET], "<b>1 hombre muerto</b>, por titulares", "<b>1 hombre muerto</b> a balazos", ["Red Michoacán (2026/12/21)"],
+    dict(tipo="homicidio", lug="Col. Miguel Regalado, Zamora (titular)", cuando="Lun 21-dic (ruta) · tarde (resumen)", vic="<b>1 hombre muerto</b> (ruta); 35 a 40 años (resumen)", agr=NI, modus="<b>Ataque a balazos</b> (ruta)", armas=AF, rsv="hora por resumen"),
+    R=5, mu=1, desl="Sin ficha previa. Zamora, La Estancia (visto de 177): otro hecho.")
 add("tall", "amarillo", SIN, "Mazatlán (taller de motocicletas)", D21, "publicado el lunes 21, por ruta; hora no publicada", P21,
     "SINALOA · MAZATLÁN — BALEAN A UN HOMBRE EN UN TALLER DE MOTOCICLETAS",
     "Mazatlán · taller de motocicletas, por titular", "publicado el lunes 21-DIC, por ruta (Los Noticieristas 2026/12/21: «Atacan a balazos a un sujeto en un taller de motocicletas en Mazatlán; resultó gravemente herido»)",
@@ -104,32 +104,32 @@ add("gng", "verde", GRO, "Acapulco", D21, "comunicado del lunes 21, 19:02; día 
     "GUERRERO · ACAPULCO — APREHENDEN AL PRESUNTO ENCARGADO DE UN GRUPO DELICTIVO POR EL HOMICIDIO DE UN UNIVERSITARIO",
     "Acapulco", "comunicado FGE Guerrero 7815, 21-DIC 19:02 (leído)", [RETP], "<b>1 detenido</b>, presunto encargado del grupo «GNG», por homicidio calificado · hecho del 31-may-2026, col. Palomares",
     "<b>1 detenido</b>, presunto encargado del grupo «GNG»", ["fiscaliaguerrero.gob.mx, 21-dic 19:02 (leído)"],
-    dict(tipo="detencion", lug="Acapulco (comunicado)", cuando="Comunicado del lun 21-dic 19:02 · día no publicado", vic="Un estudiante de la UAGro, muerto el 31-may-2026 (comunicado); fuera del corte", agr="<b>1 detenido</b>, presunto encargado del grupo «GNG» (comunicado)", modus="<b>Homicidio calificado</b>; el grupo, relacionado con extorsión a transportistas y venta de droga (comunicado)", aut="FGE Guerrero · Defensa · Guardia Nacional · SSP Guerrero (comunicado)", rsv="día de la detención no publicado"),
+    dict(tipo="detencion", lug="Acapulco (comunicado)", cuando="Comunicado del lun 21-dic 19:02 · día no publicado", vic="Un estudiante de la UAGro, muerto el 31-may-2026 (comunicado); fuera del corte", agr="<b>1 detenido</b>, presunto encargado del grupo «GNG» (comunicado)", modus="<b>Homicidio calificado</b>; el grupo, relacionado con venta de droga, extorsión a transportistas y homicidios en cinco colonias (comunicado)", aut="FGE Guerrero · Defensa · Guardia Nacional · SSP Guerrero (comunicado)", rsv="día de detención no publicado"),
     I=1, N=1, conf="★★★★☆", inst="FGE Guerrero (leído)", nac="TV Azteca (sin fecha en la ruta)", campo=NODIA, desl="ARG-112-006 (dos presuntos integrantes del mismo grupo, 30-ago): otro hecho.")
 add("tona", "verde", OA, "Santa María Tonameca", D21, "boletín del lunes 21, 14:30; día de la detención no publicado", P21,
     "OAXACA · SANTA MARÍA TONAMECA — APREHENDEN A UN HOMBRE POR VIOLACIÓN CONTRA UNA MENOR",
     "Santa María Tonameca", "boletín FGEO 3,095, 21-DIC 14:30 (leído)", [RETP], "<b>1 detenido</b> por orden de aprehensión · hecho denunciado del 21-may-2026",
     "<b>1 detenido</b> por violación contra una menor", ["portal.fgeo.gob.mx, boletín 3,095, 21-dic 14:30 (leído)"],
-    dict(tipo="detencion", lug="Santa María Tonameca, Costa de Oaxaca (boletín)", cuando="Boletín del lun 21-dic 14:30 · día no publicado", vic="1 menor de edad (boletín)", agr="<b>1 detenido</b> (boletín)", modus="<b>Violación</b>, por orden de aprehensión (boletín)", aut="FGEO · Agencia Estatal de Investigaciones (boletín)", rsv="día de la detención no publicado"),
+    dict(tipo="detencion", lug="Santa María Tonameca, Costa de Oaxaca (boletín)", cuando="Boletín del lun 21-dic 14:30 · día no publicado", vic="1 menor de edad (boletín)", agr="<b>1 detenido</b> (boletín)", modus="<b>Violación</b>, por orden de aprehensión (boletín)", aut="FGEO · Agencia Estatal de Investigaciones (boletín)", rsv="día de detención no publicado"),
     I=1, inst="FGEO (leído)", campo=NODIA + "; sin medio nacional", desl="Sin ficha previa.")
 add("apas", "verde", OA, "Magdalena Apasco", D21, "boletín del lunes 21, 17:30; día de la detención no publicado", P21,
     "OAXACA · MAGDALENA APASCO — APREHENDEN A UN HOMBRE POR VIOLENCIA FAMILIAR",
     "Magdalena Apasco", "boletín FGEO 3,096, 21-DIC 17:30 (leído)", [RETP], "<b>1 detenido</b> por orden de aprehensión · hecho del 22-ago-2026",
     "<b>1 detenido</b> por violencia familiar", ["portal.fgeo.gob.mx, boletín 3,096, 21-dic 17:30 (leído)"],
-    dict(tipo="detencion", lug="Magdalena Apasco, Valles Centrales (boletín)", cuando="Boletín del lun 21-dic 17:30 · día no publicado", vic="1 mujer lesionada el 22-ago-2026 (boletín); fuera del corte", agr="<b>1 detenido</b> (boletín)", modus="<b>Violencia familiar</b> con violencia física, con un pico (boletín)", aut="FGEO · Agencia Estatal de Investigaciones (boletín)", rsv="día de la detención no publicado"),
+    dict(tipo="detencion", lug="Magdalena Apasco, Valles Centrales (boletín)", cuando="Boletín del lun 21-dic 17:30 · día no publicado", vic="1 mujer lesionada el 22-ago-2026 (boletín); fuera del corte", agr="<b>1 detenido</b> (boletín)", modus="<b>Violencia familiar</b> con violencia física, con un pico (boletín)", aut="FGEO · Agencia Estatal de Investigaciones (boletín)", rsv="día de detención no publicado"),
     I=1, inst="FGEO (leído)", campo=NODIA + "; sin medio nacional", desl="Sin ficha previa.")
 add("saldet", "verde", GUA, "Salamanca", D21, "lunes 21, por ruta; hora de la detención no publicada", RUTA21,
     "GUANAJUATO · SALAMANCA — UN DETENIDO POR EL ATENTADO CONTRA EL PRECANDIDATO",
     "Salamanca", "lunes 21-DIC, por ruta (La Razón 2026/12/21: «Detienen a uno tras ataque armado a aspirante del PAN a la alcaldía de Salamanca»)", [AP, RET], "<b>1 detenido</b>, por titulares · sin comunicado leído: fuera del total de detenidos",
     "<b>1 detenido</b>, por titulares", ["La Razón (2026/12/21)", "ABC Noticias (2026/12/21)", "Infobae (2026/12/22)"],
-    dict(tipo="detencion", lug="Salamanca (titulares)", cuando="Lun 21-dic (ruta) · hora no publicada", vic="Ver el atentado (@sal@)", agr="<b>1 detenido</b>, presunto participante (titulares)", modus="<b>Detención tras un ataque armado</b> (titulares)", aut="«Seguridad confirma un detenido» (titular de SDP); corporación contradicha (resumen)", rsv="hora y corporación no fijadas"),
+    dict(tipo="detencion", lug="Salamanca (titulares)", cuando="Lun 21-dic (ruta) · hora no publicada", vic="Ver el atentado (@sal@)", agr="<b>1 detenido</b>, presunto participante (titulares)", modus="<b>Detención tras un ataque armado</b> (titulares)", aut="«Seguridad confirma un detenido» (titular); corporación contradicha (resumen)", rsv="hora y corporación no fijadas"),
     N=5, R=2, nac="La Razón · Infobae · Radio Fórmula", campo="hora no publicada; corporación solo por resumen; ningún comunicado leído", desl="Detención del mismo caso que @sal@: dos eventos, dos fichas.")
 add("tlaxdet", "verde", TLA, "Tlaxco", D21, "publicado el lunes 21, por ruta; día y hora de la detención no fijados", P21,
     "TLAXCALA · TLAXCO — DOS DETENIDOS POR EL ASESINATO DE XALOZTOC, UNO MENOR DE EDAD",
     "Tlaxco", "publicado el lunes 21-DIC, por ruta (Gentetlx 2026/12/21); 385 Grados, sin fecha en la ruta: «SSC y Policía Municipal capturan a implicados en agresión contra mujeres en Tlaxco»", [RETD], "<b>2 detenidos</b>, por titulares · sin comunicado leído: fuera del total de detenidos",
     "<b>2 detenidos</b>, uno menor de edad, por titulares", ["Gentetlx (2026/12/21)"],
-    dict(tipo="detencion", lug="Tlaxco (titulares)", cuando="Publicado el lun 21-dic (ruta) · día y hora no fijados", vic="Ver el homicidio (@tlax@)", agr="<b>2 detenidos</b>, uno menor de edad (titular)", modus="<b>Detención tras un homicidio</b> (titulares)", aut="SSC Tlaxcala y Policía Municipal (titular de 385 Grados)", rsv="día y hora no fijados"),
-    R=4, campo="día y hora no fijados; ningún comunicado leído", desl="Detención del mismo caso que @tlax@: dos eventos, dos fichas.")
+    dict(tipo="detencion", lug="Tlaxco (titulares)", cuando="Publicado el lun 21-dic (ruta) · día y hora no fijados", vic="Ver el homicidio (@tlax@)", agr="<b>2 detenidos</b>, uno menor de edad (titular)", modus="<b>Detención tras un homicidio</b> (titulares)", aut="SSC Tlaxcala y Policía Municipal (titular)", rsv="día y hora no fijados"),
+    N=1, R=4, nac="Excélsior (sin fecha en la ruta)", campo="día y hora no fijados; ningún comunicado leído", desl="Detención del mismo caso que @tlax@: dos eventos, dos fichas.")
 
 def ref(s):  # @clave@ → ARG-ID
     return re.sub(r"@(\w+)@", lambda m: K[m.group(1)], s)
@@ -159,7 +159,7 @@ def A(i, est, reg, ent, mun, c, corp, nota, fecha, ftxt, nd=None, ficha=None, fu
     return d
 def aparte(a): return "EVENTO ANTERIOR" in a["fecha_txt"] or "SIN SUMAR" in a["fecha_txt"]
 ARM = []  # ninguna cifra de armamento de autoridad con el día dentro de la ventana
-MED = []
+MED = [("—", "Sinaloa", "municipio no publicado en el titular", "«armas, drogas y municiones»: <code>CANTIDAD NO DETERMINADA — NO SE INTEGRA AL TOTAL NUMÉRICO</code>", "Línea Directa 2026-12-21 (1754437): «Aseguran armas, drogas y municiones durante este lunes en Sinaloa; saldo preliminar»; ningún comunicado leído")]
 
 TOT = [sum(a["c"][i] for a in ARM if a["integra"]) for i in range(10)]
 ARMAS = TOT[0] + TOT[1] + TOT[2]  # el armamento especial no se cuenta como arma
@@ -369,7 +369,7 @@ port = f'''<section class="page">
       <b>1. SOLICITE A LA SSC DE LA CIUDAD DE MÉXICO LAS CÁMARAS Y LA RUTA DE HUIDA DEL ATAQUE DEL CENTRO HISTÓRICO</b> (@centro@).
       <br><b>2. SOLICITE A LA FISCALÍA DE GUANAJUATO LA AUTORÍA INTELECTUAL Y UN ANÁLISIS DE RIESGO PARA ASPIRANTES EN SALAMANCA</b> (@sal@, @saldet@).
       <br><b>3. SOLICITE A LA FISCALÍA DE TLAXCALA EL DÍA, LA HORA Y EL MÓVIL DEL CASO DE XALOZTOC</b> (@tlax@, @tlaxdet@).
-      <br><b>4. SOLICITE A LA FISCALÍA DE SINALOA EL COTEJO BALÍSTICO DE LOS ATAQUES EN TALLERES</b> (@sat@, @tall@).
+      <br><b>4. SOLICITE A LA FISCALÍA DE SINALOA LOS INDICIOS BALÍSTICOS Y EL MÓVIL DE LOS ATAQUES EN TALLERES</b> (@sat@, @tall@).
       <br><b>5. SOLICITE A DEFENSA PRECISAR LA HORA DEL ATAQUE DE INDAPARAPEO Y SU RELACIÓN CON CHARO</b> (ARG-177-002, ARG-177-003).
     </p>
   </div>
@@ -407,7 +407,7 @@ ptiles = "\n".join([
  ptile("agresion", "🟡 Violencia operativa", cnt["amarillo"], "Michoacán · Sinaloa"),
  ptile("detencion", "🟢 Acción institucional", cnt["verde"], "Oaxaca (2) · Guerrero · Guanajuato · Tlaxcala"),
  ptile("muertos", "Muertos por agresión", MU, "Tlaxco 2 · Centro Histórico, Tijuana, Culiacán y Zamora, 1 cada uno; cálculo propio"),
- ptile("heridos", "Heridos", HE, "Salamanca 3 · Centro Histórico, Tijuana, Culiacán y Mazatlán, 1 cada uno; cálculo propio"),
+ ptile("heridos", "Heridos", HE, "Salamanca 3 (2 por un solo titular, contradicho) · Centro Histórico, Tijuana, Culiacán y Mazatlán, 1 cada uno; cálculo propio"),
  ptile("cuerpos", "Cuerpos hallados", CU, "ninguno con día fijado en la ventana"),
  ptile("armas", "Armas aseguradas", ARMASV, "ninguna cifra de autoridad con día en la ventana"),
  ptile("detenidos", "Detenidos", DETVENT, "con comunicado leído: Oaxaca 2 · Acapulco 1 · aparte, solo por titulares: Tlaxco 2 y Salamanca 1; cálculo propio"),
@@ -435,10 +435,10 @@ panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
 {ptiles}
   </div>
   <p class="muted-note" style="margin:6px 0 0 0;">
-    <b>Sensibilidad de los totales</b> (cálculo propio): si resultan anteriores a las 13:38 los publicados el lun 21 sin hora ({ids(SR_AP)}): muertos {MU} → {MU - MA}, heridos {HE} → {HE - HA}, rojos {cnt["rojo"]} → {cnt["rojo"] - RAP} · si además Tlaxco (@tlax@), sin día fijado: muertos → {MU - MA - sm(SR_D, "mu")}, rojos → {cnt["rojo"] - RAP - RD} · si solo se retira Salamanca (@sal@), con hora anterior por resumen: heridos → {HE - 3}, rojos → {cnt["rojo"] - 1} · si los verdes con día no publicado ({ids(SR_P)}) son anteriores: detenidos {DETVENT} → {DETVENT - DETP} · si se suman los detenidos solo por titulares: {DETVENT} → {DETVENT + 3} · si en Tijuana (@tij@) fueran dos hechos: rojos → {cnt["rojo"] - 1}.
-    <br><b>Vistos, fuera de totales</b>: <b>Coquimatlán, Col.</b>, col. Elías Zamora: un muerto y una menor lesionada (Meganoticias 800240 y Colima Noticias, sin fecha en la ruta); lunes 21 solo por resumen; sería 🔴 · <b>Cuernavaca</b>: un policía y un presunto delincuente muertos (Diario de Morelos, sin fecha en la ruta); fuente única y año sin fijar; sería 🔴 · <b>Zapopan</b>, San Juan de Ocotán: conductora baleada tras llamar al 911 (Mural, sin fecha en la ruta) · <b>Acapulco</b>: mujer muerta a tiros y restos en bolsas: siguen sin día, y el año tampoco consta; otro hombre, con huellas de tortura (Quadratín, sin fecha) · <b>Tlalnepantla</b>: cuerpo envuelto (Cúspide México 2026/12/22); puede ser el de ARG-177-020 · <b>Jojutla</b>: hombre asesinado en un evento musical, sin día · <b>Buenavista, Mich.</b>: joven hallado muerto, sin día · <b>Tehuantepec</b>, col. José López Portillo: posible segundo homicidio, sin arbitrar con ARG-177-007 · <b>Ojinaga, Chih.</b>: un detenido con pistola, sin fecha en la ruta · <b>Ecatepec</b>, col. Granjas: sigue sin día.
+    <b>Sensibilidad de los totales</b> (cálculo propio): si resultan anteriores a las 13:38 los publicados el lun 21 sin hora ({ids(SR_AP)}): muertos {MU} → {MU - MA}, heridos {HE} → {HE - HA}, rojos {cnt["rojo"]} → {cnt["rojo"] - RAP} · si además Tlaxco (@tlax@), sin día fijado: muertos → {MU - MA - sm(SR_D, "mu")}, rojos → {cnt["rojo"] - RAP - RD} · si solo se retira Salamanca (@sal@), con hora anterior por resumen: heridos → {HE - 3}, rojos → {cnt["rojo"] - 1} · si en Salamanca fue 1 mujer herida y no 2: heridos → {HE - 1} · si los verdes con día no publicado ({ids(SR_P)}) son anteriores: detenidos {DETVENT} → {DETVENT - DETP} · si se suman los detenidos solo por titulares: {DETVENT} → {DETVENT + 3} · si en Tijuana (@tij@) fueran dos hechos: rojos → {cnt["rojo"] - 1}.
+    <br><b>Vistos, fuera de totales</b>: <b>Coquimatlán, Col.</b>, col. Elías Zamora: un muerto y una menor lesionada (Meganoticias 800240 y Colima Noticias, sin fecha en la ruta); lunes 21 solo por resumen; sería 🔴 · <b>Cuernavaca</b>: un policía y un presunto delincuente muertos (Diario de Morelos, sin fecha en la ruta); fuente única y año sin fijar; sería 🔴 · <b>Zapopan</b>, San Juan de Ocotán: conductora baleada tras llamar al 911 (Mural, sin fecha en la ruta) · <b>Acapulco</b>: mujer muerta a tiros y restos en bolsas: siguen sin día, y el año tampoco consta; otro hombre, con huellas de tortura (Quadratín, sin fecha) · <b>Tlalnepantla</b>: cuerpo envuelto (Cúspide México 2026/12/22); puede ser el de ARG-177-020 · <b>Jojutla</b>: hombre asesinado en un evento musical, sin día · <b>Buenavista, Mich.</b>: joven hallado muerto (resumen), sin día · <b>Tehuantepec</b>, col. José López Portillo: posible segundo homicidio, sin arbitrar con ARG-177-007 · <b>Ojinaga, Chih.</b>: un detenido con pistola (resumen), sin fecha en la ruta · <b>Ecatepec</b>, col. Granjas: sigue sin día.
     <br><b>Seguimientos</b>: <b>La Salada</b> (ARG-173-006): «suman 13 restos óseos recuperados en 9 fosas de Ascensión: FGE» (titular, Circuito Frontera 2026/12/21); balance, no hallazgo nuevo · <b>León</b> (ARG-177-005): el mismo ataque que dejó dos heridos según AM del 20, probable pero no acreditado; si se confirma, rojo · <b>Vallecillo</b> (ARG-177-004): agresión durante recorridos de vigilancia, solo por resumen; si se acredita, rojo · <b>Minatitlán</b> (ARG-177-006): un medio lo relaciona con otro homicidio (Diario del Istmo 20261221) · <b>Juárez</b> (ARG-177-018): detención del familiar, no acreditada · <b>Jalisco</b>: 24 personas localizadas del 14 al 20-dic, 4 sin vida (Fiscalía, comunicado 2354, leído); dato semanal · <b>Mazatlán, fosas</b> (ARG-173-005), <b>Cuautlancingo</b> (ARG-173-015) y <b>Nuevo Imperio</b> (ARG-174-017): sin novedad.
-    <br><code>FE DE ERRATAS — ARGOS 177</code>: <b>ARG-177-002</b> (Indaparapeo): ya hay comunicado de Defensa (21-dic 17:21, leído): el 20-dic, en Pueblo Nuevo, personal que atendía un reporte de la Policía Municipal fue agredido; 1 militar y 3 agresores muertos; sin hora; no menciona heridos: el militar herido consta solo por medios · <b>ARG-177-ARM-002</b>: el día es el 20-dic; pasan de la tabla aparte al total de 177, con <code>HORA NO FIJADA</code>, 7 largas (1 Barrett y 6 más; suma propia), 320 cartuchos, 13 cargadores y 1 aditamento lanzagranadas; las 2 granadas siguen aparte: Defensa no las menciona · armas de 177: 0 → 7 · <b>ARG-177-003</b> (Charo): <code>POSIBLE DUPLICIDAD</code> con los 3 abatidos de Indaparapeo, no acreditada; no se suman · <b>sentencia de Ahome</b>: no es nota antigua, tiene tres rutas del 21-dic; sigue pendiente de boletín.
+    <br><code>FE DE ERRATAS — ARGOS 177</code>: <b>ARG-177-002</b> (Indaparapeo): ya hay comunicado de Defensa (21-dic 17:21, leído): el 20-dic, en Pueblo Nuevo, personal que atendía un reporte de la Policía Municipal fue agredido; 1 militar y 3 agresores muertos; sin hora; no menciona heridos: el militar herido consta solo por medios · <b>ARG-177-ARM-002</b>: el día es el 20-dic; pasan de la tabla aparte al total de 177, con <code>FRONTERA DE VENTANA — HORA NO FIJADA</code>, 7 largas (1 Barrett y 6 más; suma propia), 320 cartuchos, 13 cargadores y 1 aditamento lanzagranadas; las 2 granadas siguen aparte: Defensa no las menciona, ni a Charo · totales de 177 (cálculo propio): armas y largas 0 → 7, cartuchos 0 → 320, cargadores 0 → 13, especial 0 → 1, eventos y estados 0 → 1 · aparte: armas 27 → 20, sin categoría 7 → 0, cartuchos 1,971 → 1,651, cargadores 73 → 60, especial 1 → 0 · lectura regional: las 7 armas y 320 cartuchos de Occidente pasan de aparte a la ventana · sensibilidad de 177, «armas 0 → 26»: léase 7 → 26 · <b>ARG-177-003</b> (Charo): <code>POSIBLE DUPLICIDAD</code> con los 3 abatidos de Indaparapeo, no acreditada; no se suman · <b>sentencia de Ahome</b>: no es nota antigua, tiene tres rutas del 21-dic; sigue pendiente de boletín.
   </p>
 '''
 
@@ -469,7 +469,7 @@ tiles = "\n".join([
 assert len(icos) == 10, len(icos)
 
 arm1 = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
-    <b>Total nacional del corte</b>: en la página de panorama · <code>SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE</code>: ningún aseguramiento con cifra de autoridad tiene el día dentro de la ventana · estados con aseguramientos: 0 · eventos contabilizados: 0 · cualitativos sin cantidad: 0 · drones armados: 0.
+    <b>Total nacional del corte</b>: en la página de panorama · <code>SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE</code>: ningún aseguramiento con cifra de autoridad tiene el día dentro de la ventana · estados con aseguramientos: 0 · eventos contabilizados: 0 · cualitativos sin cantidad: 1, solo en medios · drones armados: 0.
   </p>
   <div class="conteo">
 {tiles}
@@ -496,7 +496,7 @@ armrows = "\n".join(armrow(a) for a in ARM) or '      <tr><td colspan="16"><code
 def pl(n, s, p): return f"{fmt(n)} {s if n == 1 else p}"
 
 def regtxt(D): return " · ".join(f"{g} {pl(v[0], 'arma', 'armas')}, {fmt(v[1])} cartuchos, {pl(v[3], 'detenido', 'detenidos')}" for g, v in D.items())
-FED17 = os.environ.get("ARGOS_FED17") or "__FED17__"
+FED17 = os.environ.get("ARGOS_FED17") or "<code>SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE</code>: el listado de <code>gob.mx/sspc</code>, leído a las 08:29, no trae el boletín del 21-dic; su última entrada es del 21-dic a las 13:34. El agregado del 18 al 20-dic ya consta en ARGOS 177"
 
 arm2 = f'''  <div class="table-wrap"><table class="exec wide">
     <thead><tr>
@@ -552,8 +552,8 @@ sent = f'''  <p class="muted-note" style="margin:0 0 6px 0;"><b>Total nacional d
       <tr><td><code>NO REVISADA</code> — sentencias</td><td><b>1</b>: Querétaro</td></tr>
       <tr><td><code>PORTAL NO DISPONIBLE</code> — lectura directa</td><td>Morelos, Colima, Tamaulipas, Aguascalientes, CDMX, Chiapas, <code>gabinetedeseguridad.gob.mx</code>, <code>ssp.guerrero.gob.mx</code>, <code>seguridad.durango.gob.mx</code> y <code>sspbcs.gob.mx</code> (403 del proxy); Nuevo León, API de SSP Michoacán y <code>fgenay.gob.mx</code> (403 del sitio); Chihuahua (sin respuesta) · nuevos en 178: <code>sseguridad.edomex.gob.mx</code> (403 del proxy), <code>fgr.org.mx</code> y <code>fiscalia.durango.gob.mx</code> (sin respuesta)</td></tr>
       <tr><td><b>Páginas no disponibles</b></td><td><b>17</b> (las de la fila anterior)</td></tr>
-      <tr><td><b>Portales leídos (200)</b></td><td><code>gob.mx</code> (SSPC, Defensa, Semar, Guardia Nacional, FGR), <code>fiscaliaguerrero.gob.mx</code>, <code>portal.fgeo.gob.mx</code>, <code>fge.yucatan.gob.mx</code>, <code>sitio.fgecoahuila.gob.mx</code>, <code>ssp.zacatecas.gob.mx</code> y <code>fiscalia.jalisco.gob.mx</code></td></tr>
-      <tr><td><b>Alto impacto y armamento</b></td><td><b>Alto impacto</b>: barrido por día de seis equipos y verificación del coordinador; sin consulta propia en BCS, Coah, Nay, Ags, Tlax, Hgo, Qro, Camp y Yuc · <b>armamento</b>: <b>27 de 32</b>: <b>6 por lectura directa</b> (Oax, Gro, Yuc, Coah y Jal, fiscalía; Zac, SSP) y <b>21 por buscador</b> (BC, BCS, Son, Chih, Sin, Tamps, SLP, Gto, Mich, Col, Nay, CDMX, Edomex, Mor, Pue, Tlax, Ver, Tab, Camp, QRoo, Chis) · <code>NO REVISADA</code> (5): NL, Dgo, Ags, Hgo, Qro</td></tr>
+      <tr><td><b>Portales leídos</b></td><td><code>gob.mx</code> (SSPC, Defensa, Semar, Guardia Nacional, FGR), <code>fiscaliaguerrero.gob.mx</code>, <code>portal.fgeo.gob.mx</code>, <code>fge.yucatan.gob.mx</code>, <code>sitio.fgecoahuila.gob.mx</code>, <code>ssp.zacatecas.gob.mx</code> y <code>fiscalia.jalisco.gob.mx</code></td></tr>
+      <tr><td><b>Alto impacto y armamento</b></td><td><b>Alto impacto</b>: sin consulta propia en BCS, Ags, Hgo y Qro; solo compartida en Coah, Nay, Camp y Yuc · <b>armamento</b>: <b>27 de 32</b>: <b>6 por lectura directa</b> (Oax, Gro, Yuc, Coah y Jal, fiscalía; Zac, SSP) y <b>21 por buscador</b> (BC, BCS, Son, Chih, Sin, Tamps, SLP, Gto, Mich, Col, Nay, CDMX, Edomex, Mor, Pue, Tlax, Ver, Tab, Camp, QRoo, Chis) · <code>NO REVISADA</code> (5): NL, Dgo, Ags, Hgo, Qro</td></tr>
       <tr><td><b>Techo de confianza del producto</b></td><td><b>★★★★☆</b>: documento oficial leído en 3 fichas ({len(E)} en total)</td></tr>
     </tbody>
   </table></div>
@@ -563,7 +563,7 @@ cierre = f'''  <div class="alerta contexto">
     <div class="flag">VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL</div>
     <p>
       <b>1.</b> <b>Nivel alto</b>: lo fijan los homicidios con más de una víctima y el atentado contra un precandidato (@centro@ a @sal@).
-      <br><b>2.</b> <b>Criterio de los rojos</b>: víctimas múltiples, o atentado con varios heridos (@sal@); ninguno tiene como víctima a una autoridad en funciones.
+      <br><b>2.</b> <b>Perfil de víctimas</b>: civiles, entre ellos un aspirante a una alcaldía y un adolescente; ninguna autoridad en funciones.
       <br><b>3.</b> <b>Capacidad de respuesta</b>: dos de los rojos tienen detenidos publicados, solo por medios (@saldet@, @tlaxdet@).
       <br><b>4.</b> <b>Sostén</b>: ningún rojo tiene comunicado de autoridad leído; las horas constan solo por resumen.
       <br><b>5.</b> <code>TOTALES NO COMPARABLES CON 177: VENTANA MÁS CORTA, HECHOS SIN HORA FRENTE A LA APERTURA Y VERDES SIN DÍA PUBLICADO.</code>
@@ -574,9 +574,9 @@ cierre = f'''  <div class="alerta contexto">
     <div class="flag">CONCLUSIONES DE INTELIGENCIA CRIMINAL</div>
     <p>
       <b>1. ESPACIO PÚBLICO: EN EL CENTRO HISTÓRICO EL FUEGO ALCANZÓ A UNA PERSONA AJENA AL ATAQUE</b> (@centro@). Línea: <b>vigilar los corredores comerciales en la temporada decembrina</b>.
-      <br><b>2. SALAMANCA: RIESGO PARA ASPIRANTES ANTES DE LAS CAMPAÑAS; LA VÍCTIMA HABÍA SIDO SECUESTRADA EN FEBRERO, SEGÚN UN MEDIO</b> (@sal@). Línea: <b>investigar el vínculo entre ambos hechos (hipótesis) y vigilar a otros aspirantes</b>.
-      <br><b>3. TALLERES COMO BLANCO: DOS ATAQUES PUBLICADOS EL MISMO DÍA EN CULIACÁN Y MAZATLÁN</b> (@sat@, @tall@). Línea: <b>revisar si hay cobro de piso o ajuste entre grupos (hipótesis); vínculo no acreditado</b>.
-      <br><b>4. ACAPULCO: LA FISCALÍA RELACIONA AL «GNG» CON EXTORSIÓN A TRANSPORTISTAS EN CINCO ZONAS</b> (@gng@). Línea: <b>vigilar La Mira, Potrerillo, Palomares, Barra de Coyuca y Luces del Mar por posible relevo de mando (hipótesis)</b>.
+      <br><b>2. SALAMANCA: RIESGO PARA ASPIRANTES ANTES DE LAS CAMPAÑAS; LA VÍCTIMA YA HABÍA SIDO SECUESTRADA, SEGÚN MEDIOS</b> (@sal@). Línea: <b>investigar el vínculo entre ambos hechos (hipótesis) y vigilar a otros aspirantes</b>.
+      <br><b>3. TALLERES COMO BLANCO: DOS ATAQUES PUBLICADOS EL MISMO DÍA EN CULIACÁN Y MAZATLÁN</b> (@sat@, @tall@). Línea: <b>revisar si hay cobro de piso o ajuste entre grupos (hipótesis); sin indicio común publicado</b>.
+      <br><b>4. ACAPULCO: LA FISCALÍA RELACIONA AL «GNG» CON VENTA DE DROGA, EXTORSIÓN A TRANSPORTISTAS Y HOMICIDIOS EN CINCO COLONIAS</b> (@gng@). Línea: <b>vigilar La Mira, Potrerillo, Palomares, Barra de Coyuca y Luces del Mar por posible relevo de mando (hipótesis)</b>.
       <br><b>5. TLAXCO: UN MENOR DE EDAD ENTRE LOS DETENIDOS DE UN DOBLE HOMICIDIO</b> (@tlaxdet@). Línea: <b>investigar posible reclutamiento de adolescentes (hipótesis) y si hubo privación de la libertad, no confirmada</b>.
     </p>
   </div>
@@ -618,4 +618,4 @@ print("ok", cnt, cnt_rec, TOT, ARMAS, len(E), len(R), NFR, NAP, NRET, MU, HE, CU
 
 # Volcado opcional de las fichas para componer el archivo de fuentes.
 if os.environ.get("ARGOS_VOLCADO"):
-    json.dump([{k: e[k] for k in ("id", "I", "N", "R", "nac", "desl", "campo")} | {"fu": e.get("fech") or e.get("fechadas")} for e in E], open(os.environ["ARGOS_VOLCADO"], "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump([{k: e[k] for k in ("id", "fecha", "title", "color", "conf", "I", "N", "R", "nac", "desl", "campo")} | {"fu": e.get("fech") or e.get("fechadas")} for e in E], open(os.environ["ARGOS_VOLCADO"], "w", encoding="utf-8"), ensure_ascii=False)

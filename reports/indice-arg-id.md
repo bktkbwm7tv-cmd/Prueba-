@@ -1821,9 +1821,9 @@ en que el ARG-ID fue **definido por primera vez**.
 | `ARG-177-027` | 177 | 2026-12-20 | ARG-177-027 — CIUDAD DE MÉXICO · AICM — ASEGURAN TRES ENVÍOS POSTALES CON METANFETAMINA A CATAR, ITALIA Y ESPAÑA; 🟢; ★★★☆☆ |
 | `ARG-177-028` | 177 | 2026-12-20 | ARG-177-028 — CIUDAD DE MÉXICO · AICM — ASEGURAN 450 COMPRIMIDOS DE UN PSICOTRÓPICO PROCEDENTES DE FRANCIA; 🟢; ★★★☆☆ |
 | `ARG-177-ARM-001` | 177 | 2026-12-20 | ARG-177-ARM-001 — Baja California · San Quintín: 2 largas, 343 cartuchos, 6 cargadores, 1 detenido; aparte, no se suma (agregado del 18 al 20-dic, día no publicado) |
-| `ARG-177-ARM-002` | 177 | 2026-12-20 | ARG-177-ARM-002 — Michoacán · Indaparapeo y Charo: 7 sin categoría, 1 especial, 320 cartuchos, 13 cargadores, 2 granadas; aparte, no se suma (agregado del 18 al 20-dic, día no publicado) |
+| `ARG-177-ARM-002` | 177 | 2026-12-20 | ARG-177-ARM-002 — Michoacán · Indaparapeo y Charo: 7 sin categoría, 1 especial, 320 cartuchos, 13 cargadores, 2 granadas; aparte (agregado del 18 al 20-dic). Fe de erratas en 178: Defensa fija el 20-dic; 7 largas, 1 especial, 320 cartuchos y 13 cargadores pasan al total de 177 |
 | `ARG-177-ARM-003` | 177 | 2026-12-20 | ARG-177-ARM-003 — Oaxaca · Loma Bonita (col. La Escobeta): 1 corta, 1 larga, 3 cartuchos, 1 cargador, 1 detenido; aparte, no se suma (agregado del 18 al 20-dic, día no publicado) |
-| `ARG-177-ARM-004` | 177 | 2026-12-20 | ARG-177-ARM-004 — Sinaloa · Escuinapa (Copales): 2 granadas; aparte, no se suma (agregado del 18 al 20-dic, día no publicado) |
+| `ARG-177-ARM-004` | 177 | 2026-12-20 | ARG-177-ARM-004 — Sinaloa · Escuinapa (Copales): 2 granadas; aparte (agregado del 18 al 20-dic). Fe de erratas en 178: Defensa fija el 20-dic; 7 largas, 1 especial, 320 cartuchos y 13 cargadores pasan al total de 177 |
 | `ARG-177-ARM-005` | 177 | 2026-12-20 | ARG-177-ARM-005 — Sinaloa · Mazatlán y Concordia (El Habalito del Tubo y Mesillas): 4 largas, 833 cartuchos, 31 cargadores; aparte, no se suma (agregado del 18 al 20-dic, día no publicado) |
 | `ARG-177-ARM-006` | 177 | 2026-12-20 | ARG-177-ARM-006 — Zacatecas · Jalpa (Los Santiagos): 11 largas, 442 cartuchos, 21 cargadores, 2 detenidos; aparte, no se suma (agregado del 18 al 20-dic, día no publicado) |
 | `ARG-177-ARM-007` | 177 | 2026-12-19 | ARG-177-ARM-007 — Sinaloa · Mazatlán (cateo): 1 larga, 30 cartuchos, 1 cargador, 1 detenido; evento anterior publicado durante el corte, no se suma |
@@ -1831,3 +1831,15 @@ en que el ARG-ID fue **definido por primera vez**.
 | `ARG-177-SEN-002` | 177 | 2026-12-20 | ARG-177-SEN-002 — Jalisco · Ixtlahuacán de los Membrillos: robo calificado a comercio, procedimiento abreviado, 1 sentenciado, 4 años 6 meses; comunicado 2349, Fiscalía de Jalisco (leído) |
 | `ARG-177-SEN-003` | 177 | 2026-12-21 | ARG-177-SEN-003 — Jalisco · Guadalajara: robo calificado de camioneta, 1 sentenciado, 6 años 9 meses; comunicado 2351, Fiscalía de Jalisco (leído) |
 | `ARG-177-SEN-004` | 177 | 2026-12-21 | ARG-177-SEN-004 — Jalisco · Zapopan: abuso sexual infantil agravado, procedimiento abreviado, 1 sentenciado, 4 años 11 meses 29 días; comunicado 2352, Fiscalía de Jalisco (leído) |
+| `ARG-178-001` | 178 | 2026-12-21 | ARG-178-001 — CIUDAD DE MÉXICO · CENTRO HISTÓRICO — MATAN A UN HOMBRE EN PLENA ZONA COMERCIAL; HAY OTRA PERSONA HERIDA; 🔴; ★★★☆☆ |
+| `ARG-178-002` | 178 | 2026-12-21 | ARG-178-002 — TLAXCALA · TLAXCO — ASESINAN A MADRE E HIJA EN XALOZTOC; 🔴; ★★★☆☆ |
+| `ARG-178-003` | 178 | 2026-12-21 | ARG-178-003 — BAJA CALIFORNIA · TIJUANA — ATAQUE ARMADO EN AGUAJE DE LA TUNA: UN MUERTO Y UN ADOLESCENTE HERIDO; 🔴; ★★★☆☆ |
+| `ARG-178-004` | 178 | 2026-12-21 | ARG-178-004 — SINALOA · CULIACÁN — ATAQUE EN UN TALLER DE VILLA SATÉLITE: UN MUERTO Y UN EXAGENTE MINISTERIAL HERIDO; 🔴; ★★★☆☆ |
+| `ARG-178-005` | 178 | 2026-12-21 | ARG-178-005 — GUANAJUATO · SALAMANCA — ATENTADO CONTRA UN PRECANDIDATO A LA ALCALDÍA; REPORTAN DOS MUJERES HERIDAS; 🔴; ★★☆☆☆ |
+| `ARG-178-006` | 178 | 2026-12-21 | ARG-178-006 — MICHOACÁN · ZAMORA — ASESINAN A BALAZOS A UN HOMBRE EN LA COLONIA MIGUEL REGALADO; 🟡; ★★★☆☆ |
+| `ARG-178-007` | 178 | 2026-12-21 | ARG-178-007 — SINALOA · MAZATLÁN — BALEAN A UN HOMBRE EN UN TALLER DE MOTOCICLETAS; 🟡; ★★★☆☆ |
+| `ARG-178-008` | 178 | 2026-12-21 | ARG-178-008 — GUERRERO · ACAPULCO — APREHENDEN AL PRESUNTO ENCARGADO DE UN GRUPO DELICTIVO POR EL HOMICIDIO DE UN UNIVERSITARIO; 🟢; ★★★★☆ |
+| `ARG-178-009` | 178 | 2026-12-21 | ARG-178-009 — OAXACA · SANTA MARÍA TONAMECA — APREHENDEN A UN HOMBRE POR VIOLACIÓN CONTRA UNA MENOR; 🟢; ★★★☆☆ |
+| `ARG-178-010` | 178 | 2026-12-21 | ARG-178-010 — OAXACA · MAGDALENA APASCO — APREHENDEN A UN HOMBRE POR VIOLENCIA FAMILIAR; 🟢; ★★★☆☆ |
+| `ARG-178-011` | 178 | 2026-12-21 | ARG-178-011 — GUANAJUATO · SALAMANCA — UN DETENIDO POR EL ATENTADO CONTRA EL PRECANDIDATO; 🟢; ★★★☆☆ |
+| `ARG-178-012` | 178 | 2026-12-21 | ARG-178-012 — TLAXCALA · TLAXCO — DOS DETENIDOS POR EL ASESINATO DE XALOZTOC, UNO MENOR DE EDAD; 🟢; ★★★☆☆ |
