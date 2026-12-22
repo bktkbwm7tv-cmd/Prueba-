@@ -1,0 +1,500 @@
+ARGOS 178 — REPORTE NACIONAL DE SEGURIDAD
+REPORTE DIARIO DE INTELIGENCIA CRIMINAL
+«INVESTIGACIONES, BÚSQUEDA Y VERDAD»
+
+Corte informativo: 2026-12-22 · 08:12 (CDMX)
+Ventana: 21-dic 13:38 → 22-dic 08:12 CDMX (18 h 34 min)
+Versión 3.0 · Corte matutino · USO INSTITUCIONAL
+
+============================================================================
+
+[ RADAR CENTRAL — EN VIVO ]
+
+  · 🔴 Alto impacto · 5
+  · 🟡 Violencia operativa · 2
+  · 🟢 Acciones institucionales · 5
+
+[ MAPA NACIONAL — FOCOS DEL CORTE — GIS POR ENTIDAD ]
+
+Pase el cursor sobre un estado.
+
+## SEMÁFORO ARGOS
+
+  · 🔴 ROJO — ALTO IMPACTO — 5 eventos
+
+  · 🟡 AMARILLO — VIOLENCIA OPERATIVA — 2 eventos
+
+  · 🟢 VERDE — ACCIONES INSTITUCIONALES — 5 eventos
+
+── LO QUE DEBE HACER EL MANDO
+
+1. SOLICITE A LA SSC DE LA CIUDAD DE MÉXICO LAS CÁMARAS Y LA RUTA DE HUIDA DEL ATAQUE DEL CENTRO
+HISTÓRICO (ARG-178-001).
+2. SOLICITE A LA FISCALÍA DE GUANAJUATO LA AUTORÍA INTELECTUAL Y UN ANÁLISIS DE RIESGO PARA
+ASPIRANTES EN SALAMANCA (ARG-178-005, ARG-178-011).
+3. SOLICITE A LA FISCALÍA DE TLAXCALA EL DÍA, LA HORA Y EL MÓVIL DEL CASO DE XALOZTOC
+(ARG-178-002, ARG-178-012).
+4. SOLICITE A LA FISCALÍA DE SINALOA EL COTEJO BALÍSTICO DE LOS ATAQUES EN TALLERES
+(ARG-178-004, ARG-178-007).
+5. SOLICITE A DEFENSA PRECISAR LA HORA DEL ATAQUE DE INDAPARAPEO Y SU RELACIÓN CON CHARO
+(ARG-177-002, ARG-177-003).
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-22 · Hora: 08:12 (CDMX) · Corte: Matutino · ARGOS N.° 178 · USO INSTITUCIONAL
+
+============================================================================
+
+## PANORAMA DEL CORTE — ÍNDICE EJECUTIVO POR ENTIDAD
+
+Ventana 21-dic 13:38 → 22-dic 08:12 CDMX (18 h 34 min) · lun 21 (desde 13:38; 10 h 22) · mar 22
+(hasta 08:12; 8 h 12) · por fecha asignada (del hecho o de la publicación): lun 21 12 · mar 22
+0; reparto, cálculo propio · madrugada del 22: SIN RESULTADO INDEXADO EN VENTANA
+
+  Entidad · Municipio | Hecho | Nivel de riesgo | Fuente institucional | Fuente nacional | Confianza | ARG-ID
+  Ciudad de México · Cuauhtémoc (Centro Histórico) · LUN 21-DIC, POR RUTA | Homicidio · 1 hombre muerto y 1 herido ajeno al ataque | 🔴 Rojo | SIN BOLETÍN | La Razón · adn40 · Radio Fórmula | ★★★☆☆ | ARG-178-001
+  Tlaxcala · Tlaxco (Xaloztoc) · PUBL. LUN 21-DIC | Homicidio · 2 mujeres muertas, madre e hija | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-178-002
+  Baja California · Tijuana (Aguaje de la Tuna) · LUN 21-DIC, POR RUTA | Homicidio · 1 hombre muerto y 1 adolescente herido | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-178-003
+  Sinaloa · Culiacán (col. Villa Satélite) · LUN 21-DIC, POR RUTA | Homicidio · 1 mecánico muerto y 1 exagente ministerial herido | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-178-004
+  Guanajuato · Salamanca (zona centro, por resumen) · LUN 21-DIC, POR RUTA | Agresión armada · Atentado: 1 precandidato y 2 mujeres heridos (3, suma propia) | 🔴 Rojo | SIN BOLETÍN | La Razón · Radio Fórmula · Infobae · El Universal | ★★★☆☆ | ARG-178-005
+  Michoacán · Zamora (col. Miguel Regalado) · LUN 21-DIC, POR RUTA | Homicidio · 1 hombre muerto a balazos | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-178-006
+  Sinaloa · Mazatlán (taller de motocicletas) · PUBL. LUN 21-DIC | Agresión armada · 1 hombre herido, grave | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-178-007
+  Guerrero · Acapulco · PUBL. LUN 21-DIC | Detención · 1 detenido, presunto encargado del grupo «GNG» | 🟢 Verde | FGE Guerrero (leído) | TV Azteca (sin fecha en la ruta) | ★★★★☆ | ARG-178-008
+  Oaxaca · Santa María Tonameca · PUBL. LUN 21-DIC | Detención · 1 detenido por violación contra una menor | 🟢 Verde | FGEO (leído) | — | ★★★☆☆ | ARG-178-009
+  Oaxaca · Magdalena Apasco · PUBL. LUN 21-DIC | Detención · 1 detenido por violencia familiar | 🟢 Verde | FGEO (leído) | — | ★★★☆☆ | ARG-178-010
+  Guanajuato · Salamanca · LUN 21-DIC, POR RUTA | Detención · 1 detenido, por titulares | 🟢 Verde | SIN BOLETÍN | La Razón · Infobae · Radio Fórmula | ★★★☆☆ | ARG-178-011
+  Tlaxcala · Tlaxco · PUBL. LUN 21-DIC | Detención · 2 detenidos, uno menor de edad, por titulares | 🟢 Verde | SIN BOLETÍN | — | ★★★☆☆ | ARG-178-012
+
+## TOTALES DEL CORTE — CÁLCULO PROPIO DE ARGOS
+
+NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA.
+
+  · Hechos propios: 12 — 8 entidades · 0,65 por hora · cálculo propio
+
+  · 🔴 Alto impacto: 5 — Ciudad de México · Tlaxcala · Baja California · Sinaloa · Guanajuato
+
+  · 🟡 Violencia operativa: 2 — Michoacán · Sinaloa
+
+  · 🟢 Acción institucional: 5 — Oaxaca (2) · Guerrero · Guanajuato · Tlaxcala
+
+  · Muertos por agresión: 6 — Tlaxco 2 · Centro Histórico, Tijuana, Culiacán y Zamora, 1 cada uno; cálculo propio
+
+  · Heridos: 7 — Salamanca 3 · Centro Histórico, Tijuana, Culiacán y Mazatlán, 1 cada uno; cálculo propio
+
+  · Cuerpos hallados: 0 — ninguno con día fijado en la ventana
+
+  · Armas aseguradas: 0 — ninguna cifra de autoridad con día en la ventana
+
+  · Detenidos: 3 — con comunicado leído: Oaxaca 2 · Acapulco 1 · aparte, solo por titulares: Tlaxco 2 y Salamanca 1; cálculo propio
+
+  · Sentencias: 0 — ninguna con comunicado leído en la ventana
+
+  · Recuperaciones: 0 — ninguna de la ventana de 177
+
+  · Entidades: 8 — con hechos propios · 5 con alto impacto
+
+Sensibilidad de los totales (cálculo propio): si resultan anteriores a las 13:38 los publicados
+el lun 21 sin hora (ARG-178-001, -003, -004, -005, -006, -007): muertos 6 → 2, heridos 7 → 0,
+rojos 5 → 1 · si además Tlaxco (ARG-178-002), sin día fijado: muertos → 0, rojos → 0 · si solo
+se retira Salamanca (ARG-178-005), con hora anterior por resumen: heridos → 4, rojos → 4 · si
+los verdes con día no publicado (ARG-178-008, -009, -010) son anteriores: detenidos 3 → 0 · si
+se suman los detenidos solo por titulares: 3 → 6 · si en Tijuana (ARG-178-003) fueran dos
+hechos: rojos → 4.
+Vistos, fuera de totales: Coquimatlán, Col., col. Elías Zamora: un muerto y una menor lesionada
+(Meganoticias 800240 y Colima Noticias, sin fecha en la ruta); lunes 21 solo por resumen; sería
+🔴 · Cuernavaca: un policía y un presunto delincuente muertos (Diario de Morelos, sin fecha en la
+ruta); fuente única y año sin fijar; sería 🔴 · Zapopan, San Juan de Ocotán: conductora baleada
+tras llamar al 911 (Mural, sin fecha en la ruta) · Acapulco: mujer muerta a tiros y restos en
+bolsas: siguen sin día, y el año tampoco consta; otro hombre, con huellas de tortura (Quadratín,
+sin fecha) · Tlalnepantla: cuerpo envuelto (Cúspide México 2026/12/22); puede ser el de
+ARG-177-020 · Jojutla: hombre asesinado en un evento musical, sin día · Buenavista, Mich.: joven
+hallado muerto, sin día · Tehuantepec, col. José López Portillo: posible segundo homicidio, sin
+arbitrar con ARG-177-007 · Ojinaga, Chih.: un detenido con pistola, sin fecha en la ruta ·
+Ecatepec, col. Granjas: sigue sin día.
+Seguimientos: La Salada (ARG-173-006): «suman 13 restos óseos recuperados en 9 fosas de
+Ascensión: FGE» (titular, Circuito Frontera 2026/12/21); balance, no hallazgo nuevo · León
+(ARG-177-005): el mismo ataque que dejó dos heridos según AM del 20, probable pero no
+acreditado; si se confirma, rojo · Vallecillo (ARG-177-004): agresión durante recorridos de
+vigilancia, solo por resumen; si se acredita, rojo · Minatitlán (ARG-177-006): un medio lo
+relaciona con otro homicidio (Diario del Istmo 20261221) · Juárez (ARG-177-018): detención del
+familiar, no acreditada · Jalisco: 24 personas localizadas del 14 al 20-dic, 4 sin vida
+(Fiscalía, comunicado 2354, leído); dato semanal · Mazatlán, fosas (ARG-173-005), Cuautlancingo
+(ARG-173-015) y Nuevo Imperio (ARG-174-017): sin novedad.
+FE DE ERRATAS — ARGOS 177: ARG-177-002 (Indaparapeo): ya hay comunicado de Defensa (21-dic
+17:21, leído): el 20-dic, en Pueblo Nuevo, personal que atendía un reporte de la Policía
+Municipal fue agredido; 1 militar y 3 agresores muertos; sin hora; no menciona heridos: el
+militar herido consta solo por medios · ARG-177-ARM-002: el día es el 20-dic; pasan de la tabla
+aparte al total de 177, con HORA NO FIJADA, 7 largas (1 Barrett y 6 más; suma propia), 320
+cartuchos, 13 cargadores y 1 aditamento lanzagranadas; las 2 granadas siguen aparte: Defensa no
+las menciona · armas de 177: 0 → 7 · ARG-177-003 (Charo): POSIBLE DUPLICIDAD con los 3 abatidos
+de Indaparapeo, no acreditada; no se suman · sentencia de Ahome: no es nota antigua, tiene tres
+rutas del 21-dic; sigue pendiente de boletín.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-22 · Hora: 08:12 (CDMX) · Corte: Matutino · ARGOS N.° 178 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (I) — ALTO IMPACTO
+
+### CIUDAD DE MÉXICO · CENTRO HISTÓRICO — MATAN A UN HOMBRE EN PLENA ZONA COMERCIAL; HAY OTRA PERSONA HERIDA [ROJO]
+
+── HECHO
+
+LUGAR: Corregidora y Jesús María, col. Centro (titular de adn40)
+CUÁNDO: Lun 21-dic (ruta) · tarde (resumen)
+VÍCTIMAS: 1 hombre muerto, 25 años (titular de Radio Fórmula) · 1 persona herida, ajena a los
+hechos (titular)
+AGRESORES: Dos hombres (titular de La Jornada); prófugos (resumen) · sin detenidos publicados
+MODUS: Ataque directo a balazos entre comerciantes y clientes (titulares)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: SSC CDMX (citada por medios); sin comunicado leído
+
+── TRAZABILIDAD
+
+ARG-178-001 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 5 nac. · 2 reg. · 0 abiertas · con fecha: La
+Razón (2026/12/21) · adn40 (2026-12-21) · Parcialmente corroborado · reserva: hora por resumen;
+posible segundo herido · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:38 del
+21, pasa a ARGOS 177 · consulta LTA__ · detalle en el archivo de fuentes
+
+### TLAXCALA · TLAXCO — ASESINAN A MADRE E HIJA EN XALOZTOC [ROJO]
+
+── HECHO
+
+LUGAR: Xaloztoc, Tlaxco (titular); camino de terracería (resumen)
+CUÁNDO: Publicado el lun 21-dic (ruta) · día no fijado; hora contradicha (resumen)
+VÍCTIMAS: 2 mujeres muertas, madre e hija (titular); una murió en el hospital (resumen)
+AGRESORES: Ver detención (ARG-178-012)
+MODUS: Ataque armado (titular de 385 Grados); «en huida de sus captores», un solo titular
+(Enfoque): privación de la libertad no confirmada
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-178-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 5 reg. · 0 abiertas · con fecha:
+Gentetlx (2026/12/21) · Parcialmente corroborado · reserva: día y hora no fijados · ⚠ cláusula
+de retiro: si resulta anterior a las 13:38 del 21, pasa a ARGOS 177; día sin titular que lo fije
+· consulta LTA__ · detalle en el archivo de fuentes
+
+### BAJA CALIFORNIA · TIJUANA — ATAQUE ARMADO EN AGUAJE DE LA TUNA: UN MUERTO Y UN ADOLESCENTE HERIDO [ROJO]
+
+── HECHO
+
+LUGAR: Aguaje de la Tuna, Tijuana (titulares)
+CUÁNDO: Lun 21-dic (ruta) · 16:09 local, 18:09 CDMX (resumen)
+VÍCTIMAS: 1 hombre muerto y 1 adolescente herido (titulares); 17 años (resumen)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Ataque armado, uno solo según los titulares; el resumen habla de dos hechos sin relación
+confirmada
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-178-003 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha: El
+Imparcial (2026/12/21) · Periodismo Negro (2026/12/21) · Parcialmente corroborado · reserva:
+hora por resumen; posibles dos hechos · ⚠ apertura sin hora; cláusula de retiro: si es anterior
+a las 13:38 del 21, pasa a ARGOS 177 · consulta LTA__ · detalle en el archivo de fuentes
+
+### SINALOA · CULIACÁN — ATAQUE EN UN TALLER DE VILLA SATÉLITE: UN MUERTO Y UN EXAGENTE MINISTERIAL HERIDO [ROJO]
+
+── HECHO
+
+LUGAR: Taller, Villa Satélite, Culiacán (titulares)
+CUÁNDO: Lun 21-dic (ruta) · ~17:30 a 18:00 CDMX (resumen)
+VÍCTIMAS: 1 mecánico muerto y 1 exagente ministerial herido (titulares)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Ataque a balazos en un taller (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-178-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 6 reg. · 0 abiertas · con fecha:
+Línea Directa (2026-12-21) · Los Noticieristas (2026/12/21) · Parcialmente corroborado ·
+reserva: hora por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:38
+del 21, pasa a ARGOS 177 · consulta LTA__ · detalle en el archivo de fuentes
+
+### GUANAJUATO · SALAMANCA — ATENTADO CONTRA UN PRECANDIDATO A LA ALCALDÍA; DOS MUJERES, TAMBIÉN HERIDAS [ROJO]
+
+── HECHO
+
+LUGAR: Blvd. Faja de Oro, zona centro de Salamanca (resumen)
+CUÁNDO: Lun 21-dic (ruta) · entre 12:30 y 13:30 (resumen)
+VÍCTIMAS: 1 precandidato del PAN y 2 mujeres heridos (titular de Ríodoce); estable, por titular
+de El Universal; grave en otro medio (resumen)
+AGRESORES: Huyeron en motocicleta (resumen) · ver detención (ARG-178-011)
+MODUS: Atentado a balazos contra un precandidato (titulares), secuestrado en febrero según la
+ruta de Radio Fórmula
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-178-005 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 4 nac. · 3 reg. · 0 abiertas · con fecha:
+Ríodoce (2026/12/21) · La Razón (2026/12/21) · Parcialmente corroborado · reserva: hora por
+resumen, anterior a la apertura · ⚠ apertura sin hora; cláusula de retiro: hora o día por
+resumen anterior a las 13:38 del 21; si se confirma, pasa a ARGOS 177 · consulta LTA__ · detalle
+en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-22 · Hora: 08:12 (CDMX) · Corte: Matutino · ARGOS N.° 178 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (II) — VIOLENCIA OPERATIVA
+
+### MICHOACÁN · ZAMORA — ASESINAN A BALAZOS A UN HOMBRE EN LA COLONIA MIGUEL REGALADO [AMARILLO]
+
+── HECHO
+
+LUGAR: Col. Miguel Regalado, Zamora (ruta de Contramuro)
+CUÁNDO: Lun 21-dic (ruta) · tarde (resumen)
+VÍCTIMAS: 1 hombre muerto (ruta); 35 a 40 años (resumen)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Ataque a balazos (ruta)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-178-006 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha: Red
+Michoacán (2026/12/21) · Parcialmente corroborado · reserva: hora por resumen · ⚠ apertura sin
+hora; cláusula de retiro: si es anterior a las 13:38 del 21, pasa a ARGOS 177 · consulta LTA__ ·
+detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — BALEAN A UN HOMBRE EN UN TALLER DE MOTOCICLETAS [AMARILLO]
+
+── HECHO
+
+LUGAR: Taller de motocicletas, Mazatlán (titular)
+CUÁNDO: Publicado el lun 21-dic (ruta) · hora no publicada
+VÍCTIMAS: 1 hombre herido, grave (titular); 24 años (resumen)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Ataque a balazos en un taller (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-178-007 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha: Los
+Noticieristas (2026/12/21) · Parcialmente corroborado · reserva: hora no publicada; posible
+duplicidad · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:38 del 21, pasa a
+ARGOS 177; posible duplicidad: otra nota de un taller, del 22 · consulta LTA__ · detalle en el
+archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-22 · Hora: 08:12 (CDMX) · Corte: Matutino · ARGOS N.° 178 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (III) — ACCIONES INSTITUCIONALES
+
+### GUERRERO · ACAPULCO — APREHENDEN AL PRESUNTO ENCARGADO DE UN GRUPO DELICTIVO POR EL HOMICIDIO DE UN UNIVERSITARIO [VERDE]
+
+── HECHO
+
+LUGAR: Acapulco (comunicado)
+CUÁNDO: Comunicado del lun 21-dic 19:02 · día no publicado
+VÍCTIMAS: Un estudiante de la UAGro, muerto el 31-may-2026 (comunicado); fuera del corte
+AGRESORES: 1 detenido, presunto encargado del grupo «GNG» (comunicado)
+MODUS: Homicidio calificado; el grupo, relacionado con extorsión a transportistas y venta de
+droga (comunicado)
+AUTORIDAD: FGE Guerrero · Defensa · Guardia Nacional · SSP Guerrero (comunicado)
+
+── TRAZABILIDAD
+
+ARG-178-008 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 1 nac. · 0 reg. · 0 abiertas · con fecha:
+fiscaliaguerrero.gob.mx, 21-dic 19:02 (leído) · Confirmado · reserva: día de la detención no
+publicado · ⚠ cláusula de retiro: día de la acción no publicado · consulta LTA__ · detalle en el
+archivo de fuentes
+
+### OAXACA · SANTA MARÍA TONAMECA — APREHENDEN A UN HOMBRE POR VIOLACIÓN CONTRA UNA MENOR [VERDE]
+
+── HECHO
+
+LUGAR: Santa María Tonameca, Costa de Oaxaca (boletín)
+CUÁNDO: Boletín del lun 21-dic 14:30 · día no publicado
+VÍCTIMAS: 1 menor de edad (boletín)
+AGRESORES: 1 detenido (boletín)
+MODUS: Violación, por orden de aprehensión (boletín)
+AUTORIDAD: FGEO · Agencia Estatal de Investigaciones (boletín)
+
+── TRAZABILIDAD
+
+ARG-178-009 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
+portal.fgeo.gob.mx, boletín 3,095, 21-dic 14:30 (leído) · Parcialmente corroborado · reserva:
+día de la detención no publicado · ⚠ cláusula de retiro: día de la acción no publicado ·
+consulta LTA__ · detalle en el archivo de fuentes
+
+### OAXACA · MAGDALENA APASCO — APREHENDEN A UN HOMBRE POR VIOLENCIA FAMILIAR [VERDE]
+
+── HECHO
+
+LUGAR: Magdalena Apasco, Valles Centrales (boletín)
+CUÁNDO: Boletín del lun 21-dic 17:30 · día no publicado
+VÍCTIMAS: 1 mujer lesionada el 22-ago-2026 (boletín); fuera del corte
+AGRESORES: 1 detenido (boletín)
+MODUS: Violencia familiar con violencia física, con un pico (boletín)
+AUTORIDAD: FGEO · Agencia Estatal de Investigaciones (boletín)
+
+── TRAZABILIDAD
+
+ARG-178-010 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
+portal.fgeo.gob.mx, boletín 3,096, 21-dic 17:30 (leído) · Parcialmente corroborado · reserva:
+día de la detención no publicado · ⚠ cláusula de retiro: día de la acción no publicado ·
+consulta LTA__ · detalle en el archivo de fuentes
+
+### GUANAJUATO · SALAMANCA — UN DETENIDO POR EL ATENTADO CONTRA EL PRECANDIDATO [VERDE]
+
+── HECHO
+
+LUGAR: Salamanca (titulares)
+CUÁNDO: Lun 21-dic (ruta) · hora no publicada
+VÍCTIMAS: Ver el atentado (ARG-178-005)
+AGRESORES: 1 detenido, presunto participante (titulares)
+MODUS: Detención tras un ataque armado (titulares)
+AUTORIDAD: «Seguridad confirma un detenido» (titular de SDP); corporación contradicha (resumen)
+
+── TRAZABILIDAD
+
+ARG-178-011 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 5 nac. · 2 reg. · 0 abiertas · con fecha: La
+Razón (2026/12/21) · ABC Noticias (2026/12/21) · Parcialmente corroborado · reserva: hora y
+corporación no fijadas · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 13:38 del
+21, pasa a ARGOS 177 · consulta LTA__ · detalle en el archivo de fuentes
+
+### TLAXCALA · TLAXCO — DOS DETENIDOS POR EL ASESINATO DE XALOZTOC, UNO MENOR DE EDAD [VERDE]
+
+── HECHO
+
+LUGAR: Tlaxco (titulares)
+CUÁNDO: Publicado el lun 21-dic (ruta) · día y hora no fijados
+VÍCTIMAS: Ver el homicidio (ARG-178-002)
+AGRESORES: 2 detenidos, uno menor de edad (titular)
+MODUS: Detención tras un homicidio (titulares)
+AUTORIDAD: SSC Tlaxcala y Policía Municipal (titular de 385 Grados)
+
+── TRAZABILIDAD
+
+ARG-178-012 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
+Gentetlx (2026/12/21) · Parcialmente corroborado · reserva: día y hora no fijados · ⚠ cláusula
+de retiro: si resulta anterior a las 13:38 del 21, pasa a ARGOS 177; día sin titular que lo fije
+· consulta LTA__ · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-22 · Hora: 08:12 (CDMX) · Corte: Matutino · ARGOS N.° 178 · USO INSTITUCIONAL
+
+============================================================================
+
+## CONTEO NACIONAL DE ARMAMENTO Y ARTEFACTOS EXPLOSIVOS ASEGURADOS
+
+Total nacional del corte: en la página de panorama · SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE:
+ningún aseguramiento con cifra de autoridad tiene el día dentro de la ventana · estados con
+aseguramientos: 0 · eventos contabilizados: 0 · cualitativos sin cantidad: 0 · drones armados:
+0.
+
+  · Armas cortas: 0 — ninguna
+
+  · Armas largas: 0 — ninguna
+
+  · Sin categoría: 0 — ninguna
+
+  · Cartuchos: 0 — ninguno
+
+  · Cargadores: 0 — ninguno
+
+  · Granadas: 0 — ninguna
+
+  · AEI: 0 — ninguno
+
+  · Explosivos: 0 — ninguno
+
+  · Armamento especial: 0 — ninguno
+
+  · Detenidos: 0 — en evento con aseguramiento
+
+  ARG-ID | Entidad | Municipio | Fecha del hecho | Cortas | Largas | Sin categoría | Especial | Cartuchos | Cargadores | Granadas | AEI | Explosivos | Detenidos | Corporación | Confianza
+  SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE: ninguna cifra de armamento de autoridad leída en su portal dentro de la ventana
+
+Indaparapeo, 20-dic: el armamento que publicó Defensa el 21-dic es de la ventana de ARGOS 177;
+se corrige en la fe de erratas y no se suma aquí · lectura regional: sin aseguramientos en
+ninguna región.
+
+## REPORTADO POR MEDIOS — NO SE SUMA AL TOTAL
+
+  Ficha | Entidad · Municipio | Cifra publicada | Quién la publica
+  SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE: ninguna cifra de medios sostenida por titular o fragmento en la ventana
+
+BOLETÍN FEDERAL: __FED17__.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-22 · Hora: 08:12 (CDMX) · Corte: Matutino · ARGOS N.° 178 · USO INSTITUCIONAL
+
+============================================================================
+
+## RASTREO NACIONAL DE SENTENCIAS Y RESULTADOS JUDICIALES
+
+Total nacional del corte: en la página de panorama · SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE:
+ninguna sentencia condenatoria ni absolutoria con comunicado leído en la ventana.
+
+  ARG-ID | Fiscalía | Entidad | Delito | Sentenciados | Pena | Multa | Reparación del daño | Tipo de sentencia | Firmeza | Fuente oficial | Confianza
+  SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE
+
+## REPORTADAS POR MEDIOS O SIN COMUNICADO LEÍDO — NO SE INTEGRAN
+
+  Entidad · Autoridad | Delito | Sentenciados | Pena | Quién la publica
+  Sinaloa · autoridad no vista en titular | Secuestro, Ahome | 5 (titular) | 270 años en conjunto (titular); 54 cada uno (resumen) | Línea Directa 2026-12-21 (1754191) · Luz Noticias 2026-12-21 (320287) · Los Noticieristas 2026/12/21 (166981); hora no fijada, sin boletín localizado: PENDIENTE DE CONFIRMACIÓN OFICIAL — NO INTEGRAR AL CONTEO NACIONAL
+  Guerrero · FGR (resumen) | Portación de arma de uso exclusivo, San Marcos | 1 (titular) | 4 años (resumen) | Quadratín Guerrero, sin fecha en la ruta: «Condenan a hombre detenido en San Marcos por portar arma de uso exclusivo»: PENDIENTE DE CONFIRMACIÓN OFICIAL — NO INTEGRAR AL CONTEO NACIONAL
+
+## INDICADOR DE COBERTURA
+
+  Renglón | Resultado
+  FGR revisada | Sí, solo por buscador: listados sin fecha verificable; fgr.org.mx no respondió y el archivo de gob.mx/fgr termina en 2023
+  Fiscalías revisadas en sentencias | 31 de 32: 5 por lectura directa del portal (Oaxaca, Guerrero, Yucatán, Coahuila, Jalisco) y 26 por buscador (BC, BCS, Son, Chih, Sin, NL, Tamps, SLP, Zac, Dgo, Gto, Mich, Col, Nay, Ags, CDMX, Edomex, Mor, Pue, Tlax, Hgo, Ver, Tab, Camp, QRoo, Chis)
+  Fiscalías con sentencia publicada en la ventana | 0 constatadas
+  SIN ACTUALIZACIÓN CONSTATADA en ventana | 5: Oaxaca · Guerrero · Jalisco · Yucatán (ningún boletín de sentencia) · Coahuila (su última entrada es del 31-ago)
+  SIN RESULTADO INDEXADO EN VENTANA | 26, las revisadas por buscador
+  NO REVISADA — sentencias | 1: Querétaro
+  PORTAL NO DISPONIBLE — lectura directa | Morelos, Colima, Tamaulipas, Aguascalientes, CDMX, Chiapas, gabinetedeseguridad.gob.mx, ssp.guerrero.gob.mx, seguridad.durango.gob.mx y sspbcs.gob.mx (403 del proxy); Nuevo León, API de SSP Michoacán y fgenay.gob.mx (403 del sitio); Chihuahua (sin respuesta) · nuevos en 178: sseguridad.edomex.gob.mx (403 del proxy), fgr.org.mx y fiscalia.durango.gob.mx (sin respuesta)
+  Páginas no disponibles | 17 (las de la fila anterior)
+  Portales leídos (200) | gob.mx (SSPC, Defensa, Semar, Guardia Nacional, FGR), fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx, sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx y fiscalia.jalisco.gob.mx
+  Alto impacto y armamento | Alto impacto: barrido por día de seis equipos y verificación del coordinador; sin consulta propia en BCS, Coah, Nay, Ags, Tlax, Hgo, Qro, Camp y Yuc · armamento: 27 de 32: 6 por lectura directa (Oax, Gro, Yuc, Coah y Jal, fiscalía; Zac, SSP) y 21 por buscador (BC, BCS, Son, Chih, Sin, Tamps, SLP, Gto, Mich, Col, Nay, CDMX, Edomex, Mor, Pue, Tlax, Ver, Tab, Camp, QRoo, Chis) · NO REVISADA (5): NL, Dgo, Ags, Hgo, Qro
+  Techo de confianza del producto | ★★★★☆: documento oficial leído en 3 fichas (12 en total)
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-22 · Hora: 08:12 (CDMX) · Corte: Matutino · ARGOS N.° 178 · USO INSTITUCIONAL
+
+============================================================================
+
+## VALORACIÓN ARGOS, CONCLUSIONES E INDICADORES
+
+── VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL
+
+1. Nivel alto: lo fijan los homicidios con más de una víctima y el atentado contra un
+precandidato (ARG-178-001 a ARG-178-005).
+2. Criterio de los rojos: víctimas múltiples, o atentado con varios heridos (ARG-178-005);
+ninguno tiene como víctima a una autoridad en funciones.
+3. Capacidad de respuesta: dos de los rojos tienen detenidos publicados, solo por medios
+(ARG-178-011, ARG-178-012).
+4. Sostén: ningún rojo tiene comunicado de autoridad leído; las horas constan solo por resumen.
+5. TOTALES NO COMPARABLES CON 177: VENTANA MÁS CORTA, HECHOS SIN HORA FRENTE A LA APERTURA Y
+VERDES SIN DÍA PUBLICADO.
+
+── CONCLUSIONES DE INTELIGENCIA CRIMINAL
+
+1. ESPACIO PÚBLICO: EN EL CENTRO HISTÓRICO EL FUEGO ALCANZÓ A UNA PERSONA AJENA AL ATAQUE
+(ARG-178-001). Línea: vigilar los corredores comerciales en la temporada decembrina.
+2. SALAMANCA: RIESGO PARA ASPIRANTES ANTES DE LAS CAMPAÑAS; LA VÍCTIMA HABÍA SIDO SECUESTRADA EN
+FEBRERO, SEGÚN UN MEDIO (ARG-178-005). Línea: investigar el vínculo entre ambos hechos
+(hipótesis) y vigilar a otros aspirantes.
+3. TALLERES COMO BLANCO: DOS ATAQUES PUBLICADOS EL MISMO DÍA EN CULIACÁN Y MAZATLÁN
+(ARG-178-004, ARG-178-007). Línea: revisar si hay cobro de piso o ajuste entre grupos
+(hipótesis); vínculo no acreditado.
+4. ACAPULCO: LA FISCALÍA RELACIONA AL «GNG» CON EXTORSIÓN A TRANSPORTISTAS EN CINCO ZONAS
+(ARG-178-008). Línea: vigilar La Mira, Potrerillo, Palomares, Barra de Coyuca y Luces del Mar
+por posible relevo de mando (hipótesis).
+5. TLAXCO: UN MENOR DE EDAD ENTRE LOS DETENIDOS DE UN DOBLE HOMICIDIO (ARG-178-012). Línea:
+investigar posible reclutamiento de adolescentes (hipótesis) y si hubo privación de la libertad,
+no confirmada.
+
+## INDICADORES OFICIALES
+
+SESNSP, SSPC, FGR e INEGI: SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE en lo leído.
+Toda cifra de este cartelón sin emisor nombrado es cálculo propio de ARGOS.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-22 · Hora: 08:12 (CDMX) · Corte: Matutino · ARGOS N.° 178 · USO INSTITUCIONAL
