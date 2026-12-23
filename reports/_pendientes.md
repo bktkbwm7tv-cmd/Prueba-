@@ -3984,7 +3984,7 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 
 ## Deuda de método (ARGOS 179)
 
-1. **Apertura de madrugada**: seis fichas llevan hora por resumen anterior a la apertura. La orden de 179 tenía dos frases que daban destinos distintos (vistos, o cláusula); se aplicó la cláusula, como en 178. La de 180 lo dice una sola vez.
+1. **Apertura de madrugada**: seis fichas llevan hora por resumen anterior a la apertura. La orden de 179 tenía dos frases que daban destinos distintos (vistos, o cláusula); se aplicó la cláusula, como en 178. El Comisario lo confirmó el 23-dic-2026: publicarlos con reserva. La orden de 180 lo dice una sola vez.
 2. **Motín no publicado por 177 ni 178**, con rutas nacionales del 21. Añadir una consulta fija de penales al encargo de cada equipo.
 3. **Fuente única falsa, otra vez**: cuatro de las cinco fichas de un solo medio tenían segundo emisor. La consulta por titular, sin `site:`, va en la ola y no en R1.
 4. **Ruta sin fecha usada como titular** (Tlapa): entró en el borrador y salió en R2.
