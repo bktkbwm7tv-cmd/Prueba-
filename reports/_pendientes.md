@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 178 (corte 2026-12-22; ventana 21-dic 13:38 → 22-dic 08:12, 18 h 34 min).
+**Última actualización**: ARGOS 179 (corte 2026-12-23; ventana 22-dic 08:12 → 23-dic 07:49, 23 h 37 min).
 
 ---
 
@@ -80,6 +80,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 **ARGOS 177 publicado el 21-dic** (ventana 20-dic 10:37 → 21-dic 13:38, 27 h 01 min; Bloque 0 a las 13:38, «Procede» a las 15:18; rama `claude/nice-albattani-35ky10`, encima de `claude/eager-mayer-z6le9g`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-178.md`** (y `_ordenes-ARGOS-178.txt`).
 
 **ARGOS 178 publicado el 22-dic** (ventana 21-dic 13:38 → 22-dic 08:12, 18 h 34 min; Bloque 0 a las 08:12, «Procede» a las 08:18; rama `claude/quirky-tesla-e48o6y`, encima de `claude/nice-albattani-35ky10`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-179.md`** (y `_ordenes-ARGOS-179.txt`).
+
+**ARGOS 179 publicado el 23-dic** (ventana 22-dic 08:12 → 23-dic 07:49, 23 h 37 min; Bloque 0 a las 07:49; rama `claude/keen-cori-doca20`, encima de `claude/quirky-tesla-e48o6y`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-180.md`** (y `_ordenes-ARGOS-180.txt`).
 
 **ARGOS 168 publicado el 9-dic** (ventana larga 7-dic 03:10 → 9-dic 06:29, 51 h 19 min; «Procede» a las 06:36; rama `claude/argos-168-nacional-jbpalc`, encima de `claude/argos-167-nacional-bdh2if`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-169.md`** (y `_ordenes-ARGOS-169.txt`).
 
@@ -3953,3 +3955,39 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 6. **Durango** quedó fuera del encargo del equipo Noroeste: lo cubrió Noreste. Asignarlo de forma expresa.
 7. **Noche del 21 y madrugada del 22**: casi sin indexar a las 08:12. Un cierre tan temprano deja esa franja para la edición siguiente.
 8. **Presupuesto**: control 2 · coordinador 12 · ola 150 · procedencia 30 = 194 de 200.
+
+## Cerrados en ARGOS 179
+
+- **Boletín federal del 21-dic**: leído (SSPC, 22-dic 09:31); renglones integrados a 178 por fe de erratas.
+- **Cuernavaca, visto de 178**: ficha ARG-179-004.
+- **Tijuana (ARG-178-003)**: un titular da un solo hecho. **Salamanca (ARG-178-005)**: precandidato estable, por titular.
+- **SLP, tres civiles muertos**: probable nota de 2021; descartado.
+- **Cobertura**: Querétaro en sentencias y NL, Dgo, Ags, Hgo y Qro en armamento, revisadas.
+
+## Abiertos que ARGOS 180 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Boletín federal del 22-dic** | No publicado a las 08:10 del 23. Los renglones con día 22 y sin hora son FRONTERA y van a 179 por fe de erratas (cambia armas, cartuchos, cargadores, detenidos, eventos, estados, lectura regional y sensibilidad). |
+| **Cláusulas de 179, previas a la apertura (6)** | -004 Cuernavaca, -010 Nanchital, -011 Acámbaro, -017 Ciudad del Carmen, -018 Celaya y -022 Coatepec Harinas (detenciones): hora solo por resumen. Con un titular o comunicado que la fije antes de las 08:12 del 22, pasan a `-REC-` de 178, con fe de erratas de las dos ediciones. |
+| **Resto de cláusulas de 179** | AP + RET: todas las publicadas el 22 sin hora. RETP: -024 a -027 (día no publicado). |
+| **Reservas de 179** | -001 corporación del agente muerto y estado de los dos heridos · -002 abatidos (2, 6 o 7), quién inició, 10 largas: comunicado de Defensa o SSP · -003 identidad y origen de los seis hombres (una ruta de El Sur, sin fecha, menciona Tlapa) · -006 hora y autoría de la quema · -007 y -023, uno o dos detenidos · -012 si la víctima era persona defensora: sería rojo · -018 dos o tres heridos · -021 hora y estado del cantante · evolución de todos los heridos. |
+| **Motín de Las Cruces (ARG-179-REC-001)** | Causa de la muerte del interno; heridos (18, 28 o 32); captura de los dos fugados; comunicado de la SSP de Guerrero. |
+| **Cláusulas y reservas de 178** | Las doce cláusulas siguen abiertas: hora de Salamanca (~12:30 por resumen), día de Tlaxco (lunes 21 por resumen), días de -008 a -010 · Circunvalación · segundo lesionado de Salamanca. |
+| **Reservas de 177** | Charo e Indaparapeo, Vallecillo, León, Juárez y Tlalnepantla, sin acreditar. Agregado federal del 18 al 20: ARM-001 y -003 a -006, sin día. |
+| **Vistos de 179** | Ahuehuetitla, Pue. (cinco cuerpos, La Silla Rota 2026/12/20: ventana de 176 o 177; rojo) · Teapa–Villahermosa, dos cuerpos (rojo si se fija el día) · Coquimatlán (rojo si se fija el día) · Zapopan, San Juan de Ocotán · Acapulco, mujer y restos, y hombre con tortura · Tehuantepec · Iztapalapa, Tlalpan, Tecámac · Guadalupe, NL · Juárez, col. San Antonio · Tlaquepaque y Tonalá. |
+| **Sin consulta propia en 179** | Nuevo Imperio (ARG-174-017), Viesca, Gusano Blanco, Loma Bonita y Panixtlahuaca. |
+| **Seguimientos** | La Salada (ARG-173-006) · fosas de Mazatlán (ARG-173-005): «16 cuerpos», cifra de colectivos · Cuautlancingo (ARG-173-015) · taller de la col. Francisco Villa, Mazatlán. |
+| **Sentencias candidatas** | Ahome, 5 personas, 270 años en conjunto · FGR Dautillos (posible 941/26) · FGR San Marcos (DPE/5782/2026) y Cancún (DPE/5781/2026) · Jalpa, 10 años · NL Zuazua, 25 años. Solo con comunicado leído. |
+| **Armamento de medios** | Guadalupe y Allende, NL (MVS 757770 y 757713), y Mesillas: sin comunicado leído. |
+| **Cobertura con prioridad sobre el ciclo en 180** | **Sentencias `NO REVISADA` (4)**: Sin, CDMX, Pue, Camp. **Armamento `NO REVISADA` (6)**: Son, Sin, Nay, Edomex, Mor, QRoo. **`PORTAL NO DISPONIBLE` (17)**: los mismos de 179. Ciclo de 180: **B** (Noreste + Golfo). |
+
+## Deuda de método (ARGOS 179)
+
+1. **Apertura de madrugada**: seis fichas llevan hora por resumen anterior a la apertura. La orden de 179 tenía dos frases que daban destinos distintos (vistos, o cláusula); se aplicó la cláusula, como en 178. La de 180 lo dice una sola vez.
+2. **Motín no publicado por 177 ni 178**, con rutas nacionales del 21. Añadir una consulta fija de penales al encargo de cada equipo.
+3. **Fuente única falsa, otra vez**: cuatro de las cinco fichas de un solo medio tenían segundo emisor. La consulta por titular, sin `site:`, va en la ola y no en R1.
+4. **Ruta sin fecha usada como titular** (Tlapa): entró en el borrador y salió en R2.
+5. **Titular y campo deben decir lo mismo**: tres titulares afirmaban más que su ficha (autoría en Acámbaro, «turista», «dirigente»).
+6. **Seguimientos sin consulta propia**: cinco. Asignarlos por nombre a un equipo.
+7. **Presupuesto**: control 2 · coordinador 12 · ola 150 · procedencia R1 24 (8 en el arbitraje previo) · R2 6 = 194 de 200.
