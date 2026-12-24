@@ -3991,3 +3991,39 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 5. **Titular y campo deben decir lo mismo**: tres titulares afirmaban más que su ficha (autoría en Acámbaro, «turista», «dirigente»).
 6. **Seguimientos sin consulta propia**: cinco. Asignarlos por nombre a un equipo.
 7. **Presupuesto**: control 2 · coordinador 12 · ola 150 · procedencia R1 24 (8 en el arbitraje previo) · R2 6 = 194 de 200.
+
+## Cerrados en ARGOS 180
+
+- **Boletín federal del 22-dic**: leído (SSPC, 23-dic 08:51); renglones integrados a 179 por fe de erratas.
+- **Acámbaro (ARG-179-011)**: ruta del 21-dic (La Silla Rota 542708); pasa a 178 como ARG-180-REC-002.
+- **Silao (ARG-179-015)**: Milenio y N+; deja de ser fuente única.
+- **Ahuehuetitla y Teapa, vistos de 179**: ARG-180-REC-003 y -REC-004.
+- **Cobertura**: Sin, CDMX y Pue en sentencias; Sin, Mor y QRoo en armamento, revisadas.
+
+## Abiertos que ARGOS 181 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Boletín federal del 23-dic** | No publicado a las 09:31 del 24. Los renglones con día 23 y sin hora son FRONTERA (179 o 180) y van a 180 por fe de erratas: cambian armas, cartuchos, cargadores, detenidos, eventos, estados, lectura regional y sensibilidad. |
+| **23 y 24-dic casi sin indexar** | El buscador no devolvió ningún hecho del jueves 24 a las 09:32. Repetir por ruta los dos días en las seis regiones. |
+| **Cláusulas de 180 (9)** | Previas a la apertura, por resumen: -003 Escuinapa (madrugada del 23), -005 Ensenada (22-dic, ~23:30 CDMX), -006 Acámbaro (22-dic, ~21:00). Con titular o comunicado que fije la hora antes de las 07:49 del 23, pasan a 179. AP + RET: -001, -002 y -004. RETP: -007, -008 y -009 (día no publicado). |
+| **Reservas de 180** | -001 Cuautitlán Izcalli: hora, móvil, vínculo con los tres cuerpos de Las Brisas o Santa Bárbara · -004 si el segundo hombre muerto a cuchilladas (Diario de Juárez 1154458) es otro caso · -005 móvil y vínculo con el primer empresario · -006 si N+ y AM hablan del mismo caso; estado del herido · REC-001 hora y comunicado de Marina · REC-002 vía pública o vivienda · REC-003 cuántas víctimas son de Tlapa · REC-004 causa de muerte. |
+| **Cláusulas de 179 (5)** | -004 Cuernavaca, -010 Nanchital, -017 Ciudad del Carmen, -018 Celaya y -022 Coatepec Harinas: hora solo por resumen. |
+| **Reservas de 179** | -001 corporación del agente muerto (comandante municipal, según Infobae) · -002 abatidos, 2, 6 o 7 · -003 identidades · -006 autoría y hora · -007 y -023 uno o dos detenidos · -012 persona defensora · -018 dos o tres heridos · -021 posible segundo herido (Tribuna 2026/12/23) · REC-001 causa de la muerte del interno y captura de los dos fugados. |
+| **Reservas de 178 y 177** | Las de la tabla de 180, sin novedad. Charo e Indaparapeo: El Financiero (2026/12/21) suma un militar y tres criminales muertos; no arbitra. Vallecillo y León, sin consulta propia. |
+| **Vistos de 180** | Benito Juárez, Gro., tres hombres muertos (noche del 19 al 20, por resumen; identidad de un mando, contradicha; rojo) · Las Brisas o Santa Bárbara, Cuautitlán Izcalli, tres cuerpos (21-dic, por resumen; rojo) · Coquimatlán (rojo si se fija el día) · Temixco, dos heridos · Fresnillo · Cunduacán · Amozoc · Guadalupe, NL · Juárez, col. San Antonio (22-dic). |
+| **Nayarit, 11 armas** | La Razón («88 explosivos») y Argonmexico («88 cargadores»), las dos del 15-dic: buscar el comunicado de Defensa. Omisión de 172 o 173 si se confirma. |
+| **Sentencias candidatas** | Cancún, cinco personas por homicidio de un mototaxista (FGE QRoo) · Chachapa, Pue., dos por secuestro · Ahome (listado de la FGE Sinaloa, `fiscaliasinaloa.mx/Apps/Boletines/`) · FGR Dautillos · Jalpa · NL Zuazua. Solo con comunicado leído. |
+| **Lagos de Moreno (ARG-180-SEN-001)** | Firmeza y reparación: Quadratín sitúa otra audiencia el 30-dic (resumen). |
+| **Seguimientos** | La Salada (ARG-173-006): 13 o 15 cuerpos · fosas de Mazatlán (ARG-173-005): «17 cuerpos», cifra de colectivos · Cuautlancingo (ARG-173-015) · Nuevo Imperio (ARG-174-017). |
+| **Cobertura con prioridad sobre el ciclo en 181** | **Sentencias `NO REVISADA` (6)**: Son, BCS, Mich, Col, Nay, Camp. **Armamento `NO REVISADA` (11)**: Son, BC, BCS, NL, Col, Nay, Edomex, Pue, Tlax, Hgo, Qro. **Alto impacto sin consulta propia**: Son, BC, BCS, Nay, Ags, Col. **`PORTAL NO DISPONIBLE` (17)**: los mismos. Ciclo de 181: **C** (Occidente + Sureste). |
+
+## Deuda de método (ARGOS 180)
+
+1. **La ola cerró con casi nada fichable**: el único rojo salió de una consulta amplia del coordinador (CDMX y Edomex). Los equipos gastaron en encargos y módulos; en 181, las primeras 6 consultas de cada equipo van a hechos por ruta, de los dos días.
+2. **Golfo no buscó por ruta** y Occidente solo la del 24.
+3. **Armamento sin revisar en 11 entidades** (6 en 179): Centro dejó cinco de siete.
+4. **Rojos que cruzan ediciones**: Ahuehuetitla (19-dic) tardó cuatro; Benito Juárez, Gro., sigue sin ruta fechada.
+5. **La clave está en el mapa del valle de México**: consultar por municipio (Izcalli, Ecatepec, Tlalnepantla, Naucalpan), no solo por estado.
+6. **Una conclusión apoyada en un visto** entró en el borrador y salió en R1: las conclusiones citan solo fichas.
+7. **Presupuesto**: control 2 · coordinador 12 · ola 150 · procedencia R1 24 (10 en el arbitraje previo) · R2 6 = 194 de 200.

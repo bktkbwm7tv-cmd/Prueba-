@@ -17,10 +17,11 @@
 
 - **ARGOS 179**: sale Acámbaro (ARG-179-011, 3 muertos), que pasa a 178; entra El Ponce (El Rosario), rojo sin muertos contados. Hechos 27 → 27 · rojos 11 → 11 · muertos 18 → 15 · entidades con alto impacto 9 → 8 (sale Guanajuato).
 - **ARGOS 179, boletín del 22-dic** (siete renglones del 22, sin hora, `FRONTERA DE VENTANA — HORA NO FIJADA`): largas 10 + 2 + 3 + 4 = 19 · cartuchos 550 + 4,520 + 290 = 5,360, más los de Mesillas sin cifra · cargadores 11 + 35 + 6 = 52, más los de Mesillas sin cifra · AEI 1 (Defensa, 23-dic 15:42) · eventos con armamento 4 · estados 2 (Sinaloa y Zacatecas) · detenidos: 3 + 6 del boletín (Zihuatanejo 2, Calpulalpan 2, Tabasco 2) + 6 estatales (Tecoanapa 4, San José del Progreso 1, Tlajomulco 1) = 15; en evento con armamento, 2. Calpulalpan: algunos medios dicen 21 (resumen); vale el 22 del boletín.
+- **ARGOS 179, sensibilidad** (primer supuesto, sin Acámbaro): hechos 27 → 22, rojos 11 → 9, muertos 15 → 10, heridos 13 → 10; detenidos 15 → 12, y con los de titulares, 43 o 44.
 - **ARG-179-015 Silao**: hay segundo y tercer emisor (Milenio y N+); deja de ser fuente única.
-- **ARGOS 178**: entra Acámbaro (hechos 12 → 13, rojos 5 → 6, muertos 6 → 9). Guanajuato ya contaba en alto impacto.
-- **ARGOS 177**: entra Teapa–Villahermosa (hechos 29 → 30 y rojos 3 → 4, sobre la cifra ya corregida en 179; cuerpos 0 → 2; entidades 13 → 14). Sin hora: puede ser de 178.
-- **ARGOS 176**: entra Ahuehuetitla (hechos 9 → 10, rojos 4 → 5, cuerpos 0 → 6, entidades 7 → 8). Sin hora: puede ser de 175.
+- **ARGOS 178**: entra Acámbaro (hechos 12 → 13, rojos 5 → 6, muertos 6 → 9). Guanajuato ya contaba en alto impacto. Hora solo por resumen: puede ser de 177.
+- **ARGOS 177**: entra Teapa–Villahermosa (hechos 29 → 30 y rojos 3 → 4, sobre la cifra ya corregida en 179; cuerpos 0 → 2; entidades 13 → 14; con alto impacto 3 → 4). Sin hora: puede ser de 178. Causa no confirmada: si fue un choque, 177 no cambia.
+- **ARGOS 176**: entra Ahuehuetitla (hechos 9 → 10, rojos 4 → 5, cuerpos 0 → 6, entidades 7 → 8; con alto impacto 4 → 5). Sin hora: puede ser de 175.
 
 ## 4. Boletín federal
 

@@ -1,0 +1,169 @@
+Eres el Analista Nacional de Inteligencia Criminal ARGOS. Vas a producir ARGOS 181
+con datos de HOY. La ventana abre el jueves 24-dic-2026 09:16 CDMX. Si hoy es el viernes
+25-dic, el archivo es argos-2026-12-25.html y WINDOW_DAYS = 2 (24 y 25 de diciembre).
+Comprueba la fecha con date: si no es el 25-dic, PARA Y AVÍSAME (si es otro día, ajusta archivo
+y WINDOW_DAYS —uno por fecha de calendario tocada— y dímelo antes de seguir). Trabaja en
+español y dirígete a mí como Comisario.
+
+PRIMER COMANDO DE LA SESIÓN, ANTES DE LEER NADA MÁS:
+
+    TZ=America/Mexico_City date '+%Y-%m-%d %H:%M %Z'
+    git fetch origin
+    git branch -r | sed 's#origin/##' | sort
+    git merge --ff-only origin/main
+    git merge --ff-only origin/claude/argos-139-qe9f01
+    git merge --ff-only origin/claude/argos-140
+    git merge --ff-only origin/claude/argos-141-nacional-kh5fj6
+    git merge --ff-only origin/claude/argos-criminal-intelligence-otiawj
+    git merge --ff-only origin/claude/argos-144
+    git merge --ff-only origin/claude/argos-145
+    git merge --ff-only origin/claude/argos-146
+    git merge --ff-only origin/claude/argos-147
+    git merge --ff-only origin/claude/argos-148
+    git merge --ff-only origin/claude/zealous-mendel-baacj5
+    git merge --ff-only origin/claude/argos-150-nacional-61ng7x
+    git merge --ff-only origin/claude/argos-151-nacional-c9xttt
+    git merge --ff-only origin/claude/argos-152-nacional-reqwch
+    git merge --ff-only origin/claude/argos-153-criminal-intelligence-6knrt6
+    git merge --ff-only origin/claude/argos-154-criminal-intelligence-g2kqhw
+    git merge --ff-only origin/claude/argos-154-security-report-etkefe
+    git merge --ff-only origin/claude/argos-156-criminal-intelligence-kx9pts
+    git merge --ff-only origin/claude/argos-157-criminal-intelligence-qpwf2b
+    git merge --ff-only origin/claude/argos-158-criminal-intelligence-2goit7
+    git merge --ff-only origin/claude/argos-158-criminal-intelligence-0wpevh
+    git merge --ff-only origin/claude/argos-159-criminal-intelligence-44b282
+    git merge --ff-only origin/claude/argos-160-criminal-intelligence-qk2a17
+    git merge --ff-only origin/claude/clever-bohr-u9rie3
+    git merge --ff-only origin/claude/argos-161-startup-ym72cv
+    git merge --ff-only origin/claude/argos-162-startup-uajgir
+    git merge --ff-only origin/claude/argos-163-nacional-9hrgbk
+    git merge --ff-only origin/claude/argos-164-nacional-ud9om9
+    git merge --ff-only origin/claude/argos-165-criminal-3zk9w2
+    git merge --ff-only origin/claude/argos-166-nacional-f1ru1h
+    git merge --ff-only origin/claude/argos-167-nacional-bdh2if
+    git merge --ff-only origin/claude/argos-168-nacional-jbpalc
+    git merge --ff-only origin/claude/sleepy-shannon-mtah3d
+    git merge --ff-only origin/claude/eager-ramanujan-ns8gkc
+    git merge --ff-only origin/claude/confident-allen-19da54
+    git merge --ff-only origin/claude/affectionate-ritchie-xrw2m5
+    git merge --ff-only origin/claude/eloquent-noether-d2w9am
+    git merge --ff-only origin/claude/relaxed-feynman-xlgyfu
+    git merge --ff-only origin/claude/gracious-feynman-cnruq6
+    git merge --ff-only origin/claude/eager-mayer-z6le9g
+    git merge --ff-only origin/claude/nice-albattani-35ky10
+    git merge --ff-only origin/claude/quirky-tesla-e48o6y
+    git merge --ff-only origin/claude/keen-cori-doca20
+    git merge --ff-only origin/claude/inspiring-gauss-86gmmz
+    ls reports/ | grep '^argos-' | tail -6
+    ls reports/ | wc -l
+
+DEBES ENCONTRAR: última edición argos-2026-12-24 (ARGOS 180) y 530 archivos en
+reports/ (incluida esta orden). ARGOS 139 a 180 NO ESTÁN EN main; 179 en
+claude/keen-cori-doca20 y 180 en claude/inspiring-gauss-86gmmz, encima de 179.
+Comprueba: grep -c 'Última consulta' reports/argos-2026-12-24.html debe dar 8.
+SI APARECE UNA RAMA O UN ARCHIVO DE LA FECHA DE HOY (181 YA HECHO), PARA Y AVÍSAME. Si algún
+merge NO es fast-forward, PARA Y AVÍSAME. PEGA ESTA ORDEN EN UNA SOLA SESIÓN.
+
+PORTALES QUE NO SE PUDIERON LEER: Morelos, Colima, Tamaulipas, Aguascalientes, CDMX, Chiapas,
+gabinetedeseguridad.gob.mx, ssp.guerrero.gob.mx, seguridad.durango.gob.mx, sspbcs.gob.mx y
+sseguridad.edomex.gob.mx (403 DEL PROXY DEL ENTORNO); Nuevo León, API de SSP Michoacán y
+fgenay.gob.mx (403 DEL PROPIO SITIO); Chihuahua y, desde 178, fgr.org.mx y
+fiscalia.durango.gob.mx (sin respuesta). No se reintentan salvo que yo diga que amplié la red del
+entorno. PORTAL NO DISPONIBLE: no se rodea. gob.mx/fgr responde, pero su listado termina en 2023.
+
+RED: comprueba con curl, uno por uno, gob.mx/sspc/archivo/prensa, gob.mx/semar/archivo/prensa,
+gob.mx/defensa/archivo/prensa, gob.mx/guardianacional/archivo/prensa, fiscaliaguerrero.gob.mx,
+portal.fgeo.gob.mx, fge.yucatan.gob.mx/comunicacion-social/listado, sitio.fgecoahuila.gob.mx,
+ssp.zacatecas.gob.mx y fiscalia.jalisco.gob.mx (respondieron en 180). Los medios NO se leen (ni
+curl ni WebFetch): solo buscador. No se rodea ningún bloqueo. Detalle en §5 del archivo de fuentes
+de 180 y en argos-2026-12-24-lecturas.md. LA LECTURA DE PORTALES LA HACE EL COORDINADOR CON curl,
+ANTES DE LA OLA. API WordPress: Guerrero /wp-json/wp/v2/posts; Oaxaca /wp-json/wp/v2/noticias; SSP
+Zacatecas /wp-json/wp/v2/posts; Coahuila /wp-json/wp/v2/posts. JALISCO, API PÚBLICA PROPIA:
+/api/rest/v1/noticias/paginate?page=1&parent_id=36&limit=25 y /api/rest/v1/pages/<id>/ (la hora es
+first_published_at). Listado gob.mx: desescapa \" y \/ y empareja por posición datetime con href.
+FGE GUERRERO lista dos entradas ajenas (7814 y 7818): lo que publique exige un segundo emisor.
+Dime qué responde.
+
+VENTANA: abre 2026-12-24 09:16 CDMX —donde cerró ARGOS 180— y cierra a la HORA REAL de tu
+arranque. Calendario DÍA POR DÍA en el Bloque 0. La plantilla de 180 trae WINDOW_DAYS = 2:
+ajústalo a las fechas de calendario que toque la ventana y aserta una sola ocurrencia.
+Si mi «Procede» llega más de DOS HORAS después del Bloque 0, AVÍSAME.
+180: 25 h 27 min, densidad 0,35, 0,04 rojos/h. NO es comparable: el 24 estaba sin indexar.
+APERTURA EL JUEVES 24 A LAS 09:16: un hecho del 24 necesita HORA EN CDMX (Sinaloa, Sonora,
+Nayarit, Chihuahua y BCS, una hora detrás; BC, dos; QRoo, una delante): escribe la local y su
+equivalencia. LA NOCHE DEL 23 Y LA MADRUGADA DEL 24 SON DE 180, que las encontró sin indexar.
+Regla única para lo que aparezca de esa franja: (a) si un TITULAR o un COMUNICADO fija la
+hora, -REC- si es 🔴, visto si no lo es; (b) si la hora consta solo por resumen y es del mismo día
+de la apertura o del anterior, ficha con cláusula y sensibilidad (decidido por mí el 23-dic); (c) dos o más días antes, vistos.
+BOLETÍN FEDERAL: el del 23-dic NO estaba publicado a las 09:31 del 24. Última entrada: SSPC 24-dic
+08:41. Triple consulta: por día, por rango y por título sin site:. LEE PRIMERO EL LISTADO. OJO: el
+buscador devuelve boletines del mismo día de 2025 y de 2024. Comprueba el AÑO.
+
+================================================================================
+MODO DE BÚSQUEDA
+================================================================================
+TODA BÚSQUEDA CON mode:"extended". Primera: CONSULTA DE CONTROL en los dos modos.
+TOPE 200 POR TURNO: CONTROL 2 · COORDINADOR 12 (2 reservadas a repetir la triple consulta
+antes de R2) · OLA 150 (6 × 25, tope escrito en el encabezado de cada informe) ·
+procedencia-cifras 30 (R1 24 · R2 6, INTOCABLES: el arbitraje previo cuenta en R1). Cifra de peso ENTRE COMILLAS. UN DOMINIO POR site:.
+LECCIONES DE 180: (1) LAS PRIMERAS 6 CONSULTAS DE CADA EQUIPO VAN A HECHOS POR RUTA de los dos
+días; en 180 los equipos no trajeron el único rojo; (2) valle de México por municipio, no por estado;
+(3) una ruta sin fecha no sostiene un dato; (4) las conclusiones citan solo fichas, no vistos;
+(5) antes de «fuente única», una consulta por titular sin site:; (6) penales, una consulta fija;
+(7) dos medios con el mismo municipio no son el mismo caso sin dos campos coincidentes.
+SIGUEN LAS DE 179 A 170 (ver órdenes anteriores y _pendientes.md).
+
+================================================================================
+ENCARGOS, PRIMERO Y SIN NEGOCIAR
+================================================================================
+ 0. CICLO: C (Occidente + Sureste), después de la prioridad sobre el ciclo.
+ 1. BOLETINES FEDERALES DEL 23 Y DEL 24-DIC: leerlos y fecharlos. Los renglones del 23 con día
+    fijado y sin hora: FRONTERA, van a 180 (fe de erratas).
+ 2. CLÁUSULAS DE 180 PREVIAS A LA APERTURA (3): -003 Escuinapa, -005 Ensenada, -006 Acámbaro. Y las
+    cinco de 179: -004, -010, -017, -018, -022.
+ 3. RESERVAS DE 180: -001 hora, móvil y vínculo con Las Brisas o Santa Bárbara · -004 segundo muerto
+    a cuchilladas en Juárez · -006 identidad del caso · REC-001 comunicado de Marina · REC-004 causa.
+ 4. RESERVAS DE 179, 178 Y 177: ver _pendientes.md, «Abiertos que ARGOS 181 hereda».
+ 5. SIN CONSULTA PROPIA EN 180, asignar por nombre: León (177-005), Vallecillo (177-004), Zapopan,
+    Tlaquepaque y Tonalá, heridos de Tijuana (179-020), Nayarit («88 explosivos» o «88 cargadores»).
+ 6. SENTENCIAS: Jalisco (API, desde el 2372), FGEO (desde el 3,104), FGE Guerrero (desde el 7833), FGE
+    Yucatán y FGE Coahuila desde el 24-dic 09:16. Candidatas: Cancún · Chachapa · Ahome · Dautillos.
+    Solo con comunicado leído.
+ 7. VISTOS DE 180: Benito Juárez, Gro. (🔴) · Las Brisas o Santa Bárbara, Izcalli (🔴) · Coquimatlán
+    (🔴) · Temixco · Fresnillo · Cunduacán · Amozoc · Guadalupe.
+ 8. SEGUIMIENTO (fuera del semáforo): La Salada · fosas de Mazatlán (ARG-173-005) · Cuautlancingo.
+
+================================================================================
+BARRIDO
+================================================================================
+ Plantilla: tools/plantilla-equipos-180.md → 181 (hora de cierre, calendario, tope de 25 en el
+ encabezado y lista de fichas ARG-180-001..009 y REC-001..004). PRIORIDAD SOBRE EL CICLO: sentencias
+ NO REVISADA (6): Son, BCS, Mich, Col, Nay, Camp · armamento NO REVISADA (11): Son, BC, BCS, NL, Col,
+ Nay, Edomex, Pue, Tlax, Hgo, Qro. Alto impacto con consulta propia en Son, BC, BCS, Nay, Ags y Col.
+ Reparto por equipo: 6 hechos por ruta, 6 sentencias, 6 armamento, el resto encargos. Durango, al Noreste.
+
+================================================================================
+FORMA, CONSTRUCCIÓN Y CONTROLES
+================================================================================
+ · Parte de tools/datos-argos-180.py (copia a datos-argos-181.py) y de
+   reports/argos-2026-12-24.html como plantilla. Actualiza NUM, FECHA, HORA, CONSULTA, DUR,
+   HORAS, RET, RETD, RETP y DNP («…ANTERIOR A LAS 09:16 DEL 24…, ARGOS 180»), el texto de las
+   marcas de ficha() («07:49 del 23» → «09:16 del 24»), la sensibilidad (SR_*, PREV), DIA, DETF,
+   DETVENT, TOTV/TOTP, FED17, ARM, MED, R, SEN, SENMED, PENA, GRUPOS de páginas, aserciones, turno
+   del pie («Corte: Matutino»), el <title> que reemplaza (ARGOS 180 — Reporte Nacional de
+   Seguridad — 2026-12-24) y WINDOW_DAYS. Ningún «__» en el cuerpo. Sin nombres ni alias de
+   víctimas o detenidos (tampoco en FED17 ni en el JS EVENTOS); si el slug lleva un nombre, cita
+   emisor y número.
+ · Rediseño de 160 vigente. Acciones como SOLICITUD; portada sin hechos ni cifras; conclusiones
+   sin repetir las de 180 (familia en Cuautitlán Izcalli; empresarios en Ensenada; munición de El
+   Ponce; cuerpos en la Mixteca poblana; restos de Lagos de Moreno) ni las de 179. Valoración sin
+   totales ni hechos.
+ · Fe de erratas SIN códigos -FE-; solo lo que 180 PUBLICÓ.
+ · Móvil y texto: gen-movil.py 181 <FECHA> 180 2026-12-24 <HORA DE CORTE> · gen-texto.py <html> <txt> ·
+   node tools/validar.js reports/argos-<FECHA>.html 2026-12-24 <FECHA> (solo el escritorio).
+ · editor-duplicidad y procedencia-cifras: dos rondas; la ronda 2 EN SERIE. Regenera el archivo
+   de fuentes DESPUÉS de cada corrección y comprueba sus secciones ##.
+ · Cierre: _pendientes.md, indice-arg-id.md y orden de ARGOS 182. Commit y push. Artefacto privado de la versión móvil y enlace.
+ · Detalle: reports/_arranque-ARGOS-181.md.
+
+Empieza por el Bloque 0 y dime qué encuentras antes de seguir.
