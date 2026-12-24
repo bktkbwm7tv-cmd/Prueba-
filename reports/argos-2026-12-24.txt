@@ -40,7 +40,7 @@ AHUEHUETITLA (ARG-180-REC-003).
 LADRILLERA DE LAGOS DE MORENO (ARG-180-SEN-001).
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:32 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:34 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -104,10 +104,11 @@ muertos (titular); identidades contradichas; sin fecha en la ruta; sería 🔴 �
 Las Brisas o Santa Bárbara: tres cuerpos, lunes 21 por resumen; sería 🔴 · Temixco, Alta Palmira:
 dos heridos en un taller de motos, menores según Excélsior (titular); sin fecha en la ruta ·
 Fresnillo, col. Benito Juárez: hombre muerto con arma blanca (resumen) · Cunduacán: hombre
-muerto con huellas de violencia (XEVT 457543, sin fecha) · Amozoc: hombre muerto (resumen) ·
-Guadalupe, NL, Villa Olímpica: hombre muerto; noche del 22, por resumen · Juárez, col. San
-Antonio: chofer de transporte de personal muerto (El Diario, ruta del 22-dic); ventana de 178 o
-179 · Coquimatlán: sigue sin día; sería 🔴.
+muerto con huellas de violencia (XEVT 457543, sin fecha) · Tonalá, Santa Paula: hombre muerto a
+balazos (N+, sin fecha) · Amozoc: hombre muerto (resumen) · Guadalupe, NL, Villa Olímpica:
+hombre muerto; noche del 22, por resumen · Juárez, col. San Antonio: chofer de transporte de
+personal muerto (El Diario, ruta del 22-dic); ventana de 178 o 179 · Coquimatlán: sigue sin día;
+sería 🔴.
 Seguimientos: Tepetongo (ARG-179-001): Infobae (2026/12/23) titula que el muerto era comandante
 de la policía de Tepetongo; otros, policía estatal · Mesillas (ARG-179-002): el boletín federal
 confirma 10 armas largas; abatidos, sin cifra oficial · Culiacán (ARG-179-021): una ruta
@@ -132,8 +133,9 @@ cifra, cargadores 0 → 52 más los de Mesillas, AEI 0 → 1, eventos con armame
 → 2, detenidos 3 → 15, de ellos 0 → 2 en evento con aseguramiento de armas · lectura regional de
 179: Noroeste 15 armas y 5,070 cartuchos; Noreste 4 armas, 290 cartuchos y 2 detenidos ·
 sensibilidad de 179, primer supuesto: léase hechos 27 → 22, rojos 11 → 9, muertos 15 → 10,
-heridos 13 → 10; detenidos 15 → 12, y con los de titulares, 43 o 44 · las 10 largas de Mesillas
-dejan la tabla de medios · Silao (ARG-179-015): deja de ser fuente única (Milenio y N+): ★★★☆☆.
+heridos 13 → 10 · detenidos, si los de día no publicado son anteriores: 15 → 12; si se suman los
+de titulares: 43 o 44 · las 10 largas de Mesillas dejan la tabla de medios · Silao
+(ARG-179-015): deja de ser fuente única (Milenio y N+): ★★★☆☆.
 FE DE ERRATAS — ARGOS 178, 177 Y 176 (cálculo propio): 178, con Acámbaro: hechos 12 → 13, rojos
 5 → 6, muertos 6 → 9; sin hora por titular, puede ser de 177 · 177, con Teapa–Villahermosa
 (ARG-180-REC-004): hechos 29 → 30, rojos 3 → 4, cuerpos 0 → 2, entidades 13 → 14, con alto
@@ -141,7 +143,7 @@ impacto 3 → 4; si fue un choque, 177 no cambia · 176, con Ahuehuetitla (ARG-1
 9 → 10, rojos 4 → 5, cuerpos 0 → 6, entidades 7 → 8, con alto impacto 4 → 5.
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:32 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:34 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -165,7 +167,7 @@ AUTORIDAD: FGJ Edomex (citada por medios); sin comunicado leído
 ARG-180-001 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 3 reg. · 0 abiertas · con fecha:
 Cúspide México (2026/12/23) · Debate (20261224) · Parcialmente corroborado · reserva: hora por
 resumen, contradicha · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 07:49 del
-23, pasa a ARGOS 179 · consulta 09:32 · detalle en el archivo de fuentes
+23, pasa a ARGOS 179 · consulta 09:34 · detalle en el archivo de fuentes
 
 ### SINALOA · EL ROSARIO — ATACAN A PERSONAL DE MARINA EN EL PONCE; DOS AGRESORES ABATIDOS Y ARSENAL ASEGURADO [RECUPERACIÓN]
 
@@ -184,7 +186,7 @@ AUTORIDAD: Marina (boletín) · SSP Sinaloa (citada por medios)
 ARG-180-REC-001 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 1 nac. · 8 reg. · 0 abiertas · con fecha:
 gob.mx/sspc, 23-dic 08:51 (leído) · Infobae (2026/12/23) · Parcialmente corroborado · reserva:
 hora no publicada · ⚠ frontera de ventana; ventana de origen: ARGOS 179; fuera de los totales ·
-consulta 09:32 · detalle en el archivo de fuentes
+consulta 09:34 · detalle en el archivo de fuentes
 
 ### GUANAJUATO · ACÁMBARO — UN MOTOCICLISTA ARMADO MATA A TRES PERSONAS Y HUYE [RECUPERACIÓN]
 
@@ -203,7 +205,7 @@ ARMAS: Arma de fuego; calibre no publicado
 ARG-180-REC-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 8 reg. · 0 abiertas · con fecha:
 La Silla Rota (2026/12/21) · La Silla Rota (2026/12/22) · Parcialmente corroborado · reserva:
 hora, víctimas y lugar · ⚠ frontera de ventana; ventana de origen: ARGOS 178; fuera de los
-totales · consulta 09:32 · detalle en el archivo de fuentes
+totales · consulta 09:34 · detalle en el archivo de fuentes
 
 ### PUEBLA · AHUEHUETITLA — HALLAN SEIS CUERPOS; CINCO, IDENTIFICADOS [RECUPERACIÓN]
 
@@ -222,7 +224,7 @@ AUTORIDAD: FGE Puebla (citada por medios); sin comunicado leído
 ARG-180-REC-003 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 3 nac. · 6 reg. · 0 abiertas · con fecha:
 El Imparcial (2026/12/19) · Intolerancia (2026/12/22) · Parcialmente corroborado · reserva: hora
 por resumen · ⚠ frontera de ventana; ventana de origen: ARGOS 176; fuera de los totales ·
-consulta 09:32 · detalle en el archivo de fuentes
+consulta 09:34 · detalle en el archivo de fuentes
 
 ### TABASCO · CARRETERA TEAPA–VILLAHERMOSA — HALLAN DOS CUERPOS EN UNA CAMIONETA; UN MEDIO REPORTA EJECUCIÓN [RECUPERACIÓN]
 
@@ -239,10 +241,10 @@ MODUS: Presunta ejecución (titular); otra versión refiere un choque contra un 
 ARG-180-REC-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
 Diario de Tabasco (2026/12/21) · Parcialmente corroborado · reserva: causa de muerte no
 confirmada · ⚠ frontera de ventana; ventana de origen: ARGOS 177; fuera de los totales ·
-consulta 09:32 · detalle en el archivo de fuentes
+consulta 09:34 · detalle en el archivo de fuentes
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:32 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:34 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -264,7 +266,7 @@ ARMAS: Arma de fuego; calibre no publicado
 ARG-180-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-23) · Los Noticieristas (2026/12/23) · Parcialmente corroborado ·
 reserva: hora por resumen, contradicha · ⚠ apertura sin hora; cláusula de retiro: si es anterior
-a las 07:49 del 23, pasa a ARGOS 179 · consulta 09:32 · detalle en el archivo de fuentes
+a las 07:49 del 23, pasa a ARGOS 179 · consulta 09:34 · detalle en el archivo de fuentes
 
 ### SINALOA · ESCUINAPA — HALLAN ASESINADO A UN JOVEN EN UNA OBRA EN CONSTRUCCIÓN [AMARILLO]
 
@@ -282,7 +284,7 @@ ARMAS: Arma de fuego (titular); casquillos calibre .45 (resumen)
 ARG-180-003 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha:
 Línea Directa (2026-12-23) · Pendiente de corroboración · reserva: fuente única; hora previa · ⚠
 apertura sin hora; cláusula de retiro: hora o día por resumen anterior a las 07:49 del 23; si se
-confirma, pasa a ARGOS 179 · consulta 09:32 · detalle en el archivo de fuentes
+confirma, pasa a ARGOS 179 · consulta 09:34 · detalle en el archivo de fuentes
 
 ### CHIHUAHUA · CIUDAD JUÁREZ — HALLAN MUERTO A CUCHILLADAS A UN HOMBRE EN UN TERRENO BALDÍO [AMARILLO]
 
@@ -298,10 +300,10 @@ AUTORIDAD: FGE Chihuahua (citada por el medio); sin comunicado leído
 
 ── TRAZABILIDAD
 
-ARG-180-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
+ARG-180-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
 Puente Libre (23-diciembre-2026) · Diario de Juárez (2026/dec/23) · Parcialmente corroborado ·
 reserva: hora por resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 07:49
-del 23, pasa a ARGOS 179 · consulta 09:32 · detalle en el archivo de fuentes
+del 23, pasa a ARGOS 179 · consulta 09:34 · detalle en el archivo de fuentes
 
 ### BAJA CALIFORNIA · ENSENADA — ASESINAN A UN EMPRESARIO RESTAURANTERO, EL SEGUNDO EN UNA SEMANA [AMARILLO]
 
@@ -320,7 +322,7 @@ AUTORIDAD: FGE Baja California (citada por medios); sin comunicado leído
 ARG-180-005 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 3 nac. · 6 reg. · 0 abiertas · con fecha:
 Proceso (2026/12/23) · Radio Fórmula (20261223) · Parcialmente corroborado · reserva: hora
 previa, por resumen · ⚠ apertura sin hora; cláusula de retiro: hora o día por resumen anterior a
-las 07:49 del 23; si se confirma, pasa a ARGOS 179 · consulta 09:32 · detalle en el archivo de
+las 07:49 del 23; si se confirma, pasa a ARGOS 179 · consulta 09:34 · detalle en el archivo de
 fuentes
 
 ### GUANAJUATO · ACÁMBARO — BALEAN A UN HOMBRE; LO REPORTAN GRAVE [AMARILLO]
@@ -339,10 +341,10 @@ ARMAS: Arma de fuego; calibre no publicado
 ARG-180-006 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 1 nac. · 1 reg. · 0 abiertas · con fecha: AM
 (2026/12/23) · Pendiente de corroboración · reserva: identidad con N+ inferida · ⚠ apertura sin
 hora; cláusula de retiro: hora o día por resumen anterior a las 07:49 del 23; si se confirma,
-pasa a ARGOS 179 · consulta 09:32 · detalle en el archivo de fuentes
+pasa a ARGOS 179 · consulta 09:34 · detalle en el archivo de fuentes
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:32 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:34 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -363,7 +365,7 @@ AUTORIDAD: FGE Guerrero (comunicado)
 ARG-180-007 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
 fiscaliaguerrero.gob.mx, comunicado 7826, 23-dic 11:30 (leído) · Parcialmente corroborado ·
 reserva: día de detención no publicado · ⚠ cláusula de retiro: día de la acción no publicado ·
-consulta 09:32 · detalle en el archivo de fuentes
+consulta 09:34 · detalle en el archivo de fuentes
 
 ### OAXACA · HUAJUAPAN DE LEÓN — APREHENDEN A UN HOMBRE POR FRAUDE DE 900 MIL PESOS [VERDE]
 
@@ -380,7 +382,7 @@ AUTORIDAD: FGEO (boletín)
 ARG-180-008 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
 portal.fgeo.gob.mx, boletín 3,101, 23-dic 11:31 (leído) · Parcialmente corroborado · reserva:
 día de detención no publicado · ⚠ cláusula de retiro: día de la acción no publicado · consulta
-09:32 · detalle en el archivo de fuentes
+09:34 · detalle en el archivo de fuentes
 
 ### GUANAJUATO · VILLAGRÁN — DETIENEN A UN HOMBRE BUSCADO EN OAXACA POR UN HOMICIDIO DE 2018 [VERDE]
 
@@ -398,10 +400,10 @@ AUTORIDAD: FGEO · Agencia de Investigación Criminal de Guanajuato (boletín)
 ARG-180-009 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
 portal.fgeo.gob.mx, boletín 3,102, 23-dic 14:30 (leído) · Primera Línea (2026/12/23) ·
 Parcialmente corroborado · reserva: día de detención no publicado · ⚠ cláusula de retiro: día de
-la acción no publicado · consulta 09:32 · detalle en el archivo de fuentes
+la acción no publicado · consulta 09:34 · detalle en el archivo de fuentes
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:32 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:34 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -448,7 +450,7 @@ consta en la fe de erratas de ARGOS 179, en la página de panorama; el del 23-di
 publicado: SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE.
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:32 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:34 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -488,7 +490,7 @@ CORTE; la de Guadalajara no publica fecha · Lagos de Moreno, corroborada por In
   Techo de confianza del producto | ★★★★☆: documento oficial leído en 3 fichas (9 en total) y en 2 sentencias
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:32 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:34 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
 
 ============================================================================
 
@@ -504,8 +506,8 @@ ventana.
 aprehensiones son por hechos anteriores.
 4. Sostén: ningún hecho violento tiene comunicado de autoridad leído; sus horas constan solo por
 resumen.
-5. TOTALES NO COMPARABLES CON 179: NINGÚN HECHO PUBLICADO DEL 24-DIC; UN TOTAL BAJO NO ACREDITA
-MENOS VIOLENCIA.
+5. TOTALES NO COMPARABLES CON 179: SIN HECHOS DEL 24-DIC EN LOS RESULTADOS DE BÚSQUEDA; UN TOTAL
+BAJO NO ACREDITA MENOS VIOLENCIA.
 
 ── CONCLUSIONES DE INTELIGENCIA CRIMINAL
 
@@ -529,4 +531,4 @@ SESNSP, SSPC, FGR e INEGI: SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE en lo le�
 Toda cifra de este cartelón sin emisor nombrado es cálculo propio de ARGOS.
 
 ----------------------------------------------------------------------------
-  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:32 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL
+  · Versión 3.0 · Fecha: 2026-12-24 · Hora de corte: 09:16 · Última consulta: 09:34 (CDMX) · Corte: Matutino · ARGOS N.° 180 · USO INSTITUCIONAL

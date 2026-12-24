@@ -3,7 +3,7 @@
 ## 1. Identidad y ventana
 
 - **Ventana**: miércoles 23-dic-2026 07:49 → jueves 24-dic-2026 09:16 CDMX (**25 h 27 min**): mié 23, 16 h 11 · jue 24, 9 h 16. `WINDOW_DAYS = 2`.
-- **Hora de corte**: 09:16 CDMX. **Última búsqueda**: 09:32 CDMX.
+- **Hora de corte**: 09:16 CDMX. **Última búsqueda**: 09:34 CDMX.
 - **Ciclo B** (Noreste + Golfo) en el triaje judicial, después de la prioridad. Resultado: Noreste y Golfo quedaron revisadas en sentencias salvo Campeche; la rotación no aportó ninguna sentencia integrable. La candidata de Cancún salió de Golfo.
 - Encima de ARGOS 179; rama `claude/inspiring-gauss-86gmmz`.
 
@@ -17,7 +17,7 @@
 
 - **ARGOS 179**: sale Acámbaro (ARG-179-011, 3 muertos), que pasa a 178; entra El Ponce (El Rosario), rojo sin muertos contados. Hechos 27 → 27 · rojos 11 → 11 · muertos 18 → 15 · entidades con alto impacto 9 → 8 (sale Guanajuato).
 - **ARGOS 179, boletín del 22-dic** (siete renglones del 22, sin hora, `FRONTERA DE VENTANA — HORA NO FIJADA`): largas 10 + 2 + 3 + 4 = 19 · cartuchos 550 + 4,520 + 290 = 5,360, más los de Mesillas sin cifra · cargadores 11 + 35 + 6 = 52, más los de Mesillas sin cifra · AEI 1 (Defensa, 23-dic 15:42) · eventos con armamento 4 · estados 2 (Sinaloa y Zacatecas) · detenidos: 3 + 6 del boletín (Zihuatanejo 2, Calpulalpan 2, Tabasco 2) + 6 estatales (Tecoanapa 4, San José del Progreso 1, Tlajomulco 1) = 15; en evento con armamento, 2. Calpulalpan: algunos medios dicen 21 (resumen); vale el 22 del boletín.
-- **ARGOS 179, sensibilidad** (primer supuesto, sin Acámbaro): hechos 27 → 22, rojos 11 → 9, muertos 15 → 10, heridos 13 → 10; detenidos 15 → 12, y con los de titulares, 43 o 44.
+- **ARGOS 179, sensibilidad** (primer supuesto, sin Acámbaro): hechos 27 → 22, rojos 11 → 9, muertos 15 → 10, heridos 13 → 10. Otros supuestos: detenidos 15 → 12 si los de día no publicado son anteriores; 43 o 44 si se suman los de titulares.
 - **ARG-179-015 Silao**: hay segundo y tercer emisor (Milenio y N+); deja de ser fuente única.
 - **ARGOS 178**: entra Acámbaro (hechos 12 → 13, rojos 5 → 6, muertos 6 → 9). Guanajuato ya contaba en alto impacto. Hora solo por resumen: puede ser de 177.
 - **ARGOS 177**: entra Teapa–Villahermosa (hechos 29 → 30 y rojos 3 → 4, sobre la cifra ya corregida en 179; cuerpos 0 → 2; entidades 13 → 14; con alto impacto 3 → 4). Sin hora: puede ser de 178. Causa no confirmada: si fue un choque, 177 no cambia.
@@ -67,8 +67,8 @@ Detalle en `argos-2026-12-24-lecturas.md`. Diez portales respondieron 200; 17 si
 | Coordinador | 12 | 12 (2 en la triple consulta repetida) |
 | Ola (6 × 25) | 150 | 150 |
 | Procedencia R1 | 24 | 24 (10 de arbitraje previo + 14) |
-| Procedencia R2 | 6 | 0 |
-| **Total** | 200 | **188** |
+| Procedencia R2 | 6 | 6 |
+| **Total** | 200 | **194** |
 
 Todas `extended`, salvo una de control en `standard`. La consulta de control en `standard` devolvió notas de 2023 a 2025.
 
@@ -87,7 +87,7 @@ Todas `extended`, salvo una de control en `standard`. La consulta de control en 
 | 001 | Cúspide México (2026/12/23) · Debate (20261224) | 0 inst. · 2 nac. · 3 reg. | Sin ficha previa. ARG-146-012 (Infonavit Norte, 31-oct): otro hecho. Tres cuerpos en Las Brisas o Santa Bárbara, mismo municipio, días antes: otro hecho, en vistos. | hora solo por resumen y contradicha; ningún comunicado leído |
 | 002 | Línea Directa (2026-12-23) · Los Noticieristas (2026/12/23) · Luz Noticias (2026-12-23) | 0 inst. · 0 nac. · 3 reg. | Ampliación Jaripillo (10-dic) y taller de motos (31-oct): otros hechos. | hora solo por resumen; ninguna fuente institucional |
 | 003 | Línea Directa (2026-12-23) | 0 inst. · 0 nac. · 1 reg. | Sin ficha previa. FUENTE ÚNICA. | un solo medio; hora solo por resumen y anterior a la apertura |
-| 004 | Puente Libre (23-diciembre-2026) · Diario de Juárez (2026/dec/23) | 0 inst. · 0 nac. · 3 reg. | Sin ficha previa. Otra nota del Diario de Juárez del mismo día (1154458) sobre un hombre muerto a cuchilladas: sin acreditar si es el mismo caso. Chofer muerto en la col. San Antonio (22-dic): otro hecho. | hora solo por resumen; ninguna fuente institucional |
+| 004 | Puente Libre (23-diciembre-2026) · Diario de Juárez (2026/dec/23) · El Bordo (20261223) | 0 inst. · 0 nac. · 4 reg. | Sin ficha previa. Otra nota del Diario de Juárez del mismo día (1154458) sobre un hombre muerto a cuchilladas: sin acreditar si es el mismo caso. Chofer muerto en la col. San Antonio (22-dic): otro hecho. | hora solo por resumen; ninguna fuente institucional |
 | 005 | Proceso (2026/12/23) · Radio Fórmula (20261223) · El Imparcial (2026/12/23) · PSN (2026/12/23) | 0 inst. · 3 nac. · 6 reg. | Sin ficha previa. El primer empresario (17-dic, por resumen): otro hecho. | hora solo por resumen y anterior a la apertura; ningún comunicado leído |
 | 006 | AM (2026/12/23) | 0 inst. · 1 nac. · 1 reg. | FUENTE ÚNICA CON RUTA FECHADA: N+ no publica localidad ni gravedad. ARG-179-011 (tres muertos, mismo municipio): otro hecho. | hora solo por resumen y anterior a la apertura; identidad del caso entre los dos medios, inferida |
 | 007 | fiscaliaguerrero.gob.mx, comunicado 7826, 23-dic 11:30 (leído) | 1 inst. · 0 nac. · 3 reg. | Sin ficha previa. ARG-177-025 y ARG-178-008 (Acapulco): otras aprehensiones. | día de la acción no publicado; sin medio nacional |
@@ -101,7 +101,7 @@ Emisores por ficha:
 | 001 | — | N+ · López-Dóriga | Debate · Cúspide México · El Heraldo del Estado de México |
 | 002 | — | — | Línea Directa · Los Noticieristas · Luz Noticias |
 | 003 | — | — | Línea Directa |
-| 004 | — | — | Puente Libre · Diario de Juárez · Canal 44 |
+| 004 | — | — | Puente Libre · Diario de Juárez · Canal 44 · El Bordo |
 | 005 | — | Proceso · Radio Fórmula · Grupo Animal | El Imparcial · Zeta · AFN · PSN · El Tiempo · ADN Sureste |
 | 006 | — | N+ | AM |
 | 007 | FGE Guerrero 7826 | — | Bajo Palabra · Azteca Guerrero · Quadratín Guerrero |
@@ -129,3 +129,11 @@ Ningún hecho duplicado ni ya publicado. **Aplicado**: entidades con alto impact
 **Sin hallazgo**: rutas fechadas para Las Brisas, Benito Juárez (Gro.) y Temixco: siguen en vistos.
 
 Titulares registrados: Los Noticieristas 2026/12/23 (167225): «Ejecutan a balazos a un hombre en la colonia Jaripillo, en Mazatlán» · Los Noticieristas 2026/12/23 (167155): «Tras repeler ataque armado Marina asegura arsenal en Ejido El Ponce» · Infobae 2026/12/23: «Marina repele ataque en Rosario, Sinaloa, y abate a dos agresores» · Infobae 2026/12/24: «Sentencian a 60 años de prisión a implicados en la desaparición de 5 jóvenes en Lagos de Moreno» · Crónica 2026/12/24: «Condenan a 60 años de cárcel a detenidos por desaparición de 5 jóvenes».
+
+### R2 — `editor-duplicidad` (sin búsquedas)
+
+Listo para publicar; sin correcciones. §3 de este archivo, completado con las erratas nuevas.
+
+### R2 — `procedencia-cifras` (6 búsquedas)
+
+**Aplicado**: Valoración 5, «sin hechos del 24-dic en los resultados de búsqueda» (sí hay notas publicadas el 24) · sensibilidad de 179, supuestos separados · El Bordo (20261223, 128450), emisor añadido en ARG-180-004; la identidad del predio es por resumen · Tonalá, Santa Paula (N+, sin fecha), a vistos. **Descartado**: restos en Tecámac, casi todo lo hallado es del 7-oct. **Sin resultado**: hechos con ruta del 24-dic; hora exacta y detenidos de Cuautitlán Izcalli.
