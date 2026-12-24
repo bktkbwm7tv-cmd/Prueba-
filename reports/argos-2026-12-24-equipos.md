@@ -51,7 +51,7 @@ LD = Línea Directa · LN = Los Noticieristas.
 - **Visto**: Costa Grande, «10 cuerpos en carreteras y un policía desaparecido» (La Silla Rota 542896, 2026/12/23), agregado.
 - **Cobertura**: sentencias en las tres; armamento en Oax y Chis; Gro, coordinador.
 
-## Arbitraje del coordinador (19 búsquedas)
+## Arbitraje del coordinador (19 búsquedas: 9 de coordinador y 10 de R1)
 
 - **Hallados**: Cuautitlán Izcalli, La Piedad (N+, Debate 20261224-0037, Cúspide México 2026/12/23, López-Dóriga) · Ensenada (Proceso 386001, Radio Fórmula 20261223-0062) · Juárez, terreno baldío (Puente Libre) · segundo emisor de Jaripillo (LN 167225, Luz Noticias 320693).
 - **Sin día por ruta**: Benito Juárez, Gro. (N+, Meganoticias 799867, Azteca Guerrero) · Las Brisas, Cuautitlán Izcalli (El Heraldo del Estado de México) · Temixco.

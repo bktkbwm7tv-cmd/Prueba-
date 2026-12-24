@@ -3,7 +3,7 @@
 ## 1. Identidad y ventana
 
 - **Ventana**: miércoles 23-dic-2026 07:49 → jueves 24-dic-2026 09:16 CDMX (**25 h 27 min**): mié 23, 16 h 11 · jue 24, 9 h 16. `WINDOW_DAYS = 2`.
-- **Hora de corte**: 09:16 CDMX. **Última búsqueda**: 09:24 CDMX.
+- **Hora de corte**: 09:16 CDMX. **Última búsqueda**: 09:32 CDMX.
 - **Ciclo B** (Noreste + Golfo) en el triaje judicial, después de la prioridad. Resultado: Noreste y Golfo quedaron revisadas en sentencias salvo Campeche; la rotación no aportó ninguna sentencia integrable. La candidata de Cancún salió de Golfo.
 - Encima de ARGOS 179; rama `claude/inspiring-gauss-86gmmz`.
 
@@ -25,7 +25,7 @@
 ## 4. Boletín federal
 
 - **22-dic**: SSPC, 23-dic 08:51, leído. Todo del 22, sin hora. Fuera de 180.
-- **23-dic**: no publicado a las 09:17 ni a las 09:22 (listado de `gob.mx/sspc` y una consulta por título).
+- **23-dic**: no publicado. Listado de `gob.mx/sspc` leído a las 09:17, 09:22 y 09:31; última entrada, 24-dic 08:41 (prevención). Triple consulta repetida a las 09:32, por día, por rango y por título, sin `site:`: solo el del 22 y los de 2024 y 2025.
 - Otros federales: Defensa, 23-dic 15:42 (Tenanguillo, 22-dic). Semar y Guardia Nacional: nada del corte.
 
 ## 5. Lectura directa
@@ -63,11 +63,11 @@ Detalle en `argos-2026-12-24-lecturas.md`. Diez portales respondieron 200; 17 si
 | Partida | Tope | Usadas |
 |---|---|---|
 | Control | 2 | 2 |
-| Coordinador | 12 | 10 |
+| Coordinador | 12 | 12 (2 en la triple consulta repetida) |
 | Ola (6 × 25) | 150 | 150 |
-| Procedencia R1 | 24 | 10 de arbitraje previo |
+| Procedencia R1 | 24 | 24 (10 de arbitraje previo + 14) |
 | Procedencia R2 | 6 | 0 |
-| **Total** | 200 | **172** |
+| **Total** | 200 | **188** |
 
 Todas `extended`, salvo una de control en `standard`. La consulta de control en `standard` devolvió notas de 2023 a 2025.
 
@@ -83,12 +83,12 @@ Todas `extended`, salvo una de control en `standard`. La consulta de control en 
 
 | Ficha | Con fecha o leídas | Recuento | Deslinde | Campo peor sostenido |
 |---|---|---|---|---|
-| 001 | Cúspide México (2026/12/23) · Debate (20261224) | 0 inst. · 2 nac. · 3 reg. | Sin ficha previa. ARG-146-012 (Infonavit Norte, 31-oct): otro hecho. Tres cuerpos en Las Brisas, mismo municipio, días antes: otro hecho, en vistos. | hora solo por resumen y contradicha; ningún comunicado leído |
+| 001 | Cúspide México (2026/12/23) · Debate (20261224) | 0 inst. · 2 nac. · 3 reg. | Sin ficha previa. ARG-146-012 (Infonavit Norte, 31-oct): otro hecho. Tres cuerpos en Las Brisas o Santa Bárbara, mismo municipio, días antes: otro hecho, en vistos. | hora solo por resumen y contradicha; ningún comunicado leído |
 | 002 | Línea Directa (2026-12-23) · Los Noticieristas (2026/12/23) · Luz Noticias (2026-12-23) | 0 inst. · 0 nac. · 3 reg. | Ampliación Jaripillo (10-dic) y taller de motos (31-oct): otros hechos. | hora solo por resumen; ninguna fuente institucional |
 | 003 | Línea Directa (2026-12-23) | 0 inst. · 0 nac. · 1 reg. | Sin ficha previa. FUENTE ÚNICA. | un solo medio; hora solo por resumen y anterior a la apertura |
-| 004 | Puente Libre (23-diciembre-2026) | 0 inst. · 0 nac. · 1 reg. | Sin ficha previa. FUENTE ÚNICA. Chofer muerto en la col. San Antonio (22-dic): otro hecho. | un solo medio; hora solo por resumen |
+| 004 | Puente Libre (23-diciembre-2026) · Diario de Juárez (2026/dec/23) | 0 inst. · 0 nac. · 3 reg. | Sin ficha previa. Otra nota del Diario de Juárez del mismo día (1154458) sobre un hombre muerto a cuchilladas: sin acreditar si es el mismo caso. Chofer muerto en la col. San Antonio (22-dic): otro hecho. | hora solo por resumen; ninguna fuente institucional |
 | 005 | Proceso (2026/12/23) · Radio Fórmula (20261223) · El Imparcial (2026/12/23) · PSN (2026/12/23) | 0 inst. · 3 nac. · 6 reg. | Sin ficha previa. El primer empresario (17-dic, por resumen): otro hecho. | hora solo por resumen y anterior a la apertura; ningún comunicado leído |
-| 006 | AM (2026/12/23) | 0 inst. · 1 nac. · 1 reg. | ARG-179-011 (tres muertos, mismo municipio): otro hecho. | hora solo por resumen y anterior a la apertura; identidad del caso entre los dos medios, inferida |
+| 006 | AM (2026/12/23) | 0 inst. · 1 nac. · 1 reg. | FUENTE ÚNICA CON RUTA FECHADA: N+ no publica localidad ni gravedad. ARG-179-011 (tres muertos, mismo municipio): otro hecho. | hora solo por resumen y anterior a la apertura; identidad del caso entre los dos medios, inferida |
 | 007 | fiscaliaguerrero.gob.mx, comunicado 7826, 23-dic 11:30 (leído) | 1 inst. · 0 nac. · 3 reg. | Sin ficha previa. ARG-177-025 y ARG-178-008 (Acapulco): otras aprehensiones. | día de la acción no publicado; sin medio nacional |
 | 008 | portal.fgeo.gob.mx, boletín 3,101, 23-dic 11:31 (leído) | 1 inst. · 0 nac. · 0 reg. | Sin ficha previa. | día de la acción no publicado; sin medio nacional |
 | 009 | portal.fgeo.gob.mx, boletín 3,102, 23-dic 14:30 (leído) · Primera Línea (2026/12/23) | 1 inst. · 0 nac. · 3 reg. | Sin ficha previa. | día de la acción no publicado; sin medio nacional |
@@ -100,7 +100,7 @@ Emisores por ficha:
 | 001 | — | N+ · López-Dóriga | Debate · Cúspide México · El Heraldo del Estado de México |
 | 002 | — | — | Línea Directa · Los Noticieristas · Luz Noticias |
 | 003 | — | — | Línea Directa |
-| 004 | — | — | Puente Libre |
+| 004 | — | — | Puente Libre · Diario de Juárez · Canal 44 |
 | 005 | — | Proceso · Radio Fórmula · Grupo Animal | El Imparcial · Zeta · AFN · PSN · El Tiempo · ADN Sureste |
 | 006 | — | N+ | AM |
 | 007 | FGE Guerrero 7826 | — | Bajo Palabra · Azteca Guerrero · Quadratín Guerrero |
@@ -108,11 +108,23 @@ Emisores por ficha:
 | 009 | FGEO 3,102 | — | Primera Línea · El Piñero · El Imparcial de Oaxaca |
 | REC-001 | SSPC, boletín del 22-dic | Infobae | Los Noticieristas · Diario de Yucatán · Meganoticias · El Siglo de Durango · El Mañana · Uniradio · TBN · La Prensa de Coahuila |
 | REC-002 | — | La Silla Rota · El Universal | AM · Debate · El Mañana · Proyecto Puente · Info7 · Meganoticias · El Otro Enfoque · Periódico Correo |
-| REC-003 | — | La Silla Rota · N+ | Reto Diario · Intolerancia · Diario Cambio |
+| REC-003 | — | La Razón · La Silla Rota · N+ | El Imparcial · Intolerancia · Síntesis · Quadratín · Reto Diario · Diario Cambio |
 | REC-004 | — | — | Diario de Tabasco · XEVT · El Heraldo de Tabasco · POSTA |
 
 **Armamento**: sin renglones; un aviso de medios. **Sentencias**: Fiscalía de Jalisco, comunicados 2370 (23-dic 16:28) y 2367 (23-dic 10:46), leídos.
 
 ## 12. Controles editoriales
 
-Pendientes.
+**Repetición de la triple consulta (09:32 CDMX)**: sin boletín del 23-dic (§4).
+
+### R1 — `editor-duplicidad` (sin búsquedas)
+
+Ningún hecho duplicado ni ya publicado. **Aplicado**: entidades con alto impacto en las erratas de 177 y 176 · sensibilidad corregida de 179 · reserva de Teapa en 177 · Ahome y Dautillos, retiradas de la tabla de medios (ya listadas; estado en §6) · conclusiones 1 y 2, y líneas 1 y 2 de portada · edad de la víctima menor: tres años · frontera y título en ARG-180-REC-002 · Benito Juárez, Gro., sin mención del cargo · `EVENTO ANTERIOR` en la sentencia de Lagos de Moreno · FGR, heredado · localidades por resumen marcadas en el panorama.
+
+### R1 — `procedencia-cifras` (14 búsquedas)
+
+**Aplicado**: ARG-180-004, segundo y tercer emisor (Diario de Juárez 2026/dec/23, 1154382; Canal 44): ★★★☆☆ · ARG-180-006 baja a ★★☆☆☆: la identidad con N+ es inferida · ARG-180-REC-003: origen en Tlapa por titular con ruta (La Razón 2026/12/22; cuántos, contradicho: Quadratín dos, anews cinco, La Razón seis) y día por El Imparcial 2026/12/19 · San Luis Río Colorado: sale Tribuna, que titula dos detenidos · calibre .223 en Ensenada (resumen) · Teapa, «pareja» por titular · Temixco, menores según Excélsior · munición de El Ponce, «desproporcionada» · Mesillas, cargadores sin cifra.
+
+**Sin hallazgo**: rutas fechadas para Las Brisas, Benito Juárez (Gro.) y Temixco: siguen en vistos.
+
+Titulares registrados: Los Noticieristas 2026/12/23 (167225): «Ejecutan a balazos a un hombre en la colonia Jaripillo, en Mazatlán» · Los Noticieristas 2026/12/23 (167155): «Tras repeler ataque armado Marina asegura arsenal en Ejido El Ponce» · Infobae 2026/12/23: «Marina repele ataque en Rosario, Sinaloa, y abate a dos agresores» · Infobae 2026/12/24: «Sentencian a 60 años de prisión a implicados en la desaparición de 5 jóvenes en Lagos de Moreno» · Crónica 2026/12/24: «Condenan a 60 años de cárcel a detenidos por desaparición de 5 jóvenes».

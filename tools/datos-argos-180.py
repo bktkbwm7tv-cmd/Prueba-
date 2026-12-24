@@ -50,14 +50,14 @@ CHH, PUE = ("MX-CHH", "Noroeste", "Chihuahua"), ("MX-PUE", "Centro", "Puebla")
 HR = "hora solo por resumen; ninguna fuente institucional"
 
 # ======================= ROJOS
-add("izca", "rojo", MEX, "Cuautitlán Izcalli (La Piedad)", D23, "miércoles 23, por titular y ruta; tarde o noche (solo por resumen)", RUTA23,
-    "ESTADO DE MÉXICO · CUAUTITLÁN IZCALLI — MATAN A BALAZOS A UN HOMBRE, UNA MUJER Y UNA PERSONA MENOR DE TRES AÑOS",
+add("izca", "rojo", MEX, "Cuautitlán Izcalli (La Piedad, resumen)", D23, "miércoles 23, por titular y ruta; tarde o noche (solo por resumen)", RUTA23,
+    "ESTADO DE MÉXICO · CUAUTITLÁN IZCALLI — MATAN A BALAZOS A TRES PERSONAS DE UNA PRESUNTA FAMILIA, UNA DE TRES AÑOS",
     "Cuautitlán Izcalli · La Piedad" + PR, "miércoles 23-DIC, por titular (N+: «Mueren Tres Personas en Ataque Armado en Edomex Hoy 23 de diciembre de 2026») y por ruta (Cúspide México 2026/12/23)",
     ["tarde o noche" + PR, AP, RET], "<b>3 personas muertas</b>, por titulares",
-    "<b>3 muertos</b>: dos adultos y una persona menor de 3 años", ["Cúspide México (2026/12/23)", "Debate (20261224)"],
-    dict(tipo="homicidio", lug="Fraccionamiento La Piedad, Cuautitlán Izcalli (resumen); lote baldío (titular)", cuando="Mié 23-dic (titular) · tarde o noche, contradicho (resumen)", vic="<b>3 personas muertas</b> (titulares): 1 hombre, 1 mujer (resumen) y <b>1 menor de 3 años</b> (titular); niña o niño, contradicho · presunta familia (titular)", agr="Dos, en motocicleta (resumen) · sin detenidos publicados", modus="<b>Ataque a balazos contra una familia</b> (titular)", armas=AF, aut="FGJ Edomex (citada por medios); sin comunicado leído", rsv="hora por resumen, contradicha"),
+    "<b>3 muertos</b>: dos adultos y una niña o niño de 3 años", ["Cúspide México (2026/12/23)", "Debate (20261224)"],
+    dict(tipo="homicidio", lug="Fraccionamiento La Piedad, Cuautitlán Izcalli (resumen); lote baldío (titular)", cuando="Mié 23-dic (titular) · tarde o noche, contradicho (resumen)", vic="<b>3 personas muertas</b> (titulares): <b>dos adultos y una niña o niño de 3 años</b> (titulares; sexo contradicho) · presunta familia (titular)", agr="Dos, en motocicleta (resumen) · sin detenidos publicados", modus="<b>Ataque a balazos contra una familia</b> (titular)", armas=AF, aut="FGJ Edomex (citada por medios); sin comunicado leído", rsv="hora por resumen, contradicha"),
     N=2, R=3, mu=3, impacto="grande", nac="N+ · López-Dóriga (sin fecha en la ruta)", campo="hora solo por resumen y contradicha; ningún comunicado leído",
-    desl="Sin ficha previa. ARG-146-012 (Infonavit Norte, 31-oct): otro hecho. Tres cuerpos en Las Brisas, mismo municipio, días antes: otro hecho, en vistos.")
+    desl="Sin ficha previa. ARG-146-012 (Infonavit Norte, 31-oct): otro hecho. Tres cuerpos en Las Brisas o Santa Bárbara, mismo municipio, días antes: otro hecho, en vistos.")
 # ======================= AMARILLOS
 add("jari", "amarillo", SIN, "Mazatlán (col. Jaripillo)", D23, "miércoles 23, por ruta; tarde o noche (solo por resumen)", RUTA23,
     "SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UN HOMBRE EN LA COLONIA JARIPILLO",
@@ -65,7 +65,7 @@ add("jari", "amarillo", SIN, "Mazatlán (col. Jaripillo)", D23, "miércoles 23, 
     ["tarde o noche" + PR, AP, RET], "<b>1 hombre muerto</b>, por titulares", "<b>1 hombre muerto</b> a balazos", ["Línea Directa (2026-12-23)", "Los Noticieristas (2026/12/23)", "Luz Noticias (2026-12-23)"],
     dict(tipo="homicidio", lug="Col. Jaripillo, Mazatlán (titulares); calles Tepic y Pachuca (resumen)", cuando="Mié 23-dic (ruta) · tarde o noche, contradicho (resumen)", vic="<b>1 hombre muerto</b> (titulares), sin identificar (resumen)", agr="Sujetos armados (resumen) · sin detenidos publicados", modus="<b>Homicidio a balazos en la vía pública</b> (titulares)", armas=AF, rsv="hora por resumen, contradicha"),
     R=3, mu=1, campo=HR, desl="Ampliación Jaripillo (10-dic) y taller de motos (31-oct): otros hechos.")
-add("escu", "amarillo", SIN, "Escuinapa (col. Solidaridad)", D23, "publicado el miércoles 23, por ruta; madrugada (solo por resumen; anterior a la apertura)", P23,
+add("escu", "amarillo", SIN, "Escuinapa (col. Solidaridad, resumen)", D23, "publicado el miércoles 23, por ruta; madrugada (solo por resumen; anterior a la apertura)", P23,
     "SINALOA · ESCUINAPA — HALLAN ASESINADO A UN JOVEN EN UNA OBRA EN CONSTRUCCIÓN",
     "Escuinapa · obra en construcción, por titular", "publicado el miércoles 23-DIC, por ruta (Línea Directa 2026-12-23: «Localizan a joven asesinado a balazos en obra en construcción, en Escuinapa»)",
     ["madrugada" + PR + ": anterior a la apertura", AP, RET], "<b>1 hombre muerto</b>, por titular", "<b>1 joven muerto</b> a balazos", ["Línea Directa (2026-12-23)"],
@@ -74,21 +74,21 @@ add("escu", "amarillo", SIN, "Escuinapa (col. Solidaridad)", D23, "publicado el 
 add("juar", "amarillo", CHH, "Juárez", D23, "miércoles 23, por ruta; mañana (solo por resumen)", RUTA23,
     "CHIHUAHUA · CIUDAD JUÁREZ — HALLAN MUERTO A CUCHILLADAS A UN HOMBRE EN UN TERRENO BALDÍO",
     "Ciudad Juárez · terreno baldío, por titular", "miércoles 23-DIC, por ruta (Puente Libre, ruta «23-diciembre-2026»: «Lo encuentran muerto a cuchilladas en un terreno baldío»)",
-    ["hallazgo por la mañana" + PR, AP, RET], "<b>1 hombre muerto</b>, por titular", "<b>1 hombre muerto</b> con arma blanca", ["Puente Libre (23-diciembre-2026)"],
-    dict(tipo="homicidio", lug="Terreno baldío, Ciudad Juárez (titular)", cuando="Mié 23-dic (ruta) · hallazgo por la mañana (resumen)", vic="<b>1 hombre muerto</b> (titular)", agr=NI, modus="<b>Homicidio con arma blanca</b> (titular)", armas="Arma blanca (titular); un cuchillo y una navaja en el lugar (resumen)", aut="FGE Chihuahua (citada por el medio); sin comunicado leído", rsv="fuente única; hora por resumen"),
-    R=1, mu=1, conf="★★☆☆☆", campo="un solo medio; hora solo por resumen", desl="Sin ficha previa. FUENTE ÚNICA. Chofer muerto en la col. San Antonio (22-dic): otro hecho.")
-add("ense", "amarillo", BCN, "Ensenada (Zona Centro)", D23, "publicado el miércoles 23, por ruta; martes 22, ~21:30 de Ensenada, ~23:30 CDMX (solo por resumen; anterior a la apertura)", P23,
+    ["hallazgo por la mañana" + PR, AP, RET], "<b>1 hombre muerto</b>, por titular", "<b>1 hombre muerto</b> con arma blanca", ["Puente Libre (23-diciembre-2026)", "Diario de Juárez (2026/dec/23)"],
+    dict(tipo="homicidio", lug="Terreno baldío, Ciudad Juárez (titular)", cuando="Mié 23-dic (ruta) · hallazgo por la mañana (resumen)", vic="<b>1 hombre muerto</b> (titular)", agr=NI, modus="<b>Homicidio con arma blanca</b> (titular)", armas="Arma blanca (titular); un cuchillo y una navaja en el lugar (resumen)", aut="FGE Chihuahua (citada por el medio); sin comunicado leído", rsv="hora por resumen"),
+    R=3, mu=1, campo=HR, desl="Sin ficha previa. Otra nota del Diario de Juárez del mismo día (1154458) sobre un hombre muerto a cuchilladas: sin acreditar si es el mismo caso. Chofer muerto en la col. San Antonio (22-dic): otro hecho.")
+add("ense", "amarillo", BCN, "Ensenada (Zona Centro, resumen)", D23, "publicado el miércoles 23, por ruta; martes 22, ~21:30 de Ensenada, ~23:30 CDMX (solo por resumen; anterior a la apertura)", P23,
     "BAJA CALIFORNIA · ENSENADA — ASESINAN A UN EMPRESARIO RESTAURANTERO, EL SEGUNDO EN UNA SEMANA",
     "Ensenada", "publicado el miércoles 23-DIC, por ruta (Radio Fórmula 20261223-0062: «Matan a balazos a dueño de restaurante japonés; es el segundo empresario asesinado en Ensenada en una semana»; Proceso 2026/12/23)",
     ["martes 22, ~21:30 de Ensenada, ~23:30 CDMX" + PR + ": anterior a la apertura", AP, RET], "<b>1 hombre muerto</b>, por titulares", "<b>1 empresario muerto</b> a balazos", ["Proceso (2026/12/23)", "Radio Fórmula (20261223)", "El Imparcial (2026/12/23)", "PSN (2026/12/23)"],
-    dict(tipo="homicidio", lug="Ensenada (titulares); Zona Centro (resumen)", cuando="Publicado el mié 23-dic (ruta) · mar 22, ~21:30 local, ~23:30 CDMX (resumen)", vic="<b>1 empresario restaurantero muerto</b> (titulares); segundo en una semana (titular)", agr="Huyeron y quemaron su vehículo (resumen) · sin detenidos publicados", modus="<b>Ataque a balazos</b> (titular), directo (resumen)", armas=AF, aut="FGE Baja California (citada por medios); sin comunicado leído", rsv="hora previa, por resumen"),
+    dict(tipo="homicidio", lug="Ensenada (titulares); Zona Centro (resumen)", cuando="Publicado el mié 23-dic (ruta) · mar 22, ~21:30 local, ~23:30 CDMX (resumen)", vic="<b>1 empresario restaurantero muerto</b> (titulares); segundo en una semana (titular)", agr="Huyeron y quemaron su vehículo (resumen) · sin detenidos publicados", modus="<b>Ataque a balazos</b> (titular), directo (resumen)", armas="Arma de fuego; calibre .223 (resumen)", aut="FGE Baja California (citada por medios); sin comunicado leído", rsv="hora previa, por resumen"),
     N=3, R=6, mu=1, impacto="mediano", nac="Proceso · Radio Fórmula · Grupo Animal", campo="hora solo por resumen y anterior a la apertura; ningún comunicado leído", desl="Sin ficha previa. El primer empresario (17-dic, por resumen): otro hecho.")
-add("acaj", "amarillo", GUA, "Acámbaro (San Juan Jaripeo)", D23, "publicado el miércoles 23, por ruta; martes 22, ~21:00 (solo por resumen; anterior a la apertura)", P23,
+add("acaj", "amarillo", GUA, "Acámbaro (San Juan Jaripeo, resumen)", D23, "publicado el miércoles 23, por ruta; martes 22, ~21:00 (solo por resumen; anterior a la apertura)", P23,
     "GUANAJUATO · ACÁMBARO — BALEAN A UN HOMBRE; LO REPORTAN GRAVE",
     "Acámbaro", "publicado el miércoles 23-DIC, por ruta (AM 2026/12/23: «Balean a hombre en Acámbaro; lo reportan grave tras ataque»)",
     ["martes 22, ~21:00" + PR + ": anterior a la apertura", AP, RET], "<b>1 hombre herido</b>, por titulares", "<b>1 hombre herido</b>, grave", ["AM (2026/12/23)"],
-    dict(tipo="agresion", lug="Fuera de un depósito, Acámbaro (ruta); San Juan Jaripeo (resumen)", cuando="Publicado el mié 23-dic (ruta) · mar 22, ~21:00 (resumen)", vic="<b>1 hombre herido</b>, grave (titular)", agr=NI, modus="<b>Ataque a balazos</b> (titular)", armas=AF, rsv="hora previa, por resumen"),
-    N=1, R=1, he=1, nac="N+ (sin fecha en la ruta)", campo="hora solo por resumen y anterior a la apertura; identidad del caso entre los dos medios, inferida", desl="ARG-179-011 (tres muertos, mismo municipio): otro hecho.")
+    dict(tipo="agresion", lug="Fuera de un depósito, Acámbaro (ruta); San Juan Jaripeo (resumen)", cuando="Publicado el mié 23-dic (ruta) · mar 22, ~21:00 (resumen)", vic="<b>1 hombre herido</b>, grave (titular)", agr=NI, modus="<b>Ataque a balazos</b> (titular)", armas=AF, rsv="identidad con N+ inferida"),
+    N=1, R=1, he=1, conf="★★☆☆☆", nac="N+ (sin fecha en la ruta)", campo="hora solo por resumen y anterior a la apertura; identidad del caso entre los dos medios, inferida", desl="FUENTE ÚNICA CON RUTA FECHADA: N+ no publica localidad ni gravedad. ARG-179-011 (tres muertos, mismo municipio): otro hecho.")
 # ======================= VERDES
 add("acap", "verde", GRO, "Acapulco", D23, "comunicado del miércoles 23, 11:30; día de la aprehensión no publicado", P23,
     "GUERRERO · ACAPULCO — APREHENDEN A UN HOMBRE BUSCADO POR UN SECUESTRO DE 2002",
@@ -117,7 +117,7 @@ def sj(n, com, mun, delito, pena, multa, rep, tipo, per=1, conf="Medio"):
     return dict(id=f"ARG-{NUM}-SEN-{n:03d}", fis=f"Fiscalía de Jalisco · comunicado {com} (leído)", ent="Jalisco · " + mun, delito=delito, n=per, conf=conf, pena=pena, multa=multa, rep=rep, tipo=tipo, firme="no informada")
 AB = "Condenatoria, procedimiento abreviado"
 SEN = [
- sj(1, "2370, 23-dic 16:28", "Lagos de Moreno", "Delitos vinculados con la desaparición de cinco jóvenes (vistos por última vez el 11-ago-2023)", "60 años a cada uno", "4,500 unidades de medida", "no publicada", "Condenatoria, juicio; resolución del 22-dic", 5, "Alto"),
+ sj(1, "2370, 23-dic 16:28", "Lagos de Moreno", "Delitos vinculados con la desaparición de cinco jóvenes (vistos por última vez el 11-ago-2023)", "60 años a cada uno", "4,500 unidades de medida a cada uno", "no publicada", "Condenatoria, juicio; resolución del 22-dic", 5, "Alto"),
  sj(2, "2367, 23-dic 10:46", "Guadalajara", "Robo calificado de vehículo a un conductor de plataforma (19-nov-2020)", "6 años", "3,476 pesos", "no solicitada por la víctima", AB),
 ]
 NSEN = len(SEN); NPERS = sum(x["n"] for x in SEN)
@@ -125,9 +125,7 @@ assert (NSEN, NPERS) == (2, 6)
 PENA = 60 * 5 + 6
 PEND = ": <code>PENDIENTE DE CONFIRMACIÓN OFICIAL — NO INTEGRAR AL CONTEO NACIONAL</code>"
 SENMED = [("Quintana Roo · FGE (resumen)", "Homicidio de un mototaxista, Cancún", "5 (resumen)", "50 años a cuatro y 25 a uno (resumen)", "Periodistas Quintana Roo y El Sureste, sin fecha en la ruta" + PEND),
-          ("Puebla · autoridad no vista en titular", "Secuestro, Chachapa", "2 (resumen)", "50 años (resumen)", "Diario Cambio y Primera Plana, sin fecha en la ruta" + PEND),
-          ("Sinaloa · FGE (resumen)", "Secuestro agravado, Ahome", "5 (titular)", "270 años en conjunto (titular); 54 cada uno (resumen)", "Línea Directa 2026-12-21 (1754191) y Los Noticieristas 2026/12/21; anterior a la ventana" + PEND),
-          ("Sinaloa · FGR (titular)", "Armas y droga, Dautillos, Navolato", "4 (titular)", "hasta 19 años y 2 meses (resumen)", "Línea Directa 2026-12-21 (1754374); anterior a la ventana" + PEND)]
+          ("Puebla · autoridad no vista en titular", "Secuestro, Chachapa", "2 (resumen)", "50 años (resumen)", "Diario Cambio y Primera Plana, sin fecha en la ruta" + PEND)]
 
 R = [
  dict(id="ARG-180-REC-001", estado="MX-SIN", region="Noroeste", fecha="2026-12-22", hora="no publicada", orig="ARGOS 179", mu=0, he=0, cu=0,
@@ -135,28 +133,28 @@ R = [
   title="SINALOA · EL ROSARIO — ATACAN A PERSONAL DE MARINA EN EL PONCE; DOS AGRESORES ABATIDOS Y ARSENAL ASEGURADO",
   hecho="<code>VENTANA DE ORIGEN: ARGOS 179</code> · <code>FRONTERA DE VENTANA — HORA NO FIJADA</code> · El Rosario · Ejido El Ponce · boletín federal del 22-dic (SSPC, 23-dic 08:51, leído); Infobae 2026/12/23: «Marina repele ataque en Rosario, Sinaloa, y abate a dos agresores» · 2 agresores abatidos, por titulares, fuera de muertos · 3 largas, 4,520 cartuchos y 35 cargadores, por boletín · no entra en los totales de este corte",
   panel="Ataque a la Marina; <b>2 agresores abatidos</b>", inst="SSPC, boletín del 22-dic (leído)", nac="Infobae",
-  conf="★★★★☆", campo="hora no publicada; los abatidos constan por titulares, no en el boletín", I=1, N=1, R=8, A=0,
-  fechadas=["gob.mx/sspc, 23-dic 08:51 (leído)", "Infobae (2026/12/23)", "Los Noticieristas (2026/12/23)"], estatus="Confirmado",
+  conf="★★★☆☆", campo="hora no publicada; los abatidos constan por titulares, no en el boletín", I=1, N=1, R=8, A=0,
+  fechadas=["gob.mx/sspc, 23-dic 08:51 (leído)", "Infobae (2026/12/23)", "Los Noticieristas (2026/12/23)"], estatus="Parcialmente corroborado",
   desl="ARG-179-002 (Mesillas, Concordia) y El Ponce de Mazatlán (547 cartuchos, 21-dic): otros hechos.",
   F=dict(tipo="autoridad", lug="Ejido El Ponce, El Rosario (boletín)", cuando="Mar 22-dic (boletín) · hora no publicada", vic="Ningún marino herido (resumen)", agr="Grupo armado · <b>2 abatidos</b> (titulares) · sin detenidos publicados", modus="<b>Ataque a personal naval en recorrido, repelido</b> (titulares; el recorrido, por resumen)", armas="<b>3 largas, 4,520 cartuchos, 35 cargadores</b> y 8 chalecos asegurados (boletín)", aut="Marina (boletín) · SSP Sinaloa (citada por medios)", rsv="hora no publicada")),
  dict(id="ARG-180-REC-002", estado="MX-GUA", region="Occidente", fecha="2026-12-21", hora="noche del lunes 21 (solo por resumen); publicado el 21, por ruta", orig="ARGOS 178", mu=3, he=0, cu=0,
-  ent="Guanajuato", mun="Acámbaro", dia="LUN 21-DIC, POR RUTA", fecha_txt="lunes 21: ventana de ARGOS 178",
-  title="GUANAJUATO · ACÁMBARO — TRES MUERTOS A BALAZOS: EL HECHO PASA DE LA VENTANA DE 179 A LA DE 178",
-  hecho="<code>VENTANA DE ORIGEN: ARGOS 178</code> · Acámbaro · La Silla Rota 2026/12/21: «Motociclista armado disparó contra grupo de personas en Acámbaro; mató a tres y huyó» · <b>3 personas muertas</b>, por titulares · sustituye a ARG-179-011 · no entra en los totales de este corte",
+  ent="Guanajuato", mun="Acámbaro", dia="LUN 21-DIC, POR RUTA", fecha_txt="lunes 21 sin hora: ventana de ARGOS 178 (o 177)",
+  title="GUANAJUATO · ACÁMBARO — UN MOTOCICLISTA ARMADO MATA A TRES PERSONAS Y HUYE",
+  hecho="<code>VENTANA DE ORIGEN: ARGOS 178</code> · <code>FRONTERA DE VENTANA — HORA NO FIJADA</code> · Acámbaro · La Silla Rota 2026/12/21: «Motociclista armado disparó contra grupo de personas en Acámbaro; mató a tres y huyó» · <b>3 personas muertas</b>, por titulares · sustituye a ARG-179-011 · no entra en los totales de este corte",
   panel="<b>3 muertos</b>; sustituye a ARG-179-011", inst=SB, nac="La Silla Rota · El Universal",
   conf="★★★☆☆", campo="versiones contradichas sobre víctimas y lugar; ningún comunicado leído", I=0, N=2, R=8, A=0,
   fechadas=["La Silla Rota (2026/12/21)", "La Silla Rota (2026/12/22)", "AM (2026/12/22)"], estatus="Parcialmente corroborado",
   desl="Mismo caso que ARG-179-011; la identidad de las dos versiones es inferencia de ARGOS por municipio, saldo y huida.",
-  F=dict(tipo="homicidio", lug="Acámbaro (titulares); vía pública o vivienda, contradicho", cuando="Lun 21-dic (ruta) · noche (resumen)", vic="<b>3 personas muertas</b> (titulares): los padres y la pareja del agresor (titular del 22)", agr="1, en motocicleta, prófugo (titular) · sin detenidos publicados", modus="<b>Homicidio múltiple a balazos</b> (titulares)", armas=AF, rsv="víctimas y lugar contradichos")),
+  F=dict(tipo="homicidio", lug="Acámbaro (titulares); vía pública o vivienda, contradicho", cuando="Lun 21-dic (ruta) · noche (resumen)", vic="<b>3 personas muertas</b> (titulares): los padres y la pareja del presunto agresor (titular del 22)", agr="1, en motocicleta, prófugo (titular) · sin detenidos publicados", modus="<b>Homicidio múltiple a balazos</b> (titulares)", armas=AF, rsv="hora, víctimas y lugar")),
  dict(id="ARG-180-REC-003", estado="MX-PUE", region="Centro", fecha="2026-12-19", hora="mañana del sábado 19 (solo por resumen)", orig="ARGOS 176", mu=0, he=0, cu=6,
   ent="Puebla", mun="Ahuehuetitla", dia="SÁB 19-DIC, POR RUTA", fecha_txt="sábado 19 sin hora: ventana de ARGOS 176 (o 175)",
   title="PUEBLA · AHUEHUETITLA — HALLAN SEIS CUERPOS; CINCO, IDENTIFICADOS",
-  hecho="<code>VENTANA DE ORIGEN: ARGOS 176</code> · <code>FRONTERA DE VENTANA — HORA NO FIJADA</code> · Ahuehuetitla · Reto Diario 2026/12/19; Intolerancia 2026/12/22: «Logran identificar a cinco de seis cuerpos…» · <b>6 cuerpos</b>, por titular; el primer parte daba 5 · no entra en los totales de este corte",
-  panel="<b>6 cuerpos hallados</b>; cinco, identificados", inst=SB, nac="La Silla Rota · N+",
-  conf="★★★☆☆", campo="hora solo por resumen; ningún comunicado leído", I=0, N=2, R=3, A=0,
-  fechadas=["Reto Diario (2026/12/19)", "La Silla Rota (2026/12/20)", "Intolerancia (2026/12/22)"], estatus="Parcialmente corroborado",
+  hecho="<code>VENTANA DE ORIGEN: ARGOS 176</code> · <code>FRONTERA DE VENTANA — HORA NO FIJADA</code> · Ahuehuetitla · El Imparcial 2026/12/19: «Hallan cinco hombres sin vida dentro de una camioneta abandonada»; Intolerancia 2026/12/22: «Logran identificar a cinco de seis cuerpos abandonados entre Tehuitzingo y Ahuehuetitla» · <b>6 cuerpos</b>, por titular; el primer parte daba 5 · no entra en los totales de este corte",
+  panel="<b>6 cuerpos hallados</b>; cinco, identificados", inst=SB, nac="La Razón · La Silla Rota · N+",
+  conf="★★★☆☆", campo="hora solo por resumen; ningún comunicado leído", I=0, N=3, R=6, A=0,
+  fechadas=["El Imparcial (2026/12/19)", "Intolerancia (2026/12/22)", "La Razón (2026/12/22)", "La Silla Rota (2026/12/20)", "Síntesis (2026/12/21)"], estatus="Parcialmente corroborado",
   desl="Visto de ARGOS 179, entonces con cinco cuerpos. No figura en 175, 176, 177 ni 178.",
-  F=dict(tipo="hallazgo", lug="Ahuehuetitla (titulares), límite con Tehuitzingo (resumen)", cuando="Sáb 19-dic (ruta) · mañana (resumen)", vic="<b>6 cuerpos</b> (titular); cinco identificados (titular)", agr=NI, modus="<b>Homicidio múltiple y abandono de los cuerpos</b> (titulares)", aut="FGE Puebla (citada por medios); sin comunicado leído", rsv="hora por resumen")),
+  F=dict(tipo="hallazgo", lug="Entre Tehuitzingo y Ahuehuetitla (titular)", cuando="Sáb 19-dic (ruta) · mañana (resumen)", vic="<b>6 hombres muertos</b> (titular), cinco identificados (titular); originarios de Tlapa, Guerrero (titular; cuántos, contradicho)", agr=NI, modus="<b>Homicidio múltiple y abandono de los cuerpos</b> en una camioneta (titulares)", aut="FGE Puebla (citada por medios); sin comunicado leído", rsv="hora por resumen")),
  dict(id="ARG-180-REC-004", estado="MX-TAB", region="Golfo", fecha="2026-12-21", hora="no publicada", orig="ARGOS 177", mu=0, he=0, cu=2,
   ent="Tabasco", mun="Carretera Teapa–Villahermosa", dia="LUN 21-DIC, POR RUTA", fecha_txt="lunes 21 sin hora: ventana de ARGOS 177 (o 178)",
   title="TABASCO · CARRETERA TEAPA–VILLAHERMOSA — HALLAN DOS CUERPOS EN UNA CAMIONETA; UN MEDIO REPORTA EJECUCIÓN",
@@ -165,7 +163,7 @@ R = [
   conf="★★★☆☆", campo="causa de muerte sin autoridad que la confirme; hora no publicada", I=0, N=0, R=4, A=0,
   fechadas=["Diario de Tabasco (2026/12/21)"], estatus="Parcialmente corroborado",
   desl="Visto de ARGOS 179. No figura en 177 ni en 178.",
-  F=dict(tipo="hallazgo", lug="Carretera Teapa–Villahermosa (titular)", cuando="Lun 21-dic (ruta) · hora no publicada", vic="<b>2 cuerpos</b> (titulares), hombre y mujer (resumen)", agr=NI, modus="<b>Presunta ejecución</b> (titular); otra versión refiere un choque contra un poste (resumen)", rsv="causa de muerte no confirmada")),
+  F=dict(tipo="hallazgo", lug="Carretera Teapa–Villahermosa (titular)", cuando="Lun 21-dic (ruta) · hora no publicada", vic="<b>2 cuerpos</b> (titulares), pareja (titular)", agr=NI, modus="<b>Presunta ejecución</b> (titular); otra versión refiere un choque contra un poste (resumen)", rsv="causa de muerte no confirmada")),
 ]
 for r in R:
     r["color"] = "rec"; r["col_orig"] = "rojo"; r["impacto"] = "grande"
@@ -179,7 +177,7 @@ def A(i, est, reg, ent, mun, c, corp, nota, fecha, ftxt, nd=None, ficha=None, fu
     return d
 def aparte(a): return "EVENTO ANTERIOR" in a["fecha_txt"] or "SIN SUMAR" in a["fecha_txt"]
 ARM = []  # ninguna cifra de armamento de autoridad con el día dentro de la ventana
-MED = [("—", "Sonora", "San Luis Río Colorado", "<b>7 armas y 430 cartuchos</b>; 3 detenidos (titular)", "Infobae 2026/12/23, nota de vinculación a proceso; Tribuna 2026/12/23 · <code>POSIBLE DUPLICIDAD</code> con ARG-168-ARM-013")]
+MED = [("—", "Sonora", "San Luis Río Colorado", "<b>7 armas y 430 cartuchos</b>; 3 detenidos (titular)", "Infobae 2026/12/23 y El Imparcial 2026/12/23, notas de vinculación a proceso · <code>POSIBLE DUPLICIDAD</code> con ARG-168-ARM-013")]
 MED = [tuple(ref(x) for x in m) for m in MED]
 
 TOT = [sum(a["c"][i] for a in ARM if a["integra"]) for i in range(10)]
@@ -389,10 +387,10 @@ port = f'''<section class="page">
   <div class="alerta contexto">
     <div class="flag">LO QUE DEBE HACER EL MANDO</div>
     <p>
-      <b>1. SOLICITE A LA FISCALÍA MEXIQUENSE EL COTEJO BALÍSTICO DE LOS HOMICIDIOS MÚLTIPLES DE CUAUTITLÁN IZCALLI</b> (@izca@).
-      <br><b>2. SOLICITE A LA FISCALÍA DE BAJA CALIFORNIA LAS DENUNCIAS POR EXTORSIÓN DEL SECTOR RESTAURANTERO DE ENSENADA</b> (@ense@).
+      <b>1. SOLICITE A LA FISCALÍA MEXIQUENSE EL COTEJO BALÍSTICO DEL ATAQUE DE CUAUTITLÁN IZCALLI CON HECHOS RECIENTES DEL MUNICIPIO</b> (@izca@).
+      <br><b>2. SOLICITE A LA FISCALÍA DE BAJA CALIFORNIA EL MÓVIL QUE INVESTIGA EN ENSENADA Y SI HAY DENUNCIAS PREVIAS DE AMENAZA</b> (@ense@).
       <br><b>3. SOLICITE A MARINA EL PARTE DE EL PONCE: HORA, SALDO Y NÚMEROS DE SERIE DE LAS ARMAS</b> (ARG-180-REC-001).
-      <br><b>4. SOLICITE A LA FISCALÍA DE PUEBLA EL ORIGEN DE LAS VÍCTIMAS DE AHUEHUETITLA Y SUS REPORTES DE DESAPARICIÓN</b> (ARG-180-REC-003).
+      <br><b>4. SOLICITE A LA FISCALÍA DE PUEBLA COTEJAR CON GUERRERO LOS REPORTES DE DESAPARICIÓN DEL CASO AHUEHUETITLA</b> (ARG-180-REC-003).
       <br><b>5. SOLICITE A LA FISCALÍA DE JALISCO EL ESTADO DE LA IDENTIFICACIÓN DE LOS RESTOS DE LA LADRILLERA DE LAGOS DE MORENO</b> (ARG-180-SEN-001).
     </p>
   </div>
@@ -459,11 +457,11 @@ panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
 {ptiles}
   </div>
   <p class="muted-note" style="margin:6px 0 0 0;">
-    <b>Sensibilidad de los totales</b> (cálculo propio): <b>Escuinapa, Ensenada y Acámbaro</b> ({ids(PREV)}) son, por resumen, anteriores a la apertura; si se confirma, pasan a 179: hechos {len(E)} → {len(E) - 3}, amarillos {cnt["amarillo"]} → {cnt["amarillo"] - 3}, muertos {MU} → {MU - sm(PREV, "mu")}, heridos {HE} → {HE - sm(PREV, "he")} · si resultan anteriores a las 07:49 todos los publicados el mié 23 sin hora ({ids(SR_AP)}): muertos → {MU - MA}, heridos → {HE - HA}, rojos → {cnt["rojo"] - RAP} · si las detenciones con día no publicado (@acap@, @huaj@, @vill@) son anteriores: detenidos {DETVENT} → {DETVENT - DETP}.
-    <br><b>Vistos, fuera de totales</b>: <b>Benito Juárez, Gro.</b>, carretera a Llanos de la Puerta: tres hombres muertos; medios identifican al director de Seguridad Pública y el gobierno estatal lo descartó (resumen); sin fecha en la ruta; sería 🔴 · <b>Cuautitlán Izcalli</b>, Las Brisas: tres cuerpos con tortura, lunes 21 por resumen; sería 🔴 · <b>Temixco</b>, Alta Palmira: dos heridos en un taller de motos (Excélsior y La Unión, sin fecha en la ruta) · <b>Fresnillo</b>, col. Benito Juárez: hombre muerto con arma blanca (resumen) · <b>Cunduacán</b>: hombre muerto con huellas de violencia (XEVT 457543, sin fecha) · <b>Amozoc</b>: hombre muerto (resumen) · <b>Guadalupe, NL</b>, Villa Olímpica: hombre muerto; noche del 22, por resumen · <b>Juárez</b>, col. San Antonio: chofer de transporte de personal muerto (El Diario, ruta del 22-dic); ventana de 178 o 179 · <b>Coquimatlán</b>: sigue sin día; sería 🔴.
+    <b>Sensibilidad de los totales</b> (cálculo propio): <b>Escuinapa, Ensenada y Acámbaro</b> ({ids(PREV)}) son, por resumen, anteriores a la apertura; si se confirma, pasan a 179: hechos {len(E)} → {len(E) - 3}, amarillos {cnt["amarillo"]} → {cnt["amarillo"] - 3}, entidades {len(ENT)} → {len(ENT) - 1}, muertos {MU} → {MU - sm(PREV, "mu")}, heridos {HE} → {HE - sm(PREV, "he")} · si resultan anteriores a las 07:49 todos los publicados el mié 23 sin hora ({ids(SR_AP)}): hechos → {len(E) - len(SR_AP)}, amarillos → {cnt["amarillo"] - CA}, muertos → {MU - MA}, heridos → {HE - HA}, rojos → {cnt["rojo"] - RAP} · si las detenciones con día no publicado (@acap@, @huaj@, @vill@) son anteriores: detenidos {DETVENT} → {DETVENT - DETP}.
+    <br><b>Vistos, fuera de totales</b>: <b>Benito Juárez, Gro.</b>, carretera a Llanos de la Puerta: tres hombres muertos (titular); identidades contradichas; sin fecha en la ruta; sería 🔴 · <b>Cuautitlán Izcalli</b>, Las Brisas o Santa Bárbara: tres cuerpos, lunes 21 por resumen; sería 🔴 · <b>Temixco</b>, Alta Palmira: dos heridos en un taller de motos, menores según Excélsior (titular); sin fecha en la ruta · <b>Fresnillo</b>, col. Benito Juárez: hombre muerto con arma blanca (resumen) · <b>Cunduacán</b>: hombre muerto con huellas de violencia (XEVT 457543, sin fecha) · <b>Amozoc</b>: hombre muerto (resumen) · <b>Guadalupe, NL</b>, Villa Olímpica: hombre muerto; noche del 22, por resumen · <b>Juárez</b>, col. San Antonio: chofer de transporte de personal muerto (El Diario, ruta del 22-dic); ventana de 178 o 179 · <b>Coquimatlán</b>: sigue sin día; sería 🔴.
     <br><b>Seguimientos</b>: <b>Tepetongo</b> (ARG-179-001): Infobae (2026/12/23) titula que el muerto era comandante de la policía de Tepetongo; otros, policía estatal · <b>Mesillas</b> (ARG-179-002): el boletín federal confirma 10 armas largas; abatidos, sin cifra oficial · <b>Culiacán</b> (ARG-179-021): una ruta (Tribuna 2026/12/23) añade otro hombre herido · <b>Las Cruces</b> (ARG-179-REC-001): 32 heridos en más medios (Crónica 2026/12/22; El Independiente 2026/12/23) · <b>Salamanca</b> (ARG-178-005): el fiscal no contempla móvil político (titular, Omnia) · <b>fosas de Mazatlán</b> (ARG-173-005): «17 cuerpos», cifra de colectivos (adn40 2026-12-20) · <b>La Salada</b> (ARG-173-006) y <b>Cuautlancingo</b> (ARG-173-015): sin novedad.
-    <br><code>FE DE ERRATAS — ARGOS 179</code> (cálculo propio): <b>Acámbaro</b> (ARG-179-011) pasa a 178 y entra <b>El Ponce</b> (ARG-180-REC-001): hechos 27 → 27, rojos 11 → 11, muertos 18 → 15, entidades con alto impacto 9 → 8 · el boletín federal del 22-dic (SSPC, 23-dic 08:51, leído) trae siete renglones del 22 sin hora; se integran a 179 con <code>FRONTERA DE VENTANA — HORA NO FIJADA</code> (si son anteriores a las 08:12, son de 178): <b>Concordia</b>, Mesillas, 10 largas · <b>Escuinapa</b>, 2 largas, 11 cargadores y 550 cartuchos · <b>El Rosario</b>, El Ponce, 3 largas, 35 cargadores y 4,520 cartuchos · <b>Tabasco, Zac.</b>, 4 largas, 6 cargadores, 290 cartuchos, 1 AEI (Defensa, 23-dic 15:42, leído), 2 detenidos y 1 persona liberada · <b>Zihuatanejo</b>, 2 detenidos por secuestro y 1 persona liberada · <b>Calpulalpan</b>, 31,800 litros de hidrocarburo y 2 detenidos · <b>Culiacán</b>, 4,220 litros y 50 kg de químicos · detenidos del 22 por comunicado estatal leído: <b>Tecoanapa</b> 4, con 115 bolsas de probable cristal · <b>San José del Progreso</b> 1, por feminicidio · <b>Tlajomulco</b> 1, por abuso sexual infantil · totales de 179: armas y largas 0 → 19, cartuchos 0 → 5,360 más los de Mesillas, sin cifra, cargadores 0 → 52, AEI 0 → 1, eventos con armamento 0 → 4, estados 0 → 2, detenidos 3 → 15, de ellos 0 → 2 en evento con aseguramiento de armas · lectura regional de 179: Noroeste 15 armas y 5,070 cartuchos; Noreste 4 armas, 290 cartuchos y 2 detenidos · <b>Silao</b> (ARG-179-015): deja de ser fuente única (Milenio y N+): ★★★☆☆.
-    <br><code>FE DE ERRATAS — ARGOS 178, 177 Y 176</code> (cálculo propio): <b>178</b>, con Acámbaro: hechos 12 → 13, rojos 5 → 6, muertos 6 → 9 · <b>177</b>, con Teapa–Villahermosa (ARG-180-REC-004): hechos 29 → 30, rojos 3 → 4, cuerpos 0 → 2, entidades 13 → 14 · <b>176</b>, con Ahuehuetitla (ARG-180-REC-003): hechos 9 → 10, rojos 4 → 5, cuerpos 0 → 6, entidades 7 → 8.
+    <br><code>FE DE ERRATAS — ARGOS 179</code> (cálculo propio): <b>Acámbaro</b> (ARG-179-011) pasa a 178 y entra <b>El Ponce</b> (ARG-180-REC-001): hechos 27 → 27, rojos 11 → 11, muertos 18 → 15, entidades con alto impacto 9 → 8 · el boletín federal del 22-dic (SSPC, 23-dic 08:51, leído) trae siete renglones del 22 sin hora; se integran a 179 con <code>FRONTERA DE VENTANA — HORA NO FIJADA</code> (si son anteriores a las 08:12, son de 178; igual, Tecoanapa y Tlajomulco): <b>Concordia</b>, Mesillas, 10 largas · <b>Escuinapa</b>, 2 largas, 11 cargadores y 550 cartuchos · <b>El Rosario</b>, El Ponce, 3 largas, 35 cargadores y 4,520 cartuchos · <b>Tabasco, Zac.</b>, 4 largas, 6 cargadores, 290 cartuchos, 1 AEI (Defensa, 23-dic 15:42, leído), 2 detenidos y 1 persona liberada · <b>Zihuatanejo</b>, 2 detenidos por secuestro y 1 persona liberada · <b>Calpulalpan</b>, 31,800 litros de hidrocarburo y 2 detenidos · <b>Culiacán</b>, 4,220 litros y 50 kg de químicos · detenidos del 22 por comunicado estatal leído: <b>Tecoanapa</b> 4, con 115 bolsas de probable cristal · <b>San José del Progreso</b> 1, por feminicidio · <b>Tlajomulco</b> 1, por abuso sexual infantil · totales de 179: armas y largas 0 → 19, cartuchos 0 → 5,360 más los de Mesillas, sin cifra, cargadores 0 → 52 más los de Mesillas, AEI 0 → 1, eventos con armamento 0 → 4, estados 0 → 2, detenidos 3 → 15, de ellos 0 → 2 en evento con aseguramiento de armas · lectura regional de 179: Noroeste 15 armas y 5,070 cartuchos; Noreste 4 armas, 290 cartuchos y 2 detenidos · sensibilidad de 179, primer supuesto: léase hechos 27 → 22, rojos 11 → 9, muertos 15 → 10, heridos 13 → 10; detenidos 15 → 12, y con los de titulares, 43 o 44 · las 10 largas de Mesillas dejan la tabla de medios · <b>Silao</b> (ARG-179-015): deja de ser fuente única (Milenio y N+): ★★★☆☆.
+    <br><code>FE DE ERRATAS — ARGOS 178, 177 Y 176</code> (cálculo propio): <b>178</b>, con Acámbaro: hechos 12 → 13, rojos 5 → 6, muertos 6 → 9; sin hora por titular, puede ser de 177 · <b>177</b>, con Teapa–Villahermosa (ARG-180-REC-004): hechos 29 → 30, rojos 3 → 4, cuerpos 0 → 2, entidades 13 → 14, con alto impacto 3 → 4; si fue un choque, 177 no cambia · <b>176</b>, con Ahuehuetitla (ARG-180-REC-003): hechos 9 → 10, rojos 4 → 5, cuerpos 0 → 6, entidades 7 → 8, con alto impacto 4 → 5.
   </p>
 '''
 
@@ -552,7 +550,7 @@ arm2 = f'''  <div class="table-wrap"><table class="exec wide">
 senrows = "\n".join(f'      <tr id="{x["id"]}"><td><code>{x["id"]}</code></td><td>{x["fis"]}</td><td>{x["ent"]}</td><td>{x["delito"]}</td><td><b>{x["n"]}</b></td><td><b>{x["pena"]}</b></td><td>{x["multa"]}</td><td>{x["rep"]}</td><td>{x["tipo"]}</td><td>{x["firme"]}</td><td>Fuente oficial leída</td><td>{x["conf"]}</td></tr>' for x in SEN)
 SINSEN = '      <tr><td colspan="12"><code>SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE</code></td></tr>'
 senmed = "\n".join(f'      <tr><td>{m[0]}</td><td>{m[1]}</td><td>{m[2]}</td><td><b>{m[3]}</b></td><td><span class="muted-note">{m[4]}</span></td></tr>' for m in SENMED)
-sent = f'''  <p class="muted-note" style="margin:0 0 6px 0;"><b>Total nacional del corte</b>: en la página de panorama · 1 en juicio y 1 en procedimiento abreviado · absolutorias: 0 · firmes: ninguna informada · <b>pena acumulada</b>: {PENA} años, seis personas distintas (cinco de 60 años y una de 6); <b>cálculo propio</b> · <b>multas</b>: 3,476 pesos y 4,500 unidades de medida; no se suman · <b>reparación con monto</b>: ninguna · la de Lagos de Moreno se resolvió el 22-dic y se asigna por la hora del comunicado; la de Guadalajara no publica fecha · Lagos de Moreno, corroborada por Infobae y Crónica (2026/12/24); por los restos de nueve personas en una ladrillera, el tribunal consideró insuficientes las pruebas (comunicado).</p>
+sent = f'''  <p class="muted-note" style="margin:0 0 6px 0;"><b>Total nacional del corte</b>: en la página de panorama · 1 en juicio y 1 en procedimiento abreviado · absolutorias: 0 · firmes: ninguna informada · <b>pena acumulada</b>: {PENA} años, seis personas distintas (cinco de 60 años y una de 6); <b>cálculo propio</b> · <b>multas</b>: 3,476 pesos, y 4,500 unidades de medida a cada uno de los cinco de Lagos de Moreno; no se suman · <b>reparación con monto</b>: ninguna · la de Lagos de Moreno se resolvió el 22-dic: <code>EVENTO ANTERIOR PUBLICADO DURANTE EL CORTE</code>; la de Guadalajara no publica fecha · Lagos de Moreno, corroborada por Infobae y Crónica (2026/12/24).</p>
   <div class="table-wrap"><table class="exec wide">
     <thead><tr><th>ARG-ID</th><th>Fiscalía</th><th>Entidad</th><th>Delito</th><th>Sentenciados</th><th>Pena</th><th>Multa</th><th>Reparación del daño</th><th>Tipo de sentencia</th><th>Firmeza</th><th>Fuente oficial</th><th>Confianza</th></tr></thead>
     <tbody>
@@ -570,7 +568,7 @@ sent = f'''  <p class="muted-note" style="margin:0 0 6px 0;"><b>Total nacional d
   <div class="table-wrap"><table class="exec">
     <thead><tr><th>Renglón</th><th>Resultado</th></tr></thead>
     <tbody>
-      <tr><td><b>FGR revisada</b></td><td><b>Sí, solo por buscador</b>: listados sin fecha verificable; el archivo de <code>gob.mx/fgr</code> termina en 2023</td></tr>
+      <tr><td><b>FGR revisada</b></td><td><b>Sí, solo por buscador</b>: listados sin fecha verificable; el archivo de <code>gob.mx/fgr</code> termina en 2023 (<code>HEREDADO — NO REVERIFICADO</code>)</td></tr>
       <tr><td><b>Fiscalías revisadas en sentencias</b></td><td><b>26 de 32</b>: <b>5 por lectura directa</b> del portal (Oaxaca, Guerrero, Yucatán, Coahuila, Jalisco) y <b>21 por buscador</b> (BC, Chih, Sin, NL, Dgo, Tamps, SLP, Zac, Ags, Gto, CDMX, Edomex, Mor, Pue, Tlax, Hgo, Qro, Ver, Tab, QRoo, Chis)</td></tr>
       <tr><td><b>Fiscalías con sentencia publicada en la ventana</b></td><td><b>1</b>: Jalisco</td></tr>
       <tr><td><code>SIN ACTUALIZACIÓN CONSTATADA</code> en ventana</td><td><b>4</b>: Oaxaca · Guerrero · Yucatán (ningún boletín de sentencia) · Coahuila (su última entrada es del 31-ago)</td></tr>
@@ -592,17 +590,17 @@ cierre = f'''  <div class="alerta contexto">
       <br><b>2.</b> <b>Perfil de víctimas</b>: población civil; ningún ataque a autoridades con día dentro de la ventana.
       <br><b>3.</b> <b>Capacidad de respuesta</b>: ningún hecho violento del corte tiene detenidos publicados; las aprehensiones son por hechos anteriores.
       <br><b>4.</b> <b>Sostén</b>: ningún hecho violento tiene comunicado de autoridad leído; sus horas constan solo por resumen.
-      <br><b>5.</b> <code>TOTALES NO COMPARABLES CON 179: EL 24-DIC NO TIENE RESULTADOS INDEXADOS; UN TOTAL BAJO NO ACREDITA MENOS VIOLENCIA.</code>
+      <br><b>5.</b> <code>TOTALES NO COMPARABLES CON 179: NINGÚN HECHO PUBLICADO DEL 24-DIC; UN TOTAL BAJO NO ACREDITA MENOS VIOLENCIA.</code>
     </p>
   </div>
 
   <div class="alerta contexto" style="margin-top:8px;">
     <div class="flag">CONCLUSIONES DE INTELIGENCIA CRIMINAL</div>
     <p>
-      <b>1. CUAUTITLÁN IZCALLI: SEGUNDO HOMICIDIO MÚLTIPLE REPORTADO EN EL MUNICIPIO EN POCOS DÍAS; UN VÍNCULO ES HIPÓTESIS</b> (@izca@). Línea: <b>vigilar represalias y cotejar vehículos y casquillos de ambos casos</b>.
-      <br><b>2. ENSENADA: DOS EMPRESARIOS ASESINADOS EN UNA SEMANA, COMPATIBLE CON PRESIÓN SOBRE NEGOCIOS (HIPÓTESIS)</b> (@ense@). Línea: <b>ofrecer canal reservado de denuncia y vigilar comercios amenazados</b>.
-      <br><b>3. SUR DE SINALOA: LA MUNICIÓN DE EL PONCE EXCEDE LA DOTACIÓN DE TRES FUSILES Y SUGIERE UN PUNTO DE ABASTO</b> (ARG-180-REC-001). Línea: <b>rastrear lote y serie, y buscar otros depósitos entre El Rosario y Escuinapa</b>.
-      <br><b>4. MIXTECA POBLANA: ABANDONO DE SEIS CUERPOS EN ZONA LIMÍTROFE</b> (ARG-180-REC-003). Línea: <b>cotejar desapariciones con Guerrero y Oaxaca, y vigilar los caminos entre Ahuehuetitla y Tehuitzingo</b>.
+      <b>1. CUAUTITLÁN IZCALLI: ATAQUE CONTRA UNA PRESUNTA FAMILIA, CON UNA VÍCTIMA DE TRES AÑOS; MÓVIL NO PUBLICADO</b> (@izca@). Línea: <b>vigilar represalias y revisar cámaras y rutas de motocicletas en la zona</b>.
+      <br><b>2. ENSENADA: DOS EMPRESARIOS ASESINADOS EN UNA SEMANA, MÓVIL NO PUBLICADO; LA PRESIÓN SOBRE NEGOCIOS ES HIPÓTESIS</b> (@ense@). Línea: <b>abrir un canal reservado de denuncia y vigilar la zona de restaurantes</b>.
+      <br><b>3. SUR DE SINALOA: LA MUNICIÓN DE EL PONCE ES DESPROPORCIONADA PARA TRES ARMAS LARGAS Y SUGIERE UN PUNTO DE ABASTO (HIPÓTESIS)</b> (ARG-180-REC-001). Línea: <b>rastrear lote y serie, y buscar otros depósitos entre El Rosario y Escuinapa</b>.
+      <br><b>4. MIXTECA POBLANA: ABANDONO DE SEIS CUERPOS EN ZONA LIMÍTROFE</b> (ARG-180-REC-003). Línea: <b>cotejar desapariciones en Tlapa, Guerrero, y vigilar los caminos entre Ahuehuetitla y Tehuitzingo</b>.
       <br><b>5. LAGOS DE MORENO: HAY CONDENA POR LA DESAPARICIÓN, PERO NO POR LOS RESTOS DE LA LADRILLERA</b> (ARG-180-SEN-001). Línea: <b>reforzar la prueba forense e investigar la cadena de mando</b>.
     </p>
   </div>
