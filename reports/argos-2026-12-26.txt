@@ -1,0 +1,950 @@
+ARGOS 181 — REPORTE NACIONAL DE SEGURIDAD
+REPORTE DIARIO DE INTELIGENCIA CRIMINAL
+«INVESTIGACIONES, BÚSQUEDA Y VERDAD»
+
+Corte informativo: 2026-12-26 · 11:06 (CDMX)
+Ventana: 24-dic 09:16 → 26-dic 11:06 CDMX (49 h 50 min)
+Versión 3.0 · Corte matutino · USO INSTITUCIONAL
+
+============================================================================
+
+[ RADAR CENTRAL — EN VIVO ]
+
+  · 🔴 Alto impacto · 11
+  · 🟡 Violencia operativa · 14
+  · 🟢 Acciones institucionales · 9
+
+[ MAPA NACIONAL — FOCOS DEL CORTE — GIS POR ENTIDAD ]
+
+Pase el cursor sobre un estado.
+
+## SEMÁFORO ARGOS
+
+  · 🔴 ROJO — ALTO IMPACTO — 11 eventos
+
+  · 🟡 AMARILLO — VIOLENCIA OPERATIVA — 14 eventos
+
+  · 🟢 VERDE — ACCIONES INSTITUCIONALES — 9 eventos
+
+── LO QUE DEBE HACER EL MANDO
+
+1. SOLICITE A LA FISCALÍA DE SINALOA EL COTEJO BALÍSTICO DE LOS ATAQUES A POLICÍAS Y REFUERCE SU
+PROTECCIÓN FUERA DE SERVICIO (ARG-181-001, ARG-181-008).
+2. SOLICITE A LA FISCALÍA DE SAN LUIS POTOSÍ EL ESTADO DE LAS DENUNCIAS PREVIAS DE AMENAZA Y
+EVALÚE PROTECCIÓN PARA EL ALCALDE (ARG-181-003).
+3. SOLICITE A LA SSC DE LA CIUDAD DE MÉXICO EL PLAN DE CONTENCIÓN DE REPRESALIAS (ARG-181-010).
+4. SOLICITE A LAS FISCALÍAS DE TAMAULIPAS Y SINALOA EL CALENDARIO DE IDENTIFICACIÓN GENÉTICA DE
+LOS RESTOS (ARG-181-007, ARG-181-011, ARG-181-006).
+5. SOLICITE A MARINA EL DÍA DE LA ACCIÓN Y LOS NÚMEROS DE SERIE DE LAS ARMAS DE CULIACÁN
+(ARG-181-ARM-001).
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-26 · Hora de corte: 11:06 · Última consulta: 11:27 (CDMX) · Corte: Matutino · ARGOS N.° 181 · USO INSTITUCIONAL
+
+============================================================================
+
+## PANORAMA DEL CORTE — ÍNDICE EJECUTIVO POR ENTIDAD
+
+Ventana 24-dic 09:16 → 26-dic 11:06 CDMX (49 h 50 min) · jue 24 (desde 09:16; 14 h 44) · vie 25
+(24 h) · sáb 26 (hasta 11:06; 11 h 06) · por fecha asignada (del hecho o de la publicación): jue
+24 17 · vie 25 16 · sáb 26 1; reparto, cálculo propio · ningún hecho violento del sábado 26 con
+fecha en ruta o titular: SIN RESULTADO INDEXADO EN VENTANA
+
+  Entidad · Municipio | Hecho | Nivel de riesgo | Fuente institucional | Fuente nacional | Confianza | ARG-ID
+  Sinaloa · Concordia (cabecera) · JUE 24-DIC, POR TITULAR | Agresión a autoridad · 1 policía municipal en activo muerto | 🔴 Rojo | SIN BOLETÍN | La Jornada · Infobae | ★★★☆☆ | ARG-181-001
+  Sinaloa · Culiacán (fracc. Zona Dorada) · VIE 25-DIC, POR RUTA | Homicidio · 1 muerto y 4 heridos | 🔴 Rojo | SIN BOLETÍN | Infobae · N+ | ★★★☆☆ | ARG-181-002
+  San Luis Potosí · San Luis Potosí (Balcones del Valle, resumen) · JUE 24-DIC, POR RUTA | Homicidio · 1 muerto, padre de un alcalde, y 1 herida | 🔴 Rojo | SIN BOLETÍN | Heraldo de México · Proceso · Expansión · El Financiero | ★★★☆☆ | ARG-181-003
+  Veracruz · Xalapa (Plan de Ayala o Independencia, contradicho) · VIE 25-DIC, POR RUTA | Homicidio · 1 muerto y 6 heridos (o 2, contradicho) | 🔴 Rojo | SIN BOLETÍN | La Silla Rota | ★★★☆☆ | ARG-181-004
+  Sinaloa · Concordia (Mesillas) · JUE 24-DIC, POR RUTA | Hallazgo de cuerpos · 2 cuerpos hallados | 🔴 Rojo | SIN BOLETÍN | Infobae (en el cuerpo, resumen) | ★★★☆☆ | ARG-181-005
+  Sinaloa · Mazatlán (cerca del basurón, resumen) · JUE 24-DIC, POR RUTA | Hallazgo de cuerpos · Restos óseos de 2 personas | 🔴 Rojo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-181-006
+  Tamaulipas · Reynosa (brecha junto al Club Campestre, resumen) · JUE 24-DIC, POR RESUMEN | Hallazgo de cuerpos · Restos de 1 persona en un auto calcinado | 🔴 Rojo | SIN BOLETÍN | — | ★★★☆☆ | ARG-181-007
+  Sinaloa · Mazatlán (fracc. Los Ángeles, resumen) · JUE 24-DIC, POR TITULAR | Agresión a autoridad · 1 policía municipal herido (activo o expolicía, contradicho) | 🔴 Rojo | SIN BOLETÍN | El Universal (sin fecha en la ruta) | ★★★☆☆ | ARG-181-008
+  Estado de México · Ecatepec (calle Tolstói, resumen) · JUE 24-DIC, POR RUTA | Homicidio · 2 muertos, un hombre y una mujer | 🔴 Rojo | SIN BOLETÍN | Infobae · N+ | ★★★☆☆ | ARG-181-009
+  Ciudad de México · Cuauhtémoc o Venustiano Carranza (San Antonio Tomatlán, resumen) · JUE 24-DIC, POR RESUMEN | Homicidio · 1 muerto y 2 heridos en una barbería | 🔴 Rojo | SIN BOLETÍN | Infobae · Milenio | ★★★☆☆ | ARG-181-010
+  Tamaulipas · Matamoros (ejido) · PUBL. JUE 24-DIC | Hallazgo de cuerpos · Restos óseos; número de personas no publicado | 🔴 Rojo | SIN BOLETÍN | N+ (sin fecha en la ruta) | ★★★☆☆ | ARG-181-011
+  Sinaloa · Mazatlán (Valles del Ejido, resumen) · JUE 24-DIC, POR TITULAR | Homicidio · 1 mujer muerta | 🟡 Amarillo | SIN BOLETÍN | Radio Fórmula · Infobae · El Universal | ★★★☆☆ | ARG-181-012
+  Sinaloa · Mazatlán (México 15, Infonavit Playas, resumen) · JUE 24-DIC, POR TITULAR | Agresión armada · Autobús baleado; 1 mujer herida en la zona | 🟡 Amarillo | SIN BOLETÍN | Radio Fórmula · Infobae · El Universal | ★★★☆☆ | ARG-181-013
+  Sinaloa · Mazatlán (San Ángel, resumen) · JUE 24-DIC, POR RESUMEN | Agresión armada · 1 expolicía herido | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-181-014
+  Sinaloa · Culiacán (Piggy Back) · VIE 25-DIC, POR RUTA | Homicidio · 1 motociclista muerto | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-181-015
+  Chihuahua · Juárez (Del Carmen, resumen) · VIE 25-DIC, POR RUTA | Homicidio · 1 hombre muerto con arma blanca | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-181-016
+  Chihuahua · Juárez (Aldama, resumen) · VIE 25-DIC, POR RUTA | Homicidio · 1 hombre muerto en una camioneta | 🟡 Amarillo | SIN BOLETÍN | N+ (sin fecha en la ruta) | ★★★☆☆ | ARG-181-017
+  Jalisco · Puerto Vallarta · VIE 25-DIC, POR TITULAR | Homicidio · 1 hombre muerto en un auto | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-181-018
+  Guanajuato · León (Santa Clara) · VIE 25-DIC, POR RUTA | Agresión armada · 3 hombres heridos | 🟡 Amarillo | SIN BOLETÍN | Milenio (sin fecha en la ruta) | ★★★☆☆ | ARG-181-019
+  Guanajuato · Irapuato (Bajada de San Martín y Playa Azul, resumen) · VIE 25-DIC, POR RUTA | Agresión armada · 4 heridos en dos ataques | 🟡 Amarillo | SIN BOLETÍN | N+ (sin fecha en la ruta) | ★★★☆☆ | ARG-181-020
+  Estado de México · Valle de Chalco · PUBL. VIE 25-DIC | Homicidio · 1 joven muerto | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-181-021
+  Veracruz · Vega de Alatorre (Emilio Carranza, resumen) · JUE 24-DIC, POR TITULAR | Homicidio · 1 mujer muerta, de 25 años | 🟡 Amarillo | SIN BOLETÍN | La Silla Rota | ★★★☆☆ | ARG-181-022
+  Quintana Roo · Playa del Carmen (In House) · PUBL. VIE 25-DIC | Homicidio · 1 hombre muerto en un cenote | 🟡 Amarillo | SIN BOLETÍN | — | ★★★☆☆ | ARG-181-023
+  Durango · Gómez Palacio (El Refugio, resumen) · VIE 25-DIC, POR TITULAR | Agresión armada · 1 hombre herido | 🟡 Amarillo | SIN BOLETÍN | Milenio (sin fecha en la ruta) | ★★★☆☆ | ARG-181-024
+  Tamaulipas · Tula · PUBL. JUE 24-DIC | Homicidio · 1 muerto en una fiesta | 🟡 Amarillo | SIN BOLETÍN | — | ★★☆☆☆ | ARG-181-025
+  Guerrero · Acapulco (Ciudad Renacimiento) · JUE 24-DIC, POR COMUNICADO | Detención · 1 recapturado del penal de Acapulco | 🟢 Verde | FGE Guerrero (leído) | Infobae · La Jornada | ★★★★☆ | ARG-181-026
+  Sinaloa · Culiacán (El Dorado, Comanito y San Diego) · PUBL. VIE 25-DIC | Detención · 4 detenidos, 10 armas y 1 granada | 🟢 Verde | Marina (leído) | López-Dóriga · UnoTV (sin fecha en la ruta) | ★★★★☆ | ARG-181-027
+  Chiapas · Mar, 340 mn al suroeste de Puerto Chiapas · VIE 25-DIC, POR TITULAR | Aseguramiento de droga · 1.2 t de presunta cocaína, 39 bultos | 🟢 Verde | Marina · SSPC (leídos) | Heraldo de México | ★★★★☆ | ARG-181-028
+  Nayarit · Bahía de Banderas (Mezcalitos) · PUBL. JUE 24-DIC | Laboratorio clandestino · 2 laboratorios; 1,800 kg de metanfetamina | 🟢 Verde | SSPC · Marina (leídos) | — | ★★★☆☆ | ARG-181-029
+  Veracruz · Veracruz (puerto) · VIE 25-DIC, POR RUTA | Detención · 1 detenido, según medios | 🟢 Verde | SIN BOLETÍN | — | ★★★☆☆ | ARG-181-030
+  Oaxaca · San Juan Colorado · PUBL. JUE 24-DIC | Detención · 1 detenido por lesiones a una mujer | 🟢 Verde | FGEO (leído) | — | ★★★☆☆ | ARG-181-031
+  Oaxaca · Mixteca (municipio no publicado) · PUBL. VIE 25-DIC | Detención · 1 detenido por homicidio calificado | 🟢 Verde | FGEO (leído) | — | ★★★☆☆ | ARG-181-032
+  Oaxaca · Zimatlán de Álvarez (Valdeflores) · PUBL. VIE 25-DIC | Detención · 1 detenido por violación | 🟢 Verde | FGEO (leído) | — | ★★★☆☆ | ARG-181-033
+  Jalisco · Tlaquepaque (Las Pintas) · PUBL. SÁB 26-DIC | Detención · 2 detenidos por homicidio calificado | 🟢 Verde | Fiscalía de Jalisco (leído) | — | ★★★☆☆ | ARG-181-034
+  Sonora · Suaqui Grande · VENTANA ARGOS 172 | Hallazgo de cuerpos · 2 fosas, 5 osamentas | 🔴 Rojo (en su ventana) | SIN BOLETÍN | — | ★★★☆☆ | ARG-181-REC-001
+
+## TOTALES DEL CORTE — CÁLCULO PROPIO DE ARGOS
+
+NINGUNA AUTORIDAD PUBLICÓ UN AGREGADO NACIONAL DE HECHOS DE ESTA VENTANA, en lo leído.
+
+  · Hechos propios: 34 — 15 entidades · 0,68 por hora · cálculo propio
+
+  · 🔴 Alto impacto: 11 — Sinaloa (5) · Tamaulipas (2) · San Luis Potosí · Veracruz · Estado de México · Ciudad de México
+
+  · 🟡 Violencia operativa: 14 — Sinaloa (4) · Chihuahua (2) · Guanajuato (2) · Jalisco · Estado de México · Veracruz · Quintana Roo · Durango · Tamaulipas
+
+  · 🟢 Acción institucional: 9 — Oaxaca (3) · Guerrero · Sinaloa · Chiapas · Nayarit · Veracruz · Jalisco
+
+  · Muertos por agresión: 16 — Ecatepec 2 · otros 14 hechos con 1 cada uno; cálculo propio
+
+  · Heridos: 24 — Xalapa 6 · Culiacán 4 · Irapuato 4 · León 3 · Mazatlán 3 · Ciudad de México 2 · San Luis Potosí y Gómez Palacio, 1 cada uno; cálculo propio
+
+  · Cuerpos hallados: 5 — Mesillas 2 (asesinados, según titular; contados aquí, no en muertos) · Mazatlán, restos de 2 · Reynosa, restos de 1; Matamoros, sin cifra
+
+  · Armas aseguradas: 10 — Culiacán: 7 largas y 3 cortas, con comunicado de Marina
+
+  · Detenidos: 10 — con comunicado leído: Culiacán 4 · Oaxaca 3 · Tlaquepaque 2 · Acapulco 1; aparte, sin sumar: Veracruz 1 (medios) y Ciudad de México 2 (resumen); cálculo propio
+
+  · Sentencias: 5 — Jalisco 4 · Yucatán 1, con comunicado leído · 5 personas
+
+  · Recuperaciones: 1 — Sonora; ventana de 172; fuera de totales
+
+  · Entidades: 15 — con hechos propios · 6 con alto impacto
+
+Sensibilidad de los totales (cálculo propio): Ecatepec, Ciudad de México, Matamoros y Tula
+(ARG-181-009, -010, -011, -025) son, por resumen, anteriores a la apertura; si se confirma,
+pasan a 180: hechos 34 → 30, rojos 11 → 8, amarillos 14 → 13, muertos 16 → 12, heridos 24 → 22,
+entidades 15 → 14 · si además resultan anteriores los otros 9 con cláusula (ARG-181-003, -005,
+-006, -007, -008, -012, -013, -014, -021): hechos → 21, rojos → 3, amarillos → 9, muertos → 9,
+heridos → 18, cuerpos 5 → 0 · si las acciones con día no publicado (ARG-181-027, -028, -029,
+-031, -032, -033, -034) son anteriores: hechos 34 → 27, verdes 9 → 2, detenidos 10 → 1, armas 10
+→ 0 · si los heridos de Xalapa son 2: heridos 24 → 20 · si el herido de ARG-181-008 es
+expolicía: rojos 11 → 10, amarillos 14 → 15; si es el mismo de ARG-181-014: rojos 11 → 10,
+hechos 34 → 33 y heridos 24 → 23.
+Vistos, fuera de totales: Ometepec, Gro.: un hombre muerto y otro herido en Navidad (titulares
+de Azteca Guerrero y Quadratín); sin fecha en la ruta; sería 🔴 · Zihuatanejo, Joyas del Mar:
+hombre muerto; jueves o viernes, contradicho; sin fecha en la ruta · Chilpancingo, col. Juquila,
+y Coyuca, carretera a Zihuatanejo: un hombre muerto en cada uno; 24-dic antes de la apertura,
+por resumen; sin fecha en la ruta · Acámbaro, canal: cadáver sin causa confirmada (AM
+2026/12/24) · Cuernavaca, Estrada Cajigal: hombre muerto; día sin acreditar · Tlaquepaque, Las
+Juntas: ciclista muerto (N+, sin fecha) · Coquimatlán: lunes 21, por resumen; sigue sin ruta
+fechada; sería 🔴 · Benito Juárez, Gro.: tres muertos; sábado 19, por resumen; sería 🔴 ·
+Fresnillo: 23-dic, por resumen · Guadalupe, NL, Villa Olímpica: MVS 2026/12/22; anterior · San
+Martín Texmelucan: 5 detenidos y 2 armas (N+, sin fecha) · Acapulco, Las Playas: conductor de
+transporte público muerto (N+; sábado 26, solo por resumen); sería 🟡 · Veracruz,
+fraccionamiento: hombre muerto (XEU; viernes 25, solo por resumen); sería 🟡.
+Seguimientos: Celaya (ARG-179-018): primer ataque, lunes 21 ~17:50, por resumen; si se confirma,
+pasa a 178 · Cuautitlán Izcalli (ARG-180-001): por la tarde, por resumen; se analizaría un
+vínculo con un triple homicidio de dos días antes, por resumen · penal de Acapulco
+(ARG-179-REC-001): 18 internos trasladados y 4 servidores públicos a disposición, por resumen ·
+Ahuehuetitla (ARG-180-REC-003): seis originarios de Tlapa (La Razón 2026/12/22) o dos (Quadratín
+Puebla), contradicho · Tepetongo (ARG-179-001): corporación del muerto, sin arbitrar · La
+Salada, fosas de Mazatlán, Cuautlancingo, Juxtlahuaca, Coyuca, Teapa, Nanchital y Ciudad del
+Carmen: sin novedad.
+FE DE ERRATAS — ARGOS 180 (cálculo propio): detenciones del 23-dic por comunicado de la Fiscalía
+de Jalisco, leído, sin hora: Lagos de Moreno, 2 en un cateo (2375, 24-dic) · Tlajomulco, 1 por
+homicidio (2377, 25-dic); se integran con FRONTERA DE VENTANA — HORA NO FIJADA (si son
+anteriores a las 07:49, son de 179): detenidos 3 → 6 (6 → 3 si las de día no publicado son
+anteriores).
+FE DE ERRATAS — ARGOS 179 (cálculo propio): Tlajomulco, Lomas del Sur, 1 detenido el 22-dic
+(Fiscalía de Jalisco 2372, 24-dic, leído; hora no publicada, FRONTERA DE VENTANA — HORA NO
+FIJADA): detenidos 15 → 16, sobre la cifra ya corregida en 180 (16 → 13 si las de día no
+publicado son anteriores).
+FE DE ERRATAS — ARGOS 172 (cálculo propio), con Suaqui Grande (ARG-181-REC-001), sobre los
+totales ya corregidos en 173: hechos 20 → 21, rojos 8 → 9, cuerpos 1 → 6, entidades 10 → 11, con
+alto impacto 5 → 6; las 5 osamentas se cuentan como cuerpos; puede ser de 171.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-26 · Hora de corte: 11:06 · Última consulta: 11:27 (CDMX) · Corte: Matutino · ARGOS N.° 181 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (I) — ALTO IMPACTO
+
+### SINALOA · CONCORDIA — ASESINAN A UN POLICÍA MUNICIPAL EN ACTIVO, JUNTO AL PALACIO MUNICIPAL [ROJO]
+
+── HECHO
+
+LUGAR: Centro de Concordia, a espaldas del Palacio Municipal (titular)
+CUÁNDO: Jue 24-dic, Nochebuena (titulares) · minutos antes de la medianoche (resumen)
+VÍCTIMAS: 1 policía municipal en activo muerto (titulares)
+AGRESORES: Dos (resumen) · sin detenidos publicados
+MODUS: Homicidio de un policía a metros de oficinas de seguridad (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-001 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 3 reg. · 0 abiertas · con fecha: Luz
+Noticias (2026-12-25) · La Jornada (2026/12/25) · Parcialmente corroborado · reserva: hora por
+resumen · consulta 11:27 · detalle en el archivo de fuentes
+
+### SINALOA · CULIACÁN — BALACERA EN ZONA DORADA: UN MUERTO Y CUATRO HERIDOS [ROJO]
+
+── HECHO
+
+LUGAR: Fracc. Zona Dorada, Culiacán (titulares)
+CUÁNDO: Vie 25-dic (ruta) · tarde o noche (resumen)
+VÍCTIMAS: 1 hombre muerto, señalado como presunto agresor, y 4 jóvenes heridos (titulares)
+AGRESORES: Presunto agresor, entre los muertos (titular) · sin detenidos publicados
+MODUS: Ataque y respuesta a balazos (titulares) en una fiesta (resumen)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-002 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 3 reg. · 0 abiertas · con fecha:
+Línea Directa (2026-12-25) · Luz Noticias (2026-12-25) · Parcialmente corroborado · reserva:
+papel del muerto, preliminar · consulta 11:27 · detalle en el archivo de fuentes
+
+### SAN LUIS POTOSÍ · CAPITAL — ASESINAN AL PADRE DEL ALCALDE DE CERRO DE SAN PEDRO EN UN LOCAL DE COMIDA; UNA MUJER HERIDA [ROJO]
+
+── HECHO
+
+LUGAR: Local de comida, San Luis Potosí (titular); col. Balcones del Valle (resumen)
+CUÁNDO: Jue 24-dic (ruta) · tarde (resumen)
+VÍCTIMAS: 1 hombre muerto, padre del alcalde de Cerro de San Pedro, y 1 mujer herida
+(titulares); el alcalde refiere amenazas previas (Expansión)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Irrupción a tiros en un comercio (titular)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: FGE San Luis Potosí (citada por medios); sin comunicado leído
+
+── TRAZABILIDAD
+
+ARG-181-003 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 7 nac. · 4 reg. · 0 abiertas · con fecha:
+Heraldo de México (2026/12/24) · Proceso (2026/12/25) · Parcialmente corroborado · reserva: hora
+por resumen; móvil no publicado · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las
+09:16 del 24, pasa a ARGOS 180 · consulta 11:27 · detalle en el archivo de fuentes
+
+### VERACRUZ · XALAPA — ATAQUE A BALAZOS EN NAVIDAD: UN MUERTO Y SEIS HERIDOS, O DOS [ROJO]
+
+── HECHO
+
+LUGAR: Xalapa (titulares); col. Plan de Ayala o Independencia, contradicho
+CUÁNDO: Vie 25-dic (ruta) · noche (resumen)
+VÍCTIMAS: 1 hombre muerto, de 24 años, y 6 heridos, uno menor de edad (titulares de Golpe
+Político y XEU); 2, según La Silla Rota e Imagen del Golfo
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Riña que terminó a balazos (titular)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: FGE Veracruz (citada por medios); sin comunicado leído
+
+── TRAZABILIDAD
+
+ARG-181-004 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 8 reg. · 0 abiertas · con fecha:
+Golpe Político (2026/12/25) · Formato Siete (2026/12/26) · Parcialmente corroborado · reserva:
+heridos: 6 o 2 · consulta 11:27 · detalle en el archivo de fuentes
+
+### SINALOA · CONCORDIA — HALLAN DOS CUERPOS EN UN CAMINO DE TERRACERÍA CERCA DE MESILLAS [ROJO]
+
+── HECHO
+
+LUGAR: Camino de terracería cerca de Mesillas, Concordia (titular)
+CUÁNDO: Jue 24-dic (ruta) · hora no publicada
+VÍCTIMAS: 2 personas asesinadas (titular), en descomposición (resumen)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Homicidio y abandono de los cuerpos (titulares)
+AUTORIDAD: FGE Sinaloa (citada por medios); sin comunicado leído
+
+── TRAZABILIDAD
+
+ARG-181-005 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 3 reg. · 0 abiertas · con fecha: Luz
+Noticias (2026-12-24) · Línea Directa (2026-12-24) · Parcialmente corroborado · reserva: hora no
+publicada · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 09:16 del 24, pasa a
+ARGOS 180 · consulta 11:27 · detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — LOCALIZAN RESTOS ÓSEOS DE DOS PERSONAS [ROJO]
+
+── HECHO
+
+LUGAR: Mazatlán (titular, con Concordia); cerca del basurón (resumen)
+CUÁNDO: Jue 24-dic (ruta) · hora no publicada
+VÍCTIMAS: Restos óseos de 2 personas (titular), sin identificar (resumen)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Hallazgo de un colectivo de búsqueda (resumen)
+AUTORIDAD: Comisiones de Búsqueda (resumen)
+
+── TRAZABILIDAD
+
+ARG-181-006 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha:
+Línea Directa (2026-12-24) · Pendiente de corroboración · reserva: fuente única; municipio por
+resumen · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 09:16 del 24, pasa a
+ARGOS 180 · consulta 11:27 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-26 · Hora de corte: 11:06 · Última consulta: 11:27 (CDMX) · Corte: Matutino · ARGOS N.° 181 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (II) — ALTO IMPACTO · RECUPERACIÓN DE LA VENTANA DE 172
+
+### TAMAULIPAS · REYNOSA — HALLAN RESTOS HUMANOS EN UN AUTOMÓVIL CALCINADO [ROJO]
+
+── HECHO
+
+LUGAR: Reynosa (titulares); brecha junto al Club Campestre, El Morillo (resumen)
+CUÁNDO: Jue 24-dic (resumen) · hora no publicada
+VÍCTIMAS: Restos de 1 persona, sin identidad confirmada (titulares)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Restos quemados dentro de un vehículo (titulares)
+AUTORIDAD: FGJ Tamaulipas (citada por medios); sin comunicado leído
+
+── TRAZABILIDAD
+
+ARG-181-007 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 8 reg. · 0 abiertas · con fecha:
+Expreso (2026/12/26) · Parcialmente corroborado · reserva: día por resumen; identidad pendiente
+· ⚠ frontera de ventana; cláusula de retiro: si resulta anterior a las 09:16 del 24, pasa a
+ARGOS 180; día sin titular que lo fije · consulta 11:27 · detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — ATACAN A BALAZOS A UN POLICÍA MUNICIPAL; RESULTA HERIDO [ROJO]
+
+── HECHO
+
+LUGAR: Mazatlán (titulares); fracc. Los Ángeles (resumen)
+CUÁNDO: Jue 24-dic, antes de Nochebuena (titular) · hora no publicada
+VÍCTIMAS: 1 policía municipal atacado (titular) y herido (resumen); activo o expolicía,
+contradicho
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Ataque a balazos cuando iba en su vehículo (resumen)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-008 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 3 reg. · 0 abiertas · con fecha:
+Informador (20261225) · Parcialmente corroborado · reserva: cargo contradicho · ⚠ frontera de
+ventana; cláusula de retiro: si es anterior a las 09:16 del 24, pasa a ARGOS 180; posible
+duplicidad · consulta 11:27 · detalle en el archivo de fuentes
+
+### ESTADO DE MÉXICO · ECATEPEC — HALLAN ASESINADOS A BALAZOS A UN HOMBRE Y UNA MUJER [ROJO]
+
+── HECHO
+
+LUGAR: Ecatepec (titulares); calle Tolstói, junto a una unidad habitacional (resumen)
+CUÁNDO: Jue 24-dic (ruta) · ~05:00 (resumen)
+VÍCTIMAS: 1 hombre y 1 mujer muertos (titulares), de 25 a 30 años (resumen)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Homicidio a balazos (titulares); se investiga una camioneta (titular)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: FGJ Edomex (citada por medios); sin comunicado leído
+
+── TRAZABILIDAD
+
+ARG-181-009 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 2 reg. · 0 abiertas · con fecha:
+Infobae (2026/12/24) · Tribuna (2026/12/24) · Parcialmente corroborado · reserva: hora previa,
+por resumen · ⚠ apertura sin hora; cláusula de retiro: hora o día por resumen anterior a las
+09:16 del 24; si se confirma, pasa a ARGOS 180 · consulta 11:27 · detalle en el archivo de
+fuentes
+
+### CIUDAD DE MÉXICO — ATAQUE EN UNA BARBERÍA: UN MUERTO Y DOS HERIDOS [ROJO]
+
+── HECHO
+
+LUGAR: Barbería, CDMX (titular); San Antonio Tomatlán; alcaldía contradicha (resumen)
+CUÁNDO: Madrugada del jue 24-dic (resumen)
+VÍCTIMAS: 1 hombre muerto, hijo de un fundador de La Unión Tepito (titulares), y 2 heridos
+(resumen); el padre advierte venganza (titulares)
+AGRESORES: Dos detenidos, solo por resumen: no se fichan ni se cuentan
+MODUS: Ataque directo en un comercio (titular)
+ARMAS: Arma de fuego; calibre no publicado
+AUTORIDAD: SSC y FGJ CDMX (citadas por medios)
+
+── TRAZABILIDAD
+
+ARG-181-010 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 2 nac. · 4 reg. · 0 abiertas · con fecha:
+Infobae (2026/12/26) · El Gráfico (2026/12/26) · Parcialmente corroborado · reserva: día y
+heridos por resumen · ⚠ cláusula de retiro: hora o día por resumen anterior a las 09:16 del 24;
+si se confirma, pasa a ARGOS 180 · consulta 11:27 · detalle en el archivo de fuentes
+
+### TAMAULIPAS · MATAMOROS — LOCALIZAN RESTOS ÓSEOS EN UN EJIDO [ROJO]
+
+── HECHO
+
+LUGAR: Ejido de Matamoros (titular)
+CUÁNDO: Publicado el jue 24-dic (ruta) · mié 23 (resumen)
+VÍCTIMAS: Restos óseos (titular); número de personas no publicado
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Hallazgo de un colectivo; algunos restos, expuestos al fuego (resumen)
+
+── TRAZABILIDAD
+
+ARG-181-011 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 3 reg. · 0 abiertas · con fecha:
+Expreso (2026/12/24) · Parcialmente corroborado · reserva: día previo, por resumen · ⚠ apertura
+sin hora; cláusula de retiro: hora o día por resumen anterior a las 09:16 del 24; si se
+confirma, pasa a ARGOS 180 · consulta 11:27 · detalle en el archivo de fuentes
+
+### SONORA · SUAQUI GRANDE — LOCALIZAN DOS FOSAS CLANDESTINAS CON CINCO OSAMENTAS [RECUPERACIÓN]
+
+── HECHO
+
+LUGAR: Suaqui Grande, Sonora (titulares)
+CUÁNDO: Publicado el dom 13-dic (ruta) · hora no publicada
+VÍCTIMAS: 5 osamentas y otros restos óseos (titular)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Inhumación clandestina en dos fosas; 15 hallazgos en la zona en diciembre (titular)
+AUTORIDAD: FGJE Sonora (citada por medios); sin comunicado leído
+
+── TRAZABILIDAD
+
+ARG-181-REC-001 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
+El Imparcial (2026/12/13) · Tribuna (2026/12/15) · Parcialmente corroborado · reserva: hora no
+publicada · ⚠ frontera de ventana; ventana de origen: ARGOS 172; fuera de los totales · consulta
+11:27 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-26 · Hora de corte: 11:06 · Última consulta: 11:27 (CDMX) · Corte: Matutino · ARGOS N.° 181 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (III) — VIOLENCIA OPERATIVA
+
+### SINALOA · MAZATLÁN — ASESINAN A BALAZOS A UNA MUJER FRENTE A SU HIJO [AMARILLO]
+
+── HECHO
+
+LUGAR: Mazatlán (titulares); col. Valles del Ejido (resumen)
+CUÁNDO: Jue 24-dic, Nochebuena (titulares) · hora no publicada
+VÍCTIMAS: 1 mujer muerta (titulares), de 32 o 38 años, contradicho (resumen); iba con su hijo
+(titular)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Ataque a balazos en la vía pública
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-012 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 3 nac. · 5 reg. · 0 abiertas · con fecha:
+Radio Fórmula (20261224) · El Imparcial (2026/12/25) · Parcialmente corroborado · reserva: hora
+no publicada · ⚠ apertura sin hora; cláusula de retiro: si es anterior a las 09:16 del 24, pasa
+a ARGOS 180 · consulta 11:27 · detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — BALEAN UN AUTOBÚS DE PASAJEROS Y HIEREN A UNA MUJER EN LA MISMA ZONA [AMARILLO]
+
+── HECHO
+
+LUGAR: Carretera México 15 e Infonavit Playas, Mazatlán (resumen)
+CUÁNDO: Jue 24-dic, Nochebuena (titulares) · hora no publicada
+VÍCTIMAS: 1 mujer herida, grave (resumen); pasajeros ilesos (resumen)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Disparos contra un autobús federal (titulares) y ataque a una mujer (resumen)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-013 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 3 nac. · 5 reg. · 0 abiertas · con fecha:
+Radio Fórmula (20261224) · El Imparcial (2026/12/25) · Parcialmente corroborado · reserva:
+vínculo entre ambos no acreditado · ⚠ apertura sin hora; cláusula de retiro: si es anterior a
+las 09:16 del 24, pasa a ARGOS 180 · consulta 11:27 · detalle en el archivo de fuentes
+
+### SINALOA · MAZATLÁN — BALEAN A UN EXPOLICÍA MUNICIPAL; RESULTA HERIDO [AMARILLO]
+
+── HECHO
+
+LUGAR: Mazatlán (titular); fracc. San Ángel (resumen)
+CUÁNDO: Jue 24-dic (resumen) · hora contradicha (resumen)
+VÍCTIMAS: 1 expolicía municipal (titular), herido (resumen); llegó por sus medios al hospital
+(resumen)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Ataque a balazos (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-014 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha: El
+Imparcial (2026/12/25) · Parcialmente corroborado · reserva: día por resumen · ⚠ frontera de
+ventana; cláusula de retiro: si resulta anterior a las 09:16 del 24, pasa a ARGOS 180; día sin
+titular que lo fije; posible duplicidad · consulta 11:27 · detalle en el archivo de fuentes
+
+### SINALOA · CULIACÁN — ASESINAN A BALAZOS A UN MOTOCICLISTA EN NAVIDAD [AMARILLO]
+
+── HECHO
+
+LUGAR: Culiacán (titulares); Piggy Back, al sur (titular)
+CUÁNDO: Vie 25-dic, Navidad (titulares) · hora no publicada
+VÍCTIMAS: 1 motociclista muerto (titulares)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Ataque a balazos (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-015 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
+Línea Directa (2026-12-25) · Parcialmente corroborado · reserva: hora no publicada · consulta
+11:27 · detalle en el archivo de fuentes
+
+### CHIHUAHUA · CIUDAD JUÁREZ — ASESINAN A PUÑALADAS A UN HOMBRE FRENTE A SU CASA [AMARILLO]
+
+── HECHO
+
+LUGAR: Frente a su vivienda, Ciudad Juárez (titular); col. Del Carmen (resumen)
+CUÁNDO: Vie 25-dic, madrugada (titular)
+VÍCTIMAS: 1 hombre muerto (titulares), de 41 años (resumen)
+AGRESORES: Un guardia de seguridad (titular), prófugo (resumen)
+MODUS: Homicidio con arma blanca (titular)
+ARMAS: Arma blanca (titular)
+
+── TRAZABILIDAD
+
+ARG-181-016 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha: El
+Diario de Juárez (2026/dec/25) · Zolo Noticias (2026/12/25) · Parcialmente corroborado ·
+reserva: sin comunicado · consulta 11:27 · detalle en el archivo de fuentes
+
+### CHIHUAHUA · CIUDAD JUÁREZ — DEJAN EL CUERPO DE UN HOMBRE EN UNA CAMIONETA ABANDONADA [AMARILLO]
+
+── HECHO
+
+LUGAR: Camioneta abandonada, Ciudad Juárez (titulares); col. Aldama (resumen)
+CUÁNDO: Vie 25-dic (ruta) · hora no publicada
+VÍCTIMAS: 1 hombre muerto (titulares)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Homicidio y abandono del cuerpo (titular)
+ARMAS: Arma blanca (resumen)
+
+── TRAZABILIDAD
+
+ARG-181-017 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 1 reg. · 0 abiertas · con fecha: El
+Diario de Juárez (2026/dec/25) · Parcialmente corroborado · reserva: hora no publicada ·
+consulta 11:27 · detalle en el archivo de fuentes
+
+### JALISCO · PUERTO VALLARTA — ASESINAN A BALAZOS A UN HOMBRE DENTRO DE UN AUTO [AMARILLO]
+
+── HECHO
+
+LUGAR: Puerto Vallarta (titulares); colonia contradicha
+CUÁNDO: Vie 25-dic, Navidad (titulares) · ~01:11 (resumen)
+VÍCTIMAS: 1 hombre muerto (titulares)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Ataque a balazos dentro de un auto (titulares)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-018 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
+Meridiano (2026/12/26) · Parcialmente corroborado · reserva: colonia y oficio contradichos ·
+consulta 11:27 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-26 · Hora de corte: 11:06 · Última consulta: 11:27 (CDMX) · Corte: Matutino · ARGOS N.° 181 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (IV) — VIOLENCIA OPERATIVA
+
+### GUANAJUATO · LEÓN — ATAQUE A BALAZOS EN LA COLONIA SANTA CLARA: TRES HERIDOS [AMARILLO]
+
+── HECHO
+
+LUGAR: Col. Santa Clara, León (titulares)
+CUÁNDO: Vie 25-dic (ruta) · ~02:00 (resumen)
+VÍCTIMAS: 3 heridos (titulares), uno crítico (resumen)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Ataque a balazos (titulares) desde un vehículo (resumen)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-019 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 2 reg. · 0 abiertas · con fecha:
+Correo (2026/dec/25) · Parcialmente corroborado · reserva: hora por resumen · consulta 11:27 ·
+detalle en el archivo de fuentes
+
+### GUANAJUATO · IRAPUATO — DOS ATAQUES ARMADOS EN NAVIDAD: CUATRO HERIDOS [AMARILLO]
+
+── HECHO
+
+LUGAR: Irapuato (titular); cols. Bajada de San Martín y Playa Azul (resumen)
+CUÁNDO: Vie 25-dic (ruta) · 04:00 a 05:00 (resumen)
+VÍCTIMAS: 4 heridos (titular)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Dos ataques a balazos (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-020 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 1 reg. · 0 abiertas · con fecha: AM
+(2026/12/25) · Parcialmente corroborado · reserva: hora por resumen · consulta 11:27 · detalle
+en el archivo de fuentes
+
+### ESTADO DE MÉXICO · VALLE DE CHALCO — MATAN DE 11 BALAZOS A UN JOVEN QUE CAMINABA POR LA CALLE [AMARILLO]
+
+── HECHO
+
+LUGAR: Valle de Chalco (titular); col. Guadalupana (resumen)
+CUÁNDO: Publicado el vie 25-dic (ruta) · antes de las 15:00, día no publicado (resumen)
+VÍCTIMAS: 1 joven muerto (titular)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Ataque directo, 11 balazos (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-021 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha:
+Cúspide México (2026/12/25) · Pendiente de corroboración · reserva: fuente única; día no
+publicado · ⚠ cláusula de retiro: si es anterior a las 09:16 del 24, pasa a ARGOS 180 · consulta
+11:27 · detalle en el archivo de fuentes
+
+### VERACRUZ · VEGA DE ALATORRE — ASESINAN A BALAZOS A UNA MUJER DE 25 AÑOS EN NOCHEBUENA [AMARILLO]
+
+── HECHO
+
+LUGAR: Vega de Alatorre (medios); localidad Emilio Carranza (resumen)
+CUÁNDO: Jue 24-dic, Nochebuena (titulares)
+VÍCTIMAS: 1 mujer muerta, de 25 años (titulares)
+AGRESORES: Un hombre, detenido al día siguiente (medios); ficha ARG-181-030
+MODUS: Homicidio a balazos (titulares); los medios lo llaman feminicidio, sin clasificación
+oficial leída
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-022 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 5 reg. · 0 abiertas · con fecha: La
+Silla Rota (2026/12/25) · Imagen del Golfo (20261225) · Parcialmente corroborado · reserva: sin
+comunicado · consulta 11:27 · detalle en el archivo de fuentes
+
+### QUINTANA ROO · PLAYA DEL CARMEN — HALLAN EN UN CENOTE A UN HOMBRE ASESINADO A BALAZOS [AMARILLO]
+
+── HECHO
+
+LUGAR: Cenote en la zona In House, Playa del Carmen (titulares)
+CUÁNDO: Publicado el vie 25-dic (ruta) · hora no publicada
+VÍCTIMAS: 1 hombre muerto (titulares), sin identificar (resumen)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Homicidio a balazos y abandono en un cenote (titulares)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-023 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
+Noticaribe (2026/12/25) · Parcialmente corroborado · reserva: hora del hallazgo no publicada ·
+consulta 11:27 · detalle en el archivo de fuentes
+
+### DURANGO · GÓMEZ PALACIO — BALEAN A UN HOMBRE EN UNA DISCUSIÓN POR MÚSICA [AMARILLO]
+
+── HECHO
+
+LUGAR: Gómez Palacio (titulares); col. El Refugio (resumen)
+CUÁNDO: Vie 25-dic, Navidad (titulares) · tarde (resumen)
+VÍCTIMAS: 1 hombre herido (titulares)
+AGRESORES: Un excuñado (titular), prófugo (resumen)
+MODUS: Disparo durante una discusión (titulares)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-024 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 1 nac. · 1 reg. · 0 abiertas · con fecha: El
+Siglo de Durango (2026) · Parcialmente corroborado · reserva: ruta solo con el año · consulta
+11:27 · detalle en el archivo de fuentes
+
+### TAMAULIPAS · TULA — BALACERA EN UNA FIESTA DE QUINCE AÑOS: UN MUERTO [AMARILLO]
+
+── HECHO
+
+LUGAR: Tula, Tamaulipas (resumen)
+CUÁNDO: Publicado el jue 24-dic (ruta) · noche del mié 23 (resumen)
+VÍCTIMAS: 1 muerto (titular)
+AGRESORES: No identificados · sin detenidos publicados
+MODUS: Balacera en una fiesta (titular)
+ARMAS: Arma de fuego; calibre no publicado
+
+── TRAZABILIDAD
+
+ARG-181-025 · 🟠 Bajo ★★☆☆☆ · Fuentes: 0 instit. · 0 nac. · 1 reg. · 0 abiertas · con fecha: ABC
+Noticias (2026/12/24) · Pendiente de corroboración · reserva: fuente única; hora previa · ⚠
+apertura sin hora; cláusula de retiro: hora o día por resumen anterior a las 09:16 del 24; si se
+confirma, pasa a ARGOS 180 · consulta 11:27 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-26 · Hora de corte: 11:06 · Última consulta: 11:27 (CDMX) · Corte: Matutino · ARGOS N.° 181 · USO INSTITUCIONAL
+
+============================================================================
+
+## CRIMEN ORGANIZADO (V) — ACCIONES INSTITUCIONALES
+
+### GUERRERO · ACAPULCO — RECAPTURAN A UNO DE LOS FUGADOS DEL PENAL [VERDE]
+
+── HECHO
+
+LUGAR: Col. Ciudad Renacimiento, Acapulco (comunicado); fuga: ARG-179-REC-001
+CUÁNDO: Jue 24-dic (comunicado), Nochebuena (titular)
+AGRESORES: 1 recapturado, fugado el 21-dic (comunicado)
+MODUS: Fuga durante un motín (titular); fuera del corte
+AUTORIDAD: FGE Guerrero · Ejército · Guardia Nacional · Policía Estatal (comunicado)
+
+── TRAZABILIDAD
+
+ARG-181-026 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 4 nac. · 0 reg. · 0 abiertas · con fecha:
+fiscaliaguerrero.gob.mx, comunicado 7850, 25-dic 11:39 (leído) · Infobae (2026/12/25) ·
+Confirmado · reserva: hora por resumen · consulta 11:27 · detalle en el archivo de fuentes
+
+### SINALOA · CULIACÁN — MARINA DETIENE A CUATRO PERSONAS CON DIEZ ARMAS Y UNA GRANADA [VERDE]
+
+── HECHO
+
+LUGAR: Inmediaciones de El Dorado, Comanito y San Diego, Culiacán (comunicado)
+CUÁNDO: Comunicado del vie 25-dic 04:48 · día no publicado
+AGRESORES: 4 detenidos, señalados como integrantes de Los Mayos (comunicado)
+MODUS: Acción de Marina y SSPC, Operación Sable (comunicado)
+ARMAS: 7 largas, 3 cortas, 1 aditamento lanzagranadas, 1 granada, 116 cargadores y más de 2,100
+cartuchos (comunicado)
+AUTORIDAD: Marina · SSPC (comunicado)
+
+── TRAZABILIDAD
+
+ARG-181-027 · 🟢 Alto ★★★★☆ · Fuentes: 1 instit. · 2 nac. · 1 reg. · 0 abiertas · con fecha:
+gob.mx/semar, 25-dic 04:48 (leído) · Confirmado · reserva: día de la acción no publicado · ⚠
+cláusula de retiro: día de la acción no publicado · consulta 11:27 · detalle en el archivo de
+fuentes
+
+### CHIAPAS · ALTAMAR — MARINA ASEGURA 1.2 TONELADAS DE PRESUNTA COCAÍNA [VERDE]
+
+── HECHO
+
+LUGAR: Unas 340 millas náuticas al suroeste de Puerto Chiapas (comunicado)
+CUÁNDO: Vie 25-dic, Navidad (titulares) · día no publicado por Marina
+MODUS: 39 bultos de presunta cocaína, 1.2 toneladas, peso preliminar (comunicado)
+AUTORIDAD: Marina, buque Chiapas (comunicado)
+
+── TRAZABILIDAD
+
+ARG-181-028 · 🟢 Alto ★★★★☆ · Fuentes: 2 instit. · 1 nac. · 2 reg. · 0 abiertas · con fecha:
+gob.mx/semar, 26-dic 04:46 (leído) · Heraldo de México (2026/12/26) · Confirmado · reserva: día
+solo por titulares · ⚠ cláusula de retiro: día de la acción no publicado · consulta 11:27 ·
+detalle en el archivo de fuentes
+
+### NAYARIT · BAHÍA DE BANDERAS — INHABILITAN DOS LABORATORIOS CON 1,800 KILOS DE METANFETAMINA [VERDE]
+
+── HECHO
+
+LUGAR: Mezcalitos, Nayarit (comunicado); municipio Bahía de Banderas (titular)
+CUÁNDO: Comunicado del jue 24-dic 09:31 · día no publicado
+MODUS: 2 laboratorios: 1,800 kg de metanfetamina, 12,550 litros de acetona (suma propia), 1,050
+kg de cloruro de amonio, 575 kg de ácido tartárico y 2 reactores (comunicado)
+AUTORIDAD: Marina · SSPC · FGR (comunicado)
+
+── TRAZABILIDAD
+
+ARG-181-029 · 🟡 Medio ★★★☆☆ · Fuentes: 2 instit. · 0 nac. · 4 reg. · 0 abiertas · con fecha:
+gob.mx/sspc, 24-dic 09:31 (leído) · gob.mx/semar, 24-dic 10:12 (leído) · Parcialmente
+corroborado · reserva: día y municipio no oficiales · ⚠ cláusula de retiro: día de la acción no
+publicado · consulta 11:27 · detalle en el archivo de fuentes
+
+### VERACRUZ · PUERTO DE VERACRUZ — DETIENEN AL PRESUNTO RESPONSABLE DEL HOMICIDIO DE VEGA DE ALATORRE [VERDE]
+
+── HECHO
+
+LUGAR: Puerto de Veracruz (medios)
+CUÁNDO: Vie 25-dic (ruta) · ~06:32 (resumen)
+AGRESORES: 1 detenido (medios)
+MODUS: Homicidio de una mujer, ficha ARG-181-022
+AUTORIDAD: Policía Ministerial (citada por medios); sin comunicado leído
+
+── TRAZABILIDAD
+
+ARG-181-030 · 🟡 Medio ★★★☆☆ · Fuentes: 0 instit. · 0 nac. · 3 reg. · 0 abiertas · con fecha:
+Golpe Político (2026/12/25) · Imagen del Golfo (20261225) · Parcialmente corroborado · reserva:
+sin comunicado · consulta 11:27 · detalle en el archivo de fuentes
+
+### OAXACA · SAN JUAN COLORADO — APREHENDEN A UN HOMBRE POR HERIR A UNA MUJER CON ARMA BLANCA [VERDE]
+
+── HECHO
+
+LUGAR: San Juan Colorado, Oaxaca (boletín)
+CUÁNDO: Boletín del jue 24-dic 17:30 · día no publicado
+VÍCTIMAS: 1 mujer herida el 20-nov-2026 (boletín); fuera del corte
+AGRESORES: 1 detenido (boletín)
+MODUS: Lesiones calificadas con arma blanca (boletín)
+AUTORIDAD: FGEO (boletín)
+
+── TRAZABILIDAD
+
+ARG-181-031 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
+portal.fgeo.gob.mx, 24-dic 17:30 (leído) · Parcialmente corroborado · reserva: día de detención
+no publicado · ⚠ cláusula de retiro: día de la acción no publicado · consulta 11:27 · detalle en
+el archivo de fuentes
+
+### OAXACA · MIXTECA — APREHENDEN A UN HOMBRE POR UN HOMICIDIO DE 2022 [VERDE]
+
+── HECHO
+
+LUGAR: Región Mixteca, Oaxaca (boletín); municipio no publicado
+CUÁNDO: Boletín del vie 25-dic 08:41 · día no publicado
+VÍCTIMAS: Homicidio del 22-sep-2022 en San Nicolás Hidalgo (boletín); fuera del corte
+AGRESORES: 1 detenido (boletín)
+MODUS: Homicidio calificado con ventaja (boletín)
+AUTORIDAD: FGEO (boletín)
+
+── TRAZABILIDAD
+
+ARG-181-032 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
+portal.fgeo.gob.mx, boletín 3,107, 25-dic 08:41 (leído) · Parcialmente corroborado · reserva:
+día y lugar no publicados · ⚠ cláusula de retiro: día de la acción no publicado · consulta 11:27
+· detalle en el archivo de fuentes
+
+### OAXACA · ZIMATLÁN DE ÁLVAREZ — APREHENDEN A UN HOMBRE POR VIOLACIÓN [VERDE]
+
+── HECHO
+
+LUGAR: Zimatlán de Álvarez, Oaxaca (boletín)
+CUÁNDO: Boletín del vie 25-dic 17:30 · día no publicado
+AGRESORES: 1 detenido (boletín)
+MODUS: Violación, hechos de marzo y mayo de 2026 (boletín); fuera del corte
+AUTORIDAD: FGEO (boletín)
+
+── TRAZABILIDAD
+
+ARG-181-033 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 2 reg. · 0 abiertas · con fecha:
+portal.fgeo.gob.mx, boletín 3,109, 25-dic 17:30 (leído) · Parcialmente corroborado · reserva:
+día de detención no publicado · ⚠ cláusula de retiro: día de la acción no publicado · consulta
+11:27 · detalle en el archivo de fuentes
+
+### JALISCO · TLAQUEPAQUE — APREHENDEN A DOS HOMBRES POR UN HOMICIDIO DE OCTUBRE [VERDE]
+
+── HECHO
+
+LUGAR: Col. Las Pintas, Tlaquepaque (comunicado)
+CUÁNDO: Comunicado del sáb 26-dic 10:49 · día no publicado
+VÍCTIMAS: Homicidio del 20-oct-2026, col. Las Juntas (comunicado); fuera del corte
+AGRESORES: 2 detenidos (comunicado)
+MODUS: Homicidio calificado (comunicado)
+AUTORIDAD: Fiscalía de Jalisco (comunicado)
+
+── TRAZABILIDAD
+
+ARG-181-034 · 🟡 Medio ★★★☆☆ · Fuentes: 1 instit. · 0 nac. · 0 reg. · 0 abiertas · con fecha:
+fiscalia.jalisco.gob.mx, comunicado 2379, 26-dic 10:49 (leído) · Parcialmente corroborado ·
+reserva: día de detención no publicado · ⚠ cláusula de retiro: día de la acción no publicado ·
+consulta 11:27 · detalle en el archivo de fuentes
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-26 · Hora de corte: 11:06 · Última consulta: 11:27 (CDMX) · Corte: Matutino · ARGOS N.° 181 · USO INSTITUCIONAL
+
+============================================================================
+
+## CONTEO NACIONAL DE ARMAMENTO Y ARTEFACTOS EXPLOSIVOS ASEGURADOS
+
+Total nacional del corte: en la página de panorama · estados con aseguramientos: 1 · eventos
+contabilizados: 1, con día no publicado por Marina · cualitativos sin cantidad: 0 · drones
+armados: 0.
+
+  · Armas cortas: 3 — Culiacán
+
+  · Armas largas: 7 — Culiacán
+
+  · Sin categoría: 0 — ninguna
+
+  · Cartuchos: 2,100 — mínimo: «más de 2,100»
+
+  · Cargadores: 116 — Culiacán
+
+  · Granadas: 1 — Culiacán; tipo no publicado
+
+  · AEI: 0 — ninguno
+
+  · Explosivos: 0 — ninguno
+
+  · Armamento especial: 1 — 1 aditamento lanzagranadas
+
+  · Detenidos: 4 — en evento con aseguramiento
+
+  ARG-ID | Entidad | Municipio | Fecha del hecho | Cortas | Largas | Sin categoría | Especial | Cartuchos | Cargadores | Granadas | AEI | Explosivos | Detenidos | Corporación | Confianza
+  ARG-181-ARM-001 · ARG-181-027 | Sinaloa | Culiacán (El Dorado, Comanito y San Diego) | publicado vie 25-dic 04:48; día no publicado. SI ES ANTERIOR A LAS 09:16 DEL 24, ES DE ARGOS 180 | 3 | 7 | 0 | 1 | 2,100 | 116 | 1 | 0 | 0 | 4 | Marina · SSPC | Alto · cartuchos: «más de 2,100», se cuenta el mínimo; especial: 1 aditamento lanzagranadas; además 14 chalecos, 8 cascos, 10 placas y 2 camionetas con reporte de robo
+
+Lectura regional (cálculo propio): Noroeste 10 armas, más de 2,100 cartuchos (mínimo), 4
+detenidos · demás regiones: ninguna cifra de autoridad leída.
+
+## REPORTADO POR MEDIOS — NO SE SUMA AL TOTAL
+
+  Ficha | Entidad · Municipio | Cifra publicada | Quién la publica
+  — | Sinaloa · Concordia (La Pastoría) | 6 armas largas; cargadores y cartuchos sin cifra; 3 vehículos (titular y resumen) | Canal 44 (titular), La Jornada (2026/12/24) e Infobae (2026/12/25), que citan a Defensa; acción del 23-dic, por resumen: ventana de ARGOS 180; ningún comunicado leído
+
+BOLETÍN FEDERAL: los del 23, 24 y 25-dic no estaban publicados en el listado de la SSPC (leído):
+SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE; el último es el del 22-dic, ya incorporado en ARGOS
+180.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-26 · Hora de corte: 11:06 · Última consulta: 11:27 (CDMX) · Corte: Matutino · ARGOS N.° 181 · USO INSTITUCIONAL
+
+============================================================================
+
+## RASTREO NACIONAL DE SENTENCIAS Y RESULTADOS JUDICIALES
+
+Total nacional del corte: en la página de panorama · 5 en procedimiento abreviado · en juicio
+oral: 0 · absolutorias: 0 · firmes: ninguna informada · pena acumulada: 23 años, 9 meses y 29
+días, cinco personas distintas · multas: 5,762 pesos y 67 días multa; no se suman · reparación
+con monto: 1,850,498 pesos en cuatro casos; cálculo propio los tres acumulados.
+
+  ARG-ID | Fiscalía | Entidad | Delito | Sentenciados | Pena | Multa | Reparación del daño | Tipo de sentencia | Firmeza | Fuente oficial | Confianza
+  ARG-181-SEN-001 | Fiscalía de Jalisco · comunicado 2373, 24-dic 10:36 (leído) | Jalisco · Guadalajara | Robo calificado a vivienda (22-jun-2025) | 1 | 6 años 9 meses 18 días | 2,715 pesos | 1,770,000 pesos | Condenatoria, procedimiento abreviado; fecha de la resolución no publicada | no informada | Fuente oficial leída | Medio
+  ARG-181-SEN-002 | Fiscalía de Jalisco · comunicado 2374, 24-dic 11:23 (leído) | Jalisco · Tonalá | Abuso sexual infantil agravado (25-oct-2025) | 1 | 4 años | no publicada | 20,000 pesos | Condenatoria, procedimiento abreviado; fecha de la resolución no publicada | no informada | Fuente oficial leída | Medio
+  ARG-181-SEN-003 | Fiscalía de Jalisco · comunicado 2376, 25-dic 08:56 (leído) | Jalisco · Guadalajara | Robo calificado (15-nov-2021) | 1 | 5 años | 1,434 pesos | 4,798 pesos | Condenatoria, procedimiento abreviado; fecha de la resolución no publicada | no informada | Fuente oficial leída | Medio
+  ARG-181-SEN-004 | Fiscalía de Jalisco · comunicado 2378, 26-dic 08:50 (leído) | Jalisco · Tonalá | Robo y lesiones calificadas; tres heridos de bala (30-sep-2021) | 1 | 5 años 6 meses 11 días | 1,613 pesos | 55,700 pesos | Condenatoria, procedimiento abreviado; fecha de la resolución no publicada | no informada | Fuente oficial leída | Medio
+  ARG-181-SEN-005 | Fiscalía de Yucatán · comunicado del 24-dic, sin hora (leído) | Yucatán · Akil | Narcomenudeo (causa 40/2024) | 1 | 2 años 6 meses | 67 días multa | no publicada | Condenatoria, procedimiento abreviado; fecha de la resolución no publicada; FRONTERA DE VENTANA — HORA NO FIJADA | no informada | Fuente oficial leída | Medio
+
+## REPORTADAS POR MEDIOS O SIN COMUNICADO LEÍDO — NO SE INTEGRAN
+
+  Entidad · Autoridad | Delito | Sentenciados | Pena | Quién la publica
+  Quintana Roo · FGE (titular) | Homicidio calificado en tentativa | 5 (titular) | 16 y 12 años (titular) | Canal 13 México, sin fecha en la ruta: PENDIENTE DE CONFIRMACIÓN OFICIAL — NO INTEGRAR AL CONTEO NACIONAL
+  Sinaloa · autoridad no vista en titular | Secuestro, Ahome | 5 (titular) | 270 años en conjunto (titular) | Los Noticieristas (2026/12/21) y Línea Directa (2026-12-21); anterior a la ventana: PENDIENTE DE CONFIRMACIÓN OFICIAL — NO INTEGRAR AL CONTEO NACIONAL
+
+## INDICADOR DE COBERTURA
+
+  Renglón | Resultado
+  FGR revisada | No: NO REVISADA en esta edición; el archivo de gob.mx/fgr termina en 2023 (HEREDADO — NO REVERIFICADO)
+  Fiscalías revisadas en sentencias | 20 de 32: 5 por lectura directa del portal (Oaxaca, Guerrero, Yucatán, Coahuila, Jalisco) y 15 por buscador (BC, BCS, NL, Tamps, Dgo, Mich, Nay, Edomex, Pue, Hgo, Qro, Ver, Tab, QRoo, Chis)
+  Fiscalías con sentencia publicada en la ventana | 2: Jalisco y Yucatán
+  SIN ACTUALIZACIÓN CONSTATADA en ventana | 3: Oaxaca · Guerrero · Coahuila (su última entrada es del 31-ago)
+  SIN RESULTADO INDEXADO EN VENTANA | 15, las revisadas por buscador
+  NO REVISADA — sentencias | 12: Son, Chih, Sin, SLP, Zac, Gto, Ags, Col, CDMX, Mor, Tlax, Camp
+  PORTAL NO DISPONIBLE — lectura directa | Morelos, Colima, Tamaulipas, Aguascalientes, CDMX, Chiapas, gabinetedeseguridad.gob.mx, ssp.guerrero.gob.mx, seguridad.durango.gob.mx, sspbcs.gob.mx, sseguridad.edomex.gob.mx, fgeqroo.gob.mx y fiscaliatabasco.gob.mx (403 del proxy); Nuevo León, API de SSP Michoacán y fgenay.gob.mx (403 del sitio); Chihuahua, fgr.org.mx y fiscalia.durango.gob.mx (sin respuesta) · 17 heredados de ARGOS 180, no reintentados
+  Páginas no disponibles | 19 (las de la fila anterior)
+  Portales leídos | gob.mx (SSPC, Defensa, Semar, Guardia Nacional), fiscaliaguerrero.gob.mx, portal.fgeo.gob.mx, fge.yucatan.gob.mx, sitio.fgecoahuila.gob.mx, ssp.zacatecas.gob.mx y fiscalia.jalisco.gob.mx
+  Alto impacto y armamento | Alto impacto: solo con consulta compartida en Coah, Zac, Tlax, Hgo, Qro, Camp y Yuc · armamento: 6 de 32, por lectura directa (Oax, Gro, Yuc, Coah y Jal, fiscalía; Zac, SSP); Oaxaca, también por buscador · NO REVISADA: las otras 26
+  Techo de confianza del producto | ★★★★☆: documento oficial leído en 8 fichas (34 en total) y en 5 sentencias
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-26 · Hora de corte: 11:06 · Última consulta: 11:27 (CDMX) · Corte: Matutino · ARGOS N.° 181 · USO INSTITUCIONAL
+
+============================================================================
+
+## VALORACIÓN ARGOS, CONCLUSIONES E INDICADORES
+
+── VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL
+
+1. Nivel alto: lo fijan los ataques a policías, los homicidios con más de una víctima y los
+hallazgos de cuerpos y restos.
+2. Territorio: el alto impacto se concentra en el Pacífico norte y alcanza el noreste, Veracruz
+y el valle de México.
+3. Capacidad de respuesta: en los hechos violentos del corte, la captura consta por titular en
+un caso y por resumen en otro; ninguna con comunicado leído.
+4. Sostén: ningún hecho violento tiene comunicado de autoridad leído; las horas constan casi
+siempre solo por resumen.
+5. TOTALES NO COMPARABLES CON 180: VENTANA DEL DOBLE DE HORAS. COMPARE POR HORA, CON RESERVA:
+180 CERRÓ SIN HECHOS DEL 24 INDEXADOS.
+
+── CONCLUSIONES DE INTELIGENCIA CRIMINAL
+
+1. SUR DE SINALOA: LA POLICÍA MUNICIPAL ES BLANCO EN DOS MUNICIPIOS (CARGO DEL HERIDO EN
+MAZATLÁN, CONTRADICHO); COORDINACIÓN, HIPÓTESIS (ARG-181-001, ARG-181-008). Línea: cotejar
+casquillos de ambos ataques y revisar amenazas a agentes.
+2. SAN LUIS POTOSÍ: EL ENTORNO FAMILIAR DE UN ALCALDE CON AMENAZAS REFERIDAS, ALCANZADO; MÓVIL
+NO PUBLICADO (ARG-181-003). Línea: revisar amenazas a ediles de la zona metropolitana.
+3. CIUDAD DE MÉXICO: RIESGO DE REPRESALIA: EL PADRE DE LA VÍCTIMA ADVIERTE VENGANZA (TITULARES)
+(ARG-181-010). Línea: vigilar comercios y domicilios vinculados en Cuauhtémoc y Venustiano
+Carranza.
+4. PACÍFICO: PRODUCCIÓN A ESCALA EN TIERRA Y CARGA DE COCAÍNA EN ALTAMAR (ARG-181-029,
+ARG-181-028). Línea: rastrear la compra de acetona y ácido tartárico, y los apoyos en costa;
+vínculo entre ambos, no acreditado.
+5. TAMAULIPAS: RESTOS EXPUESTOS AL FUEGO EN DOS MUNICIPIOS (EN MATAMOROS, POR RESUMEN),
+COMPATIBLES CON DESTRUCCIÓN DE EVIDENCIA (HIPÓTESIS) (ARG-181-007, ARG-181-011). Línea: cotejar
+ADN con reportes de desaparición y buscar otros puntos de quema.
+
+## INDICADORES OFICIALES
+
+Homicidio doloso, 24-dic: 39 víctimas en el país; Estado de México 7 y Guerrero 5, por resumen
+(reporte diario preliminar del Gabinete de Seguridad, citado por La Razón 2026/12/26 y Milenio;
+no leído en su portal, PORTAL NO DISPONIBLE).
+SESNSP, FGR e INEGI: SIN ACTUALIZACIÓN OFICIAL DURANTE EL CORTE en lo leído.
+Toda cifra de este cartelón sin emisor nombrado es cálculo propio de ARGOS.
+
+----------------------------------------------------------------------------
+  · Versión 3.0 · Fecha: 2026-12-26 · Hora de corte: 11:06 · Última consulta: 11:27 (CDMX) · Corte: Matutino · ARGOS N.° 181 · USO INSTITUCIONAL

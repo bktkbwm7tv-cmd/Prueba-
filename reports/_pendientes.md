@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 179 (corte 2026-12-23; ventana 22-dic 08:12 → 23-dic 07:49, 23 h 37 min).
+**Última actualización**: ARGOS 181 (corte 2026-12-26; ventana 24-dic 09:16 → 26-dic 11:06, 49 h 50 min).
 
 ---
 
@@ -82,6 +82,10 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 **ARGOS 178 publicado el 22-dic** (ventana 21-dic 13:38 → 22-dic 08:12, 18 h 34 min; Bloque 0 a las 08:12, «Procede» a las 08:18; rama `claude/quirky-tesla-e48o6y`, encima de `claude/nice-albattani-35ky10`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-179.md`** (y `_ordenes-ARGOS-179.txt`).
 
 **ARGOS 179 publicado el 23-dic** (ventana 22-dic 08:12 → 23-dic 07:49, 23 h 37 min; Bloque 0 a las 07:49; rama `claude/keen-cori-doca20`, encima de `claude/quirky-tesla-e48o6y`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-180.md`** (y `_ordenes-ARGOS-180.txt`).
+
+**ARGOS 180 publicado el 24-dic** (ventana 23-dic 07:49 → 24-dic 09:16, 25 h 27 min; rama `claude/inspiring-gauss-86gmmz`, encima de `claude/keen-cori-doca20`). Orden: `_ordenes-ARGOS-181.txt`.
+
+**ARGOS 181 publicado el 26-dic** (ventana 24-dic 09:16 → 26-dic 11:06, 49 h 50 min; Bloque 0 a las 11:06, «Procede» a las 11:08; rama `claude/dreamy-cray-05zh0n`, encima de `claude/inspiring-gauss-86gmmz`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-182.md`** (y `_ordenes-ARGOS-182.txt`).
 
 **ARGOS 168 publicado el 9-dic** (ventana larga 7-dic 03:10 → 9-dic 06:29, 51 h 19 min; «Procede» a las 06:36; rama `claude/argos-168-nacional-jbpalc`, encima de `claude/argos-167-nacional-bdh2if`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-169.md`** (y `_ordenes-ARGOS-169.txt`).
 
@@ -4026,4 +4030,37 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 4. **Rojos que cruzan ediciones**: Ahuehuetitla (19-dic) tardó cuatro; Benito Juárez, Gro., sigue sin ruta fechada.
 5. **La clave está en el mapa del valle de México**: consultar por municipio (Izcalli, Ecatepec, Tlalnepantla, Naucalpan), no solo por estado.
 6. **Una conclusión apoyada en un visto** entró en el borrador y salió en R1: las conclusiones citan solo fichas.
+7. **Presupuesto**: control 2 · coordinador 12 · ola 150 · procedencia R1 24 (10 en el arbitraje previo) · R2 6 = 194 de 200.
+
+## Cerrados en ARGOS 181
+
+- **23 y 24-dic sin indexar**: barridos por ruta; 34 hechos propios.
+- **Alto impacto con consulta propia** en Son, BC, BCS, Nay, Ags y Col: hecho.
+- **Sentencias** en BCS, Mich y Nay, revisadas por buscador.
+- **Guadalupe, NL, y Fresnillo** (vistos): anteriores a la ventana, el segundo por resumen.
+- **La Pastoría, Concordia**: seis armas largas según medios; ningún comunicado en el listado de Defensa.
+
+## Abiertos que ARGOS 182 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Boletín federal del 23, 24 y 25-dic** | No publicado a las 11:23 del 26. Precedente de 2025: agregado del 24 al 28, el día 29. Renglones del 23, a 180; del 24 y 25, a 181, por fe de erratas: cambian armas, cartuchos, cargadores, detenidos, eventos, estados y sensibilidad. |
+| **Cláusulas de 181** | Previas a la apertura, por resumen: -009 Ecatepec, -010 barbería de CDMX, -011 Matamoros, -025 Tula. Sin hora o sin día publicado: -003, -005, -006, -007, -008, -012, -013, -014, -021. Acciones con día no publicado: -027, -028, -029, -031, -032, -033, -034. Si un titular o comunicado las fija antes de las 09:16 del 24, pasan a 180. |
+| **Reservas de 181** | -001 móvil y vínculo con -008 · -003 móvil y denuncias previas · -004 heridos, seis o dos; una o dos colonias · -008 policía en activo o expolicía; si es la misma persona que -014 · -010 alcaldía y dos detenidos (resumen) · -011 número de personas · -022 y -030 comunicado de la fiscalía · ARM-001 día de la acción · REC-001 hora y comunicado. |
+| **Vistos de 181** | Ometepec (25-dic, muerto y herido; rojo; el portal de la FGE no lo publica) · Zihuatanejo, Joyas del Mar · Acapulco, Las Playas (sábado 26, por resumen) · Veracruz (XEU 1444985) · Chilpancingo, Juquila · Coyuca, carretera · Acámbaro, cadáver en un canal · Cuernavaca, Estrada Cajigal · Tlaquepaque, Las Juntas · Benito Juárez, Gro. (rojo) · Coquimatlán (rojo) · San Martín Texmelucan. Morelos, barbería con dos muertos: no localizada; posible confusión con la colonia Morelos de CDMX (julio). |
+| **Posibles omisiones anteriores** | Aduana Colombia, NL: 14 armas y 5,617 cartuchos (15-dic, por resumen) · Nayarit, «88 explosivos» o «88 cargadores» (15-dic) · Mexicali, un arma corta. |
+| **Cláusulas de 180 (-003, -005, -006) y de 179 (5)** | Hora solo por resumen; sin cambio. Celaya (-018): primer ataque ~17:50 del lunes 21, por resumen; pasaría a 178. |
+| **Reservas de 180 a 177** | Las de la tabla anterior. Izcalli: por la tarde y posible vínculo con un triple homicidio previo (resumen) · Tepetongo: corporación sin arbitrar (MVS, policía estatal; Infobae, comandante municipal) · Vallecillo: un enfrentamiento del 21-dic, sin acreditar identidad. Sin consulta en 181: heridos de Tijuana y Coatepec Harinas. |
+| **Sentencias candidatas** | Cancún, dos casos de cinco personas (mototaxista, 50 y 25 años; Supermanzana 260, 16 y 12 años) · Ahome, cinco personas, 21-dic · Chachapa · Jalpa · Zuazua · Dautillos. Solo con comunicado leído. |
+| **Seguimientos** | La Salada (ARG-173-006) · fosas de Mazatlán (ARG-173-005) · Cuautlancingo (ARG-173-015) · Suaqui Grande: 15 hallazgos en diciembre · penal de Acapulco: un fugado por recapturar, 18 trasladados y 4 servidores públicos a disposición (resumen). |
+| **Cobertura con prioridad sobre el ciclo en 182** | **Sentencias `NO REVISADA` (12)**: Son, Chih, Sin, SLP, Zac, Gto, Ags, Col, CDMX, Mor, Tlax, Camp. **Armamento `NO REVISADA` (26)**: todas menos Oax, Gro, Yuc, Coah, Jal y Zac. **Alto impacto solo con consulta compartida**: Coah, Zac, Tlax, Hgo, Qro, Camp, Yuc. **`PORTAL NO DISPONIBLE` (19)**: los 17 más `www.fgeqroo.gob.mx` y `www.fiscaliatabasco.gob.mx`. Ciclo de 182: **A** (Noroeste + Centro). |
+
+## Deuda de método (ARGOS 181)
+
+1. **Armamento, 26 entidades sin revisar** (11 en 180): el reparto por equipo no se cumplió. Reservar 6 consultas por nombre de entidad.
+2. **Penales y fosas**: Occidente no hizo las consultas fijas.
+3. **Mesillas** quedó sin proponer por falta de ruta; una consulta por titular la dio.
+4. **Conclusiones con datos que no estaban en su ficha** (amenazas, venganza): corregido en R1. Comprobarlo antes del borrador.
+5. **Jalisco**: cruzar el número de comunicado con los `-lecturas.md` antes de sumar a una errata (2368 y 2372, ambos de Tlajomulco y del 22-dic, son distintos).
+6. **Regiones**: las de cada ficha deben coincidir con `STATE_REGION` del JS.
 7. **Presupuesto**: control 2 · coordinador 12 · ola 150 · procedencia R1 24 (10 en el arbitraje previo) · R2 6 = 194 de 200.
