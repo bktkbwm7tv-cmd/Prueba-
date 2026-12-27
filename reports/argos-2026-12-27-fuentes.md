@@ -3,25 +3,25 @@
 ## 1. Identidad y ventana
 
 - **Ventana**: sábado 26-dic-2026 11:06 → domingo 27-dic-2026 10:56 CDMX (**23 h 50 min**): sáb 26, 12 h 54 · dom 27, 10 h 56. `WINDOW_DAYS = 2`.
-- **Hora de corte**: 10:56 CDMX. «Procede» del Comisario, 10:58. **Última búsqueda**: @H@ CDMX.
+- **Hora de corte**: 10:56 CDMX. «Procede» del Comisario, 10:58. **Última búsqueda**: 11:11 CDMX.
 - **Ciclo A** (Noroeste + Centro) en el triaje judicial, después de la prioridad. Resultado: Chihuahua, Sinaloa, CDMX, Morelos y Tlaxcala, revisadas por buscador; ninguna sentencia de la ventana. La única integrada salió de la lectura directa del coordinador.
 - Encima de ARGOS 181; rama `claude/determined-hamilton-5cdpc7`.
 
 ## 2. Resultado
 
-15 hechos propios: 4 🔴, 8 🟡, 3 🟢 · 7 muertos, 2 heridos (mínimo) · restos calcinados en Reynosa, sin número de personas · 1 detenido con boletín leído · ninguna cifra de armamento de autoridad · 1 sentencia, 1 persona (Jalisco) · ninguna recuperación. 10 entidades, 4 con alto impacto. 0,63 hechos y 0,17 rojos por hora (181: 0,68 y 0,22). Todo agregado es cálculo propio.
+14 hechos propios: 4 🔴, 8 🟡, 2 🟢 · 7 muertos, 2 heridos (mínimo) · restos calcinados en Reynosa, sin número de personas · 1 detenido con boletín leído · ninguna cifra de armamento de autoridad · 1 sentencia, 1 persona (Jalisco) · ninguna recuperación. 9 entidades, 4 con alto impacto. 0,59 hechos y 0,17 rojos por hora (181: 0,68 y 0,22). Todo agregado es cálculo propio.
 
 **Límite del corte**: ningún hecho violento tiene comunicado de autoridad leído. Domingo festivo: la indexación del 27 puede estar incompleta.
 
 ## 3. Fe de erratas
 
 - **ARGOS 181, Xalapa (ARG-181-004)**: murió un segundo hombre el sábado 26 (hora no fijada). Muertos 16 → 17. Heridos: Golpe Político titula «suman dos fallecidos y seis heridos» (24, sin cambio); Imagen de Veracruz, «hay 5 lesionados más» (24 → 23). Contradicho; se publican ambas.
-- **ARGOS 179 → 178, Celaya (ARG-179-018)**: El Otro Enfoque 2026/12/21 titula «Balean a tres personas en dos ataques simultáneos en Celaya». La ruta del 21 lo sitúa en la ventana de 178 (21-dic 13:38 → 22-dic 08:12; ~17:50, por resumen). Identidad por los dos ataques simultáneos, el municipio y los lugares. Sobre los totales corregidos en 180: 179, hechos 27 → 26, amarillos 10 → 9, heridos 13 → 11; 178, hechos 13 → 14, amarillos 2 → 3, heridos 7 → 9 (10 si fueron tres). Guanajuato ya contaba en ambas: entidades sin cambio.
+- **ARGOS 179 → 178, Celaya (ARG-179-018)**: El Otro Enfoque 2026/12/21 titula «Balean a tres personas en dos ataques simultáneos en Celaya». La ruta del 21 lo sitúa en la ventana de 178 (21-dic 13:38 → 22-dic 08:12; ~17:50, por resumen). Identidad por los dos ataques simultáneos, el municipio y los lugares. Sobre los totales corregidos en 180: 179, hechos 27 → 26, amarillos 10 → 9, heridos 13 → 11; 178, hechos 13 → 14, amarillos 2 → 3, heridos 7 → 9 (10 si fueron tres). Sin hora por titular: si fue antes de las 13:38, es de 177. Guanajuato ya contaba en ambas: entidades sin cambio.
 - **No son errata de 181**: Jalisco 2380 (detenido en España, a disposición el 24-dic) y FGEO 3,110 (cinco cateos, sin cantidades, 26-dic 11:00). El primero no es una detención en el país; el segundo no trae cifra. En vistos.
 
 ## 4. Boletín federal
 
-- **23, 24, 25 y 26-dic**: no publicados. Listado de `gob.mx/sspc` leído a las 10:56 y 11:01. Triple consulta por día, por rango y por título, sin `site:`: solo el del 22 y los de años anteriores. @TRIPLE@
+- **23, 24, 25 y 26-dic**: no publicados. Listado de `gob.mx/sspc` leído a las 10:56 y 11:01. Triple consulta por día, por rango y por título, sin `site:`: solo el del 22 y los de años anteriores. Repetida a las 11:10, con el mismo resultado; listados de SSPC, Semar y Defensa releídos a las 11:09: nada nuevo.
 - Precedente: en 2025 el emisor publicó un agregado del 24 al 28-dic el día 29.
 - **Homicidio doloso del 25 y 26-dic**: reporte diario no hallado por buscador.
 
@@ -49,7 +49,10 @@ Detalle en `argos-2026-12-27-lecturas.md`. Diez portales respondieron 200; 19 si
 - **ARG-182-010 Ixtacuixtla (amarillo)**: dos vehículos, quema no masiva; no consta quién inició. La persecución y la intervención de Marina o de la policía de Puebla no se publican como hecho.
 - **ARG-182-012 Culiacán (amarillo)**: dos viviendas en una ficha, como las publican los medios; sin víctimas.
 - **ARG-182-007 Huehuetlán**: hora contradicha (~18:40 del 26 o madrugada del 27); ambas dentro de la ventana.
-- **ARG-182-013 Acapulco**: el Heraldo de México (2026/12/25) decía que seguía la búsqueda del segundo fugado: la recaptura es posterior. Día 26, por resumen: cláusula.
+- **Acapulco, segundo fugado recapturado**: titulares de N+ y Quadratín, sin fecha en la ruta; 26-dic, por resumen. El Heraldo de México (2026/12/25) aún lo daba por prófugo: la recaptura es posterior a esa nota. Se retiró de las fichas en R1, por la regla de que una ruta sin fecha no sostiene un dato; va en seguimientos.
+- **Línea Directa 1755754** («Decomisan explosivos y atienden hechos este sábado»): los explosivos son los dos artefactos de Mazatlán, según el resumen; no es otro aseguramiento.
+- **Playa del Carmen (ARG-182-009)**: un resumen atribuye a PorEsto la «tarde de este domingo», posterior al cierre: imposible, error del resumidor.
+- **Huajicori**: Debate 20261225-0116 titula «Aseguran arma larga, siete cargadores y 330 cartuchos durante operativo en Huajicori, Nayarit». **Marina en Mazatlán**: Línea Directa 1755696 titula «Elementos de la Secretaría de Marina neutralizan artefacto explosivo improvisado en Mazatlán». **Vandalismo**: titular de El Siglo de Durango.
 - **ARG-182-006 Cosoleacaque**: La Nigua (26 años, persecución) y Diario del Istmo se tratan como un hecho; inferencia propia.
 - **Hechos publicados el 27 con día 26 por resumen** (Coatzacoalcos, Cosoleacaque, Huehuetlán, Pénjamo): se asignan a la fecha de publicación; sus horas, todas posteriores a la apertura, constan solo por resumen.
 - **Cerritos, SLP**: dos homicidios de Nochebuena y Navidad; se leen como dos hechos únicos (resumen), 🟡, ventana de 181: vistos.
@@ -60,11 +63,11 @@ Detalle en `argos-2026-12-27-lecturas.md`. Diez portales respondieron 200; 19 si
 | Partida | Tope | Usadas |
 |---|---|---|
 | Control | 2 | 2 |
-| Coordinador | 12 | @COOR@ |
+| Coordinador | 12 | 12 (2 en la triple consulta repetida) |
 | Ola (6 × 25) | 150 | 150 |
-| Procedencia R1 | 24 | @R1N@ |
-| Procedencia R2 | 6 | @R2N@ |
-| **Total** | 200 | **@TOT@** |
+| Procedencia R1 | 24 | 24 (10 de arbitraje previo + 14) |
+| Procedencia R2 | 6 | 6 |
+| **Total** | 200 | **194** |
 
 Todas `extended`, salvo una de control en `standard`.
 
@@ -92,9 +95,8 @@ Todas `extended`, salvo una de control en `standard`.
 | 010 | Gentetlx (2026/12/26) | 0 inst. · 0 nac. · 4 reg. | Sin ficha previa. La intervención de Marina y de la policía de Puebla consta solo por resumen y sin confirmar: no se publica como hecho. | hora solo por resumen; ninguna fuente institucional |
 | 011 | Los Noticieristas (2026/12/26) | 0 inst. · 0 nac. · 1 reg. | FUENTE ÚNICA. Sin ficha previa. | un solo medio; hora no publicada |
 | 012 | Diario de Yucatán (2026/12/27) · Línea Directa (2026-12-26) | 0 inst. · 0 nac. · 3 reg. | Dos ataques en una ficha, como los publican los medios; que tengan un mismo autor no consta. | hora no publicada; día de la vivienda baleada no fijado |
-| 013 | ninguna | 0 inst. · 1 nac. · 2 reg. | ARG-181-026: el primer recapturado. Fuera del total de detenidos: ninguna autoridad leída. | día solo por resumen; ningún comunicado leído |
-| 014 | MVS (2026/12/27) | 0 inst. · 2 nac. · 2 reg. | Sin ficha previa. Fuera del total de detenidos: ninguna autoridad leída. | día de la acción no publicado; ningún comunicado leído |
-| 015 | portal.fgeo.gob.mx, boletín 3,112, 26-dic 16:39 (leído) | 1 inst. · 0 nac. · 0 reg. | Sin ficha previa. | día de la acción no publicado; sin medio nacional |
+| 013 | MVS (2026/12/27) | 0 inst. · 2 nac. · 2 reg. | Sin ficha previa. Fuera del total de detenidos: ninguna autoridad leída. | día de la acción no publicado; ningún comunicado leído |
+| 014 | portal.fgeo.gob.mx, boletín 3,112, 26-dic 16:39 (leído) | 1 inst. · 0 nac. · 0 reg. | Sin ficha previa. | día de la acción no publicado; sin medio nacional |
 
 Emisores por ficha:
 
@@ -112,14 +114,27 @@ Emisores por ficha:
 | 010 | — | — | Gentetlx · Quadratín Tlaxcala · 385 Grados · Alerta Vigilante |
 | 011 | — | — | Los Noticieristas |
 | 012 | — | — | Diario de Yucatán · Línea Directa · Sinaloa en Línea |
-| 013 | — | N+ | Quadratín Guerrero · Crónica Regional |
-| 014 | — | MVS · Milenio | El Porvenir · Telediario |
-| 015 | FGEO 3,112 | — | — |
+| 013 | — | MVS · Milenio | El Porvenir · Telediario |
+| 014 | FGEO 3,112 | — | — |
 
-**Sentencia**: Fiscalía de Jalisco 2381 (27-dic 08:49), leída. **Armamento**: ninguna cifra de autoridad; la tabla de medios cita a La Jornada, Informador, UnoTV, El Diario del Noroeste, Zócalo, Debate y Potosí Noticias.
+**Sentencia**: Fiscalía de Jalisco 2381 (27-dic 08:49), leída. **Armamento**: ninguna cifra de autoridad; la tabla de medios cita a La Jornada, Informador, UnoTV, El Diario del Noroeste, Zócalo, Debate, Potosí Noticias, Los Noticieristas y Línea Directa.
 
 Las rutas que llevan nombres o alias se citan por emisor y fecha o número.
 
 ## 12. Controles editoriales
 
-@CTRL@
+**Repetición de la triple consulta (11:10 CDMX)**: por rango y por título, sin `site:`; sin boletín del 23 al 26-dic (§4).
+
+### R1 — `editor-duplicidad` (sin búsquedas)
+
+Ningún hecho duplicado ni ya publicado. **Aplicado**: el segundo fugado de Acapulco sale de las fichas y de los totales (hechos 15 → 14, verdes 3 → 2, entidades 10 → 9) por no tener ruta con fecha · nota de cobertura sobre entidades sin consulta propia · reserva de hora en la errata de Celaya · «vínculo no acreditado» en la conclusión 2 · Valoración 5 · Cancún y Chachapa, ya listadas en 180.
+
+### R1 — `procedencia-cifras` (14 búsquedas)
+
+Ningún total descuadrado. **Aplicado**: col. Independencia por resumen (García) · edad contradicha en Jardines de la Riviera · día de cada vivienda de Culiacán y ruta de Línea Directa 1755740 · «restos calcinados en una cisterna», sin inferir ocultamiento · León, un solo titular para el lugar y el esposo · Infobae 2026/12/27 añadido en Mazatlán («segundo ataque en menos de un mes en la zona de Marina»). **No aplicado**: «Marina neutraliza» y «vandalismo» se conservan como titulares: constan en Línea Directa 1755696 y El Siglo de Durango. **No reverificadas**: cifras de Zinapécuaro, Concordia y San Luis Potosí; quedan «(resumen)» en la tabla de medios.
+
+### R2 en serie
+
+- **`editor-duplicidad`**: PUBLICABLE, sin descuadres. **Aplicado**: conclusión 1 sin «zona turística», que no constaba en la ficha · emisores de la tabla de medios · redacción de Acapulco en §7. **No aplicado**: Valoración 4, que declara el límite del corte.
+- **`procedencia-cifras`** (6 búsquedas): una corrección obligatoria, aplicada. En Cosoleacaque, la edad y la persecución constan en un solo titular, el de La Nigua, sin fecha en la ruta. **También aplicado**: Loma Bonita, «noche» por resumen · San Luis Potosí, 28 detenidos por titular, sin sumar. **Sin segundo emisor**: Pénjamo y Loma Bonita, que siguen con ★★. Zinapécuaro: la SSP y el Ejército difieren en un arma larga (resumen), sin arbitrar. Jalisco 2381 y FGEO 3,112 coinciden con las lecturas.
+- No hubo tercera ronda: estas correcciones las comprobó el coordinador con el validador.

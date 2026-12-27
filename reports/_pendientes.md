@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 181 (corte 2026-12-26; ventana 24-dic 09:16 → 26-dic 11:06, 49 h 50 min).
+**Última actualización**: ARGOS 182 (corte 2026-12-27; ventana 26-dic 11:06 → 27-dic 10:56, 23 h 50 min).
 
 ---
 
@@ -85,7 +85,8 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 
 **ARGOS 180 publicado el 24-dic** (ventana 23-dic 07:49 → 24-dic 09:16, 25 h 27 min; rama `claude/inspiring-gauss-86gmmz`, encima de `claude/keen-cori-doca20`). Orden: `_ordenes-ARGOS-181.txt`.
 
-**ARGOS 181 publicado el 26-dic** (ventana 24-dic 09:16 → 26-dic 11:06, 49 h 50 min; Bloque 0 a las 11:06, «Procede» a las 11:08; rama `claude/dreamy-cray-05zh0n`, encima de `claude/inspiring-gauss-86gmmz`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-182.md`** (y `_ordenes-ARGOS-182.txt`).
+**ARGOS 182 publicado el 27-dic** (ventana 26-dic 11:06 → 27-dic 10:56, 23 h 50 min; Bloque 0 a las 10:56, «Procede» a las 10:58; rama `claude/determined-hamilton-5cdpc7`, encima de `claude/dreamy-cray-05zh0n`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-183.md`** (y `_ordenes-ARGOS-183.txt`).
+**ARGOS 181 publicado el 26-dic** (ventana 24-dic 09:16 → 26-dic 11:06, 49 h 50 min; Bloque 0 a las 11:06, «Procede» a las 11:08; rama `claude/dreamy-cray-05zh0n`, encima de `claude/inspiring-gauss-86gmmz`).
 
 **ARGOS 168 publicado el 9-dic** (ventana larga 7-dic 03:10 → 9-dic 06:29, 51 h 19 min; «Procede» a las 06:36; rama `claude/argos-168-nacional-jbpalc`, encima de `claude/argos-167-nacional-bdh2if`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-169.md`** (y `_ordenes-ARGOS-169.txt`).
 
@@ -4064,3 +4065,37 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 5. **Jalisco**: cruzar el número de comunicado con los `-lecturas.md` antes de sumar a una errata (2368 y 2372, ambos de Tlajomulco y del 22-dic, son distintos).
 6. **Regiones**: las de cada ficha deben coincidir con `STATE_REGION` del JS.
 7. **Presupuesto**: control 2 · coordinador 12 · ola 150 · procedencia R1 24 (10 en el arbitraje previo) · R2 6 = 194 de 200.
+
+## Resuelto en ARGOS 182
+
+- **Xalapa (ARG-181-004)**: segundo muerto el 26-dic. 181: muertos 16 → 17; heridos, 24 o 23.
+- **Celaya (ARG-179-018)**: publicado el 21-dic; pasa de 179 a 178, con reserva de hora.
+- **Penal de Acapulco (ARG-179-REC-001)**: segundo fugado recapturado, según titulares sin fecha en la ruta.
+- **Heridos de Tijuana y Coatepec Harinas**: consultados, sin novedad.
+
+## Abiertos que ARGOS 183 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Boletín federal del 23 al 26-dic** | No publicado a las 11:09 del 27. Precedente de 2025: agregado del 24 al 28, el día 29. Los renglones del 23 van a 180; los del 24 y 25, a 181; los del 26, por hora, a 181 o 182 (FRONTERA si no la hay). |
+| **Cláusulas de 182** | -003 Marina Mazatlán: previa a la apertura, por resumen (🔴; pasaría a 181). Sin hora: -004, -005, -010, -011, -012. Día de la acción no publicado: -013 y -014. |
+| **Reservas de 182** | -001 heridos, uno o varios · -003 comunicado de Marina y móvil; ataque previo en la zona (Infobae: «segundo en menos de un mes») · -004 número de personas y zona · -005 edad, 36 o 32 · -006 edad y persecución, un titular sin fecha · -007 hora contradicha y privación de la libertad previa (resumen) · -008 y -011 segundo emisor · -012 día de la vivienda baleada. |
+| **Vistos de 182** | Cerritos, SLP: hombre y mujer (Potosí Noticias 2026/12/25; El Heraldo de SLP 2026/12/26). Si fuera un solo hecho sería 🔴 de 181 · Zamora, Libramiento Sur · Guadalajara, av. Américas · Santiago, Manzanillo. |
+| **Cláusulas de 181 (4), de 180 (3) y de 179 (4)** | Sin titular ni comunicado que fije la hora. Barbería de CDMX (ARG-181-010): alcaldía contradicha. |
+| **Reservas de 181** | -001 y -008 cargo y línea común · -003 móvil · -007 posible identificación (ABC 299594), vínculo por resumen · -028, -029 y -030 día o comunicado · ARM-001 día de la acción (Expansión: «En vísperas de Navidad»). |
+| **Vistos de 181 sin ruta fechada** | Ometepec (🔴) · Zihuatanejo · Benito Juárez, Gro. (🔴) · Coquimatlán (🔴) · Acapulco, Las Playas. **Sin consultar en 182**: Chilpancingo, Coyuca, Nanchital, Cuernavaca, horas de Ensenada y Escuinapa. |
+| **Tepetongo (180)** | Cargo sin arbitrar; un herido habría muerto después (resumen de La Jornada 2026/12/23). |
+| **Posibles omisiones anteriores** | Aduana Colombia, NL (Infobae y MVS 2026/12/15): 14 armas, 5,617 cartuchos, 101 cargadores, 2 detenidos; falta comunicado leído · Nayarit 15-dic: 88 explosivos o 88 cargadores · Atoyac, Zacualpan: 5 largas, 25 cargadores y 684 cartuchos, fecha sin fijar. |
+| **Operativos de Ejército y Guardia Nacional del 25-dic** | Guadalupe y Calvo, Concordia, Zinapécuaro y Huajicori: cifras de medios, sin comunicado. Si el agregado federal las trae, van a 181. |
+| **Sentencias candidatas** | Cancún, dos casos (mototaxista, 50 y 25 años; Supermanzana 260, 16 y 12 años) · Ahome · Chachapa (50 años). Solo con comunicado leído. |
+| **Seguimientos** | La Salada: al menos 15 personas en 11 fosas (Circuito Frontera 2026/12/22) · fosas de Mazatlán y Suaqui Grande, sin novedad · Cuautlancingo, sin consultar en 182. |
+| **Cobertura con prioridad sobre el ciclo en 183** | **Sentencias `NO REVISADA` (14)**: BC, BCS, Son, NL, Dgo, Mich, Col, Nay, Edomex, Pue, Hgo, Qro, Camp, QRoo. **Armamento `NO REVISADA` (12)**: BC, Son, Sin, SLP, Edomex, Tlax, Hgo, Qro, Ver, Tab, Chis, QRoo. **Alto impacto sin consulta propia**: BCS. FGR, no revisada. **`PORTAL NO DISPONIBLE` (21)**: los 19 más `fiscaliasinaloa.mx` y `comunicacion.fiscaliaveracruz.gob.mx`. Ciclo de 183: **B** (Noreste + Golfo). |
+
+## Deuda de método (ARGOS 182)
+
+1. **Son, Col y Camp**: sentencias sin revisar en 181 y otra vez en 182. Van en la primera consulta judicial de su equipo.
+2. **Una consulta general de «madrugada» y «noche del sábado»** dio dos hechos que las de ruta no trajeron: una por equipo.
+3. **Un verde con explosivos se consulta por el inmueble** antes de clasificarlo: así apareció el ataque de Mazatlán.
+4. **Ninguna ficha sin ruta fechada ni comunicado**: el segundo fugado de Acapulco llegó al borrador y salió en R1. Conviene una aserción en el generador.
+5. **«(titulares)» en plural** exige dos: R1 y R2 corrigieron cuatro marcas.
+6. **Presupuesto**: 2 + 12 + 150 + 24 + 6 = 194 de 200.
