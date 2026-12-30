@@ -67,3 +67,7 @@ No trae Guadalupe y Calvo, Concordia, Zinapécuaro ni Huajicori (25-dic).
 | FGE Yucatán (29-dic, sin hora) | violencia familiar y violación a órdenes de protección, Akil | 3 a 6 m | reparación sin monto | abreviado |
 
 Ningún comunicado publica la firmeza ni la fecha de la sentencia.
+
+## Relectura de las 12:24 CDMX
+
+Los diez listados, releídos. Sin novedad en SSPC, Semar, Defensa, GN, Guerrero, Oaxaca, Yucatán, Coahuila y Zacatecas. **Jalisco 2397** (publicado a las 12:24, después del cierre): 1 aprehendido «ayer» en Lomas de la Independencia, Guadalajara, por un homicidio del 29-ago en Tonalá. Publicado fuera de la ventana: **se hereda a ARGOS 184**, no se integra.
