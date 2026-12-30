@@ -15,9 +15,9 @@
 
 ## 3. Fe de erratas
 
-- **ARGOS 182, Coatzacoalcos (ARG-182-001)**: dos muertos (La Silla Rota 2026/12/27, nota 543286; Imagen del Golfo 20261227-0033). La segunda víctima era el herido contado como mínimo.
+- **ARGOS 182, Coatzacoalcos (ARG-182-001)**: dos muertos (La Silla Rota 2026/12/27, nota 543286; Imagen del Golfo 20261227-0033). La segunda víctima sería el herido que 182 contó como mínimo (inferencia propia).
 - **ARGOS 182, León, Villas de San Juan (ARG-182-002)**: murió también el esposo. Titulares: «deja muertos a una pareja en Villas de San Juan» (Noticias Vespertinas, sin fecha en la ruta); cinco muertos en dos viviendas (El Vigía 2026/12/29).
-- **Efecto en 182**: muertos 7 → 9; heridos 2 → 1 como mínimo (en Coatzacoalcos los medios hablaban de uno o varios). Hechos y colores, sin cambio.
+- **Efecto en 182**: muertos 7 → 9; heridos 2 → 0 si en Coatzacoalcos hubo un solo herido, o 1 como mínimo si hubo varios, como titula un medio (contradicho). Hechos y colores, sin cambio.
 - **ARGOS 181, Culiacán (ARG-181-027)**: el agregado federal precisa 2,192 cartuchos; se publicó «más de 2,100». Mismo hecho; no se vuelve a contar.
 - **No es errata**: Irapuato, Rincón de los Arcos (2 detenidos, 12 kg de metanfetamina). El 23-dic consta solo por resumen; sin día firme no se corrige ARGOS 180. En seguimientos.
 
@@ -27,7 +27,7 @@
 - Ya publicados en 181 y no recontados: Puerto Chiapas, Culiacán y Acapulco (Ciudad Renacimiento).
 - El agregado **no trae** Guadalupe y Calvo, Concordia, Zinapécuaro ni Huajicori (25-dic): siguen solo en medios.
 - **Triple consulta** antes del borrador y repetida a las 12:24 (día y rango, sin `site:`): los mismos tres boletines; el del 30-dic no está publicado. El Heraldo de México (2026/12/30) da 30 víctimas de homicidio doloso el 29-dic en el país: solo en el resumen, no se publica.
-- **Reporte diario de homicidio**: titular de Meganoticias, 8 en Sinaloa el lunes 28 frente a 18 documentados por el medio. ARGOS cuenta 16 ese día solo en Mazatlán y Escuinapa. El dato federal no se ha leído; la brecha no se arbitra.
+- **Reporte diario de homicidio**: titular de Meganoticias, 8 en Sinaloa el lunes 28 frente a 18 documentados por el medio (Línea Directa cuenta 17). ARGOS cuenta 16 ese día solo en Mazatlán y Escuinapa. El dato federal no se ha leído; la brecha no se arbitra.
 
 ## 5. Lectura directa
 

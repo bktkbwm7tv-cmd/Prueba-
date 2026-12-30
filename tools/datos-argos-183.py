@@ -64,7 +64,7 @@ AGR = "Agregado del 23 al 27-dic (publicado el 28, 09:58) · día no publicado"
 q("mzl28", "rojo", SIN, "Mazatlán (varias colonias)", D28, "lunes 28, por ruta; a lo largo del día", RUTA28,
   "SINALOA · MAZATLÁN — LUNES 28: DOCE PERSONAS ASESINADAS EN ATAQUES DISTINTOS, CINCO DE ELLAS MUJERES",
   "lunes 28-DIC, por ruta (Los Noticieristas 2026/12/28, nota 167604; La Razón 2026/12/29)", "<b>12 muertos</b> (5 mujeres) y 1 herido, en ataques distintos", ["Los Noticieristas (2026/12/28)", "La Razón (2026/12/29)", "Línea Directa (2026-12-28)", "Luz Noticias (2026-12-28)"],
-  dict(tipo="homicidio", lug="Mazatlán: Los Laureles, Jaripillo, Valles del Ejido, 12 de Mayo y Rafael Buelna, entre otras (titulares)", cuando="Lun 28-dic (ruta) · a lo largo del día", vic="<b>12 muertos, 5 de ellos mujeres</b> (titulares); otros recuentos: 9, 11 y 13 · <b>1 adolescente de 17 años herido</b> (titular)", agr=NI, modus="<b>Ataques a balazos separados</b>: una pareja en motocicleta, un repartidor frente a una pizzería, una mujer en su vivienda y un hombre afuera de un expendio (titulares)", armas=AF, rsv="recuento de medios, no oficial"),
+  dict(tipo="homicidio", lug="Mazatlán: Jaripillo y Valles del Ejido (titular); Los Laureles, 12 de Mayo y Rafael Buelna, entre otras (resumen)", cuando="Lun 28-dic (ruta) · a lo largo del día", vic="<b>12 muertos, 5 de ellos mujeres</b> (titulares); otros recuentos: 9, 11 y 13 · <b>1 adolescente herido</b> (titular), de 17 años (resumen)", agr=NI, modus="<b>Ataques a balazos separados</b>: una pareja en motocicleta, un repartidor frente a una pizzería, una mujer en su vivienda y un hombre afuera de un expendio (resumen)", armas=AF, rsv="recuento de medios, no oficial"),
   N=2, R=5, mu=12, he=1, impacto="grande", nac="La Razón · MVS", campo="recuento de medios; ningún agregado de autoridad para el municipio", desl="Una ficha agrupa la jornada, como la publican los medios: no es un solo ataque ni consta coordinación. No incluye a Escuinapa ni a Culiacán.")
 q("sfe", "rojo", SIN, "Mazatlán (fracc. Santa Fe)", D29, "martes 29, por ruta; ~11:00 (solo por resumen)", RUTA29,
   "SINALOA · MAZATLÁN — ASESINAN A UN MATRIMONIO Y A SUS DOS HIJAS EN SU VIVIENDA",
@@ -94,7 +94,7 @@ q("opop", "rojo", MIC, "Salvador Escalante (Opopeo)", D28, "publicado el lunes 2
 q("leon", "rojo", GUA, "León (Ampliación San Francisco)", D28, "publicado el lunes 28, por ruta; domingo 27, ~18:00 (solo por resumen)", P28,
   "GUANAJUATO · LEÓN — IRRUMPEN EN UNA VIVIENDA Y MATAN A TRES PERSONAS",
   "publicado el lunes 28-DIC, por ruta (Diario de Yucatán 2026/12/28: «Dos familias son atacadas a balazos en viviendas de León, Guanajuato; reportan cinco muertos»)", "<b>3 muertos</b> en su vivienda (resumen)", ["Diario de Yucatán (2026/12/28)", "Síntesis (2026/12/29)", "El Heraldo de SLP (2026/12/29)", "El Vigía (2026/12/29)"],
-  dict(tipo="homicidio", lug="Vivienda en Ampliación San Francisco, León (resumen)", cuando="Publicado el lun 28-dic (ruta) · dom 27, ~18:00 (resumen)", vic="<b>3 muertos</b>: 2 hombres y 1 mujer (resumen); los titulares dan 5 entre dos viviendas", agr=NI, modus="<b>Irrupción armada en una vivienda</b> (titulares)", armas=AF, rsv="reparto por vivienda, resumen"),
+  dict(tipo="homicidio", lug="Vivienda en Ampliación San Francisco, León (resumen)", cuando="Publicado el lun 28-dic (ruta) · dom 27, ~18:00 (resumen)", vic="<b>3 muertos</b>: 2 hombres y 1 mujer (resumen); los titulares dan 5 entre dos viviendas; la otra es ARG-182-002 y no se cuenta aquí", agr=NI, modus="<b>Irrupción armada en una vivienda</b> (titulares)", armas=AF, rsv="reparto por vivienda, resumen"),
   N=2, R=5, mu=3, impacto="grande", nac="El Universal · López-Dóriga", campo="hora, colonia y reparto de víctimas solo por resumen", desl="La otra vivienda es ARG-182-002: sus muertos no se cuentan aquí. La pareja de esa vivienda murió, según titular de Noticias Vespertinas. Otro medio titula tres hombres.")
 q("sala", "rojo", GUA, "Salamanca (Campos Nuevos)", D27, "domingo 27, por ruta; ~16:30 (solo por resumen)", RUTA27,
   "GUANAJUATO · SALAMANCA — ATAQUE EN CAMPOS DE FUTBOL: UN MUERTO Y UN HERIDO",
@@ -251,12 +251,12 @@ q("rosa", "verde", SIN, "El Rosario (col. La Cruz)", D28, "agregado federal publ
 q("reyn", "verde", TAM, "Reynosa (ej. Pancho Villa)", D28, "agregado federal publicado el 28, 09:58; sábado 26 (solo por resumen)", P28,
   "TAMAULIPAS · REYNOSA — ASEGURAN CUATRO ARMAS LARGAS Y UN VEHÍCULO CON BLINDAJE ARTESANAL",
   "agregado federal del 23 al 27-DIC (leído)", "<b>4 armas largas, 25 cargadores, 120 cartuchos</b> y 1 vehículo con blindaje artesanal; ningún detenido publicado", [BFA, "El Diario (2026/dec/27)", "Luces del Siglo (2026/12/28)"],
-  dict(tipo="armamento", lug="Ejido Pancho Villa, Reynosa (boletín)", cuando=AGR + " · sáb 26 (resumen)", modus="<b>Vehículo con blindaje artesanal y armamento</b> (boletín)", armas="<b>4 largas, 25 cargadores, 120 cartuchos</b> (boletín)", aut="Ejército (boletín)", rsv="día 26, por resumen"),
+  dict(tipo="armamento", lug="Ejido Pancho Villa, Reynosa (boletín)", cuando=AGR + " · sáb 26 (resumen)", modus="<b>Vehículo con blindaje artesanal y armamento</b> (boletín)", armas="<b>4 largas, 25 cargadores, 120 cartuchos</b> (boletín)", aut="Ejército (boletín)", rsv="evento anterior, por resumen"),
   [RETP], I=1, N=1, R=2, conf="★★★★☆", inst="SSPC (leído)", nac="El Diario", impacto="mediano", campo=NODIA, desl="Medios lo atribuyen al Cártel del Golfo (titular). ARG-182-004 (cisterna): otro hecho.")
 q("vcar", "verde", PUE, "Venustiano Carranza (México–Tuxpan)", D28, "agregado federal publicado el 28, 09:58; sábado 26 (solo por resumen)", P28,
   "PUEBLA · VENUSTIANO CARRANZA — UN DETENIDO CON ARMA CORTA Y DROGA EN LA MÉXICO–TUXPAN",
   "agregado federal del 23 al 27-DIC (leído)", "<b>1 detenido</b>; 1 arma corta y 35 dosis", [BFA],
-  dict(tipo="detencion", lug="Carretera México–Tuxpan, Venustiano Carranza (boletín)", cuando=AGR + " · sáb 26 (resumen)", agr="<b>1 detenido</b> (boletín)", modus="<b>Posesión de arma y droga en dosis</b>: 30 y 5 (boletín)", armas="<b>1 corta</b> (boletín)", aut="Marina y Policía Estatal (boletín)", rsv="día 26, por resumen"),
+  dict(tipo="detencion", lug="Carretera México–Tuxpan, Venustiano Carranza (boletín)", cuando=AGR + " · sáb 26 (resumen)", agr="<b>1 detenido</b> (boletín)", modus="<b>Posesión de arma y droga en dosis</b>: 30 y 5 (boletín)", armas="<b>1 corta</b> (boletín)", aut="Marina y Policía Estatal (boletín)", rsv="evento anterior, por resumen"),
   [RETP], I=1, R=3, inst="SSPC (leído)", campo=NODIA, desl="35 dosis: suma propia. El vínculo con el detenido que publican medios de Puebla es probable, no confirmado.")
 q("juch", "verde", OA, "Juchitán (Novena Sección)", D27, "publicado el domingo 27, por ruta; día no publicado", P27,
   "OAXACA · JUCHITÁN — CINCO DETENIDOS CON 147 CARTUCHOS Y METANFETAMINA",
@@ -638,7 +638,7 @@ panorama_body = f'''  <p class="muted-note" style="margin:0 0 6px 0;">
     <b>Sensibilidad de los totales</b> (cálculo propio): si {ids(SR_24)} resultan anteriores a la apertura: hechos {len(E)} → {len(E) - len(SR_24)}, rojos {cnt["rojo"]} → {cnt["rojo"] - nc(SR_24, "rojo")}, amarillos {cnt["amarillo"]} → {cnt["amarillo"] - nc(SR_24, "amarillo")}, muertos {MU} → {MU - sm(SR_24, "mu")} · si lo son las {len(SR_P)} acciones con día no publicado ({ids(SR_P)}): verdes {cnt["verde"]} → {cnt["verde"] - len(SR_P)}, entidades {len(ENT)} → {nent(SR_P)}; armas y detenidos no cambian: ya van aparte · las jornadas de Mazatlán (@mzl28@, @mzl29@) agrupan ataques distintos: el número de hechos es un mínimo.
     <br><b>Vistos, fuera de totales</b>: <b>Acapulco</b>, blvd. Vicente Guerrero: uno o dos choferes muertos y una pasajera herida; domingo 27, ~19:30 (resumen); sin fecha en la ruta; sería 🔴 · <b>Acapulco</b>, La Popular: hombre muerto; día contradicho · <b>Purísima del Rincón</b>: cuerpo de un hombre; 27-dic, por resumen; fuente única · <b>Culiacán</b>, Alturas del Sur: joven muerto; sin fecha en la ruta; otros 2 muertos el lunes 28, sin detalle · <b>CDMX</b>, col. Guerrero: un muerto; 29-dic, según N+; sin fecha en la ruta · <b>Morelia</b>, <b>Tonalá</b> y <b>Zapopan</b>: homicidios del martes 29, por resumen; sin fecha en la ruta · <b>Guadalupe, NL</b>: hombre baleado afuera de su casa; sin fecha en la ruta · <b>Tijuana</b>, Zona Centro: tres heridos; día por resumen · <b>Huimanguillo</b>: 13 internos trasladados a penales federales (Diario de Tabasco 2026/12/28).
     <br><b>Seguimientos</b>: <b>Irapuato</b>, Rincón de los Arcos (boletín leído): 2 detenidos y 12 kg de metanfetamina; 23-dic, por resumen: ventana de ARGOS 180 · <b>Viesca, Coah.</b>: 55 fosas, balance hasta el 18-dic (Infobae 2026/12/30) · <b>Acapulco</b> (ARG-181-026), <b>Tepetongo</b> (ARG-179-001), <b>Reynosa</b> (ARG-182-004) y <b>La Salada</b> (ARG-173-006): sin novedad.
-    <br><code>FE DE ERRATAS — ARGOS 182</code> (cálculo propio): <b>Coatzacoalcos</b> (ARG-182-001): son 2 muertos (La Silla Rota 2026/12/27; Imagen del Golfo 20261227-0033) · <b>León</b>, Villas de San Juan (ARG-182-002): murió también el esposo; cinco muertos en dos viviendas (El Vigía 2026/12/29) · muertos 7 → 9; heridos 2 → 1 como mínimo.
+    <br><code>FE DE ERRATAS — ARGOS 182</code> (cálculo propio): <b>Coatzacoalcos</b> (ARG-182-001): son 2 muertos (La Silla Rota 2026/12/27; Imagen del Golfo 20261227-0033) · <b>León</b>, Villas de San Juan (ARG-182-002): murió también el esposo; cinco muertos en dos viviendas (El Vigía 2026/12/29) · muertos 7 → 9; heridos 2 → 0 o 1 (contradicho: un titular habla de varios en Coatzacoalcos).
     <br><code>FE DE ERRATAS — ARGOS 181</code>: <b>Culiacán</b> (ARG-181-027): el boletín precisa 2,192 cartuchos; se publicó «más de 2,100».
   </p>
 '''
@@ -767,7 +767,7 @@ sent = f'''  <p class="muted-note" style="margin:0 0 6px 0;"><b>Total nacional d
 cierre = f'''  <div class="alerta contexto">
     <div class="flag">VALORACIÓN ARGOS — NIVEL DE RIESGO NACIONAL</div>
     <p>
-      <b>1.</b> <b>Nivel muy alto</b>: lo fija la concentración de homicidios en el sur de Sinaloa en dos días seguidos, con una familia entera entre las víctimas.
+      <b>1.</b> <b>Nivel muy alto</b>: lo fija la concentración de homicidios en el sur de Sinaloa en dos días seguidos.
       <br><b>2.</b> <b>Territorio</b>: segundo foco en Guanajuato y Michoacán; el resto del alto impacto está disperso.
       <br><b>3.</b> <b>Víctimas</b>: menores de edad muertos en Sinaloa y Nuevo León; parientes muertos en un mismo ataque en Sinaloa, Michoacán y Veracruz.
       <br><b>4.</b> <b>Capacidad de respuesta</b>: ningún homicidio del corte tiene captura publicada; el armamento asegurado procede de otros hechos.
@@ -779,10 +779,10 @@ cierre = f'''  <div class="alerta contexto">
     <div class="flag">CONCLUSIONES DE INTELIGENCIA CRIMINAL</div>
     <p>
       <b>1. MAZATLÁN: ATAQUES DISPERSOS EN MUCHAS COLONIAS, CON MUJERES Y MENORES ENTRE LAS VÍCTIMAS; ESCALADA DELIBERADA CONTRA FAMILIAS, HIPÓTESIS</b> (@mzl28@, @sfe@, @mzl29@). Línea: <b>revisar parentesco de las víctimas con personas detenidas o desaparecidas</b>.
-      <br><b>2. SUR DE SINALOA: HOMICIDIOS EN ESCUINAPA Y ACOPIO DE MATERIAL EXPLOSIVO EN EL ROSARIO, MUNICIPIOS CONTIGUOS</b> (@escu@, @rosa@). Línea: <b>buscar el punto de armado de artefactos</b>; vínculo, no acreditado.
+      <br><b>2. SUR DE SINALOA: HOMICIDIOS EN ESCUINAPA Y ACOPIO DE MATERIAL EXPLOSIVO EN EL ROSARIO (DÍA NO PUBLICADO), MUNICIPIOS CONTIGUOS</b> (@escu@, @rosa@). Línea: <b>buscar el punto de armado de artefactos</b>; vínculo, no acreditado.
       <br><b>3. ARIO Y SALVADOR ESCALANTE: CINCO MUERTOS EN DOS ATAQUES EN MUNICIPIOS VECINOS, MISMA NOCHE POR RESUMEN</b> (@ario@, @opop@). Línea: <b>revisar amenazas y agravios previos entre comunidades y las rutas de brecha</b>; mismo autor, no acreditado.
       <br><b>4. ATAQUES SOBRE VÍA DE TRÁNSITO: MÚSICOS, COMERCIO DE CARRETERA, PAREJA EN VEHÍCULO (RESUMEN) Y CAMINO RURAL</b> (@vill@, @tepa@, @cate@, @apas@). Línea: <b>pedir cámaras de peaje y revisar cobro de piso a comercios y espectáculos</b>.
-      <br><b>5. SAN JUAN DEL RÍO: DEPÓSITO CON PIEZAS DE REPUESTO; PUNTO DE ACOPIO, HIPÓTESIS</b> (@sanj@). Línea: <b>solicitar rastreo de series y revisar arrendamiento del inmueble</b>.
+      <br><b>5. SAN JUAN DEL RÍO: DEPÓSITO CON PIEZAS DE REPUESTO; PUNTO DE ACOPIO, HIPÓTESIS</b> (@sanj@). Línea: <b>revisar el arrendamiento del inmueble y el origen de las culatas y los cañones</b>.
     </p>
   </div>
 
