@@ -160,6 +160,8 @@ FORMA, CONSTRUCCIÓN Y CONTROLES
    Seguridad — 2026-12-30) y WINDOW_DAYS. Ningún «__» en el cuerpo. Sin nombres ni alias de
    víctimas o detenidos (tampoco en FED17 ni en el JS EVENTOS); si el slug lleva un nombre, cita
    emisor y número.
+ · MUCHOS ATAQUES EN UN MUNICIPIO EL MISMO DÍA: una ficha por jornada, como en 183 (decidido por mí
+   el 30-dic); el número de hechos se declara como mínimo.
  · Rediseño de 160 vigente. Acciones como SOLICITUD; portada sin hechos ni cifras; conclusiones
    sin repetir las de 183 (ataques dispersos en Mazatlán con mujeres y menores; homicidios y
    explosivos en municipios contiguos del sur de Sinaloa; Ario y Salvador Escalante; ataques sobre vía

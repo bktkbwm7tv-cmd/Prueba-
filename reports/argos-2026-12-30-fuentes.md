@@ -79,7 +79,7 @@ Todas `extended`, salvo una de control en `standard`.
 ## 9. Hallazgos de método (no van al cartelón)
 
 1. **Un triple homicidio (Ario) no lo trajo el equipo de Occidente**: apareció en una consulta general del coordinador.
-2. **Una jornada con muchos ataques** no cabe en la regla de una ficha por hecho: los medios la cuentan por total. Queda pendiente de criterio del Comisario.
+2. **Una jornada con muchos ataques** no cabe en la regla de una ficha por hecho: los medios la cuentan por total. El Comisario decidió el 30-dic, tras la publicación: una ficha por jornada.
 3. **R1 corrigió procedencias en los dos sentidos**: datos marcados «resumen» que eran titular (León, Escuinapa, Sonora) y al revés (colonias, edades).
 4. **Trampas de año**: Pénjamo, Temixco y Arroyo Seco, de 2025.
 5. **Armamento** bajó de 20 a 14 entidades revisadas: los equipos gastaron más en los homicidios de Mazatlán y en encargos.

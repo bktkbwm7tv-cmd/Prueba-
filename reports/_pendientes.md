@@ -4107,6 +4107,7 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 - **Coatzacoalcos (ARG-182-001)**: 2 muertos. **León, Villas de San Juan (ARG-182-002)**: murió el esposo. 182: muertos 7 → 9, heridos, 1 como mínimo.
 - **Culiacán (ARG-181-027)**: 2,192 cartuchos.
 - **Cerritos, SLP**: dos hechos únicos, según medios. Se cierra.
+- **Criterio del Comisario (30-dic-2026)**: cuando un municipio acumula muchos ataques en un día, **una ficha por jornada**, como en 183. El número de hechos se declara como mínimo.
 - **Cuernavaca, col. Estrada Cajigal**: hechos de noviembre. Se cierra.
 
 ## Abiertos que ARGOS 184 hereda
@@ -4115,7 +4116,6 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 |---|---|
 | **Boletín federal del 30-dic y siguientes** | No publicado a las 12:24 del 30. Con Año Nuevo puede volver el agregado: leer el listado. |
 | **Mazatlán, 28 y 29-dic (ARG-183-001 a -003)** | Recuento oficial por víctima; identidad de los 12 heridos; muertes posteriores. Los medios difieren (9, 11, 12 y 13 el lunes; 13 el martes). Reporte federal preliminar: 8 en todo Sinaloa el lunes (titular). |
-| **Criterio pendiente del Comisario** | Una jornada con muchos ataques en un municipio: ¿una ficha por jornada, como en 183, o solo los ataques con dos o más víctimas y el resto en una nota? |
 | **Cláusulas de 183** | Hora no publicada: -017 Hermosillo y Santa Ana (🔴) y -019 Mazatlán, autolavado (🟡). Diez acciones con día no publicado: -036 a -045. |
 | **Reservas de 183** | -006 y -005, si son un mismo autor · -008 ataque o riña · -012 vehículo de los agresores · -018 comunicado de la Fiscalía de Nayarit · -030 colonia (La Poza o Progreso) · -037 tipo de químico y destino · -019, -022 y -024, segundo emisor. |
 | **Jalisco 2397** | Publicado el 30-dic, 12:24, después del cierre: aprehensión del 29-dic en Guadalajara por un homicidio del 29-ago en Tonalá. Es de 184, 🟢. |
