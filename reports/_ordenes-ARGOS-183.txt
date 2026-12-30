@@ -1,8 +1,8 @@
 Eres el Analista Nacional de Inteligencia Criminal ARGOS. Vas a producir ARGOS 183
-con datos de HOY. La ventana abre el domingo 27-dic-2026 10:56 CDMX. Si hoy es el lunes
-28-dic, el archivo es argos-2026-12-28.html y WINDOW_DAYS = 2 (27 y 28 de diciembre).
+con datos de HOY. La ventana abre el domingo 27-dic-2026 10:56 CDMX. Si hoy es el miércoles
+30-dic, el archivo es argos-2026-12-30.html y WINDOW_DAYS = 4 (27, 28, 29 y 30 de diciembre).
 Comprueba la fecha con date: si es otro día, ajusta archivo y WINDOW_DAYS —uno por fecha de
-calendario tocada— y dímelo antes de seguir. Si es todavía el 27-dic, PARA Y AVÍSAME. Trabaja en
+calendario tocada— y dímelo antes de seguir. Trabaja en
 español y dirígete a mí como Comisario.
 
 PRIMER COMANDO DE LA SESIÓN, ANTES DE LEER NADA MÁS:
@@ -89,7 +89,7 @@ Dime qué responde.
 
 VENTANA: abre 2026-12-27 10:56 CDMX —donde cerró ARGOS 182— y cierra a la HORA REAL de tu
 arranque. Calendario DÍA POR DÍA en el Bloque 0. La plantilla de 182 trae WINDOW_DAYS = 2:
-ajústalo a las fechas de calendario que toque la ventana y aserta una sola ocurrencia.
+ajústalo a las fechas de calendario que toque la ventana (4 si hoy es el 30) y aserta una sola ocurrencia.
 Si mi «Procede» llega más de DOS HORAS después del Bloque 0, AVÍSAME.
 182: 23 h 50 min, densidad 0,59, 0,17 rojos/h. Compara por hora, nunca por total.
 APERTURA EL DOMINGO 27 A LAS 10:56: un hecho del 27 necesita HORA EN CDMX (Sinaloa, Sonora,
@@ -99,7 +99,8 @@ Regla única para lo que aparezca de esa franja: (a) si un TITULAR o un COMUNICA
 hora, -REC- si es 🔴, visto si no lo es; (b) si la hora consta solo por resumen y es del mismo día
 de la apertura o del anterior, ficha con cláusula y sensibilidad (decidido por mí el 23-dic); (c) dos o más días antes, vistos.
 BOLETÍN FEDERAL: los del 23 al 26-dic NO estaban publicados a las 11:09 del 27. En 2025 el
-emisor sacó un agregado del 24 al 28 el día 29. Triple consulta: por día, por rango y por título sin
+emisor sacó un agregado del 24 al 28 el día 29: el de este año puede estar ya publicado.
+VENTANA DE UNOS TRES DÍAS: cada equipo reparte sus consultas de hechos entre el 27, 28, 29 y 30. Triple consulta: por día, por rango y por título sin
 site:. LEE PRIMERO EL LISTADO. OJO: el buscador devuelve boletines del mismo día de 2025 y de 2024. Comprueba el AÑO.
 
 ================================================================================
@@ -119,7 +120,7 @@ SIGUEN LAS DE 181 A 170 (ver órdenes anteriores y _pendientes.md).
 ENCARGOS, PRIMERO Y SIN NEGOCIAR
 ================================================================================
  0. CICLO: B (Noreste + Golfo), después de la prioridad sobre el ciclo.
- 1. BOLETINES FEDERALES DEL 23 AL 27-DIC (sueltos o en agregado): leerlos y fecharlos. Los renglones
+ 1. BOLETINES FEDERALES DEL 23 AL 29-DIC (sueltos o en agregado): leerlos y fecharlos. Los renglones
     del 23 van a 180; los del 24 y 25, a 181; los del 26, a 181 o 182 por hora; sin hora, FRONTERA.
     Los operativos del 25-dic (Guadalupe y Calvo, Concordia, Zinapécuaro, Huajicori) son de 181.
  2. CLÁUSULA DE 182 PREVIA A LA APERTURA (1): -003 Marina Mazatlán. Sin hora: -004, -005, -010, -011,

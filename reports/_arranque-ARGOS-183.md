@@ -21,12 +21,12 @@ El mensaje para pegar está en `reports/_ordenes-ARGOS-183.txt`. Para la continu
 | Ventana | abre el **2026-12-27 a las 10:56 CDMX** y cierra a la hora real de arranque |
 | Serie | 25 h 27 (180) · 49 h 50 (181) · **23 h 50 (182)** |
 | Ciclo | **B** (Noreste + Golfo), después de la prioridad sobre el ciclo |
-| Archivo | `argos-<FECHA>.html` · `WINDOW_DAYS` = fechas de calendario que toque la ventana (la plantilla de 182 trae 2) |
+| Archivo | `argos-<FECHA>.html` · `WINDOW_DAYS` = fechas de calendario que toque la ventana (la plantilla de 182 trae 2; con cierre el 30-dic son 4: 27, 28, 29 y 30) |
 
 ## BLOQUE 2 — ORDEN DE TRABAJO
 
 1. Bloque 0 y consulta de control.
-2. Listados oficiales por lectura directa: SSPC (boletines del 23 al 27), Semar, Defensa, Guardia Nacional, Guerrero (desde el 7851), Oaxaca (desde el 3,113), SSP Zacatecas, Coahuila, Yucatán y Jalisco (desde el 2382).
+2. Listados oficiales por lectura directa: SSPC (boletines del 23 al 29), Semar, Defensa, Guardia Nacional, Guerrero (desde el 7851), Oaxaca (desde el 3,113), SSP Zacatecas, Coahuila, Yucatán y Jalisco (desde el 2382).
 3. Antes de fichar un boletín estatal, cruza lugar, delito y fecha del hecho con el índice y los `-lecturas.md` de 180 a 182.
 4. Ola de seis equipos, tope de 25: 6 consultas de hechos (una general), 6 de armamento por nombre de entidad y 5 de sentencias.
 5. Arbitraje de los posibles rojos antes del borrador, dentro de las 24 de R1. **Las 6 de R2 no se tocan.**
