@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 182 (corte 2026-12-27; ventana 26-dic 11:06 → 27-dic 10:56, 23 h 50 min).
+**Última actualización**: ARGOS 183 (corte 2026-12-30; ventana 27-dic 10:56 → 30-dic 12:04, 73 h 08 min).
 
 ---
 
@@ -85,6 +85,7 @@ sin él, la edición siguiente arranca a ciegas — que es exactamente lo que le
 
 **ARGOS 180 publicado el 24-dic** (ventana 23-dic 07:49 → 24-dic 09:16, 25 h 27 min; rama `claude/inspiring-gauss-86gmmz`, encima de `claude/keen-cori-doca20`). Orden: `_ordenes-ARGOS-181.txt`.
 
+**ARGOS 183 publicado el 30-dic** (ventana 27-dic 10:56 → 30-dic 12:04, 73 h 08 min; Bloque 0 a las 12:04, «Procede» a las 12:11; rama `claude/pensive-brahmagupta-g1hyeh`, encima de `claude/determined-hamilton-5cdpc7`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-184.md`** (y `_ordenes-ARGOS-184.txt`).
 **ARGOS 182 publicado el 27-dic** (ventana 26-dic 11:06 → 27-dic 10:56, 23 h 50 min; Bloque 0 a las 10:56, «Procede» a las 10:58; rama `claude/determined-hamilton-5cdpc7`, encima de `claude/dreamy-cray-05zh0n`). La orden vigente para la edición siguiente es **`reports/_arranque-ARGOS-183.md`** (y `_ordenes-ARGOS-183.txt`).
 **ARGOS 181 publicado el 26-dic** (ventana 24-dic 09:16 → 26-dic 11:06, 49 h 50 min; Bloque 0 a las 11:06, «Procede» a las 11:08; rama `claude/dreamy-cray-05zh0n`, encima de `claude/inspiring-gauss-86gmmz`).
 
@@ -4099,3 +4100,41 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 4. **Ninguna ficha sin ruta fechada ni comunicado**: el segundo fugado de Acapulco llegó al borrador y salió en R1. Conviene una aserción en el generador.
 5. **«(titulares)» en plural** exige dos: R1 y R2 corrigieron cuatro marcas.
 6. **Presupuesto**: 2 + 12 + 150 + 24 + 6 = 194 de 200.
+
+## Resuelto en ARGOS 183
+
+- **Boletín federal del 23 al 27-dic**: publicado en agregado el 28-dic, 09:58; leído. También los del 28 y el 29.
+- **Coatzacoalcos (ARG-182-001)**: 2 muertos. **León, Villas de San Juan (ARG-182-002)**: murió el esposo. 182: muertos 7 → 9, heridos, 1 como mínimo.
+- **Culiacán (ARG-181-027)**: 2,192 cartuchos.
+- **Cerritos, SLP**: dos hechos únicos, según medios. Se cierra.
+- **Cuernavaca, col. Estrada Cajigal**: hechos de noviembre. Se cierra.
+
+## Abiertos que ARGOS 184 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Boletín federal del 30-dic y siguientes** | No publicado a las 12:24 del 30. Con Año Nuevo puede volver el agregado: leer el listado. |
+| **Mazatlán, 28 y 29-dic (ARG-183-001 a -003)** | Recuento oficial por víctima; identidad de los 12 heridos; muertes posteriores. Los medios difieren (9, 11, 12 y 13 el lunes; 13 el martes). Reporte federal preliminar: 8 en todo Sinaloa el lunes (titular). |
+| **Criterio pendiente del Comisario** | Una jornada con muchos ataques en un municipio: ¿una ficha por jornada, como en 183, o solo los ataques con dos o más víctimas y el resto en una nota? |
+| **Cláusulas de 183** | Hora no publicada: -017 Hermosillo y Santa Ana (🔴) y -019 Mazatlán, autolavado (🟡). Diez acciones con día no publicado: -036 a -045. |
+| **Reservas de 183** | -006 y -005, si son un mismo autor · -008 ataque o riña · -012 vehículo de los agresores · -018 comunicado de la Fiscalía de Nayarit · -030 colonia (La Poza o Progreso) · -037 tipo de químico y destino · -019, -022 y -024, segundo emisor. |
+| **Jalisco 2397** | Publicado el 30-dic, 12:24, después del cierre: aprehensión del 29-dic en Guadalajara por un homicidio del 29-ago en Tonalá. Es de 184, 🟢. |
+| **Vistos de 183 sin ruta fechada** | **Coatzacoalcos**, dos detenidos por el ataque al bar (N+): si hay día, 🟢 de 183 o 184 · Mazatán, Chis.: una nota de El Orbe del 28 da dos muertos · **Acapulco**, blvd. Vicente Guerrero, choferes, 27-dic ~19:30 (sería 🔴) · Acapulco, La Popular · Culiacán, Alturas del Sur y otros dos muertos del 28 · CDMX, col. Guerrero · Morelia, Tonalá y Zapopan (29-dic) · Guadalupe, NL · Tijuana, tres heridos · Purísima del Rincón, fuente única. |
+| **Irapuato, Rincón de los Arcos** | 2 detenidos y 12 kg de metanfetamina; 23-dic por resumen. Con día firme, fe de erratas de 180. |
+| **Cláusulas de 182 (6), 181 (4), 180 (3) y 179 (4)** | Sin titular ni comunicado que fije la hora. |
+| **Reservas de 182** | -003 comunicado y móvil · -004 número de personas · -007 hora · -008 y -011 segundo emisor · -012 día. |
+| **Sin consultar otra vez** | Horas de Ensenada y Escuinapa (180-005 y -003) · Coquimatlán (🔴) · Zamora · Guadalajara, av. Américas. |
+| **Vistos anteriores sin resultado** | Ometepec (🔴) · Benito Juárez, Gro. (🔴) · Zihuatanejo · Chilpancingo · Coyuca · Nanchital. |
+| **Operativos del 25-dic** | Guadalupe y Calvo, Concordia, Zinapécuaro y Huajicori: el agregado federal no los trae. Quedan en medios; si 184 no halla comunicado, se cierran. |
+| **Sentencias candidatas** | Querétaro, feminicidio (30 años, o 30 años 9 meses) · FGR Hidalgo, 15 años · Piedras Negras, 7 años · Apatzingán, más de 8 años · Cancún, dos casos · Ahome (secuestro, cinco personas) · Chachapa · FGR en Tabasco, 4 años 2 meses por portación (resumen de XEVT) · seis títulos de FGR (962/26, 964/26, 966/26, 5867, 5881 y 5891/2026). Solo con comunicado leído. |
+| **Posible omisión anterior** | Aduana Colombia, NL, 15-dic: 14 armas, 5,617 cartuchos y 101 cargadores (medios); sin comunicado localizado. |
+| **Seguimientos** | Viesca, 55 fosas, balance al 18-dic (Infobae 2026/12/30) · La Salada · fosas de Mazatlán y Suaqui Grande · Tepetongo. |
+| **Cobertura con prioridad sobre el ciclo en 184** | **Sentencias `NO REVISADA` (9)**: Son, Sin, Chih, Col, Nay, CDMX, Mor, Tlax, Camp. **Armamento `NO REVISADA` (18)**: BC, BCS, Son, Sin, Chih, NL, Tamps, SLP, Dgo, Gto, Col, Nay, CDMX, Mor, Pue, Tlax, Hgo, Camp. FGR, no revisada. **`PORTAL NO DISPONIBLE` (21)**: los mismos. Ciclo de 184: **C** (Occidente + Sureste). |
+
+## Deuda de método (ARGOS 183)
+
+1. **Col y Camp (y Son)**: sentencias sin revisar desde 181; en Sonora y Campeche la consulta por dominio no devuelve páginas. Probar por nombre de fiscalía, sin `site:`.
+2. **El triple homicidio de Ario no lo trajo el equipo de Occidente.** En ventanas largas, cada equipo debe hacer una consulta general por día, no una por ventana.
+3. **Armamento cayó de 20 a 14 entidades** revisadas: reservar las consultas antes de los encargos.
+4. **Etiquetas «(titular)» y «(resumen)»**: R1 corrigió unas quince, en los dos sentidos. Los equipos deben copiar el titular literal.
+5. **Un alias de víctima llegó al título de una ficha**: revisar los títulos aparte.

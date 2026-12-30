@@ -3,21 +3,21 @@
 ## 1. Identidad y ventana
 
 - **Ventana**: domingo 27-dic-2026 10:56 → miércoles 30-dic-2026 12:04 CDMX (**73 h 08 min**): dom 27, 13 h 04 · lun 28, 24 h · mar 29, 24 h · mié 30, 12 h 04. `WINDOW_DAYS = 4`.
-- **Hora de corte**: 12:04 CDMX. «Procede» del Comisario, 12:11. **Última búsqueda**: 12:24 CDMX.
+- **Hora de corte**: 12:04 CDMX. «Procede» del Comisario, 12:11. **Última búsqueda**: 12:29 CDMX.
 - **Ciclo B** (Noreste + Golfo) en el triaje judicial, después de la prioridad. Resultado: Nuevo León, Tamaulipas, Durango, Veracruz y Tabasco, revisadas por buscador; ninguna sentencia con comunicado leído. Las ocho integradas salieron de la lectura directa del coordinador.
 - Encima de ARGOS 182; rama `claude/pensive-brahmagupta-g1hyeh`.
 
 ## 2. Resultado
 
-45 hechos propios: 17 🔴, 8 🟡, 20 🟢 · 58 muertos, 18 heridos (mínimo) · restos en Hermosillo y Santa Ana, sin número de personas. **Armamento con día publicado**: 3 cortas, 4 largas, 681 cartuchos, 27 cargadores, 7 detenidos. **Sin día publicado** (agregado del 23 al 27): 2 cortas, 18 largas, 1,289 cartuchos, 81 cargadores, 2 granadas, 109 piezas de químicos explosivos, 6 detenidos. Detenidos: 14 con día y 10 sin día. 8 sentencias, 8 personas, 121 años 5 meses, multas $2,734, reparación $800,941.75. 19 entidades, 10 con alto impacto. 0,62 hechos y 0,23 rojos por hora (182: 0,59 y 0,17). Todo agregado es cálculo propio.
+45 hechos propios: 17 🔴, 8 🟡, 20 🟢 · 58 muertos, 19 heridos (mínimo) · restos en Hermosillo y Santa Ana, sin número de personas. **Armamento con día publicado**: 3 cortas, 4 largas, 681 cartuchos, 27 cargadores, 7 detenidos. **Sin día publicado** (agregado del 23 al 27): 2 cortas, 18 largas, 1,289 cartuchos, 81 cargadores, 2 granadas, 109 piezas de químicos explosivos, 6 detenidos. Detenidos: 14 con día y 10 sin día. 8 sentencias, 8 personas, 121 años 5 meses, multas $2,734, reparación $800,941.75. 19 entidades, 10 con alto impacto. 0,62 hechos y 0,23 rojos por hora (182: 0,59 y 0,17). Todo agregado es cálculo propio.
 
 **Límite del corte**: ningún homicidio de la ventana tiene comunicado de autoridad leído. Los recuentos de Mazatlán son periodísticos.
 
 ## 3. Fe de erratas
 
-- **ARGOS 182, Coatzacoalcos (ARG-182-001)**: dos muertos (La Silla Rota 2026/12/27, nota 543286; Imagen del Golfo 20261227-0033). La segunda víctima sería el herido que 182 contó como mínimo (inferencia propia).
+- **ARGOS 182, Coatzacoalcos (ARG-182-001)**: dos muertos (La Silla Rota 2026/12/27, nota 543286; Imagen del Golfo 20261227-0033). Que el segundo muerto fuera uno de los heridos consta solo por resumen.
 - **ARGOS 182, León, Villas de San Juan (ARG-182-002)**: murió también el esposo. Titulares: «deja muertos a una pareja en Villas de San Juan» (Noticias Vespertinas, sin fecha en la ruta); cinco muertos en dos viviendas (El Vigía 2026/12/29).
-- **Efecto en 182**: muertos 7 → 9; heridos 2 → 0 si en Coatzacoalcos hubo un solo herido, o 1 como mínimo si hubo varios, como titula un medio (contradicho). Hechos y colores, sin cambio.
+- **Efecto en 182**: muertos 7 → 9; heridos 2 → 1 como mínimo: León pasa a 0 y en Coatzacoalcos los titulares hablan de «lesionados» (La Silla Rota) y «varios heridos» (Omnia, El Dictamen); 2 o 3, por resumen. Hechos y colores, sin cambio.
 - **ARGOS 181, Culiacán (ARG-181-027)**: el agregado federal precisa 2,192 cartuchos; se publicó «más de 2,100». Mismo hecho; no se vuelve a contar.
 - **No es errata**: Irapuato, Rincón de los Arcos (2 detenidos, 12 kg de metanfetamina). El 23-dic consta solo por resumen; sin día firme no se corrige ARGOS 180. En seguimientos.
 
@@ -99,11 +99,11 @@ Todas `extended`, salvo una de control en `standard`.
 | 009 | Correo (2026/dec/28) · AM (2026/12/29) · Debate (20261229) | 0 inst. · 1 nac. · 2 reg. | Debate | La víctima no es autoridad; que el parentesco sea el móvil no consta. | hora no fijada; ninguna fuente institucional |
 | 010 | AM (2026/12/30) · Infobae (2026/12/30) | 0 inst. · 2 nac. · 4 reg. | Infobae · Telediario | El triple homicidio del autolavado (19-feb-2026, mismo municipio) es otro hecho. | hora solo por resumen; ninguna fuente institucional |
 | 011 | La Silla Rota (2026/12/28) · Imagen del Golfo (20261229) · Radio Fórmula (20261229) · El Financiero (2026/12/29) | 0 inst. · 6 nac. · 4 reg. | Reforma · Excélsior · El Financiero · Radio Fórmula | Sin ficha previa. Rutas con alias: se citan por emisor y número. | hora solo por resumen; ninguna fuente institucional |
-| 012 | MVS (2026/12/28) · Infobae (2026/12/30) | 0 inst. · 4 nac. · 1 reg. | MVS · Excélsior · N+ · Infobae | Sin ficha previa. | hora solo por resumen; ninguna fuente institucional |
+| 012 | MVS (2026/12/28) · Infobae (2026/12/30) | 0 inst. · 4 nac. · 3 reg. | MVS · Excélsior · N+ · Infobae | Sin ficha previa. | hora solo por resumen; ninguna fuente institucional |
 | 013 | Infobae (2026/12/29) · Debate (20261229) · Tribuna (2026/12/29) · Heraldo de México (2026/12/29) | 0 inst. · 3 nac. · 4 reg. | Infobae · Debate · Heraldo de México | Se cuenta el mínimo de heridos. ARG-163-021, -022, ARG-167-001 y ARG-174-001 (mismo municipio): otros hechos. | heridos contradichos; hora solo por resumen |
 | 014 | Síntesis (2026/12/30) | 0 inst. · 3 nac. · 5 reg. | Milenio · N+ · UnoTV | Sin ficha previa. | hora solo por resumen; ninguna fuente institucional |
 | 015 | Somos Juárez (2026/12/28) · El Diario (2026/dec/28) · El Diario de Chihuahua (2026/dec/28) | 0 inst. · 0 nac. · 7 reg. | — | Sin ficha previa. | hora solo por resumen; ninguna fuente institucional |
-| 016 | El Orbe (2026/12/29) · Diario de Yucatán (2026/12/29) | 0 inst. · 1 nac. · 4 reg. | Telediario | Mazatán, Chiapas; no confundir con Mazatlán. ARG-173-021: otro hecho. | hora y agresor solo por resumen |
+| 016 | El Orbe (2026/12/29) · Diario de Yucatán (2026/12/29) | 0 inst. · 2 nac. · 4 reg. | Telediario · El Universal | Mazatán, Chiapas; no confundir con Mazatlán. ARG-173-021: otro hecho. Una nota de El Orbe del 28 habla de dos muertos en Mazatán: sin arbitrar. | hora y agresor solo por resumen |
 | 017 | Infoson (2026/12/27) | 0 inst. · 0 nac. · 3 reg. | — | No suma a cuerpos: cantidad no publicada. Dos sitios en una ficha, como los publica el medio. | hora no publicada; sin dictamen |
 | 018 | Infobae (2026/12/28) · El Independiente (2026/12/29) | 0 inst. · 4 nac. · 5 reg. | Infobae · UnoTV · El Independiente · POSTA | La autoridad inició la intervención: amarillo. Los 2 agresores no se suman a muertos por agresión. | hora solo por resumen; ninguna fuente institucional |
 | 019 | Los Noticieristas (2026/12/27) | 0 inst. · 0 nac. · 1 reg. | — | FUENTE ÚNICA. No se suma a la jornada del lunes 28. | un solo medio; hora no publicada |
@@ -152,4 +152,6 @@ Ninguna suma descuadrada. **Aplicado**: León (009), segundo emisor, colonia, he
 
 ### R2 en serie
 
-EN CURSO
+- **`editor-duplicidad`**: sin bloqueantes ni descuadres. **Aplicado**: errata de heridos de 182 · conclusión 5, línea distinta de la del recuadro del mando · deslinde de ARG-182-002 en la ficha 007 · Valoración 1, sin hechos · conclusión 2, «día no publicado» · reserva de evento anterior en 038 y 039.
+- **`procedencia-cifras`** (6 búsquedas; Apaseo, Catemaco, Apodaca, Juárez, Mazatán y Coatzacoalcos): los seis rojos se sostienen por titular. **Aplicado**: la herida de Apodaca consta en dos titulares (Zócalo y El Horizonte, sin fecha en la ruta) y se suma: heridos 18 → 19 · vehículo de los agresores, contradicho · «huyeron» y el automóvil, por resumen · errata de 182, 1 herido como mínimo · Coatzacoalcos, dos detenidos, a vistos. **Sin arbitrar**: El Orbe del 28 da dos muertos en Mazatán, Chiapas.
+- No hubo tercera ronda: estas correcciones las comprobó el coordinador con el validador.
