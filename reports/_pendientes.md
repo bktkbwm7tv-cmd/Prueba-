@@ -8,7 +8,7 @@ Convención: cada entrada indica desde qué edición está abierta, qué hay que
 Cuando algo se resuelve, se mueve a "Cerrados recientemente" con una línea, y se borra de ahí en la
 segunda edición siguiente.
 
-**Última actualización**: ARGOS 183 (corte 2026-12-30; ventana 27-dic 10:56 → 30-dic 12:04, 73 h 08 min).
+**Última actualización**: ARGOS 184 (corte 2026-12-31; ventana 30-dic 12:04 → 31-dic 08:27, 20 h 23 min).
 
 ---
 
@@ -4138,3 +4138,41 @@ Corregido el 12-dic (todo lo señalado en la revisión): confianza de -017 (🟡
 3. **Armamento cayó de 20 a 14 entidades** revisadas: reservar las consultas antes de los encargos.
 4. **Etiquetas «(titular)» y «(resumen)»**: R1 corrigió unas quince, en los dos sentidos. Los equipos deben copiar el titular literal.
 5. **Un alias de víctima llegó al título de una ficha**: revisar los títulos aparte.
+
+## Resuelto en ARGOS 184
+
+- **Jalisco 2397**: integrado como ARG-184-023.
+- **Aduana Colombia, NL**: comunicado de SSPC del 15-dic leído (14 armas, 5,617 cartuchos, 101 cargadores, 2 detenidos). Fuera de ventana. Cerrado.
+- **Coatzacoalcos (ARG-182-001)**: dos detenidos, domingo 27, por resumen. No abre ficha.
+- **Apaseo el Alto (ARG-183-010)**: una mujer herida; fe de erratas de 183.
+- **Operativos del 25-dic** (Guadalupe y Calvo, Concordia, Zinapécuaro, Huajicori): sin comunicado; se cierran, según lo previsto en 183.
+
+## Abiertos que ARGOS 185 hereda
+
+| Pendiente | Qué buscar |
+|---|---|
+| **Boletín federal del 30-dic y siguientes** | No publicado a las 08:50 del 31. Los anteriores salieron entre las 08:41 y las 09:58. Con Año Nuevo puede volver el agregado. |
+| **Publicados después del cierre** | FGEO 3,124 (31-dic 08:29) · Jalisco 2402 (31-dic 08:31). Son de 185. |
+| **Mazatlán, 30-dic (ARG-184-001)** | Recuento: ARGOS suma 5; Radio Fórmula titula «suman 9 víctimas hoy» (20261230-0092). Hora del taller. |
+| **Detenido de Mazatlán (ARG-184-018)** | Hora, colonia, armas y droga con cantidad; situación jurídica. |
+| **Cláusulas de 184 (10 por resumen)** | -002, -003, -005, -009, -012 a -017. Sin hora: -006, -018 a -021. Si un titular o comunicado las sitúa antes de las 12:04 del 30, pasan a 183. |
+| **Reservas de 184** | -004, saldo (tres muertos, o dos y una herida) y colonia del segundo ataque · -005, calle o sanatorio · -006, segundo emisor · -012, comunicado y versión contraria · -017, quién inició · -011, -013 a -016 y -021, segundo emisor. |
+| **Vistos de 184 sin ruta fechada** | **Santiago Jamiltepec, Oax.**, pareja, martes 29 (sería 🔴 de 183) · Tetepango, Hgo. · Chiautempan, Tlax. · Tonalá, Santa Paula · **Acapulco**, blvd. Vicente Guerrero, choferes, 27-dic (🔴) · **Silao**, tortillería, 28-dic, muerto y herido (🔴; Milenio) · **Coquimatlán**, ~21-dic (🔴). |
+| **Ciudad Serdán, Pue.** | Integrante de la Guardia Nacional, franco, muerto en una riña, noche del 28 al 29 (Reto Diario 2026/12/29). Si la víctima en servicio o el móvil lo sostienen, sería 🔴 de 183. |
+| **Mazatlán, Valle del Ejido, 29-dic** | Presunto explosivo (Los Noticieristas 167720). |
+| **Turistas de Mazatlán** | 13 vinculados a proceso, tres funcionarios (resumen): falta comunicado de FGR. |
+| **Chachapa** | Lectura de sentencia prevista para el 31-dic. |
+| **Reservas de 183** | -006 y -005, mismo autor · -008 ataque o riña · -012 vehículo · -018 comunicado de Nayarit · -030 colonia · -037 químico · -017 y -019 hora · -036 a -045 día · -019, -022 y -024 segundo emisor. |
+| **Reservas y cláusulas de 182 a 179** | Ver «Abiertos que ARGOS 184 hereda». Sin cambio. |
+| **Sin consultar otra vez** | Horas de Ensenada y Escuinapa (180-005 y -003), **tercera vez** · Guadalajara, av. Américas · Irapuato, Rincón de los Arcos. |
+| **Sentencias candidatas** | Querétaro, 30 años 9 meses · Cancún, extorsión, 18 años · FGR 962/26 y 964/26 · FGR Aguascalientes, tres · Piedras Negras · Apatzingán · Ahome. Solo con comunicado leído. |
+| **Seguimientos** | Viesca, búsqueda en enero · fosas del sur de Mazatlán, 21 cuerpos según un colectivo · Suaqui Grande · Tepetongo · Cerro de la Cruz, Chihuahua (SSPE). |
+| **Cobertura con prioridad sobre el ciclo en 185** | **Sentencias `NO REVISADA` (13)**: Son, NL, SLP, Zac, Ags, Edomex, Pue, Hgo, Qro, Tab, Chis, QRoo, Camp. **Armamento `NO REVISADA` (13)**: BC, Son, NL, Tamps, SLP, Dgo, Col, Nay, Ags, Qro, Tab, Chis, QRoo. FGR, no revisada. **`PORTAL NO DISPONIBLE` (21)**: los mismos. Ciclo de 185: **A** (Noroeste + Centro). |
+
+## Deuda de método (ARGOS 184)
+
+1. **Hora de cierre**: cerrar antes de las 10:00 deja fuera el boletín federal del día anterior.
+2. **El segundo ataque de Pénjamo** lo halló el arbitraje, no el equipo: tras un homicidio, consultar «otro ataque» en el mismo municipio.
+3. **Recuentos de jornada**: buscar «suman N» en medios nacionales antes del borrador; el de nueve en Mazatlán apareció en R1.
+4. **Diez fichas con cláusula de 24**: la regla de frontera pesa más cuanto más corta es la ventana.
+5. **Sonora y Campeche**: siguen sin devolver páginas por dominio.
